@@ -131,7 +131,7 @@
         "Bloco 2 — Etapa 2 (25 min | 50% da aula — maior bloco): Bloco central em verde institucional intitulado \"Análise Comparativa de 4 Serviços\". Mostra quatro pares de cartões marcados como \"Antes × Depois\" convergindo para uma ficha de registro. Ação do estudante: identificar mudanças e explicar o papel de dados e hardware.",
         "Bloco 3 — Etapa 3 (15 min | 30% da aula): Bloco final em verde-água intitulado \"Sistematização do Tripé\". Exibe um triângulo de sustentação com três vértices rotulados (\"Algoritmos\", \"Dados\" e \"Capacidade Computacional\") ligado ao selo \"Ficha Comparativa Validada\"."
       ],
-      "midia": "./media/introdia/aula-06-rv-01.svg"
+      "midia": "./media/introdia/aula-06-rv-01.webp"
     },
     {
       "tipo": "heading",
@@ -170,7 +170,7 @@
         "Coluna 3 — Hardware Paralelo (GPUs e Energia): Representada por um chip com múltiplos núcleos trabalhando ao mesmo tempo. Legenda: \"Capacidade computacional capaz de executar bilhões de operações em paralelo em tempo viável\".",
         "Topo da Plataforma — Resultado: Faixa superior intitulada \"Avanço Recente da IA\", conectada por setas às três colunas, reforçando que a evolução resulta da combinação dos três fatores, e não de um código isolado."
       ],
-      "midia": "./media/introdia/aula-06-rv-02.svg"
+      "midia": "./media/introdia/aula-06-rv-02.webp"
     },
     {
       "tipo": "heading",
@@ -200,7 +200,7 @@
         "Cenário Direito (Selo \"Depois — Atualidade: Modelo Contextual\"): Exibe um dispositivo atual conectado a uma nuvem de servidores com GPUs e uma grande base de textos bilíngues. Linhas tracejadas ligam todas as palavras da frase entre si para representar a análise de contexto antes de gerar a tradução fluente.",
         "Acessibilidade (DUA): Quadros separados por linha vertical nítida, com rótulos textuais \"Antes\" e \"Depois\" em destaque e explicação completa em texto, garantindo leitura acessível em impressão preto e branco e por leitores de tela."
       ],
-      "midia": "./media/introdia/aula-06-rv-03.jpg"
+      "midia": "./media/introdia/aula-06-rv-03.webp"
     },
     {
       "tipo": "heading",

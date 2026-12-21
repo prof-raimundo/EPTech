@@ -128,7 +128,7 @@
         "• Bloco 2 — 25 min (50% da aula) | Investigação em Grupos: Exibe três fichas de aplicativos lado a lado com colunas de checagem ('Necessário' vs. 'Excessivo'). Mostra os estudantes comparando a função prometida pelo app com os dados solicitados.",
         "• Bloco 3 — 15 min (30% da aula) | Sistematização LGPD: Mostra um escudo com três pilares escritos ('Finalidade', 'Necessidade', 'Consentimento') convergindo para o produto final: a Lista Prática de Proteção de Dados Pessoais."
       ],
-      "midia": "./media/introdia/aula-15-rv-01.svg"
+      "midia": "./media/introdia/aula-15-rv-01.webp"
     },
     {
       "tipo": "heading",
@@ -177,7 +177,7 @@
         "• Degrau 2 — Princípio da Necessidade: Pergunta-chave: 'Este dado é realmente indispensável para a função principal do app?'. Alerta lateral: pedir dados extras sem relação com a tarefa caracteriza coleta excessiva.",
         "• Degrau 3 — Princípio do Consentimento: Pergunta-chave: 'Eu concordei de forma livre e informada, podendo recusar permissões opcionais?'. Saída do funil: decisão consciente em vez de clique automático."
       ],
-      "midia": "./media/introdia/aula-15-rv-02.svg"
+      "midia": "./media/introdia/aula-15-rv-02.webp"
     },
     {
       "tipo": "heading",
@@ -253,7 +253,7 @@
         "• Lado direito — 'Coleta Excessiva / Alerta LGPD' (marcado com símbolo de exclamação [!]): Duas setas tracejadas apontam para ícones de 'Agenda de Contatos' e 'Pino de Localização GPS', com a legenda: 'Sem relação com a edição de imagem. Risco de desvio de finalidade e exposição de terceiros'.",
         "• Acessibilidade (DUA): Todos os status usam marcadores textuais ([OK] e [!]) além das formas e setas, permitindo compreensão plena em impressão monocromática."
       ],
-      "midia": "./media/introdia/aula-15-rv-03.jpg"
+      "midia": "./media/introdia/aula-15-rv-03.webp"
     },
     {
       "tipo": "box",

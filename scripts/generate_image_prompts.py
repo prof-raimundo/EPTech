@@ -26,43 +26,63 @@ def clean_title(raw: str) -> str:
     return s or "Recurso Visual Didático"
 
 
-def classify_visual_type(title: str) -> str:
+def detect_archetype(title: str, detalhes: list) -> dict:
+    full_n = norm(title + " " + " ".join(detalhes[:5]))
     tn = norm(title)
+
+    # Arquétipo C: Ilustração Editorial Narrativa / Cena Comparativa
     if "ilustracao" in tn:
-        return "Ilustração Editorial Comparativa"
-    if "mapa conceitual" in tn:
-        return "Mapa Conceitual Ilustrado"
-    if "fluxograma" in tn or "sintese visual" in tn or "arvore" in tn or "decisao" in tn:
-        return "Fluxograma / Síntese Visual Ilustrada"
-    return "Infográfico Editorial Ilustrado"
+        return {
+            "id": "C",
+            "nome": "Ilustração Editorial Narrativa / Cena Dupla",
+            "orientacao": "Paisagem (16:9) ou equilibrada conforme a cena",
+            "estilo": (
+                "Estilo ilustração didática editorial de livro técnico/HQ limpa de altíssima definição (padrão 'Aula 01 — Ilustração 1 — Ficção × Realidade'): "
+                "título forte em azul-escuro no topo, subtítulo e caixa discreta de Função Pedagógica, dois painéis ilustrados ricos e detalhados lado a lado "
+                "com personagens brasileiros realistas e expressivos, selos coloridos no topo de cada painel (vermelho/âmbar para alerta ou equívoco, verde-esmeralda para prática adequada), "
+                "balões de destaque curtos em PT-BR e faixas de conclusão na base de cada painel."
+            ),
+        }
 
+    # Arquétipo B: Fluxograma / Árvore de Decisão / Funil Vertical
+    if any(k in full_n for k in ("vertical", "funil", "arvore de decisao", "fluxograma de verificacao", "fluxograma decisorio", "de cima para baixo", "painel vertical")):
+        return {
+            "id": "B",
+            "nome": "Fluxograma / Roteiro Decisório Vertical",
+            "orientacao": "Retrato / Vertical (9:16 ou 3:4) para leitura fluida de cima para baixo",
+            "estilo": (
+                "Estilo infográfico editorial vertical minimalista de livro didático (padrão 'Aula 02 — Infográfico 2 — Chave de Classificação em 3 Passos'): "
+                "fundo papel creme editorial levemente texturizado (#F5F4EE), cabeçalho superior com linha fina separadora e título em CAIXA ALTA condensada negrito, "
+                "blocos numerados com etiquetas vermelhas/escuras destacadas (01, 02, 03...), conectores ortogonais nítidos com rótulos explícitos [ SIM ] e [ NÃO ], "
+                "e quadro de síntese dos critérios na base. Sem excesso de ornamentos — máxima clareza lógica."
+            ),
+        }
 
-def choose_atmosphere(aula_num: int, title: str) -> str:
-    tn = norm(title)
-    if any(k in tn for k in ("mito", "erro", "vies", "opaca", "insegura", "inadequada", "fragil", "recusada")):
-        return (
-            "transição atmosférica narrativa da esquerda (tons quentes âmbar/sépia e nuvens de alerta para o equívoco/risco) "
-            "para a direita (tons luminosos verde-esmeralda, azul-petróleo e luz clara para a prática técnica e ética adequada)"
-        )
-    if aula_num <= 4:
-        return (
-            "fundo atmosférico em gradiente quente creme/bege-claro à esquerda evoluindo para azul-petróleo suave "
-            "e brilho verde-esmeralda institucional à direita, transmitindo descoberta científica acessível"
-        )
-    if aula_num <= 12:
-        return (
-            "fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda "
-            "para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita"
-        )
-    if aula_num <= 20:
-        return (
-            "fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, "
-            "evocando cidadania digital, transparência ética e mundo do trabalho"
-        )
-    return (
-        "fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para "
-        "verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis"
-    )
+    # Arquétipo D: Linha do Tempo / Evolução Histórica Pictórica Atmosférica
+    if any(k in full_n for k in ("linha do tempo", "veroes", "invernos", "evolucao", "jornada do projeto integrador", "trilha de 20 semanas", "da aula 01 ao projeto")):
+        return {
+            "id": "D",
+            "nome": "Infográfico Pictórico de Jornada / Linha do Tempo",
+            "orientacao": "Paisagem panorâmica (16:9)",
+            "estilo": (
+                "Estilo infográfico editorial de revista científica / Visual Thinking de alto acabamento (padrão 'IA - Verões e Invernos.png' e 'Aula 01 — Trilha de Formação'): "
+                "fundo claro editorial em papel creme ou transição atmosférica suave, progressão visual rica da esquerda para a direita com marcos ilustrados, "
+                "colunas/fases coloridas com ícones limpos, linha tracejada de fronteira quando aplicável e tipografia condensada impecável em PT-BR."
+            ),
+        }
+
+    # Arquétipo A: Infográfico Editorial Horizontal (Escada, Pilares, Mapa Conceitual, 50 min)
+    return {
+        "id": "A",
+        "nome": "Infográfico Editorial Horizontal / Diagrama Estruturado",
+        "orientacao": "Paisagem (16:9) ou equilibrada (4:3) conforme o número de blocos",
+        "estilo": (
+            "Estilo infográfico editorial de livro didático moderno / NotebookLM de altíssimo padrão (padrão 'Aula 14 — Checklist do Auditor Júnior em IA' e 'Aula 01 — Trilha de Formação'): "
+            "fundo claro em tom papel creme levemente texturizado (#F5F4EE), título principal em CAIXA ALTA condensada negrito no topo esquerdo, subtítulo em destaque, "
+            "numeração grande (01, 02, 03, 04) com paleta institucional equilibrada (terracota/âmbar, verde-esmeralda, verde-petróleo, azul-ardósia), "
+            "ícones técnicos limpos, hierarquia tipográfica impecável e ótima leitura tanto em tela quanto em impressão A4."
+        ),
+    }
 
 
 def summarize_dua_elements(detalhes: list) -> list:
@@ -78,47 +98,38 @@ def summarize_dua_elements(detalhes: list) -> list:
     return clean_items
 
 
-def choose_composition_guidance(title: str, detalhes: list) -> str:
-    full_n = norm(title + " " + " ".join(detalhes[:4]))
-    if any(k in full_n for k in ("vertical", "funil", "arvore", "de cima para baixo", "painel vertical", "escada")):
-        return "proporção vertical ou equilibrada conforme a densidade dos níveis (sem achatar elementos — priorize leitura natural de cima para baixo)"
-    if any(k in full_n for k in ("radial", "mapa conceitual", "nucleo central", "no central")):
-        return "proporção equilibrada (paisagem moderada ou quase quadrada, conforme o número de ramificações ao redor do núcleo central)"
-    if any(k in full_n for k in ("linha do tempo", "trilha horizontal", "jornada", "50 minutos", "barra de tempo", "fluxograma linear")):
-        return "proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras)"
-    return "proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade)"
-
-
-def build_master_prompt(aula_num: int, aula_titulo: str, rv_idx: int, titulo: str, detalhes: list) -> str:
-    visual_type = classify_visual_type(titulo)
+def build_master_prompt(aula_num: int, aula_titulo: str, rv_idx: int, titulo: str, detalhes: list) -> tuple:
+    arch = detect_archetype(titulo, detalhes)
     clean_t = clean_title(titulo)
-    headline = re.sub(r"^(?:Infogr[áa]fico|Ilustra[çc][ãa]o|Figura|Mapa Conceitual|Fluxograma)\s*\d*\s*[—–\-:]?\s*", "", clean_t, flags=re.I).strip()
-    headline_upper = headline.upper()
-    atmosphere = choose_atmosphere(aula_num, clean_t)
-    composition = choose_composition_guidance(clean_t, detalhes)
+    headline = re.sub(
+        r"^(?:Infogr[áa]fico|Ilustra[çc][ãa]o|Figura|Mapa Conceitual|Fluxograma)\s*\d*\s*[—–\-:]?\s*",
+        "",
+        clean_t,
+        flags=re.I,
+    ).strip()
     elements = summarize_dua_elements(detalhes)
     elements_text = "\n".join(f"- {el}" for el in elements[:10])
 
-    prompt = f"""Crie um {visual_type} de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
+    prompt = f"""Crie um recurso visual didático de altíssima qualidade editorial (Arquétipo {arch['id']} — {arch['nome']}):
 
-ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
-- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
-- Proporção e enquadramento: {composition}. NÃO distorcer nem espremer a cena em uma proporção fixa.
-- Fundo contínuo com {atmosphere} (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
-- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
+PROPORÇÃO E ORIENTAÇÃO IDEAL:
+- {arch['orientacao']} (não distorcer nem espremer elementos para caber em formato rígido).
 
-TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
-"{headline_upper}"
+ESTILO VISUAL E QUALIDADE (OBRIGATÓRIO):
+- {arch['estilo']}
 
-CONTEÚDO PEDAGÓGICO DA AULA {aula_num:02d} ({aula_titulo}) A REPRESENTAR VISUALMENTE:
+TÍTULO PRINCIPAL NO TOPO (PORTUGUÊS DO BRASIL):
+"{headline.upper()}"
+
+CONTEÚDO PEDAGÓGICO DA AULA {aula_num:02d} ({aula_titulo}):
 {elements_text}
 
-REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
-- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
-- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de destino deste recurso: aula-{aula_num:02d}-rv-{rv_idx:02d}.png."""
-    return prompt
+REGRAS DE QUALIDADE E TIPOGRAFIA:
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) com ortografia e acentuação perfeitas, usando títulos e legendas curtas e objetivas.
+- Alto contraste e nitidez editorial para leitura em tela e impressão A4.
+- NÃO incluir marcas d'água, logotipos de ferramentas (como 'Gemini Notebook'), brasões ou selos governamentais.
+- Salvar como: aula-{aula_num:02d}-rv-{rv_idx:02d}.png (ou .webp)."""
+    return arch, prompt
 
 
 def generate_prompts(disc_id: str = "introdia"):
@@ -128,12 +139,13 @@ def generate_prompts(disc_id: str = "introdia"):
 
     manifest = []
     md_lines = [
-        f"# Caderno de Prompts Mestres — {index_data['titulo']} (`{disc_id}`)",
+        f"# Caderno de Prompts Mestres (4 Arquétipos Oficiais) — {index_data['titulo']} (`{disc_id}`)",
         "",
-        "**Padrão visual de referência:** `public/media/referencia/IA - Verões e Invernos.png` (estilo editorial ilustrado realista, proporção natural adequada a cada recurso, tipografia PT-BR integrada).  ",
-        "**Total de aulas:** 40  ",
+        "**Referência de estilo:** acervo oficial das Aulas 01–16 + `public/media/referencia/IA - Verões e Invernos.png`  ",
+        "**Regra de proporção:** livre e adaptada ao conteúdo (paisagem `16:9` para trilhas/cenas/escadas, retrato `9:16` para fluxogramas verticais, equilibrada para mapas conceituais).  ",
         "",
-        "> Use `python scripts/batch_generate_images.py --only-missing` para geração automática via Gemini API com a imagem de referência, ou copie qualquer prompt abaixo para gerar manualmente no Gemini / Nano Banana e depois execute `python scripts/convert_and_sync_media.py`.",
+        "> **Dica de fluxo:** salve as imagens geradas em `public/media/inbox/` (pode usar tanto `aula-32-rv-02.png` quanto nomes descritivos como `Aula 32 — Infográfico 2 — ...png`) e rode:",
+        "> `python scripts/convert_and_sync_media.py --inbox public/media/inbox`",
         "",
     ]
 
@@ -155,10 +167,9 @@ def generate_prompts(disc_id: str = "introdia"):
                 continue
             rv_idx += 1
             stem = f"aula-{aula_num:02d}-rv-{rv_idx:02d}"
-            target_png = media_dir / f"{stem}.png"
-            has_png = target_png.exists()
+            has_official = (media_dir / f"{stem}.webp").exists() or (media_dir / f"{stem}.png").exists()
 
-            prompt_text = build_master_prompt(
+            arch, prompt_text = build_master_prompt(
                 aula_num=aula_num,
                 aula_titulo=data["titulo"],
                 rv_idx=rv_idx,
@@ -173,20 +184,22 @@ def generate_prompts(disc_id: str = "introdia"):
                 "rv_idx": rv_idx,
                 "stem": stem,
                 "arquivo_destino": f"public/media/{disc_id}/{stem}.png",
-                "tipo_visual": classify_visual_type(bloco.get("titulo", "")),
+                "arquetipo": f"{arch['id']} — {arch['nome']}",
+                "orientacao_sugerida": arch["orientacao"],
                 "titulo": clean_title(bloco.get("titulo", "")),
-                "status_png_realista": "pronto" if has_png else "pendente",
+                "status": "pronto" if has_official else "pendente",
                 "midia_atual": bloco.get("midia", ""),
                 "prompt": prompt_text,
             }
             manifest.append(entry)
 
-            status_badge = "✅ PRONTO (PNG Editorial Realista)" if has_png else "⏳ PENDENTE"
-            md_lines.append(f"### `{stem}.png` — {entry['titulo']} ({status_badge})")
-            md_lines.append(f"- **Aula:** {data['titulo']} · **Tipo:** {entry['tipo_visual']}")
-            md_lines.append("```text")
-            md_lines.append(prompt_text)
-            md_lines.append("```")
+            status_badge = "✅ PRONTO (Oficial no Portal)" if has_official else "⏳ PENDENTE (Gerar)"
+            md_lines.append(f"### `{stem}` — {entry['titulo']} ({status_badge})")
+            md_lines.append(f"- **Aula:** {data['titulo']} · **Arquétipo:** {entry['arquetipo']} · **Orientação:** {entry['orientacao_sugerida']}")
+            if not has_official:
+                md_lines.append("```text")
+                md_lines.append(prompt_text)
+                md_lines.append("```")
             md_lines.append("")
 
     DOCS_DIR.mkdir(parents=True, exist_ok=True)
@@ -196,10 +209,8 @@ def generate_prompts(disc_id: str = "introdia"):
     json_out.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
     md_out.write_text("\n".join(md_lines), encoding="utf-8")
 
-    prontos = sum(1 for x in manifest if x["status_png_realista"] == "pronto")
-    print(f"Prompts gerados: {len(manifest)} | Já em PNG padrão: {prontos} | Pendentes: {len(manifest) - prontos}")
-    print(f"  JSON: {json_out}")
-    print(f"  MD:   {md_out}")
+    prontos = sum(1 for x in manifest if x["status"] == "pronto")
+    print(f"Prompts atualizados: {len(manifest)} total | Oficiais prontos: {prontos} | Pendentes (Aulas 16-40): {len(manifest) - prontos}")
 
 
 if __name__ == "__main__":

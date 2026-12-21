@@ -175,7 +175,7 @@
         "• Bloco 2 — 23 minutos (46% da aula — maior bloco): Rótulo 'Classificação em Duplas'. Ilustra 6 cartões de exemplo passando por uma lupa de verificação ('Há consciência ou tarefa específica?') antes de entrar no Quadro Comparativo.",
         "• Bloco 3 — 15 minutos (30% da aula): Rótulo 'Debate Guiado: Versatilidade ≠ Consciência'. Mostra um balão de chat de texto sendo conectado ao lado da 'IA Fraca', reforçando a revisão final das justificativas."
       ],
-      "midia": "./media/introdia/aula-07-rv-01.svg"
+      "midia": "./media/introdia/aula-07-rv-01.webp"
     },
     {
       "tipo": "heading",
@@ -298,7 +298,7 @@
         "• Lado B (IA Forte — Hipótese): Exibe a silhueta pontilhada (tracejada, indicando algo que não existe na realidade) de um andróide rodeado por símbolos de emoção, intenção própria e múltiplas tarefas humanas simultâneas. Uma faixa inferior registra: 'Inteligência Geral (AGI) — Conceito teórico / Ficção científica'.",
         "• Acessibilidade (DUA): As figuras usam contornos sólidos para sistemas reais e linhas tracejadas para a hipótese teórica, acompanhadas de rótulos textuais completos para leitura independente de cor."
       ],
-      "midia": "./media/introdia/aula-07-rv-02.jpg"
+      "midia": "./media/introdia/aula-07-rv-02.webp"
     },
     {
       "tipo": "box",
@@ -406,7 +406,7 @@
         "• Pergunta 2: 'Ele executa tarefas delimitadas (mesmo que complexas, como conversar em texto ou analisar exames) usando dados e estatística?' → Se SIM, classifique como IA Fraca (Estreita).",
         "• Pergunta 3: 'O exemplo descreve uma máquina com consciência própria, emoções reais e capacidade cognitiva humana geral para qualquer domínio?' → Se SIM, trata-se de IA Forte (Geral / AGI — Hipotética)."
       ],
-      "midia": "./media/introdia/aula-07-rv-03.svg"
+      "midia": "./media/introdia/aula-07-rv-03.webp"
     },
     {
       "tipo": "heading",

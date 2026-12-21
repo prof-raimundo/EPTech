@@ -164,7 +164,7 @@
         "Título: Do Gabarito à Classificação: Dinâmica dos 50 Minutos no AM Supervisionado | Função Pedagógica: Mostrar a proporção entre exposição conceitual, experimentação guiada e reflexão crítica sobre o trabalho humano de rotulagem.",
         "Estrutura visual: Barra horizontal proporcional dividida em três blocos contíguos da esquerda para a direita, com rótulos de tempo, percentual e entrega esperada em cada segmento."
       ],
-      "midia": "./media/introdia/aula-11-rv-01.svg"
+      "midia": "./media/introdia/aula-11-rv-01.webp"
     },
     {
       "tipo": "paragrafo",
@@ -237,7 +237,7 @@
       "detalhes": [
         "Título: O Caminho do Gabarito no Filtro de Spam | Função Pedagógica: Tornar visível a dependência de rotulagem humana prévia usando a analogia da prova com gabarito e o exemplo do filtro de e-mail."
       ],
-      "midia": "./media/introdia/aula-11-rv-02.jpg"
+      "midia": "./media/introdia/aula-11-rv-02.webp"
     },
     {
       "tipo": "paragrafo",
@@ -274,7 +274,7 @@
         "Bloco 2 (Inferência de Padrão): O modelo relaciona as características observadas ao rótulo correspondente, sem receber regras fixas escritas manualmente (diferente da automação vista na Aula 02).",
         "Bloco 3 (Previsão em Caso Novo): Um item sem rótulo é analisado pelo modelo, que devolve a categoria mais provável segundo o treino."
       ],
-      "midia": "./media/introdia/aula-11-rv-03.svg"
+      "midia": "./media/introdia/aula-11-rv-03.webp"
     },
     {
       "tipo": "heading",

@@ -123,7 +123,7 @@
         "• Bloco 2 — 25 minutos (50% da aula — maior bloco): Segmento central em verde institucional intitulado 'Estudo de Caso Setorial'. Destaca três perguntas-guia em sequência: 1. Qual o benefício? → 2. Qual dado é usado? → 3. Qual o limite ou risco?",
         "• Bloco 3 — 15 minutos (30% da aula): Segmento final em verde-água intitulado 'Plenária e Relatório Curto'. Mostra os grupos compartilhando seus casos sob a pergunta crítica: 'Quem é prejudicado se o sistema errar?'"
       ],
-      "midia": "./media/introdia/aula-08-rv-01.svg"
+      "midia": "./media/introdia/aula-08-rv-01.webp"
     },
     {
       "tipo": "heading",
@@ -214,7 +214,7 @@
         "• Prato direito (Limites e Cautela — azul-acinzentado e marcador laranja): Exibe dois cartões equivalentes: 'Risco de erro em dados incompletos' e 'Pergunta-chave: quem é prejudicado se o sistema errar?'.",
         "• Acessibilidade (DUA): Traços nítidos, alto contraste e texto completo dentro de cada cartão, permitindo compreensão integral sem depender de cores."
       ],
-      "midia": "./media/introdia/aula-08-rv-02.jpg"
+      "midia": "./media/introdia/aula-08-rv-02.webp"
     },
     {
       "tipo": "heading",
@@ -317,7 +317,7 @@
         "• Pilar 2 — Benefício Real: Explica o ganho concreto de agilidade, triagem ou acessibilidade sem exageros.",
         "• Pilar 3 — Limite e Risco: Identifica falha possível, impacto desigual e quem é prejudicado se não houver supervisão humana."
       ],
-      "midia": "./media/introdia/aula-08-rv-03.svg"
+      "midia": "./media/introdia/aula-08-rv-03.webp"
     },
     {
       "tipo": "box",

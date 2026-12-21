@@ -53,7 +53,7 @@
         "Título: Da Origem Histórica ao Aprendizado de Máquina: O Percurso do Módulo 2 (Semanas 3 a 6) Função Pedagógica: Localizar o estudante na transição do Módulo 1 para o Módulo 2, mostrando como a Aula 05 inaugura a trilha histórica que prepara os conceitos de dados e Aprendizado de Máquina (AM). Fonte: Elaboração própria, alinhada ao Currículo da Disciplina (v2.0) e ao Anexo K.10 das Diretrizes Institucionais EPT (v1.0).",
         "Estrutura visual geral: Faixa horizontal progressiva da esquerda para a direita com quatro blocos semanais (Semanas 3, 4, 5 e 6), utilizando alto contraste e rótulos textuais explícitos em cada etapa, sem depender apenas de cor."
       ],
-      "midia": "./media/introdia/aula-05-rv-01.svg"
+      "midia": "./media/introdia/aula-05-rv-01.webp"
     },
     {
       "tipo": "paragrafo",
@@ -152,7 +152,7 @@
         "Bloco 2 — 23 min (46% — maior bloco): Identificado pelo rótulo Investigação com Cartões Históricos, exibindo o fluxo em 3 ações: Ordenar datas → Relacionar à tecnologia → Explicar 2 transições.",
         "Bloco 3 — 15 min (30%): Identificado pelo rótulo Sistematização e Invernos da IA, destacando os limites históricos de hardware/dados e gerando o produto final: Linha do Tempo Comentada."
       ],
-      "midia": "./media/introdia/aula-05-rv-02.svg"
+      "midia": "./media/introdia/aula-05-rv-02.webp"
     },
     {
       "tipo": "heading",
@@ -262,7 +262,7 @@
         "Título: Ondas de Avanço e Invernos da IA: 70+ Anos de Construção Científica Função Pedagógica: Representar visualmente o caráter não linear e cumulativo da história da IA, diferenciando a hipótese teórica de 1950 da prática computacional atual. Fonte: Elaboração própria, fundamentada na Aula 05 (Currículo da Disciplina, v2.0).",
         "Composição visual: Linha ondulada horizontal da esquerda para a direita representando altos (picos de avanço) e baixos (vales chamados \"Invernos da IA\"), com marcadores numerados e rótulos escritos diretamente sobre cada ponto."
       ],
-      "midia": "./media/introdia/aula-05-rv-03.png"
+      "midia": "./media/introdia/aula-05-rv-03.webp"
     },
     {
       "tipo": "paragrafo",

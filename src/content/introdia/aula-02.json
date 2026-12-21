@@ -144,7 +144,7 @@
         "• Bloco 2 — 25 minutos (50% da aula — maior bloco): Bloco central em verde institucional intitulado 'Classificação Guiada em Grupos'. Mostra 5 cartões numerados sendo encaminhados para duas caixas rotuladas 'Automação' e 'IA'. Ação discente: ler, verificar critério e justificar.",
         "• Bloco 3 — 15 minutos (30% da aula): Bloco final em verde-água intitulado 'Sistematização e Ajuste'. Representa uma tabela com marcas de verificação e revisão de justificativas, indicando a consolidação dos critérios de decisão."
       ],
-      "midia": "./media/introdia/aula-02-rv-01.svg"
+      "midia": "./media/introdia/aula-02-rv-01.webp"
     },
     {
       "tipo": "heading",
@@ -186,7 +186,7 @@
         "• Metade direita — Semáforo Adaptativo (Selo: 'Baseado em Dados / IA'): Mostra um cruzamento com sensores/câmeras captando uma fila longa de veículos em uma via e poucos na outra. Setas indicam o fluxo 'Dados de tráfego → Análise de padrão → Ajuste do tempo de abertura'. A legenda destaca que o sistema adapta a duração conforme o padrão observado nos dados.",
         "• Acessibilidade (DUA): Todas as luzes e fluxos possuem rótulos escritos ('Verde', 'Amarelo', 'Vermelho', 'Regra fixa', 'Dados em tempo real'), não dependendo apenas da cor para compreensão."
       ],
-      "midia": "./media/introdia/aula-02-rv-02.jpg"
+      "midia": "./media/introdia/aula-02-rv-02.webp"
     },
     {
       "tipo": "heading",
@@ -211,7 +211,7 @@
         "• Passo 2 (Pergunta-chave): Caixa central: 'O sistema segue apenas regras fixas pré-programadas (se X, então Y)?' → Ramo 'Sim' aponta para a caixa 'Automação por Regra Fixa' (ex.: portão eletrônico, micro-ondas).",
         "• Passo 3 (Verificação de dados): Ramo 'Não' segue para a caixa: 'Ele ajusta seu comportamento identificando padrões em dados?' → Ramo 'Sim' aponta para a caixa 'Inteligência Artificial (IA)' (ex.: filtro de spam, recomendação musical)."
       ],
-      "midia": "./media/introdia/aula-02-rv-03.svg"
+      "midia": "./media/introdia/aula-02-rv-03.webp"
     },
     {
       "tipo": "tabela",

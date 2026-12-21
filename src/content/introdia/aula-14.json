@@ -134,7 +134,7 @@
         "Bloco 2 — 25 min (50% — maior bloco): Cor verde institucional, título \"Auditoria Guiada do Caso\". Ícone de fluxograma e prancheta. Ação discente: rastrear a origem do viés nos dados históricos e redigir o relato crítico.",
         "Bloco 3 — 15 min (30%): Cor turquesa institucional, título \"Discussão Crítica e Sociologia\". Ícone de balança e grupo. Ação discente: propor medidas humanas de mitigação e compartilhar conclusões."
       ],
-      "midia": "./media/introdia/aula-14-rv-01.svg"
+      "midia": "./media/introdia/aula-14-rv-01.webp"
     },
     {
       "tipo": "heading",
@@ -218,7 +218,7 @@
         "Quadro 2 — \"O Modelo Treinado\": Mostra o sistema analisando os cartões e ajustando seus critérios apenas para o perfil que viu em maior quantidade. Um balão técnico indica: \"O modelo generaliza melhor para o padrão mais frequente\".",
         "Quadro 3 — \"O Dano Social na Saída\": Apresenta uma catraca ou tela de validação facial diante de dois usuários. Para o perfil super-representado, aparece o selo textual \"Reconhecido\"; para a pessoa negra, aparece o alerta textual \"Falha / Erro de identificação — Acesso negado\". Abaixo, uma faixa de síntese conclui: \"Sem auditoria humana e base representativa, a tecnologia reproduz exclusões\"."
       ],
-      "midia": "./media/introdia/aula-14-rv-02.svg"
+      "midia": "./media/introdia/aula-14-rv-02.webp"
     },
     {
       "tipo": "box",
@@ -319,7 +319,7 @@
         "Degrau 3 — Projeto: \"Faltou transparência ou teste?\" — Avalia se o sistema foi testado em grupos diversos antes de ser usado.",
         "Degrau 4 — Mitigação: \"Como o humano corrige?\" — Define equilíbrio da base, auditoria periódica e supervisão humana obrigatória."
       ],
-      "midia": "./media/introdia/aula-14-rv-03.svg"
+      "midia": "./media/introdia/aula-14-rv-03.webp"
     },
     {
       "tipo": "heading",

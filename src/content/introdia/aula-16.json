@@ -198,7 +198,7 @@
         "Elo 3 — Operação Cotidiana (Usuário/Operador): Ícone de pessoa revisando tela. Pergunta-chave: \"O operador conferiu a saída ou aceitou no piloto automático?\" Exige supervisão humana ativa.",
         "Elo 4 — Impacto e Direito de Revisão (Afetado): Ícone de balança e balão de contestação. Marca o ponto em que o prejuízo ocorre e exige resposta humana identificável — nunca uma placa dizendo \"Culpa do Algoritmo\" (marcada com símbolo de proibido em laranja)."
       ],
-      "midia": "./media/introdia/aula-16-rv-01.svg"
+      "midia": "./media/introdia/aula-16-rv-01.webp"
     },
     {
       "tipo": "box",

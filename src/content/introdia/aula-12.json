@@ -113,7 +113,7 @@
         "• Bloco 2 — 25 minutos (50% da aula — maior segmento): Segmento central em verde institucional com o título 'Experimentação: 2 Critérios de Agrupamento'. Representa os mesmos cartões sendo organizados em conjuntos na primeira rodada (Critério 1) e reorganizados de outro modo na segunda rodada (Critério 2).",
         "• Bloco 3 — 15 minutos (30% da aula): Segmento final em verde-água com o título 'Fechamento do Módulo 2'. Exibe uma seta ligando a experiência prática ao 'Quadro Supervisionado × Não Supervisionado'."
       ],
-      "midia": "./media/introdia/aula-12-rv-01.svg"
+      "midia": "./media/introdia/aula-12-rv-01.webp"
     },
     {
       "tipo": "heading",
@@ -166,7 +166,7 @@
         "• Painel esquerdo — AM Supervisionado (Aula 11): Na entrada aparecem cartões com etiquetas visíveis ('Categoria A' e 'Categoria B'). Um bloco intermediário ('Treino com Gabarito') separa os cartões nas caixas já nomeadas 'A' e 'B'.",
         "• Painel direito — AM Não Supervisionado (Aula 12): Na entrada aparecem cartões sem nenhuma etiqueta, diferenciados apenas por características próprias (formas geométricas grandes/pequenas e texturas). Um bloco intermediário ('Agrupamento por Semelhança / Clustering') reúne os itens próximos em 'Grupo 1' e 'Grupo 2', acompanhado da legenda: 'Sem gabarito prévio: o algoritmo aproxima itens parecidos; o humano interpreta os grupos.'"
       ],
-      "midia": "./media/introdia/aula-12-rv-02.svg"
+      "midia": "./media/introdia/aula-12-rv-02.webp"
     },
     {
       "tipo": "paragrafo",
@@ -312,7 +312,7 @@
         "• Estação 3 (Aulas 09–12): Ciclo dados → padrão → modelo → avaliação, culminando nos dois paradigmas de Aprendizado de Máquina: Supervisionado (com rótulos) e Não Supervisionado (agrupamento sem rótulos).",
         "• Ponte à direita (Seta de transição para Aula 13): Pergunta de passagem destacada em bloco laranja claro: 'Se os dados definem os padrões e grupos, quem responde quando classificações ou agrupamentos geram injustiça?' — conectando diretamente ao Módulo 3 (Ética, Sociedade, Privacidade e Mundo do Trabalho)."
       ],
-      "midia": "./media/introdia/aula-12-rv-03.svg"
+      "midia": "./media/introdia/aula-12-rv-03.webp"
     },
     {
       "tipo": "heading",

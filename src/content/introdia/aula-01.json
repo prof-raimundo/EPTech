@@ -155,7 +155,7 @@
         "Bloco 4 — Módulo 4 (Semanas 11 a 20 | 20 aulas): O maior bloco da trilha, subdividido em duas fases: Experimentação Crítica (Semanas 11 a 14, com revisão de texto/imagem e treino/teste de 6 exemplos inéditos em classificador visual) e Projeto Integrador Social (Semanas 15 a 20, passando por Ideação, Canvas, Protótipo v1, Testes v2, Ensaio, Mostra e Bancas Finais com arguição individual de 1 minuto).",
         "Linha de fronteira (extrema direita): Uma barra vertical tracejada separa a Etapa 1 (Introdução à IA — foco em o que é, como aprende e impactos) da Etapa 2 (Inteligência Artificial Aplicada — foco em suporte técnico, planilhas, documentação, logs e segurança operacional)."
       ],
-      "midia": "./media/introdia/aula-01-rv-01.svg"
+      "midia": "./media/introdia/aula-01-rv-01.webp"
     },
     {
       "tipo": "heading",
@@ -255,7 +255,7 @@
         "Segmento 2 — 23 minutos (46% da aula — maior bloco): Bloco central em verde institucional com o título Dinâmica Diagnóstica em Grupos. Exibe um diagrama de três passos rápidos: Listar 4 usos cotidianos -> Explicar o que o sistema faz -> Registrar na ficha. Indica o protagonismo discente na troca de experiências sobre apps escolares e familiares.",
         "Segmento 3 — 15 minutos (30% da aula): Bloco de fechamento em verde-água com o título Sistematização sem Julgamento. Representa as ideias dos grupos convergindo para um Quadro Coletivo Validado, que servirá de ponte para a Aula 02 e será revisitado na Aula 40 para medir o quanto a turma evoluiu."
       ],
-      "midia": "./media/introdia/aula-01-rv-02.svg"
+      "midia": "./media/introdia/aula-01-rv-02.webp"
     },
     {
       "tipo": "heading",
@@ -317,7 +317,7 @@
         "Metade direita (Realidade — selo \"Cotidiano Real\"): Em um ambiente familiar e escolar realista, uma estudante do Ensino Médio segura um celular enquanto conversa com um colega que usa um notebook na mesa. Três balões conectados à tela dos dispositivos destacam aplicações reais da Aula 01: Balão 1 (ícone de vídeo — \"Recomendação de vídeos\"), Balão 2 (ícone de teclado — \"Corretor ortográfico\") e Balão 3 (ícone de câmera/retrato — \"Filtros de fotos\").",
         "Acessibilidade (DUA): Todos os elementos possuem contornos nítidos, alto contraste e rótulos escritos diretamente nos quadros, garantindo compreensão plena mesmo em impressão em preto e branco ou por leitores de tela."
       ],
-      "midia": "./media/introdia/aula-01-rv-03.jpg"
+      "midia": "./media/introdia/aula-01-rv-03.webp"
     },
     {
       "tipo": "box",

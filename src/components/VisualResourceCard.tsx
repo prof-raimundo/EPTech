@@ -152,14 +152,16 @@ export const VisualResourceCard: React.FC<VisualResourceCardProps> = ({ bloco })
   const isIlustracao = /ilustra[çc][ãa]o/i.test(bloco.titulo);
   const isFluxo = /fluxograma|mapa conceitual|s[íi]ntese visual/i.test(bloco.titulo);
   const isSvg = Boolean(bloco.midia?.toLowerCase().endsWith('.svg'));
-  const isIllustratedPng = Boolean(bloco.midia?.toLowerCase().endsWith('.png'));
+  const isEditorialMedia = Boolean(
+    bloco.midia?.toLowerCase().endsWith('.png') || bloco.midia?.toLowerCase().endsWith('.webp')
+  );
 
-  const badgeLabel = isIllustratedPng
-    ? 'Infográfico Editorial Ilustrado'
-    : isIlustracao
-    ? 'Ilustração Didática'
+  const badgeLabel = isIlustracao
+    ? 'Ilustração Editorial'
     : isFluxo
-    ? 'Diagrama / Fluxo Visual'
+    ? 'Fluxograma / Diagrama'
+    : isEditorialMedia
+    ? 'Infográfico Editorial'
     : 'Infográfico Vetorial';
 
   const BadgeIcon =
@@ -216,17 +218,17 @@ export const VisualResourceCard: React.FC<VisualResourceCardProps> = ({ bloco })
         <div className="p-5">
           {bloco.midia ? (
             <div className="space-y-3">
-              <div className="overflow-hidden rounded-xl border border-slate-200/80 bg-white p-2 dark:border-slate-700">
+              <div className="overflow-hidden rounded-xl border border-slate-200/80 bg-[#F8F8F5] p-2 dark:border-slate-700 dark:bg-slate-950/60">
                 <img
                   src={bloco.midia}
                   alt={cleanTitle}
                   loading="lazy"
-                  className="mx-auto block h-auto w-full rounded-lg object-contain"
+                  className="mx-auto block h-auto max-h-[82vh] w-auto max-w-full rounded-lg object-contain"
                 />
               </div>
 
-              {/* Legendas acessíveis em português apenas para ilustrações sem texto embutido (.jpg) */}
-              {!isSvg && !isIllustratedPng && compLabels && (
+              {/* Legendas acessíveis em português apenas para ilustrações antigas sem texto embutido (.jpg) */}
+              {!isSvg && !isEditorialMedia && compLabels && (
                 <div className="grid gap-2 sm:grid-cols-2">
                   <div className="rounded-xl border border-[#B45309]/25 bg-[#FFFBEB] px-3.5 py-2.5 text-xs dark:border-amber-500/30 dark:bg-amber-950/30">
                     <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-[#B45309] dark:text-amber-300">
@@ -247,7 +249,7 @@ export const VisualResourceCard: React.FC<VisualResourceCardProps> = ({ bloco })
                 </div>
               )}
 
-              {!isSvg && !isIllustratedPng && !compLabels && bandLabels.length >= 2 && (
+              {!isSvg && !isEditorialMedia && !compLabels && bandLabels.length >= 2 && (
                 <div className="grid gap-2 sm:grid-cols-3">
                   {bandLabels.map((lbl, idx) => (
                     <div
