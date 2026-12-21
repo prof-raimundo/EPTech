@@ -118,32 +118,18 @@ O script `scripts/build_curriculum.py` converte todos os `.docx` em JSONs estrut
 
 ---
 
-## 4. Padrão Híbrido de Recursos Visuais (SVG + Ilustrações IA)
+## 4. Padrão Visual Alvo — Infográficos Editoriais Ilustrados (`1408×768` PNG)
 
-Decisão adotada para máxima legibilidade, desempenho no GitHub Pages e qualidade de impressão A4:
+> **Atualização oficial de padrão visual:** com base na referência aprovada `public/media/referencia/IA - Verões e Invernos.png` (aplicada ao vivo na Aula 05 como `aula-05-rv-03.png`), o padrão visual alvo para todos os recursos gráficos do portal passa a ser o **Infográfico Editorial Ilustrado (`1408 × 768 px`, PNG)** — estilo revista científica / *Visual Thinking* com traço a nanquim escuro, coloração pictórica, atmosfera gradiente narrativa e tipografia curta em PT-BR integrada.
+>
+> Consulte a especificação completa e o passo a passo de geração/conversão em lote em [`docs/GUIA-ESTILO-INFOGRAFICOS-ILUSTRADOS.md`](./GUIA-ESTILO-INFOGRAFICOS-ILUSTRADOS.md).
 
-### 4.1. Infográficos, Mapas Conceituais e Fluxogramas → **SVG Vetorial**
-- **Arquivo:** `public/media/<id>/aula-XX-rv-YY.svg`
-- **Por quê:** contêm muitos rótulos técnicos em português, setas e percentuais. SVG garante **zero distorção de texto**, tamanho reduzido (`5–15 KB`), carregamento instantâneo e **nitidez vetorial infinita na impressão A4**.
-- **Padrões de design:**
-  - `viewBox="0 0 960 390"` (linhas do tempo de 50 min) ou `0 0 960 440`–`490` (trilhas, quadros comparativos, fluxogramas).
-  - Paleta Tech Education 3.0: fundo `#F8FAFC`, cabeçalho `#0F172A`, ardósia `#465564`, verde institucional `#008241`, verde-água `#0F766E`, azul `#2563EB`, âmbar `#B45309`.
-  - Tipografia: `Kanit` (títulos), `Inter` (corpo) e `JetBrains Mono` (badges/percentuais).
-  - Acessibilidade SVG: incluir sempre `role="img"`, `<title>` e `<desc>`, além de rótulos textuais explícitos (`SIM`/`NÃO`, minutos, porcentagens).
-
-### 4.2. Ilustrações de Cenas Educativas → **Imagens Geradas por IA (JPG/WebP)**
-- **Arquivo:** `public/media/<id>/aula-XX-rv-YY.jpg` (ou `.webp`)
-- **Por quê:** cenas com pessoas, ambientes escolares, objetos cotidianos e metáforas visuais ganham riqueza didática em ilustração editorial.
-- **Regras obrigatórias de geração (alinhadas à Aula 23):**
-  1. **Proporção:** `16:9` widescreen.
-  2. **Estilo:** flat editorial técnico moderno (padrão Alura / Stripe Docs), contornos nítidos em ardósia escuro `#0F172A`, alto contraste compatível inclusive com impressão P&B.
-  3. **ZERO texto embutido:** proibir estritamente palavras, letras ou números dentro da imagem gerada (evitando texto distorcido).
-  4. **Legendas acessíveis em HTML:** o componente `VisualResourceCard.tsx` renderiza automaticamente etiquetas legíveis em português abaixo da imagem (`Painel Esquerdo` / `Painel Direito` ou `Faixas 01–03`) extraídas da descrição DUA.
-  5. **Revisão visual obrigatória:** inspecionar cada imagem gerada antes de copiá-la para `public/media/<id>/`, verificando diversidade, contexto escolar brasileiro realista e ausência de artefatos.
-
-### 4.3. Estratégia de Produção em Escala
-- Produzir sempre por **lotes modulares**, iniciando pelo **Módulo 1 como piloto** para validação de estilo visual antes de escalar para os módulos subsequentes.
-- Enquanto um módulo ainda não possui mídia em `public/media/<id>/`, `VisualResourceCard.tsx` exibe automaticamente o fallback diagramático estruturado (barras proporcionais, quadros comparativos ou fluxo em etapas) + acordeão DUA.
+### Artefatos de Produção e Conversão em Escala
+- **Referência visual oficial:** `public/media/referencia/IA - Verões e Invernos.png`
+- **Gerador de prompts mestres:** `python scripts/generate_image_prompts.py` → gera `docs/prompts-imagens-<id>.json` e `docs/prompts-imagens-<id>.md` (um prompt editorial completo para cada recurso visual da disciplina).
+- **Gerador em lote via Gemini API (com referência visual):** `python scripts/batch_generate_images.py --only-missing` (usa `GEMINI_API_KEY`, aceita `--aula`, `--modulo`, `--stem`, `--delay`).
+- **Conversor e sincronizador (`1408×768` PNG):** `python scripts/convert_and_sync_media.py --inbox public/media/inbox` (normaliza dimensões sem distorção, substitui SVGs/JPGs antigos, executa `build_curriculum.py` e atualiza `docs/media-migration-report-<id>.md`).
+- **Fallback provisório em SVG:** `scripts/generate_svgs.py` permanece disponível apenas como cobertura vetorial provisória enquanto os PNGs editoriais ilustrados são produzidos (em `build_curriculum.py`, arquivos `.webp`/`.png` têm prioridade automática sobre `.jpg` e `.svg`).
 
 ---
 

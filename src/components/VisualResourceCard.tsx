@@ -152,8 +152,11 @@ export const VisualResourceCard: React.FC<VisualResourceCardProps> = ({ bloco })
   const isIlustracao = /ilustra[çc][ãa]o/i.test(bloco.titulo);
   const isFluxo = /fluxograma|mapa conceitual|s[íi]ntese visual/i.test(bloco.titulo);
   const isSvg = Boolean(bloco.midia?.toLowerCase().endsWith('.svg'));
+  const isIllustratedPng = Boolean(bloco.midia?.toLowerCase().endsWith('.png'));
 
-  const badgeLabel = isIlustracao
+  const badgeLabel = isIllustratedPng
+    ? 'Infográfico Editorial Ilustrado'
+    : isIlustracao
     ? 'Ilustração Didática'
     : isFluxo
     ? 'Diagrama / Fluxo Visual'
@@ -222,8 +225,8 @@ export const VisualResourceCard: React.FC<VisualResourceCardProps> = ({ bloco })
                 />
               </div>
 
-              {/* Legendas acessíveis em português para ilustrações sem texto embutido */}
-              {!isSvg && compLabels && (
+              {/* Legendas acessíveis em português apenas para ilustrações sem texto embutido (.jpg) */}
+              {!isSvg && !isIllustratedPng && compLabels && (
                 <div className="grid gap-2 sm:grid-cols-2">
                   <div className="rounded-xl border border-[#B45309]/25 bg-[#FFFBEB] px-3.5 py-2.5 text-xs dark:border-amber-500/30 dark:bg-amber-950/30">
                     <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-[#B45309] dark:text-amber-300">
@@ -244,7 +247,7 @@ export const VisualResourceCard: React.FC<VisualResourceCardProps> = ({ bloco })
                 </div>
               )}
 
-              {!isSvg && !compLabels && bandLabels.length >= 2 && (
+              {!isSvg && !isIllustratedPng && !compLabels && bandLabels.length >= 2 && (
                 <div className="grid gap-2 sm:grid-cols-3">
                   {bandLabels.map((lbl, idx) => (
                     <div
