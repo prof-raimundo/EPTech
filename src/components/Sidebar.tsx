@@ -6,6 +6,7 @@ import {
   ChevronRight,
   Circle,
   Home,
+  PanelLeftClose,
   X,
 } from 'lucide-react';
 import type { DisciplinaIndex } from '../types/curriculum';
@@ -14,7 +15,9 @@ interface SidebarProps {
   disciplina: DisciplinaIndex;
   currentSlug: string;
   completedSlugs: string[];
+  desktopOpen: boolean;
   mobileOpen: boolean;
+  onToggleDesktop: () => void;
   onCloseMobile: () => void;
   onSelectLesson: (slug: string) => void;
   onGoHome: () => void;
@@ -24,7 +27,9 @@ export const Sidebar: React.FC<SidebarProps> = ({
   disciplina,
   currentSlug,
   completedSlugs,
+  desktopOpen,
   mobileOpen,
+  onToggleDesktop,
   onCloseMobile,
   onSelectLesson,
   onGoHome,
@@ -67,6 +72,16 @@ export const Sidebar: React.FC<SidebarProps> = ({
           >
             <Home className="h-3.5 w-3.5" aria-hidden="true" />
             Catálogo EPTech
+          </button>
+
+          <button
+            type="button"
+            onClick={onToggleDesktop}
+            className="hidden h-7 w-7 items-center justify-center rounded-md text-slate-500 transition-colors hover:bg-slate-100 hover:text-[#0F172A] dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-white lg:inline-flex"
+            aria-label="Recolher menu lateral esquerdo"
+            title="Recolher menu lateral"
+          >
+            <PanelLeftClose className="h-4 w-4" />
           </button>
 
           <button
@@ -226,10 +241,12 @@ export const Sidebar: React.FC<SidebarProps> = ({
 
   return (
     <>
-      {/* Desktop Sidebar */}
-      <aside className="no-print hidden w-72 shrink-0 border-r border-slate-200/80 dark:border-slate-800 lg:block xl:w-80">
-        <div className="sticky top-16 h-[calc(100vh-4rem)]">{sidebarContent}</div>
-      </aside>
+      {/* Desktop Sidebar (colapsável) */}
+      {desktopOpen && (
+        <aside className="no-print hidden w-72 shrink-0 border-r border-slate-200/80 dark:border-slate-800 lg:block xl:w-80">
+          <div className="sticky top-16 h-[calc(100vh-4rem)]">{sidebarContent}</div>
+        </aside>
+      )}
 
       {/* Mobile Drawer */}
       {mobileOpen && (

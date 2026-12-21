@@ -1,8 +1,11 @@
 import React from 'react';
 import {
   ChevronRight,
-  Menu,
   Moon,
+  PanelLeftClose,
+  PanelLeftOpen,
+  PanelRightClose,
+  PanelRightOpen,
   Printer,
   Search,
   Sun,
@@ -15,8 +18,11 @@ interface TopbarProps {
   onToggleTheme: () => void;
   onOpenSearch: () => void;
   onGoHome: () => void;
-  showSidebarToggle?: boolean;
-  onToggleSidebar?: () => void;
+  showPanelToggles?: boolean;
+  leftSidebarOpen?: boolean;
+  rightTocOpen?: boolean;
+  onToggleLeftSidebar?: () => void;
+  onToggleRightToc?: () => void;
   breadcrumbDisciplina?: string;
   breadcrumbAula?: string;
   showPrintButton?: boolean;
@@ -27,8 +33,11 @@ export const Topbar: React.FC<TopbarProps> = ({
   onToggleTheme,
   onOpenSearch,
   onGoHome,
-  showSidebarToggle = false,
-  onToggleSidebar,
+  showPanelToggles = false,
+  leftSidebarOpen = true,
+  rightTocOpen = true,
+  onToggleLeftSidebar,
+  onToggleRightToc,
   breadcrumbDisciplina,
   breadcrumbAula,
   showPrintButton = false,
@@ -36,16 +45,30 @@ export const Topbar: React.FC<TopbarProps> = ({
   return (
     <header className="app-topbar no-print sticky top-0 z-30 border-b border-slate-200/80 bg-white/85 backdrop-blur-md dark:border-slate-800/90 dark:bg-[#0B1120]/85">
       <div className="mx-auto flex h-16 max-w-[1600px] items-center justify-between gap-3 px-4 sm:px-6">
-        {/* Esquerda: menu mobile + marca + breadcrumb */}
-        <div className="flex min-w-0 items-center gap-3">
-          {showSidebarToggle && onToggleSidebar && (
+        {/* Esquerda: toggle menu esquerdo + marca + breadcrumb */}
+        <div className="flex min-w-0 items-center gap-2.5 sm:gap-3">
+          {showPanelToggles && onToggleLeftSidebar && (
             <button
               type="button"
-              onClick={onToggleSidebar}
-              className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 bg-white text-[#334155] transition-colors hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800 lg:hidden"
-              aria-label="Abrir navegação de aulas"
+              onClick={onToggleLeftSidebar}
+              aria-expanded={leftSidebarOpen}
+              aria-label={
+                leftSidebarOpen
+                  ? 'Recolher menu lateral esquerdo (módulos e aulas)'
+                  : 'Expandir menu lateral esquerdo (módulos e aulas)'
+              }
+              title={leftSidebarOpen ? 'Recolher menu de aulas' : 'Mostrar menu de aulas'}
+              className={`inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border transition-colors ${
+                leftSidebarOpen
+                  ? 'border-[#008241]/30 bg-[#ECFDF5] text-[#008241] hover:bg-emerald-100 dark:border-emerald-500/35 dark:bg-emerald-950/60 dark:text-emerald-300 dark:hover:bg-emerald-950'
+                  : 'border-slate-200 bg-white text-[#334155] hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800'
+              }`}
             >
-              <Menu className="h-5 w-5" />
+              {leftSidebarOpen ? (
+                <PanelLeftClose className="h-4 w-4" aria-hidden="true" />
+              ) : (
+                <PanelLeftOpen className="h-4 w-4" aria-hidden="true" />
+              )}
             </button>
           )}
 
@@ -72,7 +95,7 @@ export const Topbar: React.FC<TopbarProps> = ({
           )}
         </div>
 
-        {/* Direita: busca Ctrl+K, imprimir A4, tema */}
+        {/* Direita: busca Ctrl+K, imprimir A4, tema, toggle sumário direito */}
         <div className="flex shrink-0 items-center gap-2">
           <button
             type="button"
@@ -108,6 +131,31 @@ export const Topbar: React.FC<TopbarProps> = ({
           >
             {theme === 'dark' ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
           </button>
+
+          {showPanelToggles && onToggleRightToc && (
+            <button
+              type="button"
+              onClick={onToggleRightToc}
+              aria-expanded={rightTocOpen}
+              aria-label={
+                rightTocOpen
+                  ? 'Recolher menu lateral direito (sumário da aula)'
+                  : 'Expandir menu lateral direito (sumário da aula)'
+              }
+              title={rightTocOpen ? 'Recolher sumário da aula' : 'Mostrar sumário da aula'}
+              className={`inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border transition-colors ${
+                rightTocOpen
+                  ? 'border-[#008241]/30 bg-[#ECFDF5] text-[#008241] hover:bg-emerald-100 dark:border-emerald-500/35 dark:bg-emerald-950/60 dark:text-emerald-300 dark:hover:bg-emerald-950'
+                  : 'border-slate-200 bg-white text-[#334155] hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800'
+              }`}
+            >
+              {rightTocOpen ? (
+                <PanelRightClose className="h-4 w-4" aria-hidden="true" />
+              ) : (
+                <PanelRightOpen className="h-4 w-4" aria-hidden="true" />
+              )}
+            </button>
+          )}
         </div>
       </div>
     </header>

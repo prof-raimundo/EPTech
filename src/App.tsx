@@ -3,8 +3,10 @@ import { getDisciplinaIndex } from './lib/content';
 import {
   getCompletedLessons,
   getLastVisitedLesson,
+  getPanelOpen,
   getStoredTheme,
   setLastVisitedLesson,
+  setPanelOpen,
   setStoredTheme,
   toggleCompletedLesson,
   type ThemeMode,
@@ -43,7 +45,10 @@ export const App: React.FC = () => {
   const [route, setRoute] = useState<RouteState>(() => parseHashRoute());
   const [theme, setTheme] = useState<ThemeMode>(() => getStoredTheme());
   const [searchOpen, setSearchOpen] = useState(false);
+  const [desktopLeftOpen, setDesktopLeftOpen] = useState<boolean>(() => getPanelOpen('left', true));
+  const [desktopRightOpen, setDesktopRightOpen] = useState<boolean>(() => getPanelOpen('right', true));
   const [mobileSidebarOpen, setMobileSidebarOpen] = useState(false);
+  const [mobileTocOpen, setMobileTocOpen] = useState(false);
 
   const [completedSlugs, setCompletedSlugs] = useState<string[]>(() =>
     getCompletedLessons(DEFAULT_DISCIPLINA)
@@ -104,6 +109,7 @@ export const App: React.FC = () => {
     window.location.hash = '/';
     setRoute({ view: 'home', disciplinaId: DEFAULT_DISCIPLINA, slug: 'aula-01' });
     setMobileSidebarOpen(false);
+    setMobileTocOpen(false);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
 
@@ -112,9 +118,44 @@ export const App: React.FC = () => {
       window.location.hash = `/disciplina/${disciplina.id}/${slug}`;
       setRoute({ view: 'lesson', disciplinaId: disciplina.id, slug });
       setMobileSidebarOpen(false);
+      setMobileTocOpen(false);
     },
     [disciplina.id]
   );
+
+  const handleToggleDesktopLeft = useCallback(() => {
+    setDesktopLeftOpen((prev) => {
+      const next = !prev;
+      setPanelOpen('left', next);
+      return next;
+    });
+  }, []);
+
+  const handleToggleDesktopRight = useCallback(() => {
+    setDesktopRightOpen((prev) => {
+      const next = !prev;
+      setPanelOpen('right', next);
+      return next;
+    });
+  }, []);
+
+  const handleTopbarToggleLeft = useCallback(() => {
+    if (window.innerWidth >= 1024) {
+      handleToggleDesktopLeft();
+    } else {
+      setMobileTocOpen(false);
+      setMobileSidebarOpen((prev) => !prev);
+    }
+  }, [handleToggleDesktopLeft]);
+
+  const handleTopbarToggleRight = useCallback(() => {
+    if (window.innerWidth >= 1280) {
+      handleToggleDesktopRight();
+    } else {
+      setMobileSidebarOpen(false);
+      setMobileTocOpen((prev) => !prev);
+    }
+  }, [handleToggleDesktopRight]);
 
   const handleToggleCompleted = useCallback(
     (slug: string) => {
@@ -140,8 +181,11 @@ export const App: React.FC = () => {
         onToggleTheme={handleToggleTheme}
         onOpenSearch={() => setSearchOpen(true)}
         onGoHome={navigateHome}
-        showSidebarToggle={route.view === 'lesson'}
-        onToggleSidebar={() => setMobileSidebarOpen((prev) => !prev)}
+        showPanelToggles={route.view === 'lesson'}
+        leftSidebarOpen={desktopLeftOpen}
+        rightTocOpen={desktopRightOpen}
+        onToggleLeftSidebar={handleTopbarToggleLeft}
+        onToggleRightToc={handleTopbarToggleRight}
         breadcrumbDisciplina={route.view === 'lesson' ? disciplina.titulo : undefined}
         breadcrumbAula={currentAulaResumo?.titulo}
         showPrintButton={route.view === 'lesson'}
@@ -160,8 +204,14 @@ export const App: React.FC = () => {
           disciplina={disciplina}
           slug={route.slug}
           completedSlugs={completedSlugs}
+          desktopLeftOpen={desktopLeftOpen}
+          desktopRightOpen={desktopRightOpen}
           mobileSidebarOpen={mobileSidebarOpen}
+          mobileTocOpen={mobileTocOpen}
+          onToggleDesktopLeft={handleToggleDesktopLeft}
+          onToggleDesktopRight={handleToggleDesktopRight}
           onCloseMobileSidebar={() => setMobileSidebarOpen(false)}
+          onCloseMobileToc={() => setMobileTocOpen(false)}
           onSelectLesson={navigateLesson}
           onToggleCompleted={handleToggleCompleted}
           onGoHome={navigateHome}

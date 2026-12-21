@@ -26,8 +26,14 @@ interface LessonPageProps {
   disciplina: DisciplinaIndex;
   slug: string;
   completedSlugs: string[];
+  desktopLeftOpen: boolean;
+  desktopRightOpen: boolean;
   mobileSidebarOpen: boolean;
+  mobileTocOpen: boolean;
+  onToggleDesktopLeft: () => void;
+  onToggleDesktopRight: () => void;
   onCloseMobileSidebar: () => void;
+  onCloseMobileToc: () => void;
   onSelectLesson: (slug: string) => void;
   onToggleCompleted: (slug: string) => void;
   onGoHome: () => void;
@@ -37,8 +43,14 @@ export const LessonPage: React.FC<LessonPageProps> = ({
   disciplina,
   slug,
   completedSlugs,
+  desktopLeftOpen,
+  desktopRightOpen,
   mobileSidebarOpen,
+  mobileTocOpen,
+  onToggleDesktopLeft,
+  onToggleDesktopRight,
   onCloseMobileSidebar,
+  onCloseMobileToc,
   onSelectLesson,
   onToggleCompleted,
   onGoHome,
@@ -121,7 +133,9 @@ export const LessonPage: React.FC<LessonPageProps> = ({
         disciplina={disciplina}
         currentSlug={slug}
         completedSlugs={completedSlugs}
+        desktopOpen={desktopLeftOpen}
         mobileOpen={mobileSidebarOpen}
+        onToggleDesktop={onToggleDesktopLeft}
         onCloseMobile={onCloseMobileSidebar}
         onSelectLesson={onSelectLesson}
         onGoHome={onGoHome}
@@ -400,7 +414,13 @@ export const LessonPage: React.FC<LessonPageProps> = ({
       </main>
 
       {/* Sumário Direito (Table of Contents) */}
-      <TableOfContents items={tocItems} />
+      <TableOfContents
+        items={tocItems}
+        desktopOpen={desktopRightOpen}
+        mobileOpen={mobileTocOpen}
+        onToggleDesktop={onToggleDesktopRight}
+        onCloseMobile={onCloseMobileToc}
+      />
     </div>
   );
 };

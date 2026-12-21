@@ -88,3 +88,14 @@ export function toggleAutoavaliacaoCheck(
   safeSet(`${PREFIX}:autoaval:${disciplinaId}:${slug}`, JSON.stringify(updated));
   return updated;
 }
+
+export function getPanelOpen(panel: 'left' | 'right', fallback = true): boolean {
+  const raw = safeGet(`${PREFIX}:panel:${panel}`);
+  if (raw === 'true') return true;
+  if (raw === 'false') return false;
+  return fallback;
+}
+
+export function setPanelOpen(panel: 'left' | 'right', isOpen: boolean): void {
+  safeSet(`${PREFIX}:panel:${panel}`, String(isOpen));
+}
