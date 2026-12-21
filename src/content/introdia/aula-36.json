@@ -140,7 +140,8 @@
         "Ramo inferior (Saída): AJUSTES FINAIS PARA A MOSTRA: alimenta a preparação das estações (Aula 37) e fortalece a defesa na avaliação somativa das Bancas Finais (Aulas 38 e 39).",
         "Leitura pedagógica (o que observar): O mapa mostra que a prévia não serve para atribuir nota definitiva, mas para revelar pontos cegos de argumentação, clareza ou acessibilidade enquanto ainda há tempo de corrigir.",
         "Fonte: Elaboração própria, com base no Currículo de Introdução à IA (Aula 36) e nas Diretrizes Institucionais EPT (v1.0)."
-      ]
+      ],
+      "midia": "./media/introdia/aula-36-rv-01.svg"
     },
     {
       "tipo": "heading",
@@ -191,7 +192,8 @@
         "Painel 4 — CONVERTER EM AÇÃO CORRETIVA (Equipe): Transforma cada crítica válida em tarefa acionável: o que mudar (texto, contraste, regra de teste ou fala), quem executa e como conferir antes da Aula 37.",
         "Leitura pedagógica (o que observar): O infográfico evidencia que crítica construtiva exige método tanto de quem pergunta quanto de quem apresenta: sem registro escrito, o feedback não vira melhoria.",
         "Fonte: Elaboração própria, com base no Currículo de Introdução à IA (Aula 36) e nas Diretrizes Institucionais EPT (v1.0)."
-      ]
+      ],
+      "midia": "./media/introdia/aula-36-rv-02.svg"
     },
     {
       "tipo": "heading",
@@ -373,7 +375,8 @@
         "Bloco 5 (Aulas 38 e 39 — Meta final): BANCAS FINAIS: defesa do Projeto Integrador Social com rubrica analítica (5 critérios) e arguição individual de 1 minuto.",
         "Leitura pedagógica (o que observar): O fluxograma demonstra que o intervalo entre a Aula 36 e a Aula 37 é a última janela prática de correção antes da montagem das estações da mostra.",
         "Fonte: Elaboração própria, com base no Currículo de Introdução à IA (Aula 36) e nas Diretrizes Institucionais EPT (v1.0)."
-      ]
+      ],
+      "midia": "./media/introdia/aula-36-rv-03.svg"
     }
   ],
   "quiz": [

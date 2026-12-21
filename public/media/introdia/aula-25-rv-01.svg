@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 548" role="img" aria-labelledby="title desc">
+  <title id="title">Fluxo Interno de um Classificador Visual (Entrada → Padrão → Classificação → Confiança)</title>
+  <desc id="desc">Este infográfico representa, em quatro blocos sequenciais da esquerda para a direita, o caminho percorrido por uma image…</desc>
+  <defs><marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#008241"/></marker></defs>
+  <rect width="960" height="548" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="74" rx="16" fill="#0F172A"/>
+  <rect x="0" y="58" width="960" height="16" fill="#0F172A"/>
+  <rect x="782" y="14" width="154" height="22" rx="11" fill="#008241"/>
+  <text x="859" y="29" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">FLUXO · AULA 25</text>
+  <text x="28" y="33" font-family="Kanit, Inter, Segoe UI, sans-serif" font-size="17.5" font-weight="700" fill="#FFFFFF">Fluxo Interno de um Classificador Visual (Entrada → Padrão → Classificaç…</text>
+  <text x="28" y="55" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" fill="#CBD5E1">Este infográfico representa, em quatro blocos sequenciais da esquerda para a direita, o caminho percorrido…</text>
+  <rect x="28" y="92" width="288" height="238" rx="12" fill="#FFFFFF" stroke="#465564" stroke-width="2"/>
+  <rect x="28" y="92" width="288" height="32" rx="10" fill="#465564"/>
+  <rect x="28" y="114" width="288" height="10" fill="#465564"/>
+  <text x="40" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">1. BLOCO 1</text>
+  <text x="40" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Entrada (Captura de Pixels)</text>
+  <text x="40" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">No quadro à esquerda, uma webcam (ou</text>
+  <text x="40" y="182" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">cartão de imagem) captura um objeto</text>
+  <text x="40" y="198" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">escolar sobre a mesa. A imagem não entra</text>
+  <text x="40" y="214" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">como &quot;palavra&quot;, mas como uma matriz de</text>
+  <text x="40" y="230" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">pontos coloridos (pixels) com brilho,</text>
+  <text x="40" y="246" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">contorno e cor de fundo.</text>
+  <line x1="318" y1="211" x2="332" y2="211" stroke="#008241" stroke-width="2.2" marker-end="url(#arrGreen)"/>
+  <rect x="336" y="92" width="288" height="238" rx="12" fill="#FFFFFF" stroke="#008241" stroke-width="2"/>
+  <rect x="336" y="92" width="288" height="32" rx="10" fill="#008241"/>
+  <rect x="336" y="114" width="288" height="10" fill="#008241"/>
+  <text x="348" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">2. BLOCO 2</text>
+  <text x="348" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Modelo Treinado (Comparação de</text>
+  <text x="348" y="162" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Padrões)</text>
+  <text x="348" y="184" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">No segundo bloco, representado por uma</text>
+  <text x="348" y="200" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">engrenagem conectada a miniaturas das</text>
+  <text x="348" y="216" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">classes &quot;Caderno&quot; e &quot;Caneta&quot;, o modelo</text>
+  <text x="348" y="232" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">compara os padrões visuais da nova foto</text>
+  <text x="348" y="248" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">com os padrões médios acumulados durante</text>
+  <text x="348" y="264" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">o treino.</text>
+  <line x1="626" y1="211" x2="640" y2="211" stroke="#008241" stroke-width="2.2" marker-end="url(#arrGreen)"/>
+  <rect x="644" y="92" width="288" height="238" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+  <rect x="644" y="92" width="288" height="32" rx="10" fill="#0F766E"/>
+  <rect x="644" y="114" width="288" height="10" fill="#0F766E"/>
+  <text x="656" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">3. BLOCO 3</text>
+  <text x="656" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Saída Probabilística (Barras de</text>
+  <text x="656" y="162" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Confiança)</text>
+  <text x="656" y="184" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">No terceiro bloco, duas barras</text>
+  <text x="656" y="200" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">horizontais exibem porcentagens que</text>
+  <text x="656" y="216" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">somam 100% — por exemplo, &quot;Caderno: 78%&quot;</text>
+  <text x="656" y="232" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">(barra longa preenchida com padrão</text>
+  <text x="656" y="248" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">listrado) e &quot;Caneta: 22%&quot; (barra curta</text>
+  <text x="656" y="264" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">com padrão pontilhado). As barras</text>
+  <text x="656" y="280" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">indicam grau de semelhança estatística,</text>
+  <text x="656" y="296" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">e não certeza humana.</text>
+  <rect x="28" y="348" width="442" height="156" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <rect x="28" y="348" width="442" height="32" rx="10" fill="#2563EB"/>
+  <rect x="28" y="370" width="442" height="10" fill="#2563EB"/>
+  <text x="40" y="369" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">4. BLOCO 4</text>
+  <text x="40" y="400" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Validação Humana (Decisão Crítica)</text>
+  <text x="40" y="422" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">À direita, um ícone de estudante com lupa verifica o resultado.</text>
+  <text x="40" y="438" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Se o objeto mostrado era um estojo (classe ausente no treino),</text>
+  <text x="40" y="454" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">o estudante identifica o erro apesar dos 78% de confiança e</text>
+  <text x="40" y="470" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">decide ampliar ou corrigir os dados de treino.</text>
+  <line x1="472" y1="426" x2="486" y2="426" stroke="#008241" stroke-width="2.2" marker-end="url(#arrGreen)"/>
+  <rect x="490" y="348" width="442" height="156" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+  <rect x="490" y="348" width="442" height="32" rx="10" fill="#B45309"/>
+  <rect x="490" y="370" width="442" height="10" fill="#B45309"/>
+  <text x="502" y="369" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">5. PONTO 5</text>
+  <text x="502" y="400" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Síntese visual</text>
+  <text x="502" y="422" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">A seta principal só se completa na etapa humana; sem inspeção</text>
+  <text x="502" y="438" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">crítica, uma probabilidade alta pode mascarar uma classificação</text>
+  <text x="502" y="454" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">incorreta.</text>
+  <text x="28" y="536" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#64748B">Aula 25 · EPTech — Tech Education 3.0 · Recurso vetorial acessível (DUA / A4)</text>
+</svg>

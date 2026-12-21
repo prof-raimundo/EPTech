@@ -129,7 +129,8 @@
         "Bloco Central (Execução do Teste): A seta entra na etapa 'Classificação do Modelo', que gera duas saídas simultâneas: 'Classe Prevista' e 'Nível de Confiança (%)'. Ao lado, registra-se a 'Classe Real' (definida pelo estudante).",
         "Bloco de Comparação (Tabela de Testes): Uma bifurcação compara 'Classe Real = Classe Prevista?'. Se sim, marca-se o rótulo textual '[ACERTO]'; se não, marca-se '[ERRO]' (garantindo acessibilidade DUA sem depender apenas de cor).",
         "Bloco Inferior (Síntese Matemática e Melhoria): Os 6 registros alimentam duas caixas finais: à esquerda, 'Taxa de Acerto (%) = (Acertos / 6) × 100'; à direita, 'Diagnóstico do Erro → Hipótese sobre Dados Insuficientes ou Pouco Variados → Novo Ajuste no Treino'."
-      ]
+      ],
+      "midia": "./media/introdia/aula-27-rv-01.svg"
     },
     {
       "tipo": "heading",
@@ -171,7 +172,8 @@
         "Cena A — Treino Pouco Variado (Lado Esquerdo): Mostra uma mesa clara e uniforme onde o estudante fotografou 15 vezes uma caneta azul sempre na mesma posição horizontal, com iluminação forte e fundo branco. Abaixo da imagem, um selo textual indica: 'Dados de treino: baixo contraste de cenários'.",
         "Cena B — Teste Inédito (Lado Direito): Mostra o momento do teste na Aula 27: o estudante segura a mesma caneta azul sobre a capa de um caderno azul-escuro, com sombra lateral. A barra de saída do classificador exibe 'Classe Prevista: Caderno (78% de confiança) — [ERRO]', enquanto a etiqueta da Classe Real é 'Caneta'.",
         "Legenda Analítica Integrada: Uma seta liga a Cena A à Cena B com o texto: 'O modelo não falhou por defeito mágico; ele nunca viu caneta sobre fundo azul durante o treino. Confiança alta (78%) não garante acerto em cenário inédito.'"
-      ]
+      ],
+      "midia": "./media/introdia/aula-27-rv-02.svg"
     },
     {
       "tipo": "heading",
@@ -199,7 +201,8 @@
         "Painel 2 — Executar e Registrar: Ícone de tabela com duas colunas destacadas: 'Classe Real' (o que o objeto realmente é) e 'Classe Prevista' (o palpite do modelo + % de confiança). Regra DUA: registre '[ACERTO]' ou '[ERRO]' por escrito.",
         "Painel 3 — Calcular a Taxa de Acerto (%): Destaque matemático com fórmula: 'Taxa de Acerto (%) = (Quantidade de Acertos ÷ 6) × 100'. Exemplo visual: 4 acertos em 6 testes = 66,7%.",
         "Painel 4 — Diagnosticar e Melhorar: Ícone de lupa sobre os casos marcados como '[ERRO]'. Pergunta-guia: 'O que faltou no treino da Aula 26 para o modelo errar este caso?'. Conclusão: cada erro orienta a próxima coleta de dados."
-      ]
+      ],
+      "midia": "./media/introdia/aula-27-rv-03.svg"
     },
     {
       "tipo": "heading",

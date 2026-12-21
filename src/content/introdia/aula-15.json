@@ -127,7 +127,8 @@
         "• Bloco 1 — 10 min (20% da aula) | Problematização: Exibe o desenho esquemático de uma tela de celular com o ícone de uma lanterna e um alerta pedindo 'Permitir acesso à localização?'. Indica a pergunta disparadora: 'Por que uma lanterna precisa saber onde você está?'.",
         "• Bloco 2 — 25 min (50% da aula) | Investigação em Grupos: Exibe três fichas de aplicativos lado a lado com colunas de checagem ('Necessário' vs. 'Excessivo'). Mostra os estudantes comparando a função prometida pelo app com os dados solicitados.",
         "• Bloco 3 — 15 min (30% da aula) | Sistematização LGPD: Mostra um escudo com três pilares escritos ('Finalidade', 'Necessidade', 'Consentimento') convergindo para o produto final: a Lista Prática de Proteção de Dados Pessoais."
-      ]
+      ],
+      "midia": "./media/introdia/aula-15-rv-01.svg"
     },
     {
       "tipo": "heading",
@@ -175,7 +176,8 @@
         "• Degrau 1 — Princípio da Finalidade: Pergunta-chave: 'O aplicativo explicou claramente para que vai usar este dado?'. Alerta lateral: se usar para outro objetivo sem informar, há desvio de finalidade.",
         "• Degrau 2 — Princípio da Necessidade: Pergunta-chave: 'Este dado é realmente indispensável para a função principal do app?'. Alerta lateral: pedir dados extras sem relação com a tarefa caracteriza coleta excessiva.",
         "• Degrau 3 — Princípio do Consentimento: Pergunta-chave: 'Eu concordei de forma livre e informada, podendo recusar permissões opcionais?'. Saída do funil: decisão consciente em vez de clique automático."
-      ]
+      ],
+      "midia": "./media/introdia/aula-15-rv-02.svg"
     },
     {
       "tipo": "heading",
@@ -250,7 +252,8 @@
         "• Lado esquerdo — 'Necessário para Funcionar' (marcado com símbolo de verificação [OK]): Uma seta liga o aplicativo apenas ao ícone de 'Galeria de Fotos', acompanhado da legenda: 'Acessar apenas as imagens escolhidas para edição (Princípio da Necessidade)'.",
         "• Lado direito — 'Coleta Excessiva / Alerta LGPD' (marcado com símbolo de exclamação [!]): Duas setas tracejadas apontam para ícones de 'Agenda de Contatos' e 'Pino de Localização GPS', com a legenda: 'Sem relação com a edição de imagem. Risco de desvio de finalidade e exposição de terceiros'.",
         "• Acessibilidade (DUA): Todos os status usam marcadores textuais ([OK] e [!]) além das formas e setas, permitindo compreensão plena em impressão monocromática."
-      ]
+      ],
+      "midia": "./media/introdia/aula-15-rv-03.jpg"
     },
     {
       "tipo": "box",

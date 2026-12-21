@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 466" role="img" aria-labelledby="title desc">
+  <title id="title">Infográfico 2 — Anatomia do Fluxograma Comentado</title>
+  <desc id="desc">Como Montar o Fluxograma Comentado da Causa da Distorção</desc>
+  <defs><marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#008241"/></marker></defs>
+  <rect width="960" height="466" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="74" rx="16" fill="#0F172A"/>
+  <rect x="0" y="58" width="960" height="16" fill="#0F172A"/>
+  <rect x="782" y="14" width="154" height="22" rx="11" fill="#008241"/>
+  <text x="859" y="29" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">FLUXO · AULA 10</text>
+  <text x="28" y="33" font-family="Kanit, Inter, Segoe UI, sans-serif" font-size="17.5" font-weight="700" fill="#FFFFFF">Infográfico 2 — Anatomia do Fluxograma Comentado</text>
+  <text x="28" y="55" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" fill="#CBD5E1">Como Montar o Fluxograma Comentado da Causa da Distorção</text>
+  <rect x="28" y="92" width="288" height="172" rx="12" fill="#FFFFFF" stroke="#465564" stroke-width="2"/>
+  <rect x="28" y="92" width="288" height="32" rx="10" fill="#465564"/>
+  <rect x="28" y="114" width="288" height="10" fill="#465564"/>
+  <text x="40" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">1. PONTO 1</text>
+  <text x="40" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Bloco 1</text>
+  <text x="40" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Estrutura em 4 caixas conectadas por</text>
+  <text x="40" y="182" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">setas direcionais (de cima para baixo):</text>
+  <text x="40" y="198" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Cada caixa traz um título fixo e uma</text>
+  <text x="40" y="214" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">pergunta-guia que o grupo deve responder</text>
+  <text x="40" y="230" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">no caderno ou na ficha.</text>
+  <line x1="318" y1="178" x2="332" y2="178" stroke="#008241" stroke-width="2.2" marker-end="url(#arrGreen)"/>
+  <rect x="336" y="92" width="288" height="172" rx="12" fill="#FFFFFF" stroke="#008241" stroke-width="2"/>
+  <rect x="336" y="92" width="288" height="32" rx="10" fill="#008241"/>
+  <rect x="336" y="114" width="288" height="10" fill="#008241"/>
+  <text x="348" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">2. CAIXA 1</text>
+  <text x="348" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Dados de Entrada (Base A × Base</text>
+  <text x="348" y="162" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">B)</text>
+  <text x="348" y="184" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Responde: &quot;Quais grupos ou informações</text>
+  <text x="348" y="200" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">estão presentes na Base A e quais</text>
+  <text x="348" y="216" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">faltaram na Base B?&quot;.</text>
+  <line x1="626" y1="178" x2="640" y2="178" stroke="#008241" stroke-width="2.2" marker-end="url(#arrGreen)"/>
+  <rect x="644" y="92" width="288" height="172" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+  <rect x="644" y="92" width="288" height="32" rx="10" fill="#0F766E"/>
+  <rect x="644" y="114" width="288" height="10" fill="#0F766E"/>
+  <text x="656" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">3. CAIXA 2</text>
+  <text x="656" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Padrão Aprendido pelo Modelo</text>
+  <text x="656" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Responde: &quot;Que regra ou padrão o sistema</text>
+  <text x="656" y="182" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">extraiu a partir dos dados recebidos em</text>
+  <text x="656" y="198" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">cada base?&quot;.</text>
+  <rect x="28" y="282" width="442" height="140" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <rect x="28" y="282" width="442" height="32" rx="10" fill="#2563EB"/>
+  <rect x="28" y="304" width="442" height="10" fill="#2563EB"/>
+  <text x="40" y="303" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">4. CAIXA 3</text>
+  <text x="40" y="334" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Decisão Gerada (Saída)</text>
+  <text x="40" y="356" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Responde: &quot;Qual foi a decisão final na Base A e na Base B?</text>
+  <text x="40" y="372" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Houve divergência?&quot;.</text>
+  <line x1="472" y1="352" x2="486" y2="352" stroke="#008241" stroke-width="2.2" marker-end="url(#arrGreen)"/>
+  <rect x="490" y="282" width="442" height="140" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+  <rect x="490" y="282" width="442" height="32" rx="10" fill="#B45309"/>
+  <rect x="490" y="304" width="442" height="10" fill="#B45309"/>
+  <text x="502" y="303" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">5. CAIXA 4</text>
+  <text x="502" y="334" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Comentário Crítico (O &quot;Porquê&quot; da Distorção)</text>
+  <text x="502" y="356" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Conectada por uma seta de destaque com o rótulo &quot;Análise de</text>
+  <text x="502" y="372" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Causa&quot;, registra a explicação do grupo relacionando diretamente</text>
+  <text x="502" y="388" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">o dado faltante à decisão distorcida.</text>
+  <text x="28" y="454" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#64748B">Aula 10 · EPTech — Tech Education 3.0 · Recurso vetorial acessível (DUA / A4)</text>
+</svg>

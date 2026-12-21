@@ -118,7 +118,8 @@
         "• Ramo Inferior — Fala Individual de 1 Minuto: Ramifica-se em \"Contribuição técnica própria\", \"1 decisão em que corrigiu ou limitou a saída da IA\" e \"Coesão nas transições entre colegas\", alimentando o critério Comunicação e Autoria.",
         "Síntese interpretativa (o que observar): Nenhum bloco é acessório: se a equipe suprimir o Bloco 3 (erros dos testes) ou o Bloco 4 (limites e ética), ou se um integrante não tiver fala técnica definida no ramo inferior, o roteiro deixa lacunas diretas na avaliação final.",
         "Fonte: Elaboração própria, com base no Currículo de Introdução à IA (Aulas 33, 38 e 39; Quadro 13)."
-      ]
+      ],
+      "midia": "./media/introdia/aula-33-rv-01.svg"
     },
     {
       "tipo": "heading",
@@ -209,7 +210,8 @@
         "• Faixa Inferior — Arguição Individual (1 min por integrante): Cada membro explica brevemente sua entrega específica no grupo e relata uma decisão concreta em que corrigiu, filtrou ou limitou uma saída de IA.",
         "Síntese interpretativa (o que observar): Observe que o Bloco 3 (Testes) recebe a maior fatia de tempo (30%), pois é nele que a equipe comprova empiricamente que validou o protótipo em vez de apenas copiar resultados automáticos.",
         "Fonte: Elaboração própria, com base no Currículo de Introdução à IA (Aulas 33 e 38; Quadros 8 e 13)."
-      ]
+      ],
+      "midia": "./media/introdia/aula-33-rv-02.svg"
     },
     {
       "tipo": "heading",
@@ -244,7 +246,8 @@
         "• Quadro B (Direita) — Defesa Coesa e Equilibrada: Os quatro integrantes formam um semicírculo voltado para a banca e para a turma. Cada um segura um cartão-guia pequeno com tópicos em fonte grande. Um cartaz legível exibe o gráfico/tabela simples do Log de Ajustes (v1 → v2) e há uma cópia impressa do protótipo sobre a mesa (plano offline). Um estudante conclui sua fala fazendo um gesto de transição para o colega ao lado.",
         "Síntese interpretativa (o que observar): A diferença central não está em ter equipamentos caros, mas em planejar o roteiro com tópicos curtos, dividir o protagonismo técnico entre todos e manter evidências visuais legíveis (inclusive em papel).",
         "Fonte: Elaboração própria, alinhada às Diretrizes EPT (Anexo K.10 e K.11)."
-      ]
+      ],
+      "midia": "./media/introdia/aula-33-rv-03.svg"
     },
     {
       "tipo": "box",
@@ -528,21 +531,22 @@
       "texto": "Diagrama 1 — Fluxograma de Continuidade — Da Aula 33 (Roteiro) às Bancas Finais (Aulas 38 e 39)"
     },
     {
-      "tipo": "box",
-      "variante": "descricao-dua",
-      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "tipo": "recurso-visual",
       "secao": "11. Síntese Visual e Autoavaliação",
-      "conteudo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA Contexto e organização visual: Fluxograma linear horizontal com 6 caixas conectadas por setas direcionais da esquerda para a direita, representando a reta final do Projeto Integrador Social nas Semanas 17 a 20. • Caixa 1 — Aula 33 (Hoje): Roteiro de Apresentação: Define os 4 blocos, os limites/ética e a fala individual de 1 minuto. • Caixa 2 — Aula 34: Finalização: Confere coerência entre problema, protótipo e roteiro, verifica fontes e garante zero dados sensíveis. • Caixa 3 — Aula 35: Ensaio Cronometrado: Cronometra a exposição, testa o plano offline e ajusta o ritmo sem leitura mecânica. • Caixa 4 — Aula 36: Apresentação Parcial: Exposição prévia para receber crítica formativa de colegas e professor antes da nota final. • Caixa 5 — Aula 37: Organização da Mostra: Valida legibilidade (fonte grande e contraste) e versão impressa nas estações. • Caixa 6 — Aulas 38 e 39: Apresentação Final I e II: Defesa do Projeto Integrador Social diante da banca com Rubrica Analítica (Quadro 13) e arguição de 1 minuto. Síntese interpretativa (o que observar): O roteiro construído hoje é o mapa que guia todas as etapas finais: quanto mais claro e realista ele estiver agora, mais produtivas serão a conferência da Aula 34 e o ensaio cronometrado da Aula 35."
-    },
-    {
-      "tipo": "paragrafo",
-      "secao": "11. Síntese Visual e Autoavaliação",
-      "texto": "Fonte: Elaboração própria, com base no Currículo de Introdução à IA (Aulas 33 a 39)."
-    },
-    {
-      "tipo": "paragrafo",
-      "secao": "11. Síntese Visual e Autoavaliação",
-      "texto": "Fonte: Elaboração própria (Diretrizes EPT, Seção 21.1)."
+      "titulo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA",
+      "detalhes": [
+        "Contexto e organização visual: Fluxograma linear horizontal com 6 caixas conectadas por setas direcionais da esquerda para a direita, representando a reta final do Projeto Integrador Social nas Semanas 17 a 20.",
+        "• Caixa 1 — Aula 33 (Hoje): Roteiro de Apresentação: Define os 4 blocos, os limites/ética e a fala individual de 1 minuto.",
+        "• Caixa 2 — Aula 34: Finalização: Confere coerência entre problema, protótipo e roteiro, verifica fontes e garante zero dados sensíveis.",
+        "• Caixa 3 — Aula 35: Ensaio Cronometrado: Cronometra a exposição, testa o plano offline e ajusta o ritmo sem leitura mecânica.",
+        "• Caixa 4 — Aula 36: Apresentação Parcial: Exposição prévia para receber crítica formativa de colegas e professor antes da nota final.",
+        "• Caixa 5 — Aula 37: Organização da Mostra: Valida legibilidade (fonte grande e contraste) e versão impressa nas estações.",
+        "• Caixa 6 — Aulas 38 e 39: Apresentação Final I e II: Defesa do Projeto Integrador Social diante da banca com Rubrica Analítica (Quadro 13) e arguição de 1 minuto.",
+        "Síntese interpretativa (o que observar): O roteiro construído hoje é o mapa que guia todas as etapas finais: quanto mais claro e realista ele estiver agora, mais produtivas serão a conferência da Aula 34 e o ensaio cronometrado da Aula 35.",
+        "Fonte: Elaboração própria, com base no Currículo de Introdução à IA (Aulas 33 a 39).",
+        "Fonte: Elaboração própria (Diretrizes EPT, Seção 21.1)."
+      ],
+      "midia": "./media/introdia/aula-33-rv-04.svg"
     },
     {
       "tipo": "box",

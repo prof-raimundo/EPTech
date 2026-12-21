@@ -124,7 +124,8 @@
       "titulo": "Infográfico 1 — Fluxo dos 50 Minutos e Caminho do Módulo 4 (Descrição Textual Detalhada e Contextualizada)",
       "detalhes": [
         "Título: Da Análise de Ferramentas Gratuitas ao Projeto Integrador Social Função Pedagógica: Situar a Aula 21 como porta de entrada do Módulo 4 e visualizar a proporção de tempo dedicada à experimentação segura. Fonte: Elaboração própria, com base no Currículo da Disciplina (v2.0) e no Anexo K.10 das Diretrizes Institucionais EPT (v1.0)."
-      ]
+      ],
+      "midia": "./media/introdia/aula-21-rv-01.svg"
     },
     {
       "tipo": "paragrafo",
@@ -249,7 +250,8 @@
       "detalhes": [
         "Título: Checklist de Segurança Antes do Primeiro Clique Função Pedagógica: Contrastar visualmente práticas inseguras de teste em ferramentas gratuitas com o procedimento técnico responsável previsto no Módulo 4. Fonte: Elaboração própria, alinhada à Aula 21 (Currículo, v2.0) e à Seção 31.6 das Diretrizes EPT (v1.0).",
         "Composição em cena dupla (lado a lado): Quadro dividido verticalmente ao centro com os rótulos explícitos \"Prática Insegura (Evitar)\" à esquerda e \"Prática Responsável (Adotar)\" à direita."
-      ]
+      ],
+      "midia": "./media/introdia/aula-21-rv-02.svg"
     },
     {
       "tipo": "paragrafo",

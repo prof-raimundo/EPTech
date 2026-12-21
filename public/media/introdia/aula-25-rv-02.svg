@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 562" role="img" aria-labelledby="title desc">
+  <title id="title">Três Cenas de Inspeção em Sala: Luz Adequada, Sombra Forte e Objeto Inédito</title>
+  <desc id="desc">Diagrama estruturado com rótulos textuais explícitos (DUA · Tech Education 3.0)</desc>
+  <defs><marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#008241"/></marker></defs>
+  <rect width="960" height="562" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="74" rx="16" fill="#0F172A"/>
+  <rect x="0" y="58" width="960" height="16" fill="#0F172A"/>
+  <rect x="782" y="14" width="154" height="22" rx="11" fill="#008241"/>
+  <text x="859" y="29" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">ILUSTRAÇÃO · A25</text>
+  <text x="28" y="33" font-family="Kanit, Inter, Segoe UI, sans-serif" font-size="17.5" font-weight="700" fill="#FFFFFF">Três Cenas de Inspeção em Sala: Luz Adequada, Sombra Forte e Objeto Inéd…</text>
+  <text x="28" y="55" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" fill="#CBD5E1">Diagrama estruturado com rótulos textuais explícitos (DUA · Tech Education 3.0)</text>
+  <rect x="28" y="92" width="442" height="172" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+  <rect x="28" y="92" width="442" height="32" rx="10" fill="#B45309"/>
+  <rect x="28" y="114" width="442" height="10" fill="#B45309"/>
+  <text x="40" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">1. PONTO 1</text>
+  <text x="40" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Contexto da cena</text>
+  <text x="40" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">A ilustração divide-se em três quadros verticais lado a lado,</text>
+  <text x="40" y="182" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">mostrando a tela de um computador escolar exibindo um</text>
+  <text x="40" y="198" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">classificador visual treinado para duas classes: &quot;Mão Aberta&quot; e</text>
+  <text x="40" y="214" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">&quot;Mão Fechada&quot;.</text>
+  <rect x="490" y="92" width="442" height="172" rx="12" fill="#FFFFFF" stroke="#008241" stroke-width="2"/>
+  <rect x="490" y="92" width="442" height="32" rx="10" fill="#008241"/>
+  <rect x="490" y="114" width="442" height="10" fill="#008241"/>
+  <text x="502" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">2. QUADRO A</text>
+  <text x="502" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">QUADRO A</text>
+  <text x="502" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Um estudante posiciona a mão aberta bem iluminada diante da</text>
+  <text x="502" y="182" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">câmera, com parede neutra ao fundo. Ao lado da imagem, as</text>
+  <text x="502" y="198" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">barras de saída indicam &quot;Mão Aberta: 94%&quot; e &quot;Mão Fechada: 6%&quot;.</text>
+  <text x="502" y="214" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">O resultado é correto porque iluminação, ângulo e fundo</text>
+  <text x="502" y="230" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">correspondem aos exemplos usados no treino.</text>
+  <rect x="28" y="282" width="442" height="172" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+  <rect x="28" y="282" width="442" height="32" rx="10" fill="#B45309"/>
+  <rect x="28" y="304" width="442" height="10" fill="#B45309"/>
+  <text x="40" y="303" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">3. QUADRO B</text>
+  <text x="40" y="334" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">QUADRO B</text>
+  <text x="40" y="356" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">O mesmo estudante repete o gesto de mão aberta, agora contra a</text>
+  <text x="40" y="372" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">janela iluminada da sala, criando contraluz e sombra escura</text>
+  <text x="40" y="388" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">sobre os dedos. As barras oscilam para &quot;Mão Aberta: 52%&quot; e &quot;Mão</text>
+  <text x="40" y="404" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Fechada: 48%&quot;. A queda de confiança mostra que o modelo teve</text>
+  <text x="40" y="420" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">dificuldade para extrair os contornos claros vistos no treino.</text>
+  <rect x="490" y="282" width="442" height="172" rx="12" fill="#FFFFFF" stroke="#008241" stroke-width="2"/>
+  <rect x="490" y="282" width="442" height="32" rx="10" fill="#008241"/>
+  <rect x="490" y="304" width="442" height="10" fill="#008241"/>
+  <text x="502" y="303" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">4. QUADRO C</text>
+  <text x="502" y="334" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Um estojo escolar é colocado diante da câmera</text>
+  <text x="502" y="356" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Como o modelo só conhece duas classes, ele não exibe &quot;Objeto</text>
+  <text x="502" y="372" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Desconhecido&quot;. As barras marcam &quot;Mão Fechada: 81%&quot; e &quot;Mão</text>
+  <text x="502" y="388" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Aberta: 19%&quot;. O formato compacto do estojo lembrou</text>
+  <text x="502" y="404" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">estatisticamente o contorno da mão fechada.</text>
+  <rect x="28" y="472" width="904" height="52" rx="10" fill="#ECFDF5" stroke="#008241" stroke-width="1.5"/>
+  <text x="42" y="493" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" font-weight="600" fill="#006834">Conclusão da cena: A comparação visual entre os quadros A, B e C comprova que a confiabilidade do modelo</text>
+  <text x="42" y="509" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" font-weight="600" fill="#006834">depende diretamente da variedade do conjunto de treino e da verificação humana da saída.</text>
+  <text x="28" y="550" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#64748B">Aula 25 · EPTech — Tech Education 3.0 · Recurso vetorial acessível (DUA / A4)</text>
+</svg>

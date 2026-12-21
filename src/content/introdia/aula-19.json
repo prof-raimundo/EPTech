@@ -101,7 +101,8 @@
       "titulo": "Infográfico 1 — Fluxo dos 50 Minutos da Aula 19 (Descrição Textual Detalhada e Contextualizada)",
       "detalhes": [
         "Função Pedagógica: A barra de tempo horizontal abaixo representa a distribuição proporcional das três etapas da Aula 19, evidenciando a passagem da retomada do perfil profissional para a análise aplicada de um caso de suporte técnico e o fechamento em síntese."
-      ]
+      ],
+      "midia": "./media/introdia/aula-19-rv-01.svg"
     },
     {
       "tipo": "paragrafo",
@@ -199,7 +200,8 @@
       "detalhes": [
         "Função Pedagógica: Representar visualmente como os fundamentos do Módulo 1 ao Módulo 3 sustentam as decisões futuras do Técnico em Informática sem sobrepor conteúdos de IA Aplicada.",
         "Composição em dois pilares e uma ponte central: À esquerda, um bloco sólido em azul-acinzentado representa a base de \"Introdução à IA (Etapa 1)\" com quatro tijolos rotulados: \"Automação × IA\", \"Qualidade dos Dados\", \"Viés Algorítmico\" e \"LGPD e Responsabilidade\"."
-      ]
+      ],
+      "midia": "./media/introdia/aula-19-rv-02.svg"
     },
     {
       "tipo": "paragrafo",

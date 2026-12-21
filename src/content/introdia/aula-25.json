@@ -142,7 +142,8 @@
         "Bloco 3 — Saída Probabilística (Barras de Confiança): No terceiro bloco, duas barras horizontais exibem porcentagens que somam 100% — por exemplo, \"Caderno: 78%\" (barra longa preenchida com padrão listrado) e \"Caneta: 22%\" (barra curta com padrão pontilhado). As barras indicam grau de semelhança estatística, e não certeza humana.",
         "Bloco 4 — Validação Humana (Decisão Crítica): À direita, um ícone de estudante com lupa verifica o resultado. Se o objeto mostrado era um estojo (classe ausente no treino), o estudante identifica o erro apesar dos 78% de confiança e decide ampliar ou corrigir os dados de treino.",
         "Síntese visual: A seta principal só se completa na etapa humana; sem inspeção crítica, uma probabilidade alta pode mascarar uma classificação incorreta."
-      ]
+      ],
+      "midia": "./media/introdia/aula-25-rv-01.svg"
     },
     {
       "tipo": "heading",
@@ -200,7 +201,8 @@
         "Quadro B (Centro — Variação de Iluminação): O mesmo estudante repete o gesto de mão aberta, agora contra a janela iluminada da sala, criando contraluz e sombra escura sobre os dedos. As barras oscilam para \"Mão Aberta: 52%\" e \"Mão Fechada: 48%\". A queda de confiança mostra que o modelo teve dificuldade para extrair os contornos claros vistos no treino.",
         "Quadro C (Direita — Entrada Inédita Fora do Treino): Um estojo escolar é colocado diante da câmera. Como o modelo só conhece duas classes, ele não exibe \"Objeto Desconhecido\". As barras marcam \"Mão Fechada: 81%\" e \"Mão Aberta: 19%\". O formato compacto do estojo lembrou estatisticamente o contorno da mão fechada.",
         "Conclusão da cena: A comparação visual entre os quadros A, B e C comprova que a confiabilidade do modelo depende diretamente da variedade do conjunto de treino e da verificação humana da saída."
-      ]
+      ],
+      "midia": "./media/introdia/aula-25-rv-02.svg"
     },
     {
       "tipo": "heading",
@@ -316,7 +318,8 @@
         "Caixa 2 — MODELO / PADRÃO: Descreva o que o modelo faz (\"Extrai padrões de pixels e compara com exemplos rotulados do treino\").",
         "Caixa 3 — SAÍDA (%): Anote as barras com texto e símbolo numérico (ex.: \"Classe A: 84% | Classe B: 16%\").",
         "Caixa 4 — DECISÃO HUMANA: Registre a verificação crítica com marca textual \"[ACERTO]\" ou \"[ERRO — objeto fora do treino / pouca variação de luz]\"."
-      ]
+      ],
+      "midia": "./media/introdia/aula-25-rv-03.svg"
     },
     {
       "tipo": "tabela",

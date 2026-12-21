@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 388" role="img" aria-labelledby="title desc">
+  <title id="title">Infográfico 2 — Conexão Entre os 5 Perfis de Dados/IA e o Curso Técnico em Informática</title>
+  <desc id="desc">Mostrar como competências da formação técnica e da formação geral no Ensino Médio Integrado convergem para as funções em…</desc>
+  <defs><marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#008241"/></marker></defs>
+  <rect width="960" height="388" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="74" rx="16" fill="#0F172A"/>
+  <rect x="0" y="58" width="960" height="16" fill="#0F172A"/>
+  <rect x="782" y="14" width="154" height="22" rx="11" fill="#008241"/>
+  <text x="859" y="29" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">INFOGRÁFICO · A18</text>
+  <text x="28" y="33" font-family="Kanit, Inter, Segoe UI, sans-serif" font-size="17.5" font-weight="700" fill="#FFFFFF">Infográfico 2 — Conexão Entre os 5 Perfis de Dados/IA e o Curso Técnico …</text>
+  <text x="28" y="55" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" fill="#CBD5E1">Mostrar como competências da formação técnica e da formação geral no Ensino Médio Integrado convergem para…</text>
+  <rect x="28" y="92" width="288" height="252" rx="12" fill="#FFFFFF" stroke="#465564" stroke-width="2"/>
+  <rect x="28" y="92" width="288" height="32" rx="10" fill="#465564"/>
+  <rect x="28" y="114" width="288" height="10" fill="#465564"/>
+  <text x="40" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">1. PONTO 1</text>
+  <text x="40" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Estrutura radial (do centro para</text>
+  <text x="40" y="162" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">as pontas)</text>
+  <text x="40" y="184" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">No centro, um círculo rotulado</text>
+  <text x="40" y="200" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">&#x27;Estudante Técnico em Informática</text>
+  <text x="40" y="216" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">(Competências Duráveis)&#x27; conecta-se por</text>
+  <text x="40" y="232" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">setas duplas a cinco módulos externos.</text>
+  <rect x="336" y="92" width="288" height="252" rx="12" fill="#FFFFFF" stroke="#008241" stroke-width="2"/>
+  <rect x="336" y="92" width="288" height="32" rx="10" fill="#008241"/>
+  <rect x="336" y="114" width="288" height="10" fill="#008241"/>
+  <text x="348" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">2. PONTO 2</text>
+  <text x="348" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Base inferior (Alicerce comum)</text>
+  <text x="348" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Uma faixa contínua indica os pilares</text>
+  <text x="348" y="182" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">compartilhados por todas as carreiras:</text>
+  <text x="348" y="198" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Leitura Crítica e Escrita (Língua</text>
+  <text x="348" y="214" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Portuguesa), Lógica e Amostragem</text>
+  <text x="348" y="230" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">(Matemática), Visão Social (Sociologia)</text>
+  <text x="348" y="246" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">e Ética/LGPD (Filosofia e Cidadania</text>
+  <text x="348" y="262" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Digital).</text>
+  <rect x="644" y="92" width="288" height="252" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+  <rect x="644" y="92" width="288" height="32" rx="10" fill="#0F766E"/>
+  <rect x="644" y="114" width="288" height="10" fill="#0F766E"/>
+  <text x="656" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">3. PONTO 3</text>
+  <text x="656" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Cinco pontas conectadas</text>
+  <text x="656" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Cada ponta exibe o nome de um perfil da</text>
+  <text x="656" y="182" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Tabela 2 e destaca a pergunta-chave da</text>
+  <text x="656" y="198" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">função: Analista (&#x27;O que os dados</text>
+  <text x="656" y="214" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">mostram?&#x27;), Curador (&#x27;A amostra</text>
+  <text x="656" y="230" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">representa todos?&#x27;), Revisor (&#x27;A</text>
+  <text x="656" y="246" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">informação é verdadeira e clara?&#x27;),</text>
+  <text x="656" y="262" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Especialista em LGPD (&#x27;A coleta é</text>
+  <text x="656" y="278" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">necessária e legal?&#x27;) e Auditor (&#x27;Quem</text>
+  <text x="656" y="294" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">pode ser prejudicado se o modelo</text>
+  <text x="656" y="310" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">errar?&#x27;).</text>
+  <text x="28" y="376" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#64748B">Aula 18 · EPTech — Tech Education 3.0 · Recurso vetorial acessível (DUA / A4)</text>
+</svg>

@@ -129,7 +129,8 @@
         "Bloco 1 — 12 minutos (24% da aula): Em azul-acinzentado institucional, exibe o ícone de diagrama circular com a legenda 'Analogia: Treino e Prova'. Destaca a ação discente de compreender as quatro etapas do ciclo.",
         "Bloco 2 — 24 minutos (48% da aula — maior bloco): Em verde institucional, mostra cartões de frutas sendo testados em sequência com setas de retorno indicando 'Palpite → Erro observado → Ajuste de critério'.",
         "Bloco 3 — 14 minutos (28% da aula): Em verde-água, apresenta o ícone de lápis e folha com os quatro elementos obrigatórios do produto final: Entrada → Treino → Ajuste → Avaliação."
-      ]
+      ],
+      "midia": "./media/introdia/aula-09-rv-01.svg"
     },
     {
       "tipo": "heading",
@@ -153,7 +154,8 @@
       "detalhes": [
         "Título: As Quatro Engrenagens do Aprendizado de Máquina",
         "Função Pedagógica: Explicar de forma intuitiva e sequencial cada etapa do ciclo de aprendizado de um modelo de IA, destacando o papel do ajuste por erro."
-      ]
+      ],
+      "midia": "./media/introdia/aula-09-rv-02.svg"
     },
     {
       "tipo": "paragrafo",
@@ -219,7 +221,8 @@
       "detalhes": [
         "Título: Dois Caminhos Diferentes para Classificar Frutas",
         "Função Pedagógica: Contrastar visualmente a lógica da automação determinística (Aula 02) com o ajuste iterativo do Aprendizado de Máquina (Aula 09)."
-      ]
+      ],
+      "midia": "./media/introdia/aula-09-rv-03.jpg"
     },
     {
       "tipo": "paragrafo",

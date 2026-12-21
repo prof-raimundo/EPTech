@@ -147,7 +147,8 @@
         "Ramo 4 — Ética, Viés e LGPD (conexão com o Módulo 3): Impõe barreiras de proteção: proíbe coleta de dados pessoais sensíveis e exige mitigação explícita de erros e exclusões.",
         "Ramo 5 — Plano de Testes e Papéis Individuais (ponte para Aulas 31–39): Define com antecedência como o Protótipo v1 será testado na Aula 32 e qual entrega específica cada estudante assina e defenderá em 1 minuto na banca final.",
         "Fonte: Elaboração própria, alinhada às Diretrizes Institucionais EPT (Seção 34 e Anexo K.10)."
-      ]
+      ],
+      "midia": "./media/introdia/aula-30-rv-01.svg"
     },
     {
       "tipo": "heading",
@@ -193,7 +194,8 @@
         "Bloco 6 — Plano de Testes (Prévia da Aula 32): Define com quem ou com quais exemplos inéditos o Protótipo v1 será testado e qual critério indicará se a solução funcionou.",
         "Bloco 7 — Responsabilidades Individuais Assinadas: Lista o nome de cada integrante da equipe, sua entrega técnica específica e o ponto que explicará na arguição individual de 1 minuto.",
         "Fonte: Elaboração própria, com base no Currículo da Disciplina (Aula 30 e Quadro 8)."
-      ]
+      ],
+      "midia": "./media/introdia/aula-30-rv-02.svg"
     },
     {
       "tipo": "heading",
@@ -213,7 +215,8 @@
         "Cena A (Lado Esquerdo — Uso Gratuito / Inadequado): Uma equipe quer informar os alunos sobre os horários de funcionamento da biblioteca escolar. Em vez de criar um cartaz legível e um quadro fixo, tenta treinar um chatbot complexo com IA generativa que inventa horários errados (alucinação) quando perguntado fora do padrão. Resultado: alto esforço técnico, risco de desinformação e nenhuma vantagem sobre um cartaz.",
         "Cena B (Lado Direito — Uso Proporcional / Adequado): Outra equipe quer ajudar estudantes a identificar notícias falsas sobre editais de bolsas e estágios. A equipe usa uma ferramenta gratuita de texto apenas para gerar rascunhos de exemplos simulados de mensagens suspeitas, aplica revisão crítica humana com base em fontes oficiais da escola e entrega um guia visual de checagem em 4 passos, com versão impressa de contingência. Resultado: a IA apoia a produção de exemplos sob supervisão humana e o produto resolve uma necessidade real.",
         "Fonte: Elaboração própria, alinhada à Seção 16.1 e 27.1 das Diretrizes Institucionais EPT."
-      ]
+      ],
+      "midia": "./media/introdia/aula-30-rv-03.svg"
     },
     {
       "tipo": "heading",
@@ -438,7 +441,8 @@
         "Etapa 3 (Decisão 1 — A IA é proporcional?): Se NÃO → simplificar a solução ou delimitar função exata da IA. Se SIM → avançar.",
         "Etapa 4 (Decisão 2 — Há risco à LGPD ou falta plano de testes?): Se SIM → remover dados pessoais e definir testes concretos para a Aula 32. Se NÃO → avançar.",
         "Etapa 5 (Saída Aprovada): Canvas validado pelo docente no Ponto de Controle → equipe liberada para construir o Protótipo v1 na Aula 31."
-      ]
+      ],
+      "midia": "./media/introdia/aula-30-rv-04.svg"
     }
   ],
   "quiz": [

@@ -836,7 +836,16 @@ def parse_aula_docx(docx_path: Path, fallback_order: int, modulo_info: dict = No
                     continue
 
             # Detecta parágrafos de recurso visual no conteúdo geral
-            if is_visual_resource_title(text) and len(text) < 220:
+            if is_visual_resource_title(text) and len(text) < 240:
+                # Se for legenda "Figura N — ... Fonte: ..." logo após um recurso-visual, anexa como detalhe em vez de duplicar
+                if (
+                    re.match(r"^Figura\s+\d+\s*[—–\-:]", text, re.IGNORECASE)
+                    and "fonte:" in text_n
+                    and aula_data["blocos"]
+                    and aula_data["blocos"][-1]["tipo"] == "recurso-visual"
+                ):
+                    aula_data["blocos"][-1]["detalhes"].append(text)
+                    continue
                 aula_data["blocos"].append(
                     {
                         "tipo": "recurso-visual",
@@ -988,7 +997,17 @@ def parse_aula_docx(docx_path: Path, fallback_order: int, modulo_info: dict = No
                     aula_data["auditoria"]["tem_descricao_dua"] = True
 
                 # 1. Verifica se é caixa de recurso visual (Infográfico, Ilustração, Mapa Conceitual, Fluxograma, Figura, Síntese Visual)
-                if is_visual_resource_title(cell_text):
+                # Inclui casos como "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — INFOGRÁFICO / ILUSTRAÇÃO / MAPA CONCEITUAL / FLUXOGRAMA"
+                cell_head_n = norm(cell_text[:180])
+                is_dua_visual = (
+                    "descricao textual" in cell_head_n
+                    and any(
+                        k in cell_head_n
+                        for k in ("infografico", "ilustracao", "mapa conceitual", "fluxograma", "sintese visual")
+                    )
+                    and not re.search(r"\b(?:tabela|quadro)\s+\d+", cell_head_n)
+                )
+                if is_visual_resource_title(cell_text) or is_dua_visual:
                     titulo_rv = cell_paras[0] if cell_paras else cell_text[:120]
                     detalhes_rv = cell_paras[1:] if len(cell_paras) > 1 else []
                     # Se o bloco anterior já era um recurso-visual vazio com título similar, preenche-o!
@@ -1165,7 +1184,7 @@ def attach_visual_media(disc_id: str, aula_order: int, parsed: dict) -> None:
         if bloco.get("tipo") == "recurso-visual":
             rv_idx += 1
             stem = f"aula-{aula_order:02d}-rv-{rv_idx:02d}"
-            for ext in (".svg", ".webp", ".png", ".jpg", ".jpeg"):
+            for ext in (".webp", ".png", ".jpg", ".jpeg", ".svg"):
                 candidate = media_dir / f"{stem}{ext}"
                 if candidate.exists():
                     bloco["midia"] = f"./media/{disc_id}/{stem}{ext}"

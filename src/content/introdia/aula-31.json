@@ -88,11 +88,19 @@
       "texto": "A construção da versão inicial articula quatro pilares interdependentes que impedem que o projeto se torne apenas uma cópia rápida de respostas automáticas."
     },
     {
-      "tipo": "box",
-      "variante": "descricao-dua",
-      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "tipo": "recurso-visual",
       "secao": "3. Mapa Conceitual: A Arquitetura do Protótipo v1 Verificável",
-      "conteudo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — MAPA CONCEITUAL DA AULA 31 Título visual: Mapa Conceitual: Como Nasce um Protótipo v1 Verificável. Nó central: PROTÓTIPO v1 VERIFICÁVEL (Artefato tangível pronto para receber testes na Aula 32). Ramo 1 — Origem no Canvas (à esquerda): Conecta o nó central ao 'Canvas Aprovado (Aula 30)', destacando que toda tela, página ou classe do protótipo deve responder ao problema escolar/comunitário escolhido e evitar coleta de dados pessoais sensíveis (LGPD). Ramo 2 — Construção Modular (acima): Desdobra-se em 'Estrutura Básica' (título, objetivo, passos ou classes) e 'Suporte Flexível' (editor digital, Teachable Machine ou versão física em cartolina/fichário para contingência offline). Ramo 3 — Filtro de Revisão Humana (à direita): Atua como barreira obrigatória entre qualquer rascunho de IA e o artefato final, exigindo checagem de erros factuais, remoção de clichês genéricos, verificação de fontes e adequação da linguagem ao público. Ramo 4 — Autoria e Continuidade (abaixo): Liga o Protótipo v1 ao 'Registro de Contribuição Individual' (quem fez e revisou o quê) e à 'Lista de Pontos a Testar' que alimentará a oficina de testes da Aula 32. Síntese de leitura: O mapa demonstra que um Protótipo v1 só é considerado pronto quando une materialidade (existe como objeto testável), revisão humana (não é cópia bruta) e rastreabilidade de autoria."
+      "titulo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — MAPA CONCEITUAL DA AULA 31",
+      "detalhes": [
+        "Título visual: Mapa Conceitual: Como Nasce um Protótipo v1 Verificável.",
+        "Nó central: PROTÓTIPO v1 VERIFICÁVEL (Artefato tangível pronto para receber testes na Aula 32).",
+        "Ramo 1 — Origem no Canvas (à esquerda): Conecta o nó central ao 'Canvas Aprovado (Aula 30)', destacando que toda tela, página ou classe do protótipo deve responder ao problema escolar/comunitário escolhido e evitar coleta de dados pessoais sensíveis (LGPD).",
+        "Ramo 2 — Construção Modular (acima): Desdobra-se em 'Estrutura Básica' (título, objetivo, passos ou classes) e 'Suporte Flexível' (editor digital, Teachable Machine ou versão física em cartolina/fichário para contingência offline).",
+        "Ramo 3 — Filtro de Revisão Humana (à direita): Atua como barreira obrigatória entre qualquer rascunho de IA e o artefato final, exigindo checagem de erros factuais, remoção de clichês genéricos, verificação de fontes e adequação da linguagem ao público.",
+        "Ramo 4 — Autoria e Continuidade (abaixo): Liga o Protótipo v1 ao 'Registro de Contribuição Individual' (quem fez e revisou o quê) e à 'Lista de Pontos a Testar' que alimentará a oficina de testes da Aula 32.",
+        "Síntese de leitura: O mapa demonstra que um Protótipo v1 só é considerado pronto quando une materialidade (existe como objeto testável), revisão humana (não é cópia bruta) e rastreabilidade de autoria."
+      ],
+      "midia": "./media/introdia/aula-31-rv-01.svg"
     },
     {
       "tipo": "heading",
@@ -165,11 +173,18 @@
       "texto": "Dependendo do problema escolhido pela equipe, o Protótipo v1 pode assumir diferentes formatos: uma cartilha educativa com orientações passo a passo, um guia de checagem de desinformação, um fluxograma de encaminhamento escolar ou um classificador visual simples de objetos/resíduos com 2 ou 3 classes."
     },
     {
-      "tipo": "box",
-      "variante": "descricao-dua",
-      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "tipo": "recurso-visual",
       "secao": "5. Desenvolvimento Conceitual: Como Produzir um Protótipo v1 com Qualidade",
-      "conteudo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — INFOGRÁFICO: CICLO DE PRODUÇÃO DO PROTÓTIPO v1 Título visual: 4 Passos para Construir seu Protótipo v1 em 32 Minutos. Passo 1 — Esqueleto (8 min): Representado por um ícone de grade estrutural. A equipe define as seções mínimas do guia ou as classes do modelo visual conforme o Canvas, sem perder tempo com decoração. Passo 2 — Produção Assistida ou Manual (12 min): Representado por um lápis e um teclado lado a lado. Cada integrante produz sua parte usando fontes confiáveis, exemplos locais da escola/bairro e, quando previsto no Canvas, apoio de ferramenta gratuita. Passo 3 — Revisão Crítica Humana (7 min): Representado por uma lupa sobre um documento. A equipe lê todo o conteúdo em voz alta ou em dupla para cortar generalizações, corrigir erros factuais e verificar privacidade e acessibilidade. Passo 4 — Empacotamento e Registro (5 min): Representado por uma pasta rotulada 'v1' e uma lista de verificação. O grupo salva o arquivo (ou organiza o fichário físico), assina quem fez o quê e anota 3 pontos para testar na Aula 32. Mensagem de rodapé do infográfico: Qualidade na v1 não é estética perfeita; é clareza, veracidade e capacidade de ser testada."
+      "titulo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — INFOGRÁFICO: CICLO DE PRODUÇÃO DO PROTÓTIPO v1",
+      "detalhes": [
+        "Título visual: 4 Passos para Construir seu Protótipo v1 em 32 Minutos.",
+        "Passo 1 — Esqueleto (8 min): Representado por um ícone de grade estrutural. A equipe define as seções mínimas do guia ou as classes do modelo visual conforme o Canvas, sem perder tempo com decoração.",
+        "Passo 2 — Produção Assistida ou Manual (12 min): Representado por um lápis e um teclado lado a lado. Cada integrante produz sua parte usando fontes confiáveis, exemplos locais da escola/bairro e, quando previsto no Canvas, apoio de ferramenta gratuita.",
+        "Passo 3 — Revisão Crítica Humana (7 min): Representado por uma lupa sobre um documento. A equipe lê todo o conteúdo em voz alta ou em dupla para cortar generalizações, corrigir erros factuais e verificar privacidade e acessibilidade.",
+        "Passo 4 — Empacotamento e Registro (5 min): Representado por uma pasta rotulada 'v1' e uma lista de verificação. O grupo salva o arquivo (ou organiza o fichário físico), assina quem fez o quê e anota 3 pontos para testar na Aula 32.",
+        "Mensagem de rodapé do infográfico: Qualidade na v1 não é estética perfeita; é clareza, veracidade e capacidade de ser testada."
+      ],
+      "midia": "./media/introdia/aula-31-rv-02.svg"
     },
     {
       "tipo": "heading",
@@ -182,11 +197,16 @@
       "texto": "Quando uma equipe utiliza um modelo de linguagem para gerar sugestões de texto ou roteiros, o resultado costuma vir com frases genéricas, tom impessoal ou dados inventados. Publicar esse material sem revisão viola o princípio de autoria e compromete a utilidade do projeto. Em articulação direta com Língua Portuguesa, revisar criticamente significa adaptar o vocabulário ao público escolar ou comunitário, garantir coesão entre títulos e instruções e confirmar que toda informação técnica tem base verificável."
     },
     {
-      "tipo": "box",
-      "variante": "descricao-dua",
-      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "tipo": "recurso-visual",
       "secao": "5. Desenvolvimento Conceitual: Como Produzir um Protótipo v1 com Qualidade",
-      "conteudo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — ILUSTRAÇÃO COMPARATIVA Título visual: Protótipo v1 Frágil versus Protótipo v1 Verificável. Painel Esquerdo — Protótipo v1 Frágil (Sinalizado com ícone de alerta): Mostra uma folha impressa com texto corrido copiado diretamente de chat automático, contendo frase vaga ('A tecnologia sempre resolve todos os problemas da sociedade'), fonte minúscula de difícil leitura, imagem sem legenda e nenhum nome de integrante responsável. Painel Direito — Protótipo v1 Verificável (Sinalizado com ícone de verificação): Mostra uma cartilha organizada em blocos curtos com título informativo, instrução passo a passo adaptada à realidade da escola, alto contraste e fonte legível (DUA), fonte citada ao final, ausência de dados pessoais e um quadro de rodapé indicando o nome e a entrega específica de cada estudante. Conclusão visual: A diferença entre os dois painéis não está no uso de software caro, mas no trabalho humano de edição, contextualização e responsabilidade."
+      "titulo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — ILUSTRAÇÃO COMPARATIVA",
+      "detalhes": [
+        "Título visual: Protótipo v1 Frágil versus Protótipo v1 Verificável.",
+        "Painel Esquerdo — Protótipo v1 Frágil (Sinalizado com ícone de alerta): Mostra uma folha impressa com texto corrido copiado diretamente de chat automático, contendo frase vaga ('A tecnologia sempre resolve todos os problemas da sociedade'), fonte minúscula de difícil leitura, imagem sem legenda e nenhum nome de integrante responsável.",
+        "Painel Direito — Protótipo v1 Verificável (Sinalizado com ícone de verificação): Mostra uma cartilha organizada em blocos curtos com título informativo, instrução passo a passo adaptada à realidade da escola, alto contraste e fonte legível (DUA), fonte citada ao final, ausência de dados pessoais e um quadro de rodapé indicando o nome e a entrega específica de cada estudante.",
+        "Conclusão visual: A diferença entre os dois painéis não está no uso de software caro, mas no trabalho humano de edição, contextualização e responsabilidade."
+      ],
+      "midia": "./media/introdia/aula-31-rv-03.svg"
     },
     {
       "tipo": "heading",
@@ -364,16 +384,18 @@
       "texto": "10. Síntese Visual e Autoavaliação"
     },
     {
-      "tipo": "box",
-      "variante": "descricao-dua",
-      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "tipo": "recurso-visual",
       "secao": "10. Síntese Visual e Autoavaliação",
-      "conteudo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — FLUXOGRAMA DE CONTINUIDADE Título visual: Fluxograma: Do Canvas (Aula 30) aos Testes (Aula 32). Bloco 1 (Entrada): Canvas Aprovado (Aula 30) entrega escopo, ferramenta gratuita/offline e divisão de papéis. Bloco 2 (Processo — Aula 31): Oficina de Protótipo v1 -> Construção da estrutura básica -> Revisão crítica humana (fatos, clareza, LGPD, DUA). Bloco 3 (Ponto de Decisão): Pergunta de verificação: 'O artefato está completo o bastante para alguém testar e cada integrante assinou sua parte?' Se NÃO, ajustar antes de encerrar a aula; se SIM, avançar. Bloco 4 (Saída): Protótipo v1 salvo + Lista de Pontos a Testar -> Próxima parada: Aula 32 (Testes e ajustes para gerar o Protótipo v2)."
-    },
-    {
-      "tipo": "paragrafo",
-      "secao": "10. Síntese Visual e Autoavaliação",
-      "texto": "Fonte: Elaboração própria, alinhada à Seção 21 das Diretrizes Institucionais EPT."
+      "titulo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — FLUXOGRAMA DE CONTINUIDADE",
+      "detalhes": [
+        "Título visual: Fluxograma: Do Canvas (Aula 30) aos Testes (Aula 32).",
+        "Bloco 1 (Entrada): Canvas Aprovado (Aula 30) entrega escopo, ferramenta gratuita/offline e divisão de papéis.",
+        "Bloco 2 (Processo — Aula 31): Oficina de Protótipo v1 -> Construção da estrutura básica -> Revisão crítica humana (fatos, clareza, LGPD, DUA).",
+        "Bloco 3 (Ponto de Decisão): Pergunta de verificação: 'O artefato está completo o bastante para alguém testar e cada integrante assinou sua parte?' Se NÃO, ajustar antes de encerrar a aula; se SIM, avançar.",
+        "Bloco 4 (Saída): Protótipo v1 salvo + Lista de Pontos a Testar -> Próxima parada: Aula 32 (Testes e ajustes para gerar o Protótipo v2).",
+        "Fonte: Elaboração própria, alinhada à Seção 21 das Diretrizes Institucionais EPT."
+      ],
+      "midia": "./media/introdia/aula-31-rv-04.svg"
     }
   ],
   "quiz": [

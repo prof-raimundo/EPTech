@@ -131,7 +131,8 @@
         "Ramo central — Variação dos exemplos: Seta identificada com 'mudar cenário' aponta para o bloco 'Diversidade de Fundo, Ângulo e Luz', conectado ao alerta 'Impede que o modelo aprenda a cor da mesa em vez do objeto'.",
         "Ramo direito — Separação treino × teste: Seta identificada com 'nunca misturar' aponta para o bloco 'Reserva de 6 Exemplos Inéditos', que projeta uma seta pontilhada para a direita com o rótulo 'Avaliação real na Aula 27 (Acertos e Erros)'.",
         "Síntese inferior: Uma barra horizontal em verde conecta os três ramos até o resultado final: 'Registro do Modelo Documentado e Auditável'."
-      ]
+      ],
+      "midia": "./media/introdia/aula-26-rv-01.svg"
     },
     {
       "tipo": "heading",
@@ -186,7 +187,8 @@
         "Coluna 1 — EQUILÍBRIO (Ícone: Balança nivelada): Título: 'Quantidades equivalentes por classe'. Regra prática: '20 exemplos da Classe A e 20 exemplos da Classe B'. Alerta inferior: 'Desbalanceamento gera preferência automática pela classe maior'.",
         "Coluna 2 — VARIAÇÃO (Ícone: Objeto visto por 3 ângulos): Título: 'Cenários e posições diferentes'. Regra prática: 'Alternar pelo menos 3 fundos, 3 ângulos e 2 condições de luz'. Alerta inferior: 'Sem variação, o modelo aprende a parede ou a mesa em vez do objeto'.",
         "Coluna 3 — SEPARAÇÃO (Ícone: Duas caixas isoladas): Título: 'Treino separado do Teste'. Regra prática: 'Reservar 6 exemplos inéditos fora do treino antes de testar'. Alerta inferior: 'Testar com as mesmas imagens do treino mascara falhas de generalização'."
-      ]
+      ],
+      "midia": "./media/introdia/aula-26-rv-02.svg"
     },
     {
       "tipo": "recurso-visual",
@@ -196,7 +198,8 @@
         "Painel Esquerdo — Cenário Inadequado (Treino Viciado): Mostra quatro quadros consecutivos da classe 'Caderno' sempre aberto sobre uma mesa azul-escura sob luz forte, e quatro quadros da classe 'Caneta' sempre sobre uma folha branca. Uma seta aponta para o modelo interno destacando que ele memorizou 'azul = caderno' e 'branco = caneta'. Na cena de teste abaixo, quando a caneta é colocada sobre a mesa azul, a barra de saída marca 'Caderno: 91%'.",
         "Painel Direito — Cenário Adequado (Treino Variado): Mostra a classe 'Caderno' fotografada em quatro condições distintas: fechado na mesa clara, aberto na mesa escura, segurado na vertical e inclinado próximo à janela. Mostra a classe 'Caneta' fotografada também em quatro condições: sobre a mesa escura, na mão do estudante, sobre livro e em ângulo diagonal. Na cena de teste abaixo, a caneta colocada sobre a mesa azul é classificada corretamente como 'Caneta: 88%'.",
         "Conclusão da ilustração: A única diferença entre os dois modelos não foi o algoritmo utilizado, mas a diversidade intencional dos dados coletados pelos estudantes."
-      ]
+      ],
+      "midia": "./media/introdia/aula-26-rv-03.svg"
     },
     {
       "tipo": "heading",
@@ -446,7 +449,8 @@
         "Passo 4 (Decisão): 'Variei fundo, ângulo e iluminação em todas as classes?' → Se NÃO: recoletar parte das amostras em novos cenários. Se SIM: seguir para Passo 5.",
         "Passo 5 (Fim): Treinar modelo e preencher a Tabela 3 (Registro do Modelo) → Pronto para os testes reais na Aula 27.",
         "Fonte: Elaboração própria."
-      ]
+      ],
+      "midia": "./media/introdia/aula-26-rv-04.svg"
     },
     {
       "tipo": "box",

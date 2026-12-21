@@ -122,7 +122,8 @@
         "• Bloco 1 — 10 minutos (20% da aula): Segmento em azul-acinzentado intitulado 'Escolha do Setor Social'. Exibe quatro ícones rotulados: Saúde, Educação, Meio Ambiente e Acessibilidade.",
         "• Bloco 2 — 25 minutos (50% da aula — maior bloco): Segmento central em verde institucional intitulado 'Estudo de Caso Setorial'. Destaca três perguntas-guia em sequência: 1. Qual o benefício? → 2. Qual dado é usado? → 3. Qual o limite ou risco?",
         "• Bloco 3 — 15 minutos (30% da aula): Segmento final em verde-água intitulado 'Plenária e Relatório Curto'. Mostra os grupos compartilhando seus casos sob a pergunta crítica: 'Quem é prejudicado se o sistema errar?'"
-      ]
+      ],
+      "midia": "./media/introdia/aula-08-rv-01.svg"
     },
     {
       "tipo": "heading",
@@ -212,7 +213,8 @@
         "• Prato esquerdo (Potencial Social — verde institucional): Exibe dois cartões com ícones e rótulos: 'Triagem rápida em exames de saúde' e 'Leitura de tela e legendagem para acessibilidade'.",
         "• Prato direito (Limites e Cautela — azul-acinzentado e marcador laranja): Exibe dois cartões equivalentes: 'Risco de erro em dados incompletos' e 'Pergunta-chave: quem é prejudicado se o sistema errar?'.",
         "• Acessibilidade (DUA): Traços nítidos, alto contraste e texto completo dentro de cada cartão, permitindo compreensão integral sem depender de cores."
-      ]
+      ],
+      "midia": "./media/introdia/aula-08-rv-02.jpg"
     },
     {
       "tipo": "heading",
@@ -314,7 +316,8 @@
         "• Pilar 1 — Dado Utilizado: Nomeia exatamente qual entrada alimenta o sistema (ex.: imagem de exame, áudio para legenda).",
         "• Pilar 2 — Benefício Real: Explica o ganho concreto de agilidade, triagem ou acessibilidade sem exageros.",
         "• Pilar 3 — Limite e Risco: Identifica falha possível, impacto desigual e quem é prejudicado se não houver supervisão humana."
-      ]
+      ],
+      "midia": "./media/introdia/aula-08-rv-03.svg"
     },
     {
       "tipo": "box",

@@ -114,7 +114,8 @@
         "Ramo 4 — Ética e Privacidade: Comprova ausência de dados pessoais ou sensíveis (LGPD, Aula 15), medidas contra viés algorítmico (Aula 14) e cuidados de acessibilidade na estação (Aula 37).",
         "Ramo 5 — Comunicação e Autoria: Une exposição sem leitura mecânica, divisão equilibrada de falas, resposta a objeções com evidências e a arguição individual de 1 minuto (contribuição própria + decisão humana que corrigiu ou limitou a IA).",
         "Saída Avaliativa: Preenchimento da Rubrica Analítica (Quadro 13) pela banca e registro das devolutivas para consolidação ou recuperação dirigida."
-      ]
+      ],
+      "midia": "./media/introdia/aula-38-rv-01.svg"
     },
     {
       "tipo": "heading",
@@ -178,7 +179,8 @@
         "Critério 3 — Validação e Testes: Vai de 'sem teste documentado' (Insuficiente) até 'explica a causa provável de cada erro observado' (Supera).",
         "Critério 4 — Ética e Privacidade: Vai de 'ignora riscos' (Insuficiente) até 'define medida concreta de mitigação sem dados sensíveis' (Supera).",
         "Critério 5 — Comunicação e Autoria: Vai de 'leitura mecânica sem domínio' (Insuficiente) até 'responde objeções com evidências e papel individual claro' (Supera)."
-      ]
+      ],
+      "midia": "./media/introdia/aula-38-rv-02.svg"
     },
     {
       "tipo": "heading",
@@ -238,7 +240,8 @@
         "Painel Esquerdo — Postura Inadequada (Leitura Mecânica): Quatro estudantes alinhados diante da tela; apenas um segura o papel e lê parágrafos longos de costas para a banca. A tela exibe texto pequeno sem fonte citada. Quando questionados sobre um erro do protótipo, os colegas ficam em silêncio ou respondem 'a IA gerou assim'.",
         "Painel Direito — Postura Esperada (Defesa com Evidências): Estação organizada com cartaz legível e cópia impressa na mesa. Cada integrante mantém contato visual com a turma e apresenta sua parte sem ler texto corrido. Um estudante aponta para a tabela do Log de Ajustes (v1 → v2), explicando por que limitou a ferramenta gratuita e como corrigiu uma informação incorreta.",
         "Conclusão Visual: A diferença entre os dois painéis não está no uso de equipamentos caros, mas na preparação autoral, no domínio dos testes realizados e na clareza da responsabilidade humana."
-      ]
+      ],
+      "midia": "./media/introdia/aula-38-rv-03.svg"
     },
     {
       "tipo": "heading",
@@ -413,7 +416,8 @@
         "Etapa Atual — Aula 38 (Apresentação Final I): Abertura com critérios do Quadro 13 (5 min) → Defesa das Equipes da Parte 1 + arguição individual de 1 min (35 min) → Síntese avaliativa e registro de feedbacks (10 min).",
         "Próxima Etapa — Aula 39 (Apresentação Final II): Equipes da Parte 2 realizam suas defesas e arguições individuais, concluindo a avaliação somativa da turma.",
         "Fechamento — Aula 40 (Encerramento): Retrospectiva comparando o diagnóstico da Aula 1 com os projetos finais, autoavaliação guiada e transição para Inteligência Artificial Aplicada."
-      ]
+      ],
+      "midia": "./media/introdia/aula-38-rv-04.svg"
     }
   ],
   "quiz": [

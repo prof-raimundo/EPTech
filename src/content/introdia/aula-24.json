@@ -104,7 +104,8 @@
         "Ramo direito — Produção Assistida por IA: Parte de um comando (prompt) enviado a modelo probabilístico → gera rascunho rápido com base em padrões gerais da língua → desconhece o contexto específico da escola e pode inventar detalhes plausíveis → exige leitura crítica, verificação de fatos e reescrita autoral.",
         "Nó de convergência — Três Critérios de Decisão: Ambas as vias convergem para a avaliação em três eixos: (1) Contexto Local (o texto reflete a realidade concreta?); (2) Precisão Factual (há erros, invenções ou frases vagas?); (3) Autoria e Esforço de Revisão (corrigir a IA deu menos ou mais trabalho do que escrever do zero?).",
         "Síntese decisória: Se o tema é altamente local ou autoral e a IA exige longa correção, dispensar a IA e escrever manualmente é a escolha mais eficiente e rigorosa."
-      ]
+      ],
+      "midia": "./media/introdia/aula-24-rv-01.svg"
     },
     {
       "tipo": "heading",
@@ -193,7 +194,8 @@
         "Cenário A — Tarefa de Contexto Local ou Autoral (ex.: relato sobre problema da própria escola): Barra de Produção Manual mostra tempo moderado de escrita inicial + revisão rápida (baixo esforço de correção). Barra de Produção com IA mostra geração instantânea em segundos, seguida de uma barra longa de checagem de fatos, remoção de clichês e reescrita quase total do conteúdo.",
         "Cenário B — Tarefa de Estruturação Geral (ex.: organizar tópicos de estudo de um conceito amplo): Barra de Produção com IA mostra geração rápida de esquema inicial + revisão humana moderada para conferir precisão conceitual e adaptar exemplos.",
         "Conclusão visual destacada: Em temas locais e autorais, escrever manualmente costuma ser mais direto, fiel à realidade e autoral do que tentar consertar um texto genérico de IA."
-      ]
+      ],
+      "midia": "./media/introdia/aula-24-rv-02.svg"
     },
     {
       "tipo": "heading",
@@ -231,7 +233,8 @@
         "Folha da esquerda (Produção Manual): Traz o título 'Filas no bebedouro do pátio central'. O texto cita o horário exato do intervalo (9h30 às 9h50), explica que apenas uma das duas torneiras está com pressão adequada e propõe uma escala simples de revezamento por turma durante a semana.",
         "Folha da direita (Saída Genérica de IA): Traz o título 'A importância da hidratação no ambiente escolar'. O texto elogia a água potável como recurso vital, usa expressões vagas como 'nos dias atuais, as instituições modernas enfrentam desafios hídricos' e sugere 'instalar sensores inteligentes com aplicativos móveis' — sem mencionar o pátio, as torneiras ou o horário do intervalo.",
         "Destaque visual da ilustração: Setas apontam na folha da IA os trechos marcados como 'vago/genérico' e 'fora da realidade local', enquanto na folha manual apontam 'dado real observado' e 'solução viável'."
-      ]
+      ],
+      "midia": "./media/introdia/aula-24-rv-03.svg"
     },
     {
       "tipo": "paragrafo",
@@ -392,7 +395,8 @@
         "Bloco 1 — Fato central: Rapidez na geração não equivale à qualidade nem à verdade.",
         "Bloco 2 — Vantagem humana: Vivência real, contexto local, responsabilidade ética e autoria pertencem exclusivamente ao estudante.",
         "Bloco 3 — Regra de ouro: Se a IA não conhece seu contexto e exige longa correção, a escrita manual direta é mais precisa, autoral e eficiente."
-      ]
+      ],
+      "midia": "./media/introdia/aula-24-rv-04.svg"
     },
     {
       "tipo": "box",

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 578" role="img" aria-labelledby="title desc">
+  <title id="title">ILUSTRAÇÃO COMPARATIVA — PROPOSTA REJEITADA × PROPOSTA APROVADA</title>
+  <desc id="desc">Diagrama estruturado com rótulos textuais explícitos (DUA · Tech Education 3.0)</desc>
+  <defs><marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#008241"/></marker></defs>
+  <rect width="960" height="578" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="74" rx="16" fill="#0F172A"/>
+  <rect x="0" y="58" width="960" height="16" fill="#0F172A"/>
+  <rect x="782" y="14" width="154" height="22" rx="11" fill="#008241"/>
+  <text x="859" y="29" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">ILUSTRAÇÃO · A29</text>
+  <text x="28" y="33" font-family="Kanit, Inter, Segoe UI, sans-serif" font-size="17.5" font-weight="700" fill="#FFFFFF">ILUSTRAÇÃO COMPARATIVA — PROPOSTA REJEITADA × PROPOSTA APROVADA</text>
+  <text x="28" y="55" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" fill="#CBD5E1">Diagrama estruturado com rótulos textuais explícitos (DUA · Tech Education 3.0)</text>
+  <rect x="28" y="92" width="442" height="204" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+  <rect x="28" y="92" width="442" height="32" rx="10" fill="#B45309"/>
+  <rect x="28" y="114" width="442" height="10" fill="#B45309"/>
+  <text x="40" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">1. CENA E</text>
+  <text x="40" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">composição</text>
+  <text x="40" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Quadro dividido em duas colunas lado a lado, com cabeçalhos</text>
+  <text x="40" y="182" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">distintos por texto e símbolo (&#x27;[X] Recusada no Filtro&#x27; à</text>
+  <text x="40" y="198" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">esquerda e &#x27;[OK] Aprovada no Filtro&#x27; à direita).</text>
+  <rect x="490" y="92" width="442" height="204" rx="12" fill="#FFFFFF" stroke="#008241" stroke-width="2"/>
+  <rect x="490" y="92" width="442" height="32" rx="10" fill="#008241"/>
+  <rect x="490" y="114" width="442" height="10" fill="#008241"/>
+  <text x="502" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">2. LADO E</text>
+  <text x="502" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">LADO E</text>
+  <text x="502" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">squerdo — [X] Proposta Recusada (&#x27;App de diagnóstico médico</text>
+  <text x="502" y="182" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">para o posto do bairro&#x27;): Mostra uma equipe tentando coletar</text>
+  <text x="502" y="198" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">sintomas e dados de saúde reais de moradores para treinar um</text>
+  <text x="502" y="214" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">modelo. Três alertas aparecem destacados: (1) Risco clínico</text>
+  <text x="502" y="230" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">grave se o modelo errar; (2) Coleta de dados pessoais sensíveis</text>
+  <text x="502" y="246" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">de saúde (proibido pela LGPD e pelo currículo); (3) Escopo</text>
+  <text x="502" y="262" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">incompatível com 10 aulas.</text>
+  <rect x="28" y="314" width="442" height="220" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+  <rect x="28" y="314" width="442" height="32" rx="10" fill="#B45309"/>
+  <rect x="28" y="336" width="442" height="10" fill="#B45309"/>
+  <text x="40" y="335" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">3. LADO D</text>
+  <text x="40" y="366" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">LADO D</text>
+  <text x="40" y="388" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">ireito — [OK] Proposta Aprovada (&#x27;Guia interativo/impresso de</text>
+  <text x="40" y="404" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">checagem de desinformação sobre saúde para a escola&#x27;): Mostra a</text>
+  <text x="40" y="420" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">mesma preocupação com saúde comunitária transformada em produto</text>
+  <text x="40" y="436" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">educativo: a equipe usa rascunhos revisados criticamente por</text>
+  <text x="40" y="452" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">humanos (Aula 22), checa fontes oficiais de saúde pública e</text>
+  <text x="40" y="468" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">cria um guia acessível (digital e impresso) ensinando</text>
+  <text x="40" y="484" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">estudantes a identificar boatos. Zero coleta de dados pessoais</text>
+  <text x="40" y="500" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">e 100% de validação humana.</text>
+  <rect x="490" y="314" width="442" height="220" rx="12" fill="#FFFFFF" stroke="#008241" stroke-width="2"/>
+  <rect x="490" y="314" width="442" height="32" rx="10" fill="#008241"/>
+  <rect x="490" y="336" width="442" height="10" fill="#008241"/>
+  <text x="502" y="335" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">4. PONTO 4</text>
+  <text x="502" y="366" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Bloco 4</text>
+  <text x="502" y="388" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Figura 4 — Ilustração comparativa entre proposta</text>
+  <text x="502" y="404" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">inviável/invasiva e proposta situada e ética. Fonte: Elaboração</text>
+  <text x="502" y="420" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">própria.</text>
+  <text x="28" y="566" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#64748B">Aula 29 · EPTech — Tech Education 3.0 · Recurso vetorial acessível (DUA / A4)</text>
+</svg>

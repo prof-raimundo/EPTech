@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 372" role="img" aria-labelledby="title desc">
+  <title id="title">Figura 3 — Pacote Final Reprovado na Auditoria × Pacote Final Validado</title>
+  <desc id="desc">Demonstrar visualmente os erros mais comuns na Aula 34 e as respectivas correções exigidas antes da Aula 35.</desc>
+  <defs><marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#008241"/></marker></defs>
+  <rect width="960" height="372" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="74" rx="16" fill="#0F172A"/>
+  <rect x="0" y="58" width="960" height="16" fill="#0F172A"/>
+  <rect x="782" y="14" width="154" height="22" rx="11" fill="#008241"/>
+  <text x="859" y="29" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">ILUSTRAÇÃO · A34</text>
+  <text x="28" y="33" font-family="Kanit, Inter, Segoe UI, sans-serif" font-size="17.5" font-weight="700" fill="#FFFFFF">Figura 3 — Pacote Final Reprovado na Auditoria × Pacote Final Validado</text>
+  <text x="28" y="55" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" fill="#CBD5E1">Demonstrar visualmente os erros mais comuns na Aula 34 e as respectivas correções exigidas antes da Aula 3…</text>
+  <rect x="28" y="92" width="288" height="236" rx="12" fill="#FFFFFF" stroke="#465564" stroke-width="2"/>
+  <rect x="28" y="92" width="288" height="32" rx="10" fill="#465564"/>
+  <rect x="28" y="114" width="288" height="10" fill="#465564"/>
+  <text x="40" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">1. PONTO 1</text>
+  <text x="40" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Composição da cena</text>
+  <text x="40" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Quadro dividido verticalmente em duas</text>
+  <text x="40" y="182" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">metades. À esquerda, sob o rótulo</text>
+  <text x="40" y="198" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">&#x27;PACOTE COM NÃO CONFORMIDADES CRÍTICAS</text>
+  <text x="40" y="214" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">(RETIDO)&#x27;, vê-se uma pasta aberta com</text>
+  <text x="40" y="230" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">três alertas vermelhos/alaranjados. À</text>
+  <text x="40" y="246" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">direita, sob o rótulo &#x27;PACOTE FINAL</text>
+  <text x="40" y="262" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">VALIDADO (LIBERADO PARA ENSAIO)&#x27;, vê-se</text>
+  <text x="40" y="278" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">uma pasta organizada com quatro selos de</text>
+  <text x="40" y="294" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">conformidade.</text>
+  <rect x="336" y="92" width="288" height="236" rx="12" fill="#FFFFFF" stroke="#008241" stroke-width="2"/>
+  <rect x="336" y="92" width="288" height="32" rx="10" fill="#008241"/>
+  <rect x="336" y="114" width="288" height="10" fill="#008241"/>
+  <text x="348" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">2. LADO E</text>
+  <text x="348" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">squerdo (Erros observados)</text>
+  <text x="348" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">1) Cartilha exibe foto de laboratório</text>
+  <text x="348" y="182" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">com rosto de colega visível e legenda</text>
+  <text x="348" y="198" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">vazia (&#x27;Imagem do Google&#x27;). 2) Seção de</text>
+  <text x="348" y="214" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">referências lista apenas &#x27;ChatGPT</text>
+  <text x="348" y="230" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">(2026)&#x27; para uma estatística inventada</text>
+  <text x="348" y="246" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">sobre reciclagem. 3) Folha de autoria</text>
+  <text x="348" y="262" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">tem apenas os nomes do grupo no topo,</text>
+  <text x="348" y="278" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">sem descrever o papel de cada membro.</text>
+  <rect x="644" y="92" width="288" height="236" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+  <rect x="644" y="92" width="288" height="32" rx="10" fill="#0F766E"/>
+  <rect x="644" y="114" width="288" height="10" fill="#0F766E"/>
+  <text x="656" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">3. LADO D</text>
+  <text x="656" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">ireito (Correções aplicadas)</text>
+  <text x="656" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">1) Foto substituída por ilustração de</text>
+  <text x="656" y="182" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">objetos sem rostos ou por imagem com</text>
+  <text x="656" y="198" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">crédito completo e autorização/licença</text>
+  <text x="656" y="214" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">livre. 2) Estatística checada em órgão</text>
+  <text x="656" y="230" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">público oficial (com fonte completa e</text>
+  <text x="656" y="246" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">ano) ou removida se não verificável. 3)</text>
+  <text x="656" y="262" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Registro individual assinado por cada</text>
+  <text x="656" y="278" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">integrante, detalhando entrega, revisão</text>
+  <text x="656" y="294" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">crítica de IA e fala de 1 minuto.</text>
+  <text x="28" y="360" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#64748B">Aula 34 · EPTech — Tech Education 3.0 · Recurso vetorial acessível (DUA / A4)</text>
+</svg>

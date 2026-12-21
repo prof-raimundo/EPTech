@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 426" role="img" aria-labelledby="title desc">
+  <title id="title">MAPA CONCEITUAL 1 — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA: CICLO DE AVALIAÇÃO COM ENTRADAS INÉDITAS</title>
+  <desc id="desc">Visualizar como o teste com dados inéditos transforma erros aparentes em diagnóstico objetivo para melhorar o conjunto d…</desc>
+  <defs><marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#008241"/></marker></defs>
+  <rect width="960" height="426" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="74" rx="16" fill="#0F172A"/>
+  <rect x="0" y="58" width="960" height="16" fill="#0F172A"/>
+  <rect x="782" y="14" width="154" height="22" rx="11" fill="#008241"/>
+  <text x="859" y="29" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">MAPA · AULA 27</text>
+  <text x="28" y="33" font-family="Kanit, Inter, Segoe UI, sans-serif" font-size="17.5" font-weight="700" fill="#FFFFFF">MAPA CONCEITUAL 1 — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA: CICLO…</text>
+  <text x="28" y="55" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" fill="#CBD5E1">Visualizar como o teste com dados inéditos transforma erros aparentes em diagnóstico objetivo para melhora…</text>
+  <rect x="90" y="92" width="780" height="72" rx="12" fill="#0F172A" stroke="#008241" stroke-width="2.2"/>
+  <rect x="108" y="102" width="110" height="18" rx="9" fill="#008241"/>
+  <text x="163" y="115" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" font-weight="700" fill="#FFFFFF">NÚCLEO CENTRAL</text>
+  <text x="108" y="136" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="600" fill="#FFFFFF">Caixa azul-acinzentada intitulada &#x27;Modelo Treinado (2 ou 3 classes equilibradas)&#x27;</text>
+  <text x="108" y="154" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="600" fill="#FFFFFF">conectada por uma seta descendente à caixa &#x27;6 Entradas Inéditas (fora do treino)&#x27;.</text>
+  <line x1="480" y1="164" x2="480" y2="186" stroke="#008241" stroke-width="2.2" marker-end="url(#arrGreen)"/>
+  <rect x="28" y="192" width="288" height="190" rx="12" fill="#FFFFFF" stroke="#465564" stroke-width="2"/>
+  <rect x="28" y="192" width="288" height="32" rx="10" fill="#465564"/>
+  <rect x="28" y="214" width="288" height="10" fill="#465564"/>
+  <text x="40" y="213" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">1. BLOCO C</text>
+  <text x="40" y="244" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">entral (Execução do Teste)</text>
+  <text x="40" y="266" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">A seta entra na etapa &#x27;Classificação do</text>
+  <text x="40" y="282" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Modelo&#x27;, que gera duas saídas</text>
+  <text x="40" y="298" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">simultâneas: &#x27;Classe Prevista&#x27; e &#x27;Nível</text>
+  <text x="40" y="314" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">de Confiança (%)&#x27;. Ao lado, registra-se</text>
+  <text x="40" y="330" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">a &#x27;Classe Real&#x27; (definida pelo</text>
+  <text x="40" y="346" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">estudante).</text>
+  <line x1="318" y1="287" x2="332" y2="287" stroke="#008241" stroke-width="2.2" marker-end="url(#arrGreen)"/>
+  <rect x="336" y="192" width="288" height="190" rx="12" fill="#FFFFFF" stroke="#008241" stroke-width="2"/>
+  <rect x="336" y="192" width="288" height="32" rx="10" fill="#008241"/>
+  <rect x="336" y="214" width="288" height="10" fill="#008241"/>
+  <text x="348" y="213" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">2. BLOCO D</text>
+  <text x="348" y="244" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">e Comparação (Tabela de Testes)</text>
+  <text x="348" y="266" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Uma bifurcação compara &#x27;Classe Real =</text>
+  <text x="348" y="282" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Classe Prevista?&#x27;. Se sim, marca-se o</text>
+  <text x="348" y="298" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">rótulo textual &#x27;[ACERTO]&#x27;; se não,</text>
+  <text x="348" y="314" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">marca-se &#x27;[ERRO]&#x27; (garantindo</text>
+  <text x="348" y="330" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">acessibilidade DUA sem depender apenas</text>
+  <text x="348" y="346" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">de cor).</text>
+  <line x1="626" y1="287" x2="640" y2="287" stroke="#008241" stroke-width="2.2" marker-end="url(#arrGreen)"/>
+  <rect x="644" y="192" width="288" height="190" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+  <rect x="644" y="192" width="288" height="32" rx="10" fill="#0F766E"/>
+  <rect x="644" y="214" width="288" height="10" fill="#0F766E"/>
+  <text x="656" y="213" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">3. BLOCO INFERIOR</text>
+  <text x="656" y="244" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Os 6 registros alimentam duas</text>
+  <text x="656" y="262" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">caixas finais</text>
+  <text x="656" y="284" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">à esquerda, &#x27;Taxa de Acerto (%) =</text>
+  <text x="656" y="300" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">(Acertos / 6) × 100&#x27;; à direita,</text>
+  <text x="656" y="316" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">&#x27;Diagnóstico do Erro → Hipótese sobre</text>
+  <text x="656" y="332" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Dados Insuficientes ou Pouco Variados →</text>
+  <text x="656" y="348" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Novo Ajuste no Treino&#x27;.</text>
+  <text x="28" y="414" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#64748B">Aula 27 · EPTech — Tech Education 3.0 · Recurso vetorial acessível (DUA / A4)</text>
+</svg>

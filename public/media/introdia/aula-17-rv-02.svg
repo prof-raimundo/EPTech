@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 468" role="img" aria-labelledby="title desc">
+  <title id="title">Ilustração 1 — Decomposição do Atendimento ao Cliente</title>
+  <desc id="desc">Por Dentro de Uma Ocupação: O Que Muda e o Que Permanece Humano</desc>
+  <defs><marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#008241"/></marker></defs>
+  <rect width="960" height="468" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="74" rx="16" fill="#0F172A"/>
+  <rect x="0" y="58" width="960" height="16" fill="#0F172A"/>
+  <rect x="782" y="14" width="154" height="22" rx="11" fill="#008241"/>
+  <text x="859" y="29" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">ILUSTRAÇÃO · A17</text>
+  <text x="28" y="33" font-family="Kanit, Inter, Segoe UI, sans-serif" font-size="17.5" font-weight="700" fill="#FFFFFF">Ilustração 1 — Decomposição do Atendimento ao Cliente</text>
+  <text x="28" y="55" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" fill="#CBD5E1">Por Dentro de Uma Ocupação: O Que Muda e o Que Permanece Humano</text>
+  <rect x="28" y="92" width="442" height="140" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+  <rect x="28" y="92" width="442" height="32" rx="10" fill="#B45309"/>
+  <rect x="28" y="114" width="442" height="10" fill="#B45309"/>
+  <text x="40" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">1. PONTO 1</text>
+  <text x="40" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Bloco 1</text>
+  <text x="40" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">ILUSTRAÇÃO 1 — TAREFA AUTOMATIZADA × COMPETÊNCIA HUMANA NO</text>
+  <text x="40" y="182" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">ATENDIMENTO</text>
+  <rect x="490" y="92" width="442" height="140" rx="12" fill="#FFFFFF" stroke="#008241" stroke-width="2"/>
+  <rect x="490" y="92" width="442" height="32" rx="10" fill="#008241"/>
+  <rect x="490" y="114" width="442" height="10" fill="#008241"/>
+  <text x="502" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">2. PONTO 2</text>
+  <text x="502" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Composição visual</text>
+  <text x="502" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Quadro dividido em duas colunas integradas sob um único</text>
+  <text x="502" y="182" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">cabeçalho intitulado &quot;Ocupação: Profissional de Atendimento ao</text>
+  <text x="502" y="198" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Cliente&quot;.</text>
+  <rect x="28" y="250" width="442" height="174" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+  <rect x="28" y="250" width="442" height="32" rx="10" fill="#B45309"/>
+  <rect x="28" y="272" width="442" height="10" fill="#B45309"/>
+  <text x="40" y="271" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">3. LADO E</text>
+  <text x="40" y="302" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">squerdo (Bloco &quot;Triagem Básica — Tarefa</text>
+  <text x="40" y="320" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Automatizável&quot;)</text>
+  <text x="40" y="342" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Mostra uma tela de chat com três opções padronizadas (&quot;1.</text>
+  <text x="40" y="358" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Segunda via de boleto&quot;, &quot;2. Horário de atendimento&quot;, &quot;3. Status</text>
+  <text x="40" y="374" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">do pedido&quot;). Uma legenda indica: &quot;Fluxo repetitivo e</text>
+  <text x="40" y="390" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">previsível: apoiado por automação ou IA Fraca&quot;.</text>
+  <rect x="490" y="250" width="442" height="174" rx="12" fill="#FFFFFF" stroke="#008241" stroke-width="2"/>
+  <rect x="490" y="250" width="442" height="32" rx="10" fill="#008241"/>
+  <rect x="490" y="272" width="442" height="10" fill="#008241"/>
+  <text x="502" y="271" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">4. LADO D</text>
+  <text x="502" y="302" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">ireito (Bloco &quot;Resolução Empática e Casos Complexos —</text>
+  <text x="502" y="320" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Competência Humana…</text>
+  <text x="502" y="342" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Mostra uma atendente dialogando com um usuário em situação</text>
+  <text x="502" y="358" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">excepcional não prevista no roteiro, consultando registros e</text>
+  <text x="502" y="374" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">tomando decisão responsável. Uma legenda indica: &quot;Contexto,</text>
+  <text x="502" y="390" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">empatia, negociação e responsabilidade permanecem humanos&quot;.</text>
+  <text x="28" y="456" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#64748B">Aula 17 · EPTech — Tech Education 3.0 · Recurso vetorial acessível (DUA / A4)</text>
+</svg>

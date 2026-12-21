@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 502" role="img" aria-labelledby="title desc">
+  <title id="title">Síntese Visual 1 — Fluxo de Consolidação e Transição para IA Aplicada</title>
+  <desc id="desc">Diagrama estruturado com rótulos textuais explícitos (DUA · Tech Education 3.0)</desc>
+  <defs><marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#008241"/></marker></defs>
+  <rect width="960" height="502" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="74" rx="16" fill="#0F172A"/>
+  <rect x="0" y="58" width="960" height="16" fill="#0F172A"/>
+  <rect x="782" y="14" width="154" height="22" rx="11" fill="#008241"/>
+  <text x="859" y="29" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">FLUXO · AULA 40</text>
+  <text x="28" y="33" font-family="Kanit, Inter, Segoe UI, sans-serif" font-size="17.5" font-weight="700" fill="#FFFFFF">Síntese Visual 1 — Fluxo de Consolidação e Transição para IA Aplicada</text>
+  <text x="28" y="55" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" fill="#CBD5E1">Diagrama estruturado com rótulos textuais explícitos (DUA · Tech Education 3.0)</text>
+  <rect x="28" y="92" width="288" height="192" rx="12" fill="#FFFFFF" stroke="#465564" stroke-width="2"/>
+  <rect x="28" y="92" width="288" height="32" rx="10" fill="#465564"/>
+  <rect x="28" y="114" width="288" height="10" fill="#465564"/>
+  <text x="40" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">1. ETAPA 1</text>
+  <text x="40" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Diagnóstico Inicial (Aula 1)</text>
+  <text x="40" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Mapeamento de concepções prévias e</text>
+  <text x="40" y="182" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">dúvidas sobre onde a IA está presente.</text>
+  <line x1="318" y1="188" x2="332" y2="188" stroke="#008241" stroke-width="2.2" marker-end="url(#arrGreen)"/>
+  <rect x="336" y="92" width="288" height="192" rx="12" fill="#FFFFFF" stroke="#008241" stroke-width="2"/>
+  <rect x="336" y="92" width="288" height="32" rx="10" fill="#008241"/>
+  <rect x="336" y="114" width="288" height="10" fill="#008241"/>
+  <text x="348" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">2. ETAPA 2</text>
+  <text x="348" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Construção Conceitual e Ética</text>
+  <text x="348" y="162" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">(Módulos 1, 2 e 3)</text>
+  <text x="348" y="184" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Seta descendente para aquisição dos</text>
+  <text x="348" y="200" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">fundamentos: Automação × IA, IA Fraca ×</text>
+  <text x="348" y="216" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Forte, ciclo de AM, viés algorítmico,</text>
+  <text x="348" y="232" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">LGPD, responsabilidade humana e impacto</text>
+  <text x="348" y="248" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">nas profissões.</text>
+  <line x1="626" y1="188" x2="640" y2="188" stroke="#008241" stroke-width="2.2" marker-end="url(#arrGreen)"/>
+  <rect x="644" y="92" width="288" height="192" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+  <rect x="644" y="92" width="288" height="32" rx="10" fill="#0F766E"/>
+  <rect x="644" y="114" width="288" height="10" fill="#0F766E"/>
+  <text x="656" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">3. ETAPA 3</text>
+  <text x="656" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Prática Crítica e Projeto</text>
+  <text x="656" y="162" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Integrador (Módulo 4 — Aulas 21 a</text>
+  <text x="656" y="180" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">39)</text>
+  <text x="656" y="202" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Seta para experimentação de ferramentas</text>
+  <text x="656" y="218" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">gratuitas, testes de AM com casos</text>
+  <text x="656" y="234" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">inéditos e defesa do Projeto Integrador</text>
+  <text x="656" y="250" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Social diante da banca.</text>
+  <rect x="28" y="302" width="442" height="156" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <rect x="28" y="302" width="442" height="32" rx="10" fill="#2563EB"/>
+  <rect x="28" y="324" width="442" height="10" fill="#2563EB"/>
+  <text x="40" y="323" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">4. ETAPA 4</text>
+  <text x="40" y="354" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Balanço Formativo (Aula 40)</text>
+  <text x="40" y="376" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Caixa de decisão central: &#x27;Quais avanços estão comprovados?</text>
+  <text x="40" y="392" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Quais lacunas exigem consolidação dirigida?&#x27;</text>
+  <line x1="472" y1="380" x2="486" y2="380" stroke="#008241" stroke-width="2.2" marker-end="url(#arrGreen)"/>
+  <rect x="490" y="302" width="442" height="156" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+  <rect x="490" y="302" width="442" height="32" rx="10" fill="#B45309"/>
+  <rect x="490" y="324" width="442" height="10" fill="#B45309"/>
+  <text x="502" y="323" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">5. ETAPA 5</text>
+  <text x="502" y="354" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Encaminhamento para IA Aplicada (Etapa 2)</text>
+  <text x="502" y="376" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Duas setas convergentes: estudantes com fundamentos</text>
+  <text x="502" y="392" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">consolidados e plano de revisão executado avançam levando</text>
+  <text x="502" y="408" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">postura ética, proteção de dados e validação humana como</text>
+  <text x="502" y="424" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">critérios permanentes para rotinas técnicas de TI.</text>
+  <text x="28" y="490" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#64748B">Aula 40 · EPTech — Tech Education 3.0 · Recurso vetorial acessível (DUA / A4)</text>
+</svg>

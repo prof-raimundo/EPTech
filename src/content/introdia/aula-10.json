@@ -123,7 +123,8 @@
         "Bloco 1 — 10 minutos (20% da aula | Azul-acinzentado): Intitulado \"Problematização: Base Completa × Base com Lacunas\". Mostra dois quadros de mini-bases lado a lado e a pergunta-chave: \"O que muda na decisão quando faltam dados?\". Ação discente: observar e formular hipóteses.",
         "Bloco 2 — 25 minutos (50% da aula | Verde institucional): Intitulado \"Experimentação: Simulação em Duas Bases\". Representa um caminho bifurcado — Base A (completa) e Base B (incompleta) — conduzindo a resultados opostos e convergindo para o desenho do fluxograma.",
         "Bloco 3 — 15 minutos (30% da aula | Verde-água): Intitulado \"Sistematização: Qualidade e Representatividade\". Exibe ícones de lupa sobre o fluxograma comentado, destacando a regra central: dados ausentes ou desbalanceados geram decisões distorcidas."
-      ]
+      ],
+      "midia": "./media/introdia/aula-10-rv-01.svg"
     },
     {
       "tipo": "heading",
@@ -201,7 +202,8 @@
         "Faixa Superior (Base A — Representativa): À esquerda, quatro grupos distintos de estudantes (representados por silhuetas com etiquetas textuais: Turma 1, Turma 2, Turma 3 e Turma 4) enviam fichas para uma caixa rotulada \"Base de Dados A\". Uma seta leva ao bloco central \"Modelo de IA\" e sai à direita como um cardápio variado com o selo textual \"Decisão Equilibrada\".",
         "Faixa Inferior (Base B — Incompleta): À esquerda, apenas o grupo \"Turma 1\" envia fichas para a \"Base de Dados B\", enquanto as Turmas 2, 3 e 4 aparecem apagadas com o rótulo \"Dados Ausentes / Não Coletados\". O fluxo passa por um bloco idêntico de \"Modelo de IA\", mas a saída à direita exibe apenas um único prato repetido com o alerta textual \"Decisão Distorcida: Ignora 3 Turmas\".",
         "Acessibilidade (DUA): Todos os grupos e resultados contam com rótulos textuais explícitos, contornos de alto contraste e símbolos de alerta distintos, dispensando a cor como único indicador."
-      ]
+      ],
+      "midia": "./media/introdia/aula-10-rv-02.jpg"
     },
     {
       "tipo": "box",
@@ -246,7 +248,8 @@
         "Caixa 2 — Padrão Aprendido pelo Modelo: Responde: \"Que regra ou padrão o sistema extraiu a partir dos dados recebidos em cada base?\".",
         "Caixa 3 — Decisão Gerada (Saída): Responde: \"Qual foi a decisão final na Base A e na Base B? Houve divergência?\".",
         "Caixa 4 — Comentário Crítico (O \"Porquê\" da Distorção): Conectada por uma seta de destaque com o rótulo \"Análise de Causa\", registra a explicação do grupo relacionando diretamente o dado faltante à decisão distorcida."
-      ]
+      ],
+      "midia": "./media/introdia/aula-10-rv-03.svg"
     },
     {
       "tipo": "tabela",

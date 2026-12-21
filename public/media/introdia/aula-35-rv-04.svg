@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 356" role="img" aria-labelledby="title desc">
+  <title id="title">Figura 4 — Fluxograma de Continuidade: Da Finalização (Aula 34) à Apresentação Parcial (Aula 36)</title>
+  <desc id="desc">Diagrama estruturado com rótulos textuais explícitos (DUA · Tech Education 3.0)</desc>
+  <defs><marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#008241"/></marker></defs>
+  <rect width="960" height="356" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="74" rx="16" fill="#0F172A"/>
+  <rect x="0" y="58" width="960" height="16" fill="#0F172A"/>
+  <rect x="782" y="14" width="154" height="22" rx="11" fill="#008241"/>
+  <text x="859" y="29" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">FLUXO · AULA 35</text>
+  <text x="28" y="33" font-family="Kanit, Inter, Segoe UI, sans-serif" font-size="17.5" font-weight="700" fill="#FFFFFF">Figura 4 — Fluxograma de Continuidade: Da Finalização (Aula 34) à Aprese…</text>
+  <text x="28" y="55" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" fill="#CBD5E1">Diagrama estruturado com rótulos textuais explícitos (DUA · Tech Education 3.0)</text>
+  <rect x="28" y="92" width="288" height="220" rx="12" fill="#FFFFFF" stroke="#465564" stroke-width="2"/>
+  <rect x="28" y="92" width="288" height="32" rx="10" fill="#465564"/>
+  <rect x="28" y="114" width="288" height="10" fill="#465564"/>
+  <text x="40" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">1. ETAPA D</text>
+  <text x="40" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">e origem</text>
+  <text x="40" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Caixa &#x27;Aula 34 — Pacote Final&#x27; (fontes</text>
+  <text x="40" y="182" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">verificadas, sem dados sensíveis,</text>
+  <text x="40" y="198" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">autoria assinada).</text>
+  <line x1="318" y1="202" x2="332" y2="202" stroke="#008241" stroke-width="2.2" marker-end="url(#arrGreen)"/>
+  <rect x="336" y="92" width="288" height="220" rx="12" fill="#FFFFFF" stroke="#008241" stroke-width="2"/>
+  <rect x="336" y="92" width="288" height="32" rx="10" fill="#008241"/>
+  <rect x="336" y="114" width="288" height="10" fill="#008241"/>
+  <text x="348" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">2. ETAPA A</text>
+  <text x="348" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">tual</text>
+  <text x="348" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Seta aponta para &#x27;Aula 35 — Ensaio</text>
+  <text x="348" y="182" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Cronometrado&#x27;, subdividida em três</text>
+  <text x="348" y="198" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">verificações em paralelo: &#x27;Cronômetro</text>
+  <text x="348" y="214" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">validado?&#x27;, &#x27;Fala de 1 min sem leitura</text>
+  <text x="348" y="230" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">mecânica?&#x27; e &#x27;Plano offline testado?&#x27;.</text>
+  <text x="348" y="246" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Se houver falha em qualquer verificação,</text>
+  <text x="348" y="262" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">uma seta de retorno indica &#x27;Ajustar</text>
+  <text x="348" y="278" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Roteiro nos 14 min finais&#x27;.</text>
+  <line x1="626" y1="202" x2="640" y2="202" stroke="#008241" stroke-width="2.2" marker-end="url(#arrGreen)"/>
+  <rect x="644" y="92" width="288" height="220" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+  <rect x="644" y="92" width="288" height="32" rx="10" fill="#0F766E"/>
+  <rect x="644" y="114" width="288" height="10" fill="#0F766E"/>
+  <text x="656" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">3. PONTO 3</text>
+  <text x="656" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Próximo passo</text>
+  <text x="656" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Com o &#x27;Roteiro Ajustado&#x27; validado, a</text>
+  <text x="656" y="182" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">seta final aponta para &#x27;Aula 36 —</text>
+  <text x="656" y="198" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Apresentação Parcial (Prévia</text>
+  <text x="656" y="214" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Formativa)&#x27;, onde a equipe receberá</text>
+  <text x="656" y="230" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">crítica construtiva antes da mostra e</text>
+  <text x="656" y="246" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">das bancas finais (Aulas 37–39).</text>
+  <text x="28" y="344" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#64748B">Aula 35 · EPTech — Tech Education 3.0 · Recurso vetorial acessível (DUA / A4)</text>
+</svg>

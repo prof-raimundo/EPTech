@@ -161,14 +161,10 @@
         "Bloco [2] Pessoas Afetadas e Dor Concreta: Identifica quem enfrenta o problema no dia a dia (estudantes, famílias, professores, moradores) e qual barreira precisa ser reduzida. Seta 'verificação de critérios' leva ao Bloco [3].",
         "Bloco [3] Filtro de Viabilidade e Ética (LGPD): Triagem em três perguntas-chave: (a) Tem vínculo local? (b) Cabe nas aulas restantes (Aulas 29–39)? (c) Evita coleta de dados pessoais sensíveis? Se falhar em qualquer item, uma seta de retorno indica 'Redefinir ou descartar ideia'.",
         "Bloco [4] Papel Proporcional da IA: Decisão técnica baseada na Aula 28: onde a IA ajuda (revisão de guia, classificação visual simples com dados públicos/fictícios) e onde o controle humano é obrigatório.",
-        "Bloco [5] Ideia Priorizada (Saída da Aula 29): Bloco final destacado com borda dupla, representando a Lista Priorizada de Ideias que alimentará o Canvas Enxuto na Aula 30."
-      ]
-    },
-    {
-      "tipo": "recurso-visual",
-      "secao": "3. Fundamentação Conceitual: Como Nasce um Projeto Social com IA?",
-      "titulo": "Figura 1 — Mapa conceitual da Ideação Social em descrição textual contextualizada. Fonte: Elaboração própria.",
-      "detalhes": []
+        "Bloco [5] Ideia Priorizada (Saída da Aula 29): Bloco final destacado com borda dupla, representando a Lista Priorizada de Ideias que alimentará o Canvas Enxuto na Aula 30.",
+        "Figura 1 — Mapa conceitual da Ideação Social em descrição textual contextualizada. Fonte: Elaboração própria."
+      ],
+      "midia": "./media/introdia/aula-29-rv-01.svg"
     },
     {
       "tipo": "heading",
@@ -214,14 +210,10 @@
         "Marco 5 — Aulas 33 e 34 (Semana 17): Roteiro e Finalização. Organização das falas de 1 minuto por integrante, conferência de fontes verificáveis e checagem de ausência de dados sensíveis.",
         "Marco 6 — Aulas 35 e 36 (Semana 18): Ensaio e Apresentação Parcial. Ensaio cronometrado com teste de plano offline e apresentação prévia para receber crítica formativa entre pares.",
         "Marco 7 — Aulas 37, 38 e 39 (Semanas 19 e 20): Mostra e Bancas Finais. Organização das estações acessíveis (Aula 37) e defesa em banca com rubrica analítica e arguição individual de 1 minuto (Aulas 38–39).",
-        "Destaque transversal (rodapé do infográfico): Todo integrante assina registro individual de contribuição descrevendo sua entrega e uma decisão em que revisou ou corrigiu uma saída de IA."
-      ]
-    },
-    {
-      "tipo": "recurso-visual",
-      "secao": "3. Fundamentação Conceitual: Como Nasce um Projeto Social com IA?",
-      "titulo": "Figura 2 — Infográfico em descrição textual da jornada do Projeto Integrador Social (Aulas 29 a 39). Fonte: Elaboração própria com base no Quadro 8 do Currículo.",
-      "detalhes": []
+        "Destaque transversal (rodapé do infográfico): Todo integrante assina registro individual de contribuição descrevendo sua entrega e uma decisão em que revisou ou corrigiu uma saída de IA.",
+        "Figura 2 — Infográfico em descrição textual da jornada do Projeto Integrador Social (Aulas 29 a 39). Fonte: Elaboração própria com base no Quadro 8 do Currículo."
+      ],
+      "midia": "./media/introdia/aula-29-rv-02.svg"
     },
     {
       "tipo": "heading",
@@ -242,19 +234,17 @@
         "Barreira 1 [Vínculo Local — Ícone: Pino de Mapa]: Pergunta: 'O problema acontece de fato na nossa escola ou no nosso bairro, com pessoas afetadas identificáveis?' Se a resposta for 'Não, é um problema nacional ou abstrato', a ideia é barrada para recorte local.",
         "Barreira 2 [Viabilidade e Papel da IA — Ícone: Relógio e Engrenagem]: Pergunta: 'Conseguimos construir e testar um protótipo funcional ou guia revisado até a Aula 32 usando ferramentas gratuitas ou formato offline?' Se exigir infraestrutura paga ou meses de programação, a ideia é ajustada.",
         "Barreira 3 [Ética e Privacidade / LGPD — Ícone: Escudo com Cadeado]: Pergunta: 'A solução dispensa coleta de dados pessoais ou sensíveis de estudantes e moradores, usando apenas dados públicos, fictícios ou anonimizados?' Se depender de fotos de rostos sem consentimento, notas escolares privadas ou dados de saúde reais, a ideia é reprovada na hora.",
-        "Resultado aprovado [Selo: Ideia Pronta para o Canvas]: Apenas ideias que superam as 3 barreiras avançam para a Lista Priorizada de Ideias."
-      ]
+        "Resultado aprovado [Selo: Ideia Pronta para o Canvas]: Apenas ideias que superam as 3 barreiras avançam para a Lista Priorizada de Ideias.",
+        "Figura 3 — Infográfico do Filtro de Ideação em 3 Barreiras em descrição textual. Fonte: Elaboração própria."
+      ],
+      "midia": "./media/introdia/aula-29-rv-03.svg"
     },
     {
-      "tipo": "recurso-visual",
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
       "secao": "3. Fundamentação Conceitual: Como Nasce um Projeto Social com IA?",
-      "titulo": "Figura 3 — Infográfico do Filtro de Ideação em 3 Barreiras em descrição textual. Fonte: Elaboração própria.",
-      "detalhes": [
-        "ERROS FREQUENTES NA IDEAÇÃO SOCIAL (E COMO EVITÁ-LOS)",
-        "1. Escopo amplo demais: Propor 'acabar com as fake news na internet' é impossível em 10 aulas. Delimite para 'criar um guia ilustrado de checagem de notícias voltado aos estudantes do 1º ano da nossa escola'.",
-        "2. Coleta invasiva de dados: Propor 'um sistema que fotografa alunos na entrada para controlar atrasos' viola a privacidade e expõe dados biométricos de menores. Substitua por dados públicos, fictícios ou anonimizados.",
-        "3. IA sem necessidade real: Colocar IA onde um cartaz claro ou uma tabela simples resolveria melhor. Lembre-se da Aula 28: se não há padrão complexo ou dados adequados, não force o uso de IA."
-      ]
+      "conteudo": "ERROS FREQUENTES NA IDEAÇÃO SOCIAL (E COMO EVITÁ-LOS) 1. Escopo amplo demais: Propor 'acabar com as fake news na internet' é impossível em 10 aulas. Delimite para 'criar um guia ilustrado de checagem de notícias voltado aos estudantes do 1º ano da nossa escola'. 2. Coleta invasiva de dados: Propor 'um sistema que fotografa alunos na entrada para controlar atrasos' viola a privacidade e expõe dados biométricos de menores. Substitua por dados públicos, fictícios ou anonimizados. 3. IA sem necessidade real: Colocar IA onde um cartaz claro ou uma tabela simples resolveria melhor. Lembre-se da Aula 28: se não há padrão complexo ou dados adequados, não force o uso de IA."
     },
     {
       "tipo": "box",
@@ -280,14 +270,10 @@
       "detalhes": [
         "Cena e composição: Quadro dividido em duas colunas lado a lado, com cabeçalhos distintos por texto e símbolo ('[X] Recusada no Filtro' à esquerda e '[OK] Aprovada no Filtro' à direita).",
         "Lado Esquerdo — [X] Proposta Recusada ('App de diagnóstico médico para o posto do bairro'): Mostra uma equipe tentando coletar sintomas e dados de saúde reais de moradores para treinar um modelo. Três alertas aparecem destacados: (1) Risco clínico grave se o modelo errar; (2) Coleta de dados pessoais sensíveis de saúde (proibido pela LGPD e pelo currículo); (3) Escopo incompatível com 10 aulas.",
-        "Lado Direito — [OK] Proposta Aprovada ('Guia interativo/impresso de checagem de desinformação sobre saúde para a escola'): Mostra a mesma preocupação com saúde comunitária transformada em produto educativo: a equipe usa rascunhos revisados criticamente por humanos (Aula 22), checa fontes oficiais de saúde pública e cria um guia acessível (digital e impresso) ensinando estudantes a identificar boatos. Zero coleta de dados pessoais e 100% de validação humana."
-      ]
-    },
-    {
-      "tipo": "recurso-visual",
-      "secao": "4. Exemplos Comentados: Do Problema Vago à Ideia Viável",
-      "titulo": "Figura 4 — Ilustração comparativa entre proposta inviável/invasiva e proposta situada e ética. Fonte: Elaboração própria.",
-      "detalhes": []
+        "Lado Direito — [OK] Proposta Aprovada ('Guia interativo/impresso de checagem de desinformação sobre saúde para a escola'): Mostra a mesma preocupação com saúde comunitária transformada em produto educativo: a equipe usa rascunhos revisados criticamente por humanos (Aula 22), checa fontes oficiais de saúde pública e cria um guia acessível (digital e impresso) ensinando estudantes a identificar boatos. Zero coleta de dados pessoais e 100% de validação humana.",
+        "Figura 4 — Ilustração comparativa entre proposta inviável/invasiva e proposta situada e ética. Fonte: Elaboração própria."
+      ],
+      "midia": "./media/introdia/aula-29-rv-04.svg"
     },
     {
       "tipo": "heading",
@@ -520,7 +506,8 @@
       "detalhes": [
         "Esquema em 4 caixas somadas: [Problema Local Real] + [Pessoas Afetadas Identificadas] + [Filtro Ético/LGPD Sem Dados Sensíveis] + [Papel Proporcional da IA] = [Ideia Priorizada e Validada para o Canvas da Aula 30].",
         "Regra de ouro: Se qualquer um dos quatro elementos estiver ausente ou exagerado, o projeto perde relevância social ou viabilidade técnica."
-      ]
+      ],
+      "midia": "./media/introdia/aula-29-rv-05.svg"
     },
     {
       "tipo": "box",

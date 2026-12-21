@@ -197,7 +197,8 @@
         "Elo 2 — Contratação e Implantação (Instituição/Gestor): Ícone de prédio escolar/empresarial com selo de auditoria. Pergunta-chave: \"A instituição auditou o sistema e garantiu conformidade com a LGPD?\" Adotar sem auditoria mantém a instituição responsável pelo dano.",
         "Elo 3 — Operação Cotidiana (Usuário/Operador): Ícone de pessoa revisando tela. Pergunta-chave: \"O operador conferiu a saída ou aceitou no piloto automático?\" Exige supervisão humana ativa.",
         "Elo 4 — Impacto e Direito de Revisão (Afetado): Ícone de balança e balão de contestação. Marca o ponto em que o prejuízo ocorre e exige resposta humana identificável — nunca uma placa dizendo \"Culpa do Algoritmo\" (marcada com símbolo de proibido em laranja)."
-      ]
+      ],
+      "midia": "./media/introdia/aula-16-rv-01.svg"
     },
     {
       "tipo": "box",
@@ -242,7 +243,8 @@
         "Cena esquerda (Selo \"Prática Incorreta — Transferência de Culpa\"): Diante de um balcão de atendimento, uma estudante recebe um aviso impresso de \"Solicitação Negada\". O atendente aponta para o monitor do computador e diz: \"Não posso fazer nada, foi o algoritmo que decidiu\". Um rótulo em destaque alerta: \"Software não é sujeito de direito nem responde judicialmente.\"",
         "Cena direita (Selo \"Prática Ética — Responsabilidade Humana\"): A mesma situação é resolvida com três quadros conectados ao monitor: (1) Desenvolvedor revisando a base de treino; (2) Gestor da instituição garantindo auditoria e conformidade com a LGPD; (3) Operador realizando revisão humana e explicando os critérios à estudante. Tarja inferior: \"Quem projeta, contrata, implanta e opera responde pela decisão.\"",
         "Acessibilidade (DUA): Quadros numerados sequencialmente, alto contraste e falas transcritas em balões com bordas sólidas, garantindo leitura completa em impressão monocromática."
-      ]
+      ],
+      "midia": "./media/introdia/aula-16-rv-02.jpg"
     },
     {
       "tipo": "heading",
@@ -331,7 +333,8 @@
       "titulo": "SÍNTESE VISUAL DA AULA 16",
       "detalhes": [
         "Fatos do Caso (Falha/Prejuízo) → Rastreamento Humano (Dados + Projeto + Adoção + Operação) → Atribuição de Deveres (Criador + Instituição + Usuário) → Direito de Revisão ao Afetado (Zero \"Culpa do Algoritmo\")."
-      ]
+      ],
+      "midia": "./media/introdia/aula-16-rv-03.svg"
     },
     {
       "tipo": "heading",

@@ -155,7 +155,8 @@
         "[3] Xis em Círculo — ERRO FACTUAL OU ANACRONISMO [ERRO]: Sinaliza datas trocadas, invenção de eventos ou afirmações contrárias à ciência — por exemplo, dizer que a IA surgiu apenas em 2022 ou que algoritmos possuem sentimentos. Pergunta de auditoria: 'Isso confere com o material do Módulo 1 e do Módulo 2?'.",
         "[4] Lupa sobre Página — AUSÊNCIA DE CONTEXTO OU FONTE [SEM FONTE]: Aponta afirmações atribuídas a pesquisas não citadas ou desconhecimento da realidade local da escola e do curso Técnico em Informática. Pergunta de auditoria: 'Qual fonte confiável sustenta este dado?'.",
         "Rodapé do Infográfico: Regra de ouro da revisão: marcar o código ao lado do trecho → consultar fonte confiável → reescrever com precisão → comparar antes e depois."
-      ]
+      ],
+      "midia": "./media/introdia/aula-22-rv-01.svg"
     },
     {
       "tipo": "heading",
@@ -171,7 +172,8 @@
         "Quadro Esquerdo — Cópia Acrítica (O que evitar): Um estudante pressiona Ctrl+C e Ctrl+V diretamente da tela para um documento em branco, sem caderno ou material de apoio por perto. Sobre o papel aparecem marcas de interrogação indicando frases genéricas ('a IA muda tudo desde sempre') e um erro de data não percebido. Um selo textual acima registra: 'SEM CHECAGEM = RESPONSABILIDADE PELO ERRO'.",
         "Quadro Direito — Revisão Crítica e Autoria (O que praticar): Uma estudante imprime ou copia o rascunho em folha pautada, usa lápis e marcadores textuais ([VAGO], [CLICHÊ], [ERRO]), mantém ao lado o caderno com anotações do Módulo 2 (Turing 1950, Dartmouth 1956) e escreve uma nova versão mais curta, clara e exata. Um selo textual acima registra: 'REVISÃO + FONTE = AUTORIA REAL'.",
         "Função pedagógica: Demonstrar visualmente que a ferramenta gratuita funciona apenas como ponto de partida provisório; o trabalho intelectual de checagem e escrita pertence ao estudante."
-      ]
+      ],
+      "midia": "./media/introdia/aula-22-rv-02.svg"
     },
     {
       "tipo": "heading",
@@ -388,7 +390,8 @@
         "Caixa 3 [Verificação]: Checagem em Fontes Confiáveis (caderno, currículo, obras de referência) → seta para:",
         "Caixa 4 [Saída Autoral]: Texto Revisado + Validação em Dupla (clareza, precisão conceitual e responsabilidade humana).",
         "Fonte: Elaboração própria."
-      ]
+      ],
+      "midia": "./media/introdia/aula-22-rv-03.svg"
     },
     {
       "tipo": "box",

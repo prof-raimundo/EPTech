@@ -126,7 +126,8 @@
         "• Bloco 2 — 25 minutos (50% da aula — bloco principal): Sinalizado em verde institucional com o título 'Pesquisa Guiada em Grupos'. Mostra três etapas internas: Ler o perfil → Extrair atribuições e requisitos → Identificar desafios reais.",
         "• Bloco 3 — 15 minutos (30% da aula): Sinalizado em verde-água com o título 'Painel Coletivo de Competências'. Representa as sínteses dos grupos convergindo para um mural único validado pela turma.",
         "Fonte: Elaboração própria, com base no Planejamento Detalhado da Aula 18 (Currículo da Disciplina, v2.0)."
-      ]
+      ],
+      "midia": "./media/introdia/aula-18-rv-01.svg"
     },
     {
       "tipo": "heading",
@@ -163,7 +164,8 @@
         "• Painel 2 (Centro — Extremo 2): Mostra alguém apertando um único botão escrito 'Prompt Mágico', com a legenda: 'Mito: basta escrever comandos sem checar dados ou limites'.",
         "• Painel 3 (Direita — Realidade Integrada): Mostra uma equipe diversa colaborando em torno de quatro pilares conectados: Curadoria de Dados (lupa sobre tabela), Auditoria de Qualidade (checklist de revisão), Proteção e Segurança/LGPD (cadeado) e Documentação e Ética (prancheta de critérios).",
         "Fonte: Elaboração própria, fundamentada na Aula 18 (Currículo da Disciplina, v2.0)."
-      ]
+      ],
+      "midia": "./media/introdia/aula-18-rv-02.jpg"
     },
     {
       "tipo": "paragrafo",
@@ -269,7 +271,8 @@
         "• Base inferior (Alicerce comum): Uma faixa contínua indica os pilares compartilhados por todas as carreiras: Leitura Crítica e Escrita (Língua Portuguesa), Lógica e Amostragem (Matemática), Visão Social (Sociologia) e Ética/LGPD (Filosofia e Cidadania Digital).",
         "• Cinco pontas conectadas: Cada ponta exibe o nome de um perfil da Tabela 2 e destaca a pergunta-chave da função: Analista ('O que os dados mostram?'), Curador ('A amostra representa todos?'), Revisor ('A informação é verdadeira e clara?'), Especialista em LGPD ('A coleta é necessária e legal?') e Auditor ('Quem pode ser prejudicado se o modelo errar?').",
         "Fonte: Elaboração própria, alinhada às Aulas 17 e 18 e ao Quadro 6 do Currículo da Disciplina (v2.0)."
-      ]
+      ],
+      "midia": "./media/introdia/aula-18-rv-03.svg"
     },
     {
       "tipo": "box",

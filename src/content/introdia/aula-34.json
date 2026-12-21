@@ -144,7 +144,8 @@
         "Nível 2 (Quatro ramos paralelos ligados ao núcleo): Ramo A ('Coerência Interna') -> liga-se pela seta 'alinha' a Problema, Protótipo v2 e Roteiro. Ramo B ('Fontes e Licenças') -> liga-se pela seta 'comprova' a Referências Reais e Créditos de Imagem. Ramo C ('Privacidade e LGPD') -> liga-se pela seta 'protege' a Dados Anonimizados e Zero Rostos sem Autorização. Ramo D ('Autoria Individual') -> liga-se pela seta 'responsabiliza' a Entrega Assinada e Fala de 1 Minuto.",
         "Nível 3 (Convergência na base): Todas as quatro linhas convergem para a caixa de saída na base: 'LIBERAÇÃO PARA O ENSAIO CRONOMETRADO (AULA 35)', condicionada ao selo 'Sem pendências críticas'.",
         "Fonte: Elaboração própria, com base no Currículo da Disciplina (Aula 34) e Diretrizes EPT (Seções 30, 31 e 40)."
-      ]
+      ],
+      "midia": "./media/introdia/aula-34-rv-01.svg"
     },
     {
       "tipo": "heading",
@@ -168,7 +169,8 @@
         "Coluna 3 — Pilar 3: Privacidade e Dados Sensíveis (LGPD): Pergunta-chave: 'Há algum dado pessoal, nome real de estudante ou rosto não autorizado?' Exige uso exclusivo de dados públicos, fictícios ou anonimizados, além de capturas de tela limpas.",
         "Coluna 4 — Pilar 4: Autoria e Contribuição Individual: Pergunta-chave: 'Cada membro sabe explicar o que fez e o que revisou?' Exige registro curto assinado com a entrega individual, uma decisão revisada sobre saída de IA e a fala de 1 minuto.",
         "Fonte: Elaboração própria, alinhada às Diretrizes EPT (Seções 30–31) e Currículo da Disciplina (Aulas 34 e 38)."
-      ]
+      ],
+      "midia": "./media/introdia/aula-34-rv-02.svg"
     },
     {
       "tipo": "heading",
@@ -252,7 +254,8 @@
         "Lado esquerdo (Erros observados): 1) Cartilha exibe foto de laboratório com rosto de colega visível e legenda vazia ('Imagem do Google'). 2) Seção de referências lista apenas 'ChatGPT (2026)' para uma estatística inventada sobre reciclagem. 3) Folha de autoria tem apenas os nomes do grupo no topo, sem descrever o papel de cada membro.",
         "Lado direito (Correções aplicadas): 1) Foto substituída por ilustração de objetos sem rostos ou por imagem com crédito completo e autorização/licença livre. 2) Estatística checada em órgão público oficial (com fonte completa e ano) ou removida se não verificável. 3) Registro individual assinado por cada integrante, detalhando entrega, revisão crítica de IA e fala de 1 minuto.",
         "Fonte: Elaboração própria, com base nas Diretrizes EPT (Seções 30, 31 e 40.2) e Currículo (Aula 34)."
-      ]
+      ],
+      "midia": "./media/introdia/aula-34-rv-03.svg"
     },
     {
       "tipo": "tabela",
@@ -498,7 +501,8 @@
         "Contexto pedagógico: Visualizar os requisitos de saída da Aula 34 e a tarefa de consolidação para a aula seguinte.",
         "Sequência linear da esquerda para a direita em 4 blocos: Bloco 1 ('Pacote Auditado na Aula 34': coerência + fontes + zero dados sensíveis + autoria assinada) -> seta 'Validação Docente' -> Bloco 2 ('Pacote Final Arquivado': cópia digital local e pasta física offline pronta) -> seta 'Consolidar Pós-Aula' -> Bloco 3 ('Treino Individual da Fala de 1 Minuto': sem leitura mecânica) -> seta 'Entrada na Aula 35' -> Bloco 4 ('Ensaio Cronometrado e Teste do Plano Offline').",
         "Fonte: Elaboração própria, alinhada ao Currículo da Disciplina (Aulas 34 e 35)."
-      ]
+      ],
+      "midia": "./media/introdia/aula-34-rv-04.svg"
     },
     {
       "tipo": "box",

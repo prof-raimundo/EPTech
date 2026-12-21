@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 466" role="img" aria-labelledby="title desc">
+  <title id="title">Figura 3 — Comparação de Postura: Leitura Mecânica × Exposição Segura com Plano Offline</title>
+  <desc id="desc">Diagrama estruturado com rótulos textuais explícitos (DUA · Tech Education 3.0)</desc>
+  <defs><marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#008241"/></marker></defs>
+  <rect width="960" height="466" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="74" rx="16" fill="#0F172A"/>
+  <rect x="0" y="58" width="960" height="16" fill="#0F172A"/>
+  <rect x="782" y="14" width="154" height="22" rx="11" fill="#008241"/>
+  <text x="859" y="29" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">ILUSTRAÇÃO · A35</text>
+  <text x="28" y="33" font-family="Kanit, Inter, Segoe UI, sans-serif" font-size="17.5" font-weight="700" fill="#FFFFFF">Figura 3 — Comparação de Postura: Leitura Mecânica × Exposição Segura co…</text>
+  <text x="28" y="55" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" fill="#CBD5E1">Diagrama estruturado com rótulos textuais explícitos (DUA · Tech Education 3.0)</text>
+  <rect x="28" y="92" width="442" height="156" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+  <rect x="28" y="92" width="442" height="32" rx="10" fill="#B45309"/>
+  <rect x="28" y="114" width="442" height="10" fill="#B45309"/>
+  <text x="40" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">1. PONTO 1</text>
+  <text x="40" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Composição lado a lado</text>
+  <text x="40" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Quadro dividido em duas cenas contrastantes de uma mesma equipe</text>
+  <text x="40" y="182" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">escolar apresentando seu Projeto Integrador Social.</text>
+  <rect x="490" y="92" width="442" height="156" rx="12" fill="#FFFFFF" stroke="#008241" stroke-width="2"/>
+  <rect x="490" y="92" width="442" height="32" rx="10" fill="#008241"/>
+  <rect x="490" y="114" width="442" height="10" fill="#008241"/>
+  <text x="502" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">2. CENA E</text>
+  <text x="502" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">squerda (Prática Inadequada)</text>
+  <text x="502" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Estudante segura folha densa de texto na frente do rosto, sem</text>
+  <text x="502" y="182" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">contato visual com a turma; tela ao fundo exibe erro de</text>
+  <text x="502" y="198" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">carregamento sem alternativa impressa; cronômetro ultrapassa o</text>
+  <text x="502" y="214" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">tempo no primeiro bloco.</text>
+  <rect x="28" y="266" width="442" height="156" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+  <rect x="28" y="266" width="442" height="32" rx="10" fill="#B45309"/>
+  <rect x="28" y="288" width="442" height="10" fill="#B45309"/>
+  <text x="40" y="287" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">3. CENA D</text>
+  <text x="40" y="318" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">ireita (Prática Adequada — Meta da Aula 35)</text>
+  <text x="40" y="340" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Estudante mantém postura aberta voltada aos colegas, utiliza</text>
+  <text x="40" y="356" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">ficha com 3 tópicos em fonte grande e segura a versão impressa</text>
+  <text x="40" y="372" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">do Protótipo v2 (log de testes e ajustes visível) enquanto</text>
+  <text x="40" y="388" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">explica uma decisão revisada dentro de 1 minuto.</text>
+  <rect x="490" y="266" width="442" height="156" rx="12" fill="#FFFFFF" stroke="#008241" stroke-width="2"/>
+  <rect x="490" y="266" width="442" height="32" rx="10" fill="#008241"/>
+  <rect x="490" y="288" width="442" height="10" fill="#008241"/>
+  <text x="502" y="287" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">4. PONTO 4</text>
+  <text x="502" y="318" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Mensagem-chave</text>
+  <text x="502" y="340" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">A segurança vem da preparação em tópicos e da contingência</text>
+  <text x="502" y="356" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">testada, não da memorização ou leitura literal.</text>
+  <text x="28" y="454" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#64748B">Aula 35 · EPTech — Tech Education 3.0 · Recurso vetorial acessível (DUA / A4)</text>
+</svg>

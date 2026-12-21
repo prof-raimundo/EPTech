@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 310" role="img" aria-labelledby="title desc">
+  <title id="title">Infográfico 1 — Fluxo dos 50 Minutos da Aula 09</title>
+  <desc id="desc">Do Treino à Avaliação: Anatomia da Aula 09 em 50 Minutos</desc>
+  <defs><marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#008241"/></marker></defs>
+  <rect width="960" height="310" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="74" rx="16" fill="#0F172A"/>
+  <rect x="0" y="58" width="960" height="16" fill="#0F172A"/>
+  <rect x="782" y="14" width="154" height="22" rx="11" fill="#008241"/>
+  <text x="859" y="29" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">FLUXO · AULA 09</text>
+  <text x="28" y="33" font-family="Kanit, Inter, Segoe UI, sans-serif" font-size="17.5" font-weight="700" fill="#FFFFFF">Infográfico 1 — Fluxo dos 50 Minutos da Aula 09</text>
+  <text x="28" y="55" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" fill="#CBD5E1">Do Treino à Avaliação: Anatomia da Aula 09 em 50 Minutos</text>
+  <rect x="28" y="92" width="288" height="174" rx="12" fill="#FFFFFF" stroke="#465564" stroke-width="2"/>
+  <rect x="28" y="92" width="288" height="32" rx="10" fill="#465564"/>
+  <rect x="28" y="114" width="288" height="10" fill="#465564"/>
+  <text x="40" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">1. BLOCO 1</text>
+  <text x="40" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">12 minutos (24% da aula)</text>
+  <text x="40" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Em azul-acinzentado institucional, exibe</text>
+  <text x="40" y="182" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">o ícone de diagrama circular com a</text>
+  <text x="40" y="198" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">legenda &#x27;Analogia: Treino e Prova&#x27;.</text>
+  <text x="40" y="214" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Destaca a ação discente de compreender</text>
+  <text x="40" y="230" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">as quatro etapas do ciclo.</text>
+  <line x1="318" y1="179" x2="332" y2="179" stroke="#008241" stroke-width="2.2" marker-end="url(#arrGreen)"/>
+  <rect x="336" y="92" width="288" height="174" rx="12" fill="#FFFFFF" stroke="#008241" stroke-width="2"/>
+  <rect x="336" y="92" width="288" height="32" rx="10" fill="#008241"/>
+  <rect x="336" y="114" width="288" height="10" fill="#008241"/>
+  <text x="348" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">2. BLOCO 2</text>
+  <text x="348" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">24 minutos (48% da aula — maior</text>
+  <text x="348" y="162" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">bloco)</text>
+  <text x="348" y="184" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Em verde institucional, mostra cartões</text>
+  <text x="348" y="200" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">de frutas sendo testados em sequência</text>
+  <text x="348" y="216" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">com setas de retorno indicando &#x27;Palpite</text>
+  <text x="348" y="232" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">→ Erro observado → Ajuste de critério&#x27;.</text>
+  <line x1="626" y1="179" x2="640" y2="179" stroke="#008241" stroke-width="2.2" marker-end="url(#arrGreen)"/>
+  <rect x="644" y="92" width="288" height="174" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+  <rect x="644" y="92" width="288" height="32" rx="10" fill="#0F766E"/>
+  <rect x="644" y="114" width="288" height="10" fill="#0F766E"/>
+  <text x="656" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">3. BLOCO 3</text>
+  <text x="656" y="144" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">14 minutos (28% da aula)</text>
+  <text x="656" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Em verde-água, apresenta o ícone de</text>
+  <text x="656" y="182" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">lápis e folha com os quatro elementos</text>
+  <text x="656" y="198" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">obrigatórios do produto final: Entrada →</text>
+  <text x="656" y="214" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Treino → Ajuste → Avaliação.</text>
+  <text x="28" y="298" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#64748B">Aula 09 · EPTech — Tech Education 3.0 · Recurso vetorial acessível (DUA / A4)</text>
+</svg>

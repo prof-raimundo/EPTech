@@ -146,7 +146,8 @@
         "Ramo 2 — Três Eixos de Aplicação Social (Comparação): Os projetos convergem em Acessibilidade (inclusão e leitura acessível), Combate à Desinformação (checagem e revisão crítica) e Sustentabilidade (triagem de resíduos e consumo consciente).",
         "Ramo 3 — Rubrica Final (Quadro 13): Avalia 5 critérios em 4 níveis (Insuficiente, Parcialmente Atendido, Atendido, Supera o Esperado) — exigindo evidências reais, não apenas presença.",
         "Ramo 4 — Devolutiva e Continuidade (10 min): Evita encerrar sem retorno por critério → entrega feedbacks claros → orienta recuperação dirigida (se houver critério insuficiente) e prepara o balanço pessoal da Aula 40."
-      ]
+      ],
+      "midia": "./media/introdia/aula-39-rv-01.svg"
     },
     {
       "tipo": "heading",
@@ -183,7 +184,8 @@
         "Coluna 2 — Combate à Desinformação: Foco: guias e checklists para verificar notícias e postagens suspeitas. Uso da IA: análise comparativa de rascunhos com revisão crítica humana (como na Aula 22). Cuidado ético prioritário: nunca confiar em resposta automática sem checar fontes reais e nunca inserir dados pessoais de colegas.",
         "Coluna 3 — Sustentabilidade e Meio Ambiente: Foco: triagem de resíduos recicláveis na escola ou monitoramento de descarte. Uso da IA: classificador visual simples (como nas Aulas 25–27) com fotos variadas e matriz manual offline. Cuidado ético prioritário: documentar erros de classificação por iluminação/fundo e evitar coletar rostos de pessoas nas fotos.",
         "Síntese do Infográfico: Independentemente do eixo, todo projeto aprovado combina utilidade comunitária, testes documentados e supervisão humana."
-      ]
+      ],
+      "midia": "./media/introdia/aula-39-rv-02.svg"
     },
     {
       "tipo": "heading",
@@ -262,7 +264,8 @@
         "Painel Esquerdo — Equívoco a Evitar (Fechamento Genérico): Relógio marcando o fim dos 50 minutos; folhas da rubrica fechadas sobre a mesa sem anotações. O avaliador diz apenas 'Muito bem, encerramos por hoje'. Os estudantes saem da sala com dúvidas: um aluno não sabe se sua fala de 1 minuto comprovou autoria, e outro não entende por que a coleta de dados foi criticada.",
         "Painel Direito — Prática Recomendada (Devolutiva por Critério): Nos 10 minutos finais, o quadro exibe os 5 critérios do Quadro 13. Cada equipe recebe sua ficha com marcações explícitas e uma recomendação acionável (ex.: 'Uso pertinente da IA: Atendido; Validação e testes: Parcial — faltou explicar a causa do erro no caso 4'). Os estudantes anotam seus pontos fortes e o que levarão para a Aula 40.",
         "Conclusão Visual: A devolutiva transparente transforma a nota final em aprendizagem real e prepara o terreno para a autoavaliação da Aula 40."
-      ]
+      ],
+      "midia": "./media/introdia/aula-39-rv-03.svg"
     },
     {
       "tipo": "heading",
@@ -420,7 +423,8 @@
         "Etapa 1 — Aula 38 (Apresentação Final I): Equipes da Parte 1 defendem seus projetos + arguição individual de 1 minuto → início do preenchimento da rubrica.",
         "Seta de Continuidade → Etapa 2 — Aula 39 (Apresentação Final II): Equipes da Parte 2 concluem as defesas + arguição individual de 1 minuto → comparação entre eixos sociais (acessibilidade, desinformação, sustentabilidade) → devolutiva geral consolidada por critério nos 10 minutos finais.",
         "Seta de Encaminhamento → Etapa 3 — Aula 40 (Encerramento): Retrospectiva comparando a Aula 1 com os projetos das Aulas 38–39 → autoavaliação guiada final → preparação para o próximo componente da trilha (Inteligência Artificial Aplicada)."
-      ]
+      ],
+      "midia": "./media/introdia/aula-39-rv-04.svg"
     }
   ],
   "quiz": [

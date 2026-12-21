@@ -120,7 +120,8 @@
         "Ramo 2 — Filtro de Dados Reais (Centro): O problema envolve reconhecer padrões variáveis (como imagens, sons ou categorias complexas) E existem dados suficientes, variados, públicos ou anonimizados para treinar? Se NÃO houver dados viáveis → o AM simples é inviável no contexto.",
         "Ramo 3 — Filtro Ético e Humano (Direita): Delegar ou apoiar essa decisão com AM respeita a LGPD (sem dados pessoais sensíveis), evita viés injusto e mantém supervisão humana? Se envolver julgamento subjetivo, valores humanos ou risco de exclusão → exige Ação Humana Direta (sem delegar a decisão ao modelo).",
         "Síntese Convergente (Base): Somente quando um problema exige reconhecimento de padrões + possui dados variados e éticos + mantém supervisão humana, o AM SIMPLES É ADEQUADO [VIÁVEL]. Nos demais casos, adota-se Regra Fixa ou Ação Humana."
-      ]
+      ],
+      "midia": "./media/introdia/aula-28-rv-01.svg"
     },
     {
       "tipo": "heading",
@@ -259,7 +260,8 @@
         "Bancada 2 — Aprendizado de Máquina Simples (Rótulo textual: [AM VIÁVEL]): Uma câmera simples aponta para cartões variados de garrafa PET, lata e papel em diferentes posições sobre a mesa, conectados a um classificador visual com barras de confiança e um estudante conferindo o resultado. Selo: 'Padrão visual variável + Dados públicos/sem rostos + Revisão humana'.",
         "Bancada 3 — Ação Humana Direta (Rótulo textual: [AÇÃO HUMANA]): Uma mesa de leitura onde uma professora e um estudante conversam sobre uma redação reflexiva manuscrita, com anotações de sentido e contexto. Um sinal de alerta com texto 'Não delegar à IA' destaca que julgamento pedagógico, empatia e interpretação crítica são atribuições humanas.",
         "Significado pedagógico: A cena mostra que a competência técnica não está em forçar o uso da Bancada 2 em tudo, mas em saber encaminhar cada problema para a bancada correta."
-      ]
+      ],
+      "midia": "./media/introdia/aula-28-rv-02.svg"
     },
     {
       "tipo": "recurso-visual",
@@ -271,7 +273,8 @@
         "Filtro 2 — Teste da Regra Fixa: Pergunta: 'Uma regra fixa (se-então) ou cartaz/planilha simples já resolve bem?' Se SIM → Escolher [REGRA FIXA / SOLUÇÃO SIMPLES] e encerrar. Se NÃO (exige reconhecer padrões variáveis) → Avançar ao Filtro 3.",
         "Filtro 3 — Disponibilidade e Qualidade dos Dados: Pergunta: 'Temos acesso a exemplos reais, variados e equilibrados, sem expor dados pessoais sensíveis (LGPD)?' Se NÃO → Marcar [INVIÁVEL PARA AM] e buscar dados públicos/fictícios ou solução não automatizada. Se SIM → Avançar ao Filtro 4.",
         "Filtro 4 — Ética e Supervisão Humana: Pergunta: 'O erro do modelo é tolerável com revisão humana e sem causar exclusão injusta?' Se NÃO → Marcar [INADEQUADO DELEGAR / AÇÃO HUMANA]. Se SIM → Marcar [AM SIMPLES ADEQUADO], definindo protocolo de testes como na Aula 27."
-      ]
+      ],
+      "midia": "./media/introdia/aula-28-rv-03.svg"
     },
     {
       "tipo": "heading",

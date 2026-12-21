@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 422" role="img" aria-labelledby="title desc">
+  <title id="title">Figura 1 — Relações Entre Coerência, Fontes, Privacidade e Autoria no Pacote Final</title>
+  <desc id="desc">Introduzir a visão integrada da Aula 34 antes do detalhamento técnico de cada etapa de conferência.</desc>
+  <defs><marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#008241"/></marker></defs>
+  <rect width="960" height="422" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="74" rx="16" fill="#0F172A"/>
+  <rect x="0" y="58" width="960" height="16" fill="#0F172A"/>
+  <rect x="782" y="14" width="154" height="22" rx="11" fill="#008241"/>
+  <text x="859" y="29" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">INFOGRÁFICO · A34</text>
+  <text x="28" y="33" font-family="Kanit, Inter, Segoe UI, sans-serif" font-size="17.5" font-weight="700" fill="#FFFFFF">Figura 1 — Relações Entre Coerência, Fontes, Privacidade e Autoria no Pa…</text>
+  <text x="28" y="55" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" fill="#CBD5E1">Introduzir a visão integrada da Aula 34 antes do detalhamento técnico de cada etapa de conferência.</text>
+  <rect x="90" y="92" width="780" height="54" rx="12" fill="#0F172A" stroke="#008241" stroke-width="2.2"/>
+  <rect x="108" y="102" width="110" height="18" rx="9" fill="#008241"/>
+  <text x="163" y="115" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" font-weight="700" fill="#FFFFFF">NÚCLEO CENTRAL</text>
+  <text x="108" y="136" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="600" fill="#FFFFFF">Caixa principal intitulada &#x27;PACOTE FINAL DO PROJETO INTEGRADOR (AULA 34)&#x27;.</text>
+  <line x1="480" y1="146" x2="480" y2="168" stroke="#008241" stroke-width="2.2" marker-end="url(#arrGreen)"/>
+  <rect x="28" y="174" width="442" height="204" rx="12" fill="#FFFFFF" stroke="#465564" stroke-width="2"/>
+  <rect x="28" y="174" width="442" height="32" rx="10" fill="#465564"/>
+  <rect x="28" y="196" width="442" height="10" fill="#465564"/>
+  <text x="40" y="195" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">1. NÍVEL 2</text>
+  <text x="40" y="226" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">NÍVEL 2</text>
+  <text x="40" y="248" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Ramo A (&#x27;Coerência Interna&#x27;) -&gt; liga-se pela seta &#x27;alinha&#x27; a</text>
+  <text x="40" y="264" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Problema, Protótipo v2 e Roteiro. Ramo B (&#x27;Fontes e Licenças&#x27;)</text>
+  <text x="40" y="280" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">-&gt; liga-se pela seta &#x27;comprova&#x27; a Referências Reais e Créditos</text>
+  <text x="40" y="296" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">de Imagem. Ramo C (&#x27;Privacidade e LGPD&#x27;) -&gt; liga-se pela seta</text>
+  <text x="40" y="312" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">&#x27;protege&#x27; a Dados Anonimizados e Zero Rostos sem Autorização.</text>
+  <text x="40" y="328" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">Ramo D (&#x27;Autoria Individual&#x27;) -&gt; liga-se pela seta</text>
+  <text x="40" y="344" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">&#x27;responsabiliza&#x27; a Entrega Assinada e Fala de 1 Minuto.</text>
+  <rect x="490" y="174" width="442" height="204" rx="12" fill="#FFFFFF" stroke="#008241" stroke-width="2"/>
+  <rect x="490" y="174" width="442" height="32" rx="10" fill="#008241"/>
+  <rect x="490" y="196" width="442" height="10" fill="#008241"/>
+  <text x="502" y="195" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF">2. NÍVEL 3</text>
+  <text x="502" y="226" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Todas as quatro linhas convergem para a caixa de</text>
+  <text x="502" y="244" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">saída na base</text>
+  <text x="502" y="266" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">&#x27;LIBERAÇÃO PARA O ENSAIO CRONOMETRADO (AULA 35)&#x27;, condicionada</text>
+  <text x="502" y="282" font-family="Inter, Segoe UI, sans-serif" font-size="11.2" fill="#334155">ao selo &#x27;Sem pendências críticas&#x27;.</text>
+  <text x="28" y="410" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#64748B">Aula 34 · EPTech — Tech Education 3.0 · Recurso vetorial acessível (DUA / A4)</text>
+</svg>

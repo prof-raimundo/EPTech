@@ -151,7 +151,8 @@
         "• Pilar 3 — Privacidade: Ícone de cadeado e escudo. Texto-chave: 'Coletar apenas dados necessários e com finalidade clara'. Prepara a análise de permissões e LGPD da Aula 15.",
         "• Pilar 4 — Supervisão Humana: Ícone de pessoa diante de painel de controle. Texto-chave: 'Manter humanos no comando, revisando falhas e respondendo pelas decisões'. Prepara o debate da Aula 16.",
         "• Tabuleiro superior (Destino): Seta para a direita indicando a aplicação prática no Projeto Integrador Social (Módulo 4), onde todo protótipo precisará comprovar ética e privacidade."
-      ]
+      ],
+      "midia": "./media/introdia/aula-13-rv-01.svg"
     },
     {
       "tipo": "heading",
@@ -216,7 +217,8 @@
         "• Bloco 1 — 10 minutos (20% da aula): Bloco em azul-acinzentado intitulado 'Fundamentação Inicial'. Exibe o Quadro de 3 Princípios (Transparência, Justiça e Supervisão Humana) conectados a exemplos escolares.",
         "• Bloco 2 — 25 minutos (50% da aula — maior bloco): Bloco central em verde institucional intitulado 'Estudo de 3 Dilemas em Grupo'. Mostra três perguntas-guia em sequência: Quem decide? Quem ganha e quem perde? O que falta de transparência?",
         "• Bloco 3 — 15 minutos (30% da aula): Bloco final em verde-água intitulado 'Plenária e Texto Reflexivo'. Indica a consolidação individual por escrito (ou alternativa oral/tópicos DUA) aplicando ao menos 2 princípios éticos."
-      ]
+      ],
+      "midia": "./media/introdia/aula-13-rv-02.svg"
     },
     {
       "tipo": "heading",
@@ -294,7 +296,8 @@
         "• Cena A (Esquerda — Selo 'Sem Critérios Éticos'): Uma candidata a emprego e um solicitante de crédito recebem na tela do computador apenas a mensagem 'Solicitação Recusada'. Entre os dados enviados e a resposta existe uma caixa fechada com cadeado e o rótulo 'Critérios ocultos / Sem revisão humana'. Os usuários aparecem sem saber o motivo da recusa nem a quem recorrer.",
         "• Cena B (Direita — Selo 'Com Transparência, Justiça e Supervisão'): Os mesmos solicitantes visualizam uma tela estruturada com três indicadores claros: (1) 'Aviso: análise apoiada por sistema automatizado' (Transparência); (2) 'Critérios verificados contra distorções' (Justiça); (3) 'Canal aberto para revisão por pessoa responsável' (Supervisão humana). Ao lado da tela, uma profissional humana revisa o caso antes da decisão final.",
         "• Acessibilidade (DUA): Todas as diferenças entre as cenas são comunicadas por ícones distintos (cadeado fechado vs. documento aberto + revisão humana) e rótulos escritos completos, sem depender exclusivamente de cores."
-      ]
+      ],
+      "midia": "./media/introdia/aula-13-rv-03.jpg"
     },
     {
       "tipo": "heading",

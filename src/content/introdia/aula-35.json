@@ -86,7 +86,8 @@
         "Ramificações principais: Do nó central partem três eixos paralelos: (1) 'Gestão do Tempo' → controle do relógio por bloco e cumprimento da 'Fala Individual de 1 Minuto'; (2) 'Teste do Plano Offline' → verificação da abertura local de arquivos e uso fluido de 'Material Impresso de Contingência'; (3) 'Oralidade e Postura (Língua Portuguesa)' → contato visual, ritmo adequado e explicação de decisões sem leitura mecânica.",
         "Convergência e saída: Os três eixos convergem para o bloco 'Devolutiva entre Pares e Docente', que alimenta o produto final da aula: 'Roteiro Ajustado', preparando diretamente a 'Apresentação Parcial (Aula 36)'.",
         "Fonte: Elaboração própria, com base no Currículo da Disciplina (2026)."
-      ]
+      ],
+      "midia": "./media/introdia/aula-35-rv-01.svg"
     },
     {
       "tipo": "tabela",
@@ -186,7 +187,8 @@
         "Faixa 3 — Plano Offline Testado na Prática: Ilustra uma bifurcação: diante do ícone 'Sem Internet / Sem Projetor', a seta redireciona imediatamente para 'Pasta Local + Material Impresso Legível', garantindo continuidade da demonstração.",
         "Faixa 4 — Devolutiva Acionável: Apresenta um ciclo curto entre duas duplas: Dupla A apresenta → Dupla B registra 1 ponto forte e 1 ajuste concreto → Dupla A atualiza o 'Roteiro Ajustado'.",
         "Fonte: Elaboração própria, com base no Currículo da Disciplina (2026)."
-      ]
+      ],
+      "midia": "./media/introdia/aula-35-rv-02.svg"
     },
     {
       "tipo": "recurso-visual",
@@ -198,7 +200,8 @@
         "Cena Direita (Prática Adequada — Meta da Aula 35): Estudante mantém postura aberta voltada aos colegas, utiliza ficha com 3 tópicos em fonte grande e segura a versão impressa do Protótipo v2 (log de testes e ajustes visível) enquanto explica uma decisão revisada dentro de 1 minuto.",
         "Mensagem-chave: A segurança vem da preparação em tópicos e da contingência testada, não da memorização ou leitura literal.",
         "Fonte: Elaboração própria, com base no Currículo da Disciplina (2026)."
-      ]
+      ],
+      "midia": "./media/introdia/aula-35-rv-03.svg"
     },
     {
       "tipo": "heading",
@@ -439,7 +442,8 @@
         "Fonte: Elaboração própria, com base no Currículo da Disciplina (2026).",
         "Fonte: Elaboração própria, com base na Seção 21.1 das Diretrizes Institucionais EPT.",
         "Fonte: Elaboração própria, com base no Currículo da Disciplina (2026) e Diretrizes Institucionais EPT (2027)."
-      ]
+      ],
+      "midia": "./media/introdia/aula-35-rv-04.svg"
     }
   ],
   "quiz": [
