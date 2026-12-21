@@ -143,7 +143,8 @@
         "• Bloco 1 — 10 minutos (20% da aula): Bloco em azul-acinzentado intitulado 'Problematização'. Exibe o ícone de dois semáforos lado a lado (um com relógio fixo, outro com sensor de fluxo). Ação discente: observar e debater a diferença.",
         "• Bloco 2 — 25 minutos (50% da aula — maior bloco): Bloco central em verde institucional intitulado 'Classificação Guiada em Grupos'. Mostra 5 cartões numerados sendo encaminhados para duas caixas rotuladas 'Automação' e 'IA'. Ação discente: ler, verificar critério e justificar.",
         "• Bloco 3 — 15 minutos (30% da aula): Bloco final em verde-água intitulado 'Sistematização e Ajuste'. Representa uma tabela com marcas de verificação e revisão de justificativas, indicando a consolidação dos critérios de decisão."
-      ]
+      ],
+      "midia": "./media/introdia/aula-02-rv-01.svg"
     },
     {
       "tipo": "heading",
@@ -184,7 +185,8 @@
         "• Metade esquerda — Semáforo Temporizado (Selo: 'Automação por Regra Fixa'): Mostra um cruzamento vazio em uma rua, com o semáforo exibindo um cronômetro fixo ('Verde: 30s | Vermelho: 45s'). Uma caixa de texto exibe a regra programada: 'SE tempo = 30s, ENTÃO mudar para amarelo'. Mesmo sem nenhum carro na rua transversal, o sistema cumpre exatamente o mesmo tempo.",
         "• Metade direita — Semáforo Adaptativo (Selo: 'Baseado em Dados / IA'): Mostra um cruzamento com sensores/câmeras captando uma fila longa de veículos em uma via e poucos na outra. Setas indicam o fluxo 'Dados de tráfego → Análise de padrão → Ajuste do tempo de abertura'. A legenda destaca que o sistema adapta a duração conforme o padrão observado nos dados.",
         "• Acessibilidade (DUA): Todas as luzes e fluxos possuem rótulos escritos ('Verde', 'Amarelo', 'Vermelho', 'Regra fixa', 'Dados em tempo real'), não dependendo apenas da cor para compreensão."
-      ]
+      ],
+      "midia": "./media/introdia/aula-02-rv-02.jpg"
     },
     {
       "tipo": "heading",
@@ -208,7 +210,8 @@
         "• Passo 1 (Entrada): Caixa inicial: 'O sistema executa uma tarefa sem intervenção humana contínua?' → Se 'Sim', avança para a pergunta-chave de classificação.",
         "• Passo 2 (Pergunta-chave): Caixa central: 'O sistema segue apenas regras fixas pré-programadas (se X, então Y)?' → Ramo 'Sim' aponta para a caixa 'Automação por Regra Fixa' (ex.: portão eletrônico, micro-ondas).",
         "• Passo 3 (Verificação de dados): Ramo 'Não' segue para a caixa: 'Ele ajusta seu comportamento identificando padrões em dados?' → Ramo 'Sim' aponta para a caixa 'Inteligência Artificial (IA)' (ex.: filtro de spam, recomendação musical)."
-      ]
+      ],
+      "midia": "./media/introdia/aula-02-rv-03.svg"
     },
     {
       "tipo": "tabela",

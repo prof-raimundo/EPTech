@@ -154,7 +154,8 @@
         "Bloco 3 — Módulo 3 (Semanas 7 a 10 | 8 aulas): Traz ícones de balança (ética e viés algorítmico), cadeado (privacidade e LGPD) e engrenagens humanas (mundo do trabalho e Projeto de Vida), reforçando que a tecnologia sempre envolve responsabilidade humana.",
         "Bloco 4 — Módulo 4 (Semanas 11 a 20 | 20 aulas): O maior bloco da trilha, subdividido em duas fases: Experimentação Crítica (Semanas 11 a 14, com revisão de texto/imagem e treino/teste de 6 exemplos inéditos em classificador visual) e Projeto Integrador Social (Semanas 15 a 20, passando por Ideação, Canvas, Protótipo v1, Testes v2, Ensaio, Mostra e Bancas Finais com arguição individual de 1 minuto).",
         "Linha de fronteira (extrema direita): Uma barra vertical tracejada separa a Etapa 1 (Introdução à IA — foco em o que é, como aprende e impactos) da Etapa 2 (Inteligência Artificial Aplicada — foco em suporte técnico, planilhas, documentação, logs e segurança operacional)."
-      ]
+      ],
+      "midia": "./media/introdia/aula-01-rv-01.svg"
     },
     {
       "tipo": "heading",
@@ -253,7 +254,8 @@
         "Segmento 1 — 12 minutos (24% da aula): Bloco introdutório em azul-acinzentado com o título Acolhida e Visão Geral. Mostra um ícone de mapa curricular conectando a Aula 01 aos 4 módulos e ao Projeto Integrador. Indica a ação principal do estudante: ouvir e perguntar.",
         "Segmento 2 — 23 minutos (46% da aula — maior bloco): Bloco central em verde institucional com o título Dinâmica Diagnóstica em Grupos. Exibe um diagrama de três passos rápidos: Listar 4 usos cotidianos -> Explicar o que o sistema faz -> Registrar na ficha. Indica o protagonismo discente na troca de experiências sobre apps escolares e familiares.",
         "Segmento 3 — 15 minutos (30% da aula): Bloco de fechamento em verde-água com o título Sistematização sem Julgamento. Representa as ideias dos grupos convergindo para um Quadro Coletivo Validado, que servirá de ponte para a Aula 02 e será revisitado na Aula 40 para medir o quanto a turma evoluiu."
-      ]
+      ],
+      "midia": "./media/introdia/aula-01-rv-02.svg"
     },
     {
       "tipo": "heading",
@@ -314,7 +316,8 @@
         "Metade esquerda (Ficção — selo \"Mito / Cinema\"): Em um cenário futurista estilizado, aparece um robô humanoide metálico com olhos luminosos e expressão humana, cercado por balões de pensamento que sugerem emoções e vontade própria. Uma tarja informativa abaixo esclarece: \"Robôs conscientes e com sentimentos pertencem à ficção científica, não aos sistemas atuais.\"",
         "Metade direita (Realidade — selo \"Cotidiano Real\"): Em um ambiente familiar e escolar realista, uma estudante do Ensino Médio segura um celular enquanto conversa com um colega que usa um notebook na mesa. Três balões conectados à tela dos dispositivos destacam aplicações reais da Aula 01: Balão 1 (ícone de vídeo — \"Recomendação de vídeos\"), Balão 2 (ícone de teclado — \"Corretor ortográfico\") e Balão 3 (ícone de câmera/retrato — \"Filtros de fotos\").",
         "Acessibilidade (DUA): Todos os elementos possuem contornos nítidos, alto contraste e rótulos escritos diretamente nos quadros, garantindo compreensão plena mesmo em impressão em preto e branco ou por leitores de tela."
-      ]
+      ],
+      "midia": "./media/introdia/aula-01-rv-03.jpg"
     },
     {
       "tipo": "box",

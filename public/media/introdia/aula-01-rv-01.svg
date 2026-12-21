@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 450" role="img" aria-labelledby="title desc">
+  <title id="title">Infográfico 1 — Mapa da Jornada de 20 Semanas e Fronteira Curricular</title>
+  <desc id="desc">Trilha horizontal progressiva dos quatro módulos de Introdução à Inteligência Artificial (40 aulas, 20 semanas) e linha tracejada de fronteira com Inteligência Artificial Aplicada.</desc>
+  <defs>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,1 L9,5 L0,9 z" fill="#465564"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,1 L9,5 L0,9 z" fill="#008241"/>
+    </marker>
+  </defs>
+
+  <!-- Fundo limpo -->
+  <rect width="960" height="450" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Cabeçalho do Infográfico -->
+  <rect x="0" y="0" width="960" height="66" rx="16" fill="#0F172A"/>
+  <rect x="0" y="50" width="960" height="16" fill="#0F172A"/>
+  <text x="28" y="30" font-family="Kanit, Inter, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Trilha de Formação em IA — 20 Semanas (40 Aulas · 33h20min)</text>
+  <text x="28" y="50" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#CBD5E1">Etapa 1: Introdução à Inteligência Artificial (Módulos 1 a 4)  |  Fronteira com a Etapa 2: IA Aplicada</text>
+
+  <!-- Marcador "Você está aqui" -->
+  <rect x="28" y="82" width="170" height="28" rx="14" fill="#B45309"/>
+  <circle cx="44" cy="96" r="5" fill="#FEF3C7"/>
+  <text x="56" y="100" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">VOCÊ ESTÁ AQUI: Aula 01</text>
+  <line x1="112" y1="110" x2="112" y2="128" stroke="#B45309" stroke-width="2" stroke-dasharray="3,2"/>
+
+  <!-- Faixa Etapa 1 -->
+  <text x="215" y="100" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="700" fill="#008241">ETAPA 1 · INTRODUÇÃO À IA (O QUE É, COMO APRENDE E IMPACTOS)</text>
+
+  <!-- Bloco 1: Módulo 1 -->
+  <g transform="translate(28, 130)">
+    <rect width="164" height="250" rx="12" fill="#FFFFFF" stroke="#465564" stroke-width="2"/>
+    <rect width="164" height="52" rx="10" fill="#465564"/>
+    <rect y="40" width="164" height="12" fill="#465564"/>
+    <text x="14" y="22" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">MÓDULO 1</text>
+    <text x="14" y="40" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">Sem. 1–2 · 4 aulas</text>
+
+    <text x="14" y="76" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Fundamentos e</text>
+    <text x="14" y="94" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Letramento Inicial</text>
+
+    <!-- Ícone lupa -->
+    <circle cx="30" cy="122" r="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+    <line x1="37" y1="129" x2="44" y2="136" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="52" y="126" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#334155">Diagnóstico</text>
+
+    <text x="14" y="158" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">• Aulas 01 a 04</text>
+    <text x="14" y="177" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">• IA × Automação</text>
+    <text x="14" y="196" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">• IA no cotidiano</text>
+    <text x="14" y="215" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">• Mitos × Verdades</text>
+  </g>
+
+  <line x1="192" y1="255" x2="210" y2="255" stroke="#465564" stroke-width="2" marker-end="url(#arrowSlate)"/>
+
+  <!-- Bloco 2: Módulo 2 -->
+  <g transform="translate(212, 130)">
+    <rect width="174" height="250" rx="12" fill="#FFFFFF" stroke="#008241" stroke-width="2"/>
+    <rect width="174" height="52" rx="10" fill="#008241"/>
+    <rect y="40" width="174" height="12" fill="#008241"/>
+    <text x="14" y="22" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#D1FAE5">MÓDULO 2</text>
+    <text x="14" y="40" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">Sem. 3–6 · 8 aulas</text>
+
+    <text x="14" y="76" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">História e</text>
+    <text x="14" y="94" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Funcionamento</text>
+
+    <rect x="14" y="108" width="146" height="28" rx="6" fill="#ECFDF5" stroke="#008241" stroke-width="1"/>
+    <text x="87" y="126" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" font-weight="700" fill="#006834">Dados → Padrão → Modelo</text>
+
+    <text x="14" y="158" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">• Aulas 05 a 12</text>
+    <text x="14" y="177" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">• Marcos desde 1950</text>
+    <text x="14" y="196" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">• IA Fraca × IA Forte</text>
+    <text x="14" y="215" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">• AM Superv. e Não Sup.</text>
+  </g>
+
+  <line x1="386" y1="255" x2="404" y2="255" stroke="#008241" stroke-width="2" marker-end="url(#arrowGreen)"/>
+
+  <!-- Bloco 3: Módulo 3 -->
+  <g transform="translate(406, 130)">
+    <rect width="174" height="250" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+    <rect width="174" height="52" rx="10" fill="#0F766E"/>
+    <rect y="40" width="174" height="12" fill="#0F766E"/>
+    <text x="14" y="22" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#CCFBF1">MÓDULO 3</text>
+    <text x="14" y="40" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">Sem. 7–10 · 8 aulas</text>
+
+    <text x="14" y="76" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Ética, LGPD e</text>
+    <text x="14" y="94" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Mundo do Trabalho</text>
+
+    <rect x="14" y="108" width="146" height="28" rx="6" fill="#F0FDFA" stroke="#0F766E" stroke-width="1"/>
+    <text x="87" y="126" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" font-weight="700" fill="#115E59">Responsabilidade Humana</text>
+
+    <text x="14" y="158" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">• Aulas 13 a 20</text>
+    <text x="14" y="177" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">• Viés algorítmico</text>
+    <text x="14" y="196" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">• Privacidade e LGPD</text>
+    <text x="14" y="215" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">• Carreiras e Proj. Vida</text>
+  </g>
+
+  <line x1="580" y1="255" x2="598" y2="255" stroke="#008241" stroke-width="2" marker-end="url(#arrowGreen)"/>
+
+  <!-- Bloco 4: Módulo 4 (maior bloco) -->
+  <g transform="translate(600, 130)">
+    <rect width="178" height="250" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+    <rect width="178" height="52" rx="10" fill="#2563EB"/>
+    <rect y="40" width="178" height="12" fill="#2563EB"/>
+    <text x="14" y="22" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#DBEAFE">MÓDULO 4 (2 FASES)</text>
+    <text x="14" y="40" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">Sem. 11–20 · 20 aulas</text>
+
+    <text x="14" y="76" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Experimentação e</text>
+    <text x="14" y="94" font-family="Kanit, Inter, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Projeto Integrador</text>
+
+    <rect x="12" y="108" width="154" height="52" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1"/>
+    <text x="20" y="124" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" font-weight="700" fill="#1E40AF">1. Experimentação (11–14)</text>
+    <text x="20" y="140" font-family="Inter, Segoe UI, sans-serif" font-size="10" fill="#334155">Texto, imagem, treino AM</text>
+    <text x="20" y="153" font-family="Inter, Segoe UI, sans-serif" font-size="10" fill="#334155">e 6 testes inéditos</text>
+
+    <rect x="12" y="168" width="154" height="68" rx="8" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1"/>
+    <text x="20" y="184" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" font-weight="700" fill="#006834">2. Projeto Social (15–20)</text>
+    <text x="20" y="200" font-family="Inter, Segoe UI, sans-serif" font-size="10" fill="#334155">Ideação → Canvas → v1/v2</text>
+    <text x="20" y="214" font-family="Inter, Segoe UI, sans-serif" font-size="10" fill="#334155">Mostra e Bancas Finais</text>
+    <text x="20" y="228" font-family="Inter, Segoe UI, sans-serif" font-size="10" fill="#334155">(arguição individual 1 min)</text>
+  </g>
+
+  <!-- Linha vertical tracejada de fronteira -->
+  <line x1="794" y1="82" x2="794" y2="395" stroke="#B45309" stroke-width="2.5" stroke-dasharray="7,5"/>
+  <rect x="752" y="398" width="84" height="22" rx="11" fill="#FEF3C7" stroke="#B45309" stroke-width="1"/>
+  <text x="794" y="413" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" font-weight="700" fill="#92400E">FRONTEIRA</text>
+
+  <!-- Etapa 2: IA Aplicada -->
+  <g transform="translate(810, 130)">
+    <rect width="124" height="250" rx="12" fill="#FFFBEB" stroke="#B45309" stroke-width="2" stroke-dasharray="5,3"/>
+    <rect width="124" height="52" rx="10" fill="#B45309"/>
+    <rect y="40" width="124" height="12" fill="#B45309"/>
+    <text x="12" y="22" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FEF3C7">ETAPA 2</text>
+    <text x="12" y="40" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">IA Aplicada</text>
+
+    <text x="12" y="78" font-family="Kanit, Inter, sans-serif" font-size="12.5" font-weight="700" fill="#92400E">Rotinas de TI</text>
+    <text x="12" y="106" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#334155">• Suporte técnico</text>
+    <text x="12" y="128" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#334155">• Planilhas</text>
+    <text x="12" y="150" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#334155">• Documentação</text>
+    <text x="12" y="172" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#334155">• Análise de logs</text>
+    <text x="12" y="194" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#334155">• Segurança</text>
+    <text x="12" y="210" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#334155">  operacional</text>
+  </g>
+
+  <!-- Rodapé acessível -->
+  <text x="28" y="432" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#64748B">EPTech · Tech Education 3.0 · Rótulos textuais explícitos (DUA) · Pré-requisitos Etapa 1: leitura crítica, tabelas simples e uso básico de navegador.</text>
+</svg>

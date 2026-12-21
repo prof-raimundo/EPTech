@@ -132,7 +132,8 @@
         "Segmento 1 — 10 minutos (20% da aula): Bloco em azul-acinzentado intitulado \"Categorias Iniciais\". Exibe três ícones rotulados: estrela (Recomendar), olho/microfone (Reconhecer) e seta de previsão (Prever), formando o Quadro de Categorias.",
         "Segmento 2 — 25 minutos (50% da aula — maior bloco): Bloco central em verde institucional intitulado \"Investigação em Grupo\". Representa o fluxo em 3 passos: Escolher 3 serviços → Identificar função → Indicar dado de entrada, gerando o Painel de Serviços e Funções.",
         "Segmento 3 — 15 minutos (30% da aula): Bloco final em verde-água intitulado \"Plenária Crítica\". Mostra dois pratos de uma balança: Benefícios e Comodidades de um lado, Dependência Algorítmica do outro, consolidando a visão crítica antes da missão para a Aula 04."
-      ]
+      ],
+      "midia": "./media/introdia/aula-03-rv-01.svg"
     },
     {
       "tipo": "heading",
@@ -238,7 +239,8 @@
         "Faixa 2 — Aplicativo de Mapas: Entrada: ícone de GPS e carros em movimento (\"Localização e histórico da via\") → Função: selo textual \"PREDIÇÃO\" → Saída: rota destacada com aviso \"Trânsito lento — +12 min\".",
         "Faixa 3 — Teclado do Celular e Áudio: Entrada: ícone de palavras digitadas (\"Contexto da frase\") ou microfone (\"Voz\") → Função: selo textual \"PREDIÇÃO / RECONHECIMENTO\" → Saída: barra de sugestões com a próxima palavra ou texto transcrito.",
         "Acessibilidade (DUA): Cada faixa possui rótulos textuais completos, ícones de alto contraste e bordas diferenciadas, permitindo compreensão integral em impressão monocromática e por leitores de tela."
-      ]
+      ],
+      "midia": "./media/introdia/aula-03-rv-02.jpg"
     },
     {
       "tipo": "box",
@@ -274,7 +276,8 @@
         "Estrutura visual: Quadro comparativo em duas colunas simétricas ligadas por uma barra central de equilíbrio intitulada \"Supervisão e Escolha Humana\".",
         "Coluna Esquerda — \"Benefícios e Comodidades\": Lista três ganhos claros: (1) Agilidade na busca de rotas, textos e conteúdos; (2) Personalização de serviços conforme o contexto; (3) Apoio à acessibilidade (transcrição de voz e sugestão de escrita).",
         "Coluna Direita — \"Riscos da Dependência Algorítmica\": Lista três alertas: (1) Redução da autonomia quando o usuário aceita recomendações sem critério; (2) Limitação de repertório ao ver apenas conteúdos semelhantes aos anteriores; (3) Coleta contínua de dados de navegação para alimentar os modelos."
-      ]
+      ],
+      "midia": "./media/introdia/aula-03-rv-03.svg"
     },
     {
       "tipo": "heading",

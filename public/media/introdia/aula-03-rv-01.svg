@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" role="img" aria-labelledby="title desc">
+  <title id="title">Infográfico 1 — Anatomia dos 50 Minutos da Aula 03</title>
+  <desc id="desc">Barra horizontal proporcional da Aula 03: 10 minutos (20%) Categorias Iniciais, 25 minutos (50%) Investigação em Grupo em 3 passos e 15 minutos (30%) Plenária Crítica.</desc>
+  <defs>
+    <marker id="arr3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,1 L9,5 L0,9 z" fill="#0F172A"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="390" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect width="960" height="62" rx="16" fill="#0F172A"/>
+  <rect y="46" width="960" height="16" fill="#0F172A"/>
+  <text x="28" y="28" font-family="Kanit, Inter, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Fluxo Cronológico — Aula 03: IA no Cotidiano (50 min)</text>
+  <text x="28" y="47" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#CBD5E1">Da teoria das três funções à investigação coletiva e ao debate crítico em plenária</text>
+
+  <!-- Barra proporcional: 20% = 180, 50% = 448, 30% = 264 -->
+  <g transform="translate(28, 86)">
+    <rect x="0" y="0" width="180" height="52" rx="10" fill="#465564"/>
+    <text x="90" y="22" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="13" font-weight="700" fill="#FFFFFF">10 min (20%)</text>
+    <text x="90" y="40" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#E2E8F0">Categorias Iniciais</text>
+
+    <rect x="186" y="0" width="448" height="52" rx="10" fill="#008241"/>
+    <text x="410" y="22" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="13.5" font-weight="700" fill="#FFFFFF">25 min (50% — Maior Bloco)</text>
+    <text x="410" y="40" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#D1FAE5">Investigação em Grupo (Mapeamento de 3 Serviços)</text>
+
+    <rect x="640" y="0" width="264" height="52" rx="10" fill="#0F766E"/>
+    <text x="772" y="22" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="13" font-weight="700" fill="#FFFFFF">15 min (30%)</text>
+    <text x="772" y="40" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#CCFBF1">Plenária Crítica</text>
+  </g>
+
+  <g transform="translate(28, 162)">
+    <!-- Segmento 1 -->
+    <rect x="0" y="0" width="264" height="184" rx="12" fill="#FFFFFF" stroke="#465564" stroke-width="2"/>
+    <rect x="14" y="14" width="122" height="22" rx="11" fill="#465564"/>
+    <text x="75" y="29" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FFFFFF">SEGMENTO 1 · 10 MIN</text>
+    <text x="14" y="56" font-family="Kanit, Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Categorias Iniciais</text>
+
+    <rect x="14" y="68" width="236" height="22" rx="6" fill="#EFF6FF"/><text x="24" y="83" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#1E40AF">★ Recomendar conteúdos</text>
+    <rect x="14" y="96" width="236" height="22" rx="6" fill="#F0FDFA"/><text x="24" y="111" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#115E59">◎ Reconhecer voz, imagem, texto</text>
+    <rect x="14" y="124" width="236" height="22" rx="6" fill="#ECFDF5"/><text x="24" y="139" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#006834">↗ Prever texto, rotas e padrões</text>
+    <text x="14" y="168" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" font-weight="600" fill="#465564">Saída: Quadro de Categorias</text>
+
+    <line x1="266" y1="92" x2="294" y2="92" stroke="#0F172A" stroke-width="2" marker-end="url(#arr3)"/>
+
+    <!-- Segmento 2 -->
+    <rect x="298" y="0" width="308" height="184" rx="12" fill="#FFFFFF" stroke="#008241" stroke-width="2"/>
+    <rect x="312" y="14" width="128" height="22" rx="11" fill="#008241"/>
+    <text x="376" y="29" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FFFFFF">SEGMENTO 2 · 25 MIN</text>
+    <text x="312" y="56" font-family="Kanit, Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Investigação em Grupo</text>
+
+    <rect x="312" y="68" width="280" height="26" rx="6" fill="#ECFDF5" stroke="#6EE7B7"/>
+    <text x="322" y="85" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#006834">1. Escolher 3 serviços digitais reais</text>
+    <rect x="312" y="100" width="280" height="26" rx="6" fill="#ECFDF5" stroke="#6EE7B7"/>
+    <text x="322" y="117" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#006834">2. Identificar a função da IA</text>
+    <rect x="312" y="132" width="280" height="26" rx="6" fill="#ECFDF5" stroke="#6EE7B7"/>
+    <text x="322" y="149" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#006834">3. Indicar o dado de entrada</text>
+    <text x="312" y="174" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" font-weight="600" fill="#006834">Produto: Painel de Serviços e Funções</text>
+
+    <line x1="608" y1="92" x2="636" y2="92" stroke="#0F172A" stroke-width="2" marker-end="url(#arr3)"/>
+
+    <!-- Segmento 3 -->
+    <rect x="640" y="0" width="264" height="184" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+    <rect x="654" y="14" width="128" height="22" rx="11" fill="#0F766E"/>
+    <text x="718" y="29" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FFFFFF">SEGMENTO 3 · 15 MIN</text>
+    <text x="654" y="56" font-family="Kanit, Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Plenária Crítica</text>
+
+    <rect x="654" y="70" width="236" height="36" rx="8" fill="#ECFDF5" stroke="#008241"/>
+    <text x="664" y="86" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" font-weight="700" fill="#006834">Prato A: Benefícios e Comodidades</text>
+    <text x="664" y="100" font-family="Inter, Segoe UI, sans-serif" font-size="10" fill="#334155">Agilidade, personalização e acessibilidade</text>
+
+    <rect x="654" y="114" width="236" height="36" rx="8" fill="#FFFBEB" stroke="#B45309"/>
+    <text x="664" y="130" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" font-weight="700" fill="#92400E">Prato B: Dependência Algorítmica</text>
+    <text x="664" y="144" font-family="Inter, Segoe UI, sans-serif" font-size="10" fill="#334155">Uso passivo e limitação de repertório</text>
+
+    <text x="654" y="170" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" font-weight="600" fill="#115E59">Ponte: Missão para a Aula 04</text>
+  </g>
+
+  <text x="28" y="372" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#64748B">Total da Aula 03: 50 minutos (10 + 25 + 15) · EPTech — Tech Education 3.0</text>
+</svg>

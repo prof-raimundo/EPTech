@@ -131,7 +131,8 @@
         "Bloco 1 — 10 minutos (20% da aula): Segmento em azul-acinzentado intitulado 'Problematização: Mito ou Verdade?'. Mostra o docente lendo 4 manchetes sensacionalistas e a turma votando inicialmente com as mãos ou cartões.",
         "Bloco 2 — 22 minutos (44% da aula — maior bloco): Segmento em verde institucional intitulado 'Análise Crítica em Duplas'. Representa duas pessoas examinando fichas impressas com as 4 afirmações, sublinhando exageros e listando evidências técnicas.",
         "Bloco 3 — 18 minutos (36% da aula): Segmento em verde-água intitulado 'Sistematização e Ponte para o Módulo 2'. Mostra a síntese individual por escrito e uma seta apontando para a Aula 05 (Origem da IA, 1950)."
-      ]
+      ],
+      "midia": "./media/introdia/aula-04-rv-01.svg"
     },
     {
       "tipo": "heading",
@@ -174,7 +175,8 @@
         "Painel esquerdo — 'A Ilusão da Empatia': Mostra a tela de um celular com o balão de chat exibindo a frase 'Eu sinto muito'. Ao redor, um balão pontilhado com o selo 'Mito' sugere um coração humano, representando a interpretação equivocada de que o programa tem emoções.",
         "Painel direito — 'A Realidade Técnica': Mostra o interior esquemático do sistema computacional sem rosto nem coração: um fluxo simples 'Texto de entrada → Análise de padrões em dados de treino → Cálculo de palavras prováveis → Saída: Eu sinto muito'. Uma tarja inferior resume: 'Geração probabilística adequada ao contexto, sem consciência nem sentimento'.",
         "Acessibilidade (DUA): Contornos nítidos, alto contraste e uso de rótulos textuais ('Mito' e 'Evidência Técnica') para garantir leitura clara mesmo em impressão em preto e branco ou por leitores de tela."
-      ]
+      ],
+      "midia": "./media/introdia/aula-04-rv-02.jpg"
     },
     {
       "tipo": "heading",
@@ -372,7 +374,8 @@
         "Degrau 3 (Aula 03 — IA no Cotidiano): Mapeamento de funções de recomendação, reconhecimento e predição com seus dados de entrada.",
         "Degrau 4 (Aula 04 — Mitos e Verdades): Filtro crítico contra a antropomorfização, separando cálculo estatístico de consciência humana.",
         "Transição à direita (Aula 05 — Origem da IA): Mostra que, superados os mitos, o estudante está pronto para situar a IA como campo científico cumulativo desde a década de 1950."
-      ]
+      ],
+      "midia": "./media/introdia/aula-04-rv-03.svg"
     },
     {
       "tipo": "heading",

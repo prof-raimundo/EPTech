@@ -11,6 +11,7 @@ from docx.text.paragraph import Paragraph
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DISCIPLINAS_DIR = ROOT_DIR / "disciplinas"
 OUTPUT_CONTENT_DIR = ROOT_DIR / "src" / "content"
+PUBLIC_MEDIA_DIR = ROOT_DIR / "public" / "media"
 AUDIT_REPORT_PATH = ROOT_DIR / "audit-report.md"
 
 AUTORIA_PADRAO = {
@@ -1155,6 +1156,22 @@ def consolidate_referencias(all_refs: list) -> list:
     return sorted(seen.values(), key=lambda s: norm(s))
 
 
+def attach_visual_media(disc_id: str, aula_order: int, parsed: dict) -> None:
+    media_dir = PUBLIC_MEDIA_DIR / disc_id
+    if not media_dir.exists():
+        return
+    rv_idx = 0
+    for bloco in parsed.get("blocos", []):
+        if bloco.get("tipo") == "recurso-visual":
+            rv_idx += 1
+            stem = f"aula-{aula_order:02d}-rv-{rv_idx:02d}"
+            for ext in (".svg", ".webp", ".png", ".jpg", ".jpeg"):
+                candidate = media_dir / f"{stem}{ext}"
+                if candidate.exists():
+                    bloco["midia"] = f"./media/{disc_id}/{stem}{ext}"
+                    break
+
+
 def find_modulo_for_aula(curso_meta: dict, order: int):
     for mod in curso_meta.get("modulos", []):
         ini = mod.get("aula_inicio")
@@ -1219,6 +1236,7 @@ def main():
 
         for idx, docx_file, parsed in parsed_aulas:
             parsed["referencias"] = consolidated_refs if idx == last_idx else []
+            attach_visual_media(disc_dir.name, idx, parsed)
             out_json = disc_out_dir / f"aula-{idx:02d}.json"
             out_json.write_text(json.dumps(parsed, ensure_ascii=False, indent=2), encoding="utf-8")
 

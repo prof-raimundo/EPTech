@@ -91,6 +91,7 @@ export interface RecursoVisualBlock {
   secao: string;
   titulo: string;
   detalhes: string[];
+  midia?: string;
 }
 
 export type AulaBloco =
