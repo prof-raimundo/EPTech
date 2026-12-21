@@ -24,7 +24,11 @@ Plataforma web estática de **Material Didático Digital Interativo** para o Ens
   - Cartões diagramáticos para infográficos/ilustrações e acordeões acessíveis de **Descrição Textual Detalhada (DUA)**.
   - **Autoavaliação** interativa persistida por aula no `localStorage`.
   - **Quiz Interativo** com gabarito comentado expansível individualmente e botão global *Revelar / Ocultar Todos os Gabaritos*.
+- **Recursos Visuais Híbridos (SVG + Ilustrações IA):** infográficos, mapas conceituais e fluxogramas em **SVG vetorial** (texto nítido no A4) combinados com ilustrações educativas sem texto embutido, lightbox de ampliação e acordeão **Descrição Textual Detalhada (DUA)**.
+- **Referências Consolidadas:** todas as referências bibliográficas e documentais da disciplina são deduplicadas automaticamente e compiladas ao final da última aula (Aula 40).
 - **Modo de Impressão A4 (`@media print`):** oculta barras de navegação, força modo claro de alto contraste, evita quebras no meio de caixas/tabelas/questões, expande automaticamente gabaritos e descrições DUA e inclui os créditos autorais no cabeçalho e rodapé impresso.
+
+> **Documentação de Padrões e Replicação:** todas as decisões arquiteturais, editoriais, visuais (padrão híbrido SVG + ilustrações) e o checklist completo para adicionar novas disciplinas ao portal estão documentados em [`docs/PADRAO-REPLICACAO-DISCIPLINAS.md`](./docs/PADRAO-REPLICACAO-DISCIPLINAS.md).
 
 ---
 
@@ -32,22 +36,26 @@ Plataforma web estática de **Material Didático Digital Interativo** para o Ens
 
 ```text
 EPTech/
-├── .github/workflows/deploy.yml   # Build e deploy automático no GitHub Pages
+├── .github/workflows/deploy.yml            # Build e deploy automático no GitHub Pages
+├── docs/
+│   └── PADRAO-REPLICACAO-DISCIPLINAS.md    # Decisões arquiteturais e guia de replicação
 ├── disciplinas/
 │   └── introdia/
-│       ├── curso.json             # Metadados da disciplina e dos 4 módulos
-│       └── aulas-docx/            # 40 guias originais em Word (.docx)
+│       ├── curso.json                      # Metadados da disciplina e dos 4 módulos
+│       └── aulas-docx/                     # 40 guias originais em Word (.docx)
+├── public/
+│   └── media/introdia/                     # Infográficos SVG e ilustrações educativas
 ├── scripts/
-│   └── build_curriculum.py        # Pipeline de ingestão semântica DOCX -> JSON + auditoria
+│   └── build_curriculum.py                 # Pipeline semântico DOCX -> JSON + mídia + auditoria
 ├── src/
-│   ├── content/                   # JSONs normalizados (catalogo.json, index.json, aula-01..40.json)
-│   ├── components/                # Componentes UI, DUA, Quiz, Busca Ctrl+K, Topbar, Sidebar, TOC
-│   ├── pages/                     # HomePage e LessonPage
-│   ├── lib/                       # Carregamento, busca e persistência localStorage
-│   ├── types/                     # Tipagens TypeScript do currículo
-│   └── index.css                  # Tokens Tech Education 3.0 e regras @media print A4
-├── audit-report.md                # Relatório de conformidade das 40 aulas
-└── vite.config.ts                 # Build estático compatível com GitHub Pages (base: './')
+│   ├── content/                            # JSONs normalizados (catalogo.json, index.json, aula-01..40.json)
+│   ├── components/                         # Componentes UI, DUA, Quiz, Busca Ctrl+K, Topbar, Sidebar, TOC
+│   ├── pages/                              # HomePage e LessonPage
+│   ├── lib/                                # Carregamento, busca e persistência localStorage
+│   ├── types/                              # Tipagens TypeScript do currículo
+│   └── index.css                           # Tokens Tech Education 3.0 e regras @media print A4
+├── audit-report.md                         # Relatório de conformidade das 40 aulas
+└── vite.config.ts                          # Build estático compatível com GitHub Pages (base: './')
 ```
 
 ---
