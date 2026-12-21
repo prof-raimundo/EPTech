@@ -1,0 +1,601 @@
+{
+  "arquivo_origem": "13-guia-estudo-aula.docx",
+  "ordem": 13,
+  "slug": "aula-13",
+  "titulo": "Aula 13: Ética em IA",
+  "modulo": 3,
+  "modulo_titulo": "Ética, Sociedade, Privacidade e Mundo do Trabalho",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Curso / Eixo Tecnológico": "Técnico em Informática (Ensino Médio Integrado à EPT) — Eixo Informação e Comunicação",
+    "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da trilha de IA)",
+    "Tema Central e Conteúdo": "Aplicação dos princípios de transparência, justiça e supervisão humana em sistemas de IA",
+    "Conhecimentos Prévios": "Dados e decisões automatizadas (Módulo 2 — Aulas 09 a 12)",
+    "Competência / Habilidade": "H3-PPC (validar código no PPC): cidadania digital, ética aplicada e pensamento crítico sobre o trabalho"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Abertura: Por Que Sistemas Inteligentes Exigem Critérios Éticos?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura: Por Que Sistemas Inteligentes Exigem Critérios Éticos?",
+      "texto": "Quando um aplicativo escolar, uma plataforma de seleção de vagas ou um sistema de crédito toma uma decisão automatizada, ele não age por vontade própria nem possui consciência moral. Por trás de cada recomendação, pontuação ou recusa existem escolhas humanas sobre quais dados foram coletados, como o modelo foi treinado e quem acompanha os resultados."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura: Por Que Sistemas Inteligentes Exigem Critérios Éticos?",
+      "texto": "A Aula 13 inaugura o Módulo 3 — Ética, Sociedade, Privacidade e Mundo do Trabalho (Semanas 7 a 10, Aulas 13 a 20). Depois de compreender nos Módulos 1 e 2 o que é Inteligência Artificial (IA), como ela se diferencia da automação por regras fixas e como aprende padrões a partir de dados, você agora dá um passo decisivo: avaliar quem ganha, quem perde e quem responde quando sistemas automatizados interferem na vida das pessoas."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Abertura: Por Que Sistemas Inteligentes Exigem Critérios Éticos?",
+      "conteudo": "SITUAÇÃO-PROBLEMA DO MÓDULO 3 Se sistemas de Inteligência Artificial (IA) refletem dados humanos e escolhas de projeto, quem responde por vieses, invasão de privacidade e mudanças no trabalho?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura: Por Que Sistemas Inteligentes Exigem Critérios Éticos?",
+      "texto": "Conforme as Diretrizes Institucionais para Materiais Didáticos da EPT, este guia apoia seus três momentos de estudo: antes da aula (para retomar o que você aprendeu sobre dados no Módulo 2), durante a aula (como apoio à análise dos 3 dilemas éticos em grupo) e após a aula (para consolidar conceitos e se preparar para o tema de viés algorítmico da Aula 14)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. O Lugar da Aula 13 no Módulo 3 e Seus Objetivos"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. O Lugar da Aula 13 no Módulo 3 e Seus Objetivos",
+      "texto": "O Módulo 3 ocupa 8 aulas (Semanas 7 a 10) e articula fundamentos técnicos de IA com questões de cidadania digital, legislação brasileira de proteção de dados (LGPD) e mundo do trabalho. A Aula 13 estabelece a base conceitual de princípios éticos que será aplicada nas auditorias de viés, privacidade e responsabilidade das aulas seguintes."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "2. O Lugar da Aula 13 no Módulo 3 e Seus Objetivos",
+      "legenda": "Tabela 1 — Percurso do Módulo 3: Da Ética em IA ao Projeto de Vida (Aulas 13 a 20)",
+      "cabecalho": [
+        "Semana / Aula",
+        "Título da Aula",
+        "Foco Central da Aprendizagem"
+      ],
+      "linhas": [
+        [
+          "S07 • Aula 13 (Hoje)",
+          "Ética em IA",
+          "Aplicar princípios de transparência, justiça e supervisão humana na análise de 3 dilemas éticos."
+        ],
+        [
+          "S07 • Aula 14",
+          "Viés algorítmico",
+          "Auditar caso real identificando como dados históricos desiguais geram distorções e danos sociais."
+        ],
+        [
+          "S08 • Aula 15",
+          "Privacidade e dados",
+          "Avaliar coleta excessiva e desvio de finalidade em aplicativos à luz da LGPD."
+        ],
+        [
+          "S08 • Aula 16",
+          "Responsabilidade humana",
+          "Debater deveres éticos e legais de criadores, instituições adotantes e usuários."
+        ],
+        [
+          "S09 • Aula 17",
+          "IA e profissões",
+          "Distinguir automação de tarefas específicas da extinção integral de profissões."
+        ],
+        [
+          "S09 • Aula 18",
+          "Carreiras e dados",
+          "Reconhecer funções emergentes e competências duráveis ligadas a dados, curadoria e auditoria."
+        ],
+        [
+          "S10 • Aula 19",
+          "IA e formação técnica",
+          "Conectar o letramento crítico em IA ao perfil do Técnico em Informática (sem sobrepor IA Aplicada)."
+        ],
+        [
+          "S10 • Aula 20",
+          "Projeto de vida e IA",
+          "Elaborar roteiro individual de formação contínua e postura cidadã diante da IA."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. O Lugar da Aula 13 no Módulo 3 e Seus Objetivos",
+      "texto": "Fonte: Elaboração própria, com base no Currículo da Disciplina — Introdução à Inteligência Artificial (v2.0)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. O Lugar da Aula 13 no Módulo 3 e Seus Objetivos",
+      "texto": "Como mostra a Tabela 1, a Aula 13 funciona como a porta de entrada ética do Módulo 3: sem entender transparência, justiça e supervisão humana hoje, não é possível auditar um caso de viés na Aula 14 nem atribuir responsabilidades na Aula 16. Para alcançar essa base, a Aula 13 define três objetivos observáveis de aprendizagem:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. O Lugar da Aula 13 no Módulo 3 e Seus Objetivos",
+      "texto": "1. Explicar princípios éticos essenciais: transparência, justiça, privacidade e supervisão humana."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. O Lugar da Aula 13 no Módulo 3 e Seus Objetivos",
+      "texto": "2. Analisar dilemas éticos concretos envolvendo sistemas inteligentes no cotidiano e no mundo do trabalho."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. O Lugar da Aula 13 no Módulo 3 e Seus Objetivos",
+      "texto": "3. Argumentar por escrito com base em critérios éticos explícitos, propondo regras de controle."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "2. O Lugar da Aula 13 no Módulo 3 e Seus Objetivos",
+      "titulo": "Infográfico 1 — Os Pilares Éticos da IA e sua Conexão com o Módulo 3 (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: Da Técnica à Responsabilidade: Como os Princípios Éticos Sustentam o Módulo 3",
+        "Função Pedagógica: Relacionar os princípios éticos trabalhados na Aula 13 às etapas seguintes de auditoria de viés, LGPD, responsabilidade humana e futuro do trabalho.",
+        "Fonte: Elaboração própria, alinhada ao Currículo da Disciplina (v2.0) e ao Anexo K.10 das Diretrizes Institucionais EPT (v1.0).",
+        "• Estrutura visual geral: Diagrama em formato de ponte horizontal com quatro pilares verticais de sustentação, usando paleta institucional em alto contraste (azul-acinzentado, verde institucional, verde-água e laranja) e rótulos textuais explícitos que não dependem apenas da cor.",
+        "• Base da ponte (Conhecimento prévio do Módulo 2): Faixa inferior rotulada 'Dados → Modelo → Decisão (Aulas 09–12)', lembrando ao estudante que modelos de Aprendizado de Máquina refletem a qualidade e os limites dos dados usados no treino.",
+        "• Pilar 1 — Transparência: Ícone de lupa e documento aberto. Texto-chave: 'Saber quando um sistema de IA está decidindo e por quais critérios'. Conecta-se à recusa explicada em seleções e serviços.",
+        "• Pilar 2 — Justiça: Ícone de balança equilibrada. Texto-chave: 'Evitar favorecimentos ou prejuízos sistemáticos a grupos'. Prepara diretamente a auditoria de viés algorítmico da Aula 14.",
+        "• Pilar 3 — Privacidade: Ícone de cadeado e escudo. Texto-chave: 'Coletar apenas dados necessários e com finalidade clara'. Prepara a análise de permissões e LGPD da Aula 15.",
+        "• Pilar 4 — Supervisão Humana: Ícone de pessoa diante de painel de controle. Texto-chave: 'Manter humanos no comando, revisando falhas e respondendo pelas decisões'. Prepara o debate da Aula 16.",
+        "• Tabuleiro superior (Destino): Seta para a direita indicando a aplicação prática no Projeto Integrador Social (Módulo 4), onde todo protótipo precisará comprovar ética e privacidade."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Roteiro Cronológico dos 50 Minutos da Aula 13"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Roteiro Cronológico dos 50 Minutos da Aula 13",
+      "texto": "Os 50 minutos da Aula 13 são distribuídos em três etapas flexíveis que privilegiam a discussão em grupo e a argumentação escrita (25 minutos dedicados ao estudo de dilemas). A Tabela 2 detalha o papel do professor e a sua atuação em cada momento."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "3. Roteiro Cronológico dos 50 Minutos da Aula 13",
+      "legenda": "Tabela 2 — Roteiro cronológico da Aula 13 (Total: 50 minutos)",
+      "cabecalho": [
+        "Etapa e Duração",
+        "O que o Professor Faz",
+        "O que Você e os Colegas Fazem",
+        "Estratégia e Produto Esperado"
+      ],
+      "linhas": [
+        [
+          "Etapa 1 (10 min)",
+          "Apresenta os 3 princípios éticos fundamentais em IA (transparência, justiça e supervisão humana).",
+          "Relacionam os princípios com situações do ambiente escolar e cotidiano.",
+          "Exposição dialogada; construção do Quadro de princípios."
+        ],
+        [
+          "Etapa 2 (25 min)",
+          "Orienta a análise de 3 dilemas éticos em grupos, com apoio das fichas impressas.",
+          "Avaliam quem ganha, quem perde e o que falta de transparência em cada dilema.",
+          "Estudo de dilemas em grupo; preenchimento das Fichas de dilemas."
+        ],
+        [
+          "Etapa 3 (15 min)",
+          "Promove síntese coletiva das análises e encaminha a produção do texto reflexivo.",
+          "Redigem posicionamento individual fundamentado em critérios éticos.",
+          "Plenária e síntese; entrega do Texto reflexivo."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Roteiro Cronológico dos 50 Minutos da Aula 13",
+      "texto": "Fonte: Elaboração própria, com base no Planejamento Detalhado da Aula 13 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Roteiro Cronológico dos 50 Minutos da Aula 13",
+      "texto": "Observe na Tabela 2 que a Etapa 2 concentra metade do tempo da aula (25 de 50 minutos) porque ética aplicada se aprende analisando conflitos reais de interesse, e não apenas memorizando definições. O Infográfico 2 representa essa distribuição temporal em formato acessível."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Roteiro Cronológico dos 50 Minutos da Aula 13",
+      "titulo": "Infográfico 2 — Fluxo dos 50 Minutos da Aula 13 (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: Anatomia da Aula 13: Dos Princípios Éticos ao Texto Reflexivo em 50 Minutos",
+        "Função Pedagógica: Orientar a gestão do tempo pelo estudante durante a aula, sinalizando a transição da escuta ativa para o debate em grupo e a escrita individual.",
+        "Fonte: Elaboração própria, baseada no roteiro cronológico da Aula 13 (Currículo da Disciplina, v2.0).",
+        "• Formato visual: Barra horizontal proporcional dividida em três blocos contínuos que somam 50 minutos, com setas de transição e rótulos de tempo, porcentagem e entregável.",
+        "• Bloco 1 — 10 minutos (20% da aula): Bloco em azul-acinzentado intitulado 'Fundamentação Inicial'. Exibe o Quadro de 3 Princípios (Transparência, Justiça e Supervisão Humana) conectados a exemplos escolares.",
+        "• Bloco 2 — 25 minutos (50% da aula — maior bloco): Bloco central em verde institucional intitulado 'Estudo de 3 Dilemas em Grupo'. Mostra três perguntas-guia em sequência: Quem decide? Quem ganha e quem perde? O que falta de transparência?",
+        "• Bloco 3 — 15 minutos (30% da aula): Bloco final em verde-água intitulado 'Plenária e Texto Reflexivo'. Indica a consolidação individual por escrito (ou alternativa oral/tópicos DUA) aplicando ao menos 2 princípios éticos."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Fundamentos Conceituais: Ética Como Decisão Humana e Mecanismo de Controle"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Fundamentos Conceituais: Ética Como Decisão Humana e Mecanismo de Controle",
+      "texto": "Ética em Inteligência Artificial trata de decisões humanas sobre projeto, dados e uso de sistemas automatizados. Como você estudou no Módulo 2, algoritmos de Aprendizado de Máquina não criam valores próprios: eles ajustam parâmetros a partir de exemplos e objetivos definidos por pessoas e organizações."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Fundamentos Conceituais: Ética Como Decisão Humana e Mecanismo de Controle",
+      "texto": "Para analisar qualquer sistema inteligente com rigor técnico e cidadão, quatro princípios éticos essenciais precisam estar claros:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Fundamentos Conceituais: Ética Como Decisão Humana e Mecanismo de Controle",
+      "texto": "Transparência: significa saber quando um sistema automatizado está decidindo e como ele chegou àquela resposta. Quando um usuário não é informado de que interage com uma IA ou não recebe explicação sobre uma recusa, falta transparência."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Fundamentos Conceituais: Ética Como Decisão Humana e Mecanismo de Controle",
+      "texto": "Justiça: significa garantir que o sistema não favoreça nem prejudique grupos ou pessoas de forma sistemática e injustificada, seja por dados históricos desiguais ou por critérios inadequados de projeto."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Fundamentos Conceituais: Ética Como Decisão Humana e Mecanismo de Controle",
+      "texto": "Privacidade: envolve respeitar os dados pessoais coletados e tratados pelo sistema, utilizando apenas o necessário para uma finalidade clara e legítima (tema que será aprofundado com a LGPD na Aula 15)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Fundamentos Conceituais: Ética Como Decisão Humana e Mecanismo de Controle",
+      "texto": "Supervisão humana: garante que pessoas qualificadas acompanhem, revisem e possam corrigir ou contestar decisões automatizadas, impedindo que a resposta da máquina seja aceita como verdade absoluta."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "4. Fundamentos Conceituais: Ética Como Decisão Humana e Mecanismo de Controle",
+      "conteudo": "ERROS FREQUENTES — Ética Não É Apenas 'Boa Intenção' Um equívoco comum é tratar ética em IA apenas como 'boa intenção' dos desenvolvedores ou usuários, sem mecanismos concretos de controle. Ter boas intenções não impede danos: são necessários critérios verificáveis, registro de testes, explicabilidade para quem é afetado e supervisão humana ativa para corrigir falhas."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Fundamentos Conceituais: Ética Como Decisão Humana e Mecanismo de Controle",
+      "texto": "O planejamento da Aula 13 destaca dois exemplos reais onde a ausência desses princípios gera impacto imediato na vida das pessoas:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Fundamentos Conceituais: Ética Como Decisão Humana e Mecanismo de Controle",
+      "texto": "1. Seleção automática de currículos: uma empresa usa um sistema para filtrar candidatos a emprego. Se o sistema descarta candidatos sem informar quais critérios foram usados ou reproduz preferências históricas injustas de contratações passadas, faltam transparência e justiça."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Fundamentos Conceituais: Ética Como Decisão Humana e Mecanismo de Controle",
+      "texto": "2. Concessão de crédito sem explicação da recusa: um banco utiliza modelo automatizado para aprovar ou negar empréstimos. Quando o pedido é negado sem que o cliente saiba o motivo e sem possibilidade de revisão por um atendente humano, faltam transparência e supervisão humana."
+    },
+    {
+      "tipo": "box",
+      "variante": "dica-profissional",
+      "rotulo": "DICA PROFISSIONAL",
+      "secao": "4. Fundamentos Conceituais: Ética Como Decisão Humana e Mecanismo de Controle",
+      "conteudo": "DICA PROFISSIONAL — Perguntas de Auditoria do Técnico em Informática Diante de qualquer software que tome ou apoie decisões sobre pessoas, faça três perguntas rápidas: (1) Quem decidiu usar esse sistema e com quais dados? (2) Quem é afetado se ele errar? (3) Existe explicação clara e revisão humana disponíveis?"
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. Fundamentos Conceituais: Ética Como Decisão Humana e Mecanismo de Controle",
+      "titulo": "Ilustração 1 — Decisão Opaca ('Caixa-Preta') × Sistema com Critérios Éticos (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: Por Dentro da Decisão Automatizada: Opacidade versus Transparência e Supervisão Humana",
+        "Função Pedagógica: Contrastar um sistema automatizado sem controle ético com um sistema auditável, mostrando o impacto prático sobre o cidadão afetado.",
+        "Fonte: Elaboração própria, fundamentada na Aula 13 (Currículo da Disciplina, v2.0).",
+        "• Composição em cena dupla: Quadro dividido verticalmente em duas cenas lado a lado, com contorno nítido e alto contraste para leitura em impressão preto e branco.",
+        "• Cena A (Esquerda — Selo 'Sem Critérios Éticos'): Uma candidata a emprego e um solicitante de crédito recebem na tela do computador apenas a mensagem 'Solicitação Recusada'. Entre os dados enviados e a resposta existe uma caixa fechada com cadeado e o rótulo 'Critérios ocultos / Sem revisão humana'. Os usuários aparecem sem saber o motivo da recusa nem a quem recorrer.",
+        "• Cena B (Direita — Selo 'Com Transparência, Justiça e Supervisão'): Os mesmos solicitantes visualizam uma tela estruturada com três indicadores claros: (1) 'Aviso: análise apoiada por sistema automatizado' (Transparência); (2) 'Critérios verificados contra distorções' (Justiça); (3) 'Canal aberto para revisão por pessoa responsável' (Supervisão humana). Ao lado da tela, uma profissional humana revisa o caso antes da decisão final.",
+        "• Acessibilidade (DUA): Todas as diferenças entre as cenas são comunicadas por ícones distintos (cadeado fechado vs. documento aberto + revisão humana) e rótulos escritos completos, sem depender exclusivamente de cores."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Mão na Massa: Análise de 3 Dilemas Éticos e Texto Reflexivo"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise de 3 Dilemas Éticos e Texto Reflexivo",
+      "texto": "Na Etapa 2 da Aula 13 (25 minutos), você e seu grupo analisarão 3 dilemas éticos usando fichas impressas. Na Etapa 3 (15 minutos), cada estudante redigirá um Texto Reflexivo individual aplicando pelo menos dois princípios éticos estudados."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise de 3 Dilemas Éticos e Texto Reflexivo",
+      "texto": "Siga os três passos previstos no procedimento oficial da atividade:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise de 3 Dilemas Éticos e Texto Reflexivo",
+      "texto": "1. Ler o dilema: leiam atentamente o cenário da ficha em grupo, identificando qual decisão o sistema automatizado está tomando e com base em quais dados."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise de 3 Dilemas Éticos e Texto Reflexivo",
+      "texto": "2. Identificar os afetados: respondam quem ganha com a automação, quem perde ou corre risco de injustiça e o que falta de transparência."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise de 3 Dilemas Éticos e Texto Reflexivo",
+      "texto": "3. Propor regra ética: definam uma medida prática de transparência, justiça ou supervisão humana e registrem no texto reflexivo individual."
+    },
+    {
+      "tipo": "box",
+      "variante": "conexao-interdisciplinar",
+      "rotulo": "CONEXÃO INTERDISCIPLINAR",
+      "secao": "5. Mão na Massa: Análise de 3 Dilemas Éticos e Texto Reflexivo",
+      "conteudo": "CONEXÃO INTERDISCIPLINAR — Filosofia e Sociologia Esta atividade articula a técnica de computação à Filosofia e à Sociologia ao investigar justiça, transparência e dignidade humana frente à técnica: um sistema eficiente em velocidade pode ser injusto se reduzir pessoas a números sem direito de explicação ou contestação."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "5. Mão na Massa: Análise de 3 Dilemas Éticos e Texto Reflexivo",
+      "legenda": "Tabela 3 — Roteiro de Análise dos 3 Dilemas Éticos da Aula 13 (Ficha de Trabalho)",
+      "cabecalho": [
+        "Dilema Ético (Cenário Simulado)",
+        "Quem Ganha e Quem Pode Perder?",
+        "O Que Falta de Transparência / Justiça?",
+        "Regra Ética Proposta pelo Grupo"
+      ],
+      "linhas": [
+        [
+          "Dilema 1 — Seleção de currículos por IA: Uma empresa filtra 500 currículos automaticamente usando histórico de contratações antigas e rejeita candidatos sem retorno.",
+          "Ganha agilidade na triagem inicial; podem perder candidatos qualificados de perfis sub-representados no histórico.",
+          "Faltam transparência nos critérios de corte e auditoria de justiça nos dados históricos usados.",
+          "(Preencher: ex., informar critérios e exigir revisão humana de amostra)."
+        ],
+        [
+          "Dilema 2 — Concessão de crédito sem explicação: Um aplicativo financeiro nega crédito a um morador de bairro periférico exibindo apenas 'Perfil não aprovado'.",
+          "Ganha padronização rápida; perde o solicitante que não consegue corrigir dados errados nem contestar a recusa.",
+          "Faltam explicação do motivo da recusa (transparência) e canal de revisão humana.",
+          "(Preencher: ex., justificar fatores da negativa e garantir reanálise)."
+        ],
+        [
+          "Dilema 3 — Sistema de alerta de evasão escolar: Um painel escolar marca estudantes como 'alto risco' por faltas passadas sem avisar famílias ou ouvir motivos.",
+          "Ganha visão rápida de registros; pode estigmatizar estudantes que faltaram por motivo de saúde ou transporte.",
+          "Faltam contexto humano (supervisão) e transparência com estudante e família.",
+          "(Preencher: ex., usar alerta só como apoio para conversa acolhedora)."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise de 3 Dilemas Éticos e Texto Reflexivo",
+      "texto": "Fonte: Elaboração própria, alinhada aos exemplos e à atividade da Aula 13 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise de 3 Dilemas Éticos e Texto Reflexivo",
+      "texto": "A Tabela 3 mostra que o mesmo roteiro de perguntas ('quem decide?', 'quem é afetado?', 'o que falta de transparência?') permite transformar qualquer notícia ou caso de software em uma análise ética estruturada."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "Critérios de Avaliação e Alternativas Acessíveis (DUA)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise de 3 Dilemas Éticos e Texto Reflexivo",
+      "texto": "O instrumento avaliativo da Aula 13 é a análise ética expressa no seu Texto Reflexivo individual (evidência de aprendizagem). Para atender aos critérios de desempenho, seu registro deve:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise de 3 Dilemas Éticos e Texto Reflexivo",
+      "texto": "Aplicar pelo menos 2 princípios éticos (transparência, justiça, privacidade ou supervisão humana) com clareza e sem jargão vazio."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise de 3 Dilemas Éticos e Texto Reflexivo",
+      "texto": "Argumentar de forma fundamentada, respondendo quem decide, quem é afetado e qual regra ética evitaria o dano observado."
+    },
+    {
+      "tipo": "box",
+      "variante": "atencao",
+      "rotulo": "ATENÇÃO",
+      "secao": "5. Mão na Massa: Análise de 3 Dilemas Éticos e Texto Reflexivo",
+      "conteudo": "ATENÇÃO — Alternativa Offline e Acessibilidade (DUA) Toda a atividade funciona 100% offline com fichas de dilemas impressas. Seguindo os princípios do Desenho Universal para a Aprendizagem (DUA), estudantes que preferirem ou necessitarem podem realizar a atividade por meio de discussão oral em grupo acompanhada de registro em tópicos curtos no caderno."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Missão Pós-Aula e Preparação para a Aula 14"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Missão Pós-Aula e Preparação para a Aula 14",
+      "texto": "Na próxima aula — Aula 14 (Semana 07 • Módulo 3): Viés Algorítmico —, você passará da análise de princípios éticos para a auditoria de um caso real de distorção em dados históricos."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Missão Pós-Aula e Preparação para a Aula 14",
+      "texto": "Sua missão antes da Aula 14: Observar como desigualdades presentes nos dados do dia a dia (por exemplo, quem aparece mais ou menos em fotos, cadastros ou históricos de seleção) podem gerar viés algorítmico quando esses dados alimentam um sistema de IA. Anote 1 exemplo ou dúvida no caderno para trazer à Aula 14."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Autoavaliação e Síntese da Aula 13"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Autoavaliação e Síntese da Aula 13",
+      "texto": "Antes de resolver o quiz, confira se você consegue responder 'sim' aos quatro pontos de verificação abaixo (Diretrizes Institucionais EPT, Seção 21.1):"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Autoavaliação e Síntese da Aula 13",
+      "texto": "Síntese da Aula 13: A Aula 13 inaugura o Módulo 3 mostrando que sistemas de Inteligência Artificial materializam escolhas humanas de projeto, dados e uso. Ao aplicar os princípios de transparência, justiça, privacidade e supervisão humana em dilemas reais e formular regras claras de controle, você constrói a base crítica necessária para auditar vieses algorítmicos na Aula 14."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "10. Questões de Discussão e Síntese"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "As cinco questões abertas abaixo não possuem gabarito único e servem para aprofundar o diálogo em grupo:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "1. Em uma seleção de estágio ou primeiro emprego para técnicos em informática, você consideraria justo ser avaliado apenas por um software sem saber quais critérios foram pontuados? Por quê?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "2. Que diferença prática existe entre uma escola usar um painel de IA para 'punir automaticamente' faltas e usar o mesmo painel sob supervisão humana para oferecer apoio pedagógico?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "3. Se um sistema de crédito nega um pedido sem explicar o motivo, como a falta de transparência afeta o direito do cidadão de corrigir uma informação incorreta sobre si mesmo?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "4. Por que dizer que 'o algoritmo errou sozinho' esconde decisões humanas tomadas durante o projeto, a coleta de dados ou a implantação do sistema?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "5. Pensando no Projeto Integrador Social que você construirá no Módulo 4, qual princípio ético da Aula 13 (transparência, justiça, privacidade ou supervisão humana) você considera mais desafiador de garantir na prática?"
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Recordação) Qual módulo do curso é iniciado na Aula 13 e qual é a sua situação-problema orientadora?"
+    },
+    {
+      "numero": 2,
+      "texto": "(Recordação) Quais são os quatro princípios éticos essenciais citados nos objetivos da Aula 13?"
+    },
+    {
+      "numero": 3,
+      "texto": "(Compreensão) De acordo com a fundamentação conceitual da Aula 13, o que significa 'transparência' em um sistema de Inteligência Artificial?"
+    },
+    {
+      "numero": 4,
+      "texto": "(Compreensão) Por que o planejamento da Aula 13 afirma que tratar a ética em IA apenas como 'boa intenção' é um equívoco conceitual?"
+    },
+    {
+      "numero": 5,
+      "texto": "(Aplicação a cenário) Cite os dois exemplos práticos previstos no planejamento da Aula 13 em que sistemas automatizados podem prejudicar pessoas por falta de explicação ou justiça."
+    },
+    {
+      "numero": 6,
+      "texto": "(Compreensão de roteiro) No roteiro cronológico de 50 minutos da Aula 13, quanto tempo dura a Etapa 2 e o que os estudantes devem avaliar nos 3 dilemas éticos?"
+    },
+    {
+      "numero": 7,
+      "texto": "(Análise) Na análise de um dilema ético sobre recusa automática de crédito, por que a presença de 'supervisão humana' é indispensável mesmo quando o modelo estatístico é rápido?"
+    },
+    {
+      "numero": 8,
+      "texto": "(Aplicação / Critério avaliativo) Para que o Texto Reflexivo individual da Aula 13 atenda aos critérios de avaliação, quantos princípios éticos devem ser aplicados no mínimo e quais perguntas orientam a intervenção pedagógica?"
+    },
+    {
+      "numero": 9,
+      "texto": "(Integração interdisciplinar / DUA) Como a Aula 13 integra Filosofia e Sociologia e qual alternativa acessível (DUA) é prevista para estudantes na atividade?"
+    },
+    {
+      "numero": 10,
+      "texto": "(Conexão pós-aula) Qual é a atividade de consolidação proposta ao final da Aula 13 e como ela prepara você para a Aula 14?"
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "Módulo 3 e situação-problema: A Aula 13 inicia o Módulo 3 — Ética, Sociedade, Privacidade e Mundo do Trabalho (Semanas 7 a 10, Aulas 13 a 20), orientado pela pergunta: 'Se sistemas de IA refletem dados humanos e escolhas de projeto, quem responde por vieses, invasão de privacidade e mudanças no trabalho?'"
+    },
+    {
+      "numero": 2,
+      "texto": "Princípios éticos essenciais: Transparência, justiça, privacidade e supervisão humana."
+    },
+    {
+      "numero": 3,
+      "texto": "Conceito de transparência: Significa saber quando um sistema automatizado está decidindo e como ele chega às suas decisões, em vez de operar de forma oculta."
+    },
+    {
+      "numero": 4,
+      "texto": "Equívoco da 'boa intenção': Porque ética em IA trata de decisões humanas concretas sobre projeto, dados e uso. Sem mecanismos de controle, auditoria e supervisão, boas intenções não evitam discriminação ou erros."
+    },
+    {
+      "numero": 5,
+      "texto": "Exemplos práticos da Aula 13: Uso de sistema automático para selecionar currículos e uso de sistema para conceder ou negar crédito sem explicar o motivo da recusa."
+    },
+    {
+      "numero": 6,
+      "texto": "Etapa 2 (25 minutos): Ocupa metade da aula (25 min) com estudo de 3 dilemas em grupo. Os estudantes avaliam quem ganha, quem perde e o que falta de transparência em cada caso."
+    },
+    {
+      "numero": 7,
+      "texto": "Importância da supervisão humana: Porque sistemas automatizados não possuem compreensão moral nem assumem responsabilidade; a supervisão humana permite revisar casos específicos, corrigir erros e garantir contestação justa."
+    },
+    {
+      "numero": 8,
+      "texto": "Critérios e intervenção pedagógica: O estudante deve aplicar pelo menos 2 princípios éticos com clareza no Texto Reflexivo. Em caso de dúvida, o professor orienta a análise com duas perguntas-guia: 'quem decide?' e 'quem é afetado?'."
+    },
+    {
+      "numero": 9,
+      "texto": "Integração curricular e DUA: Integra Filosofia e Sociologia ao discutir justiça, transparência e dignidade humana frente à técnica. Como alternativa DUA/offline, prevê discussão oral em grupo com registro em tópicos curtos."
+    },
+    {
+      "numero": 10,
+      "texto": "Missão pós-aula e Aula 14: Observar como desigualdades presentes nos dados geram viés algorítmico, preparando diretamente a auditoria de caso real da Aula 14 (Viés algorítmico)."
+    }
+  ],
+  "autoavaliacao": [
+    "Princípios éticos: Consigo explicar com minhas palavras o que significam transparência, justiça, privacidade e supervisão humana em IA?",
+    "Superação de mito ético: Entendo por que a ética em IA exige mecanismos de controle e revisão, e não apenas 'boa intenção'?",
+    "Análise de dilemas: Consigo identificar quem ganha, quem perde e o que falta de transparência em casos como seleção de currículos ou concessão de crédito?",
+    "Texto reflexivo: Redigi meu posicionamento aplicando pelo menos dois princípios éticos e anotando a missão para a Aula 14?"
+  ],
+  "glossario": [
+    {
+      "termo": "Ética em IA",
+      "definicao": "Campo de análise e decisão humana sobre projeto, coleta de dados, transparência, justiça e responsabilidade no uso de sistemas inteligentes."
+    },
+    {
+      "termo": "Transparência",
+      "definicao": "Princípio segundo o qual o usuário deve saber quando está diante de um sistema automatizado e compreender os critérios usados na decisão."
+    },
+    {
+      "termo": "Justiça algorítmica",
+      "definicao": "Princípio que busca impedir que sistemas de IA favoreçam ou prejudiquem grupos de forma sistemática e discriminatória."
+    },
+    {
+      "termo": "Supervisão humana",
+      "definicao": "Acompanhamento, revisão e controle exercidos por pessoas sobre decisões de IA, garantindo que falhas possam ser contestadas e corrigidas."
+    },
+    {
+      "termo": "Privacidade e LGPD",
+      "definicao": "Proteção de dados pessoais garantida pela Lei nº 13.709/2018, exigindo finalidade clara, necessidade mínima e respeito aos direitos do titular."
+    },
+    {
+      "termo": "Viés algorítmico",
+      "definicao": "Distorção sistemática nas decisões de um sistema automatizado, frequentemente originada em dados históricos desiguais (tema da Aula 14)."
+    }
+  ],
+  "referencias": [
+    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Ensino Médio Integrado: Introdução à Inteligência Artificial. Versão 2.0. Coordenação do Curso Técnico, 09/12/2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Coordenação do Curso Técnico, 02/01/2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
+    "PROMPT INSTITUCIONAL — ELABORAÇÃO DO CURRÍCULO DA DISCIPLINA. Documento orientador institucional para o componente Introdução à Inteligência Artificial."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 10,
+    "qtd_respostas": 10,
+    "alertas": []
+  }
+}

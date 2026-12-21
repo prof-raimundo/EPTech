@@ -1,0 +1,597 @@
+{
+  "arquivo_origem": "07-guia-estudo-aula.docx",
+  "ordem": 7,
+  "slug": "aula-07",
+  "titulo": "Aula 07: IA Fraca × IA Forte",
+  "modulo": 2,
+  "modulo_titulo": "História e Funcionamento Intuitivo da IA",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Instituição": "EEEP Profª. Maria de Jesus Rodrigues Alves (SEDUC-CE)",
+    "Curso / Série": "Técnico em Informática (2ª Série — EPT)",
+    "Componente": "Introdução à Inteligência Artificial (Etapa 1)",
+    "Competência": "H2-PPC (validar código no PPC vigente)",
+    "Conhecimentos Prévios": "Evolução e mitos (Aulas 04 e 06)",
+    "Fechamento Técnico": "09/12/2026 (Currículo v2.0 / Diretrizes v1.0)"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Abertura: Por que Separar Sistemas Reais de Máquinas Hipotéticas?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura: Por que Separar Sistemas Reais de Máquinas Hipotéticas?",
+      "texto": "Na Aula 06, você compreendeu que o salto recente da Inteligência Artificial (IA) resulta da combinação entre grandes volumes de dados (Big Data), poder de processamento paralelo (GPUs) e novos modelos. Quando interagimos com um chat de texto capaz de responder sobre história, matemática e programação em segundos, surge uma dúvida natural: esse sistema já pensa e compreende o mundo como um ser humano?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura: Por que Separar Sistemas Reais de Máquinas Hipotéticas?",
+      "texto": "A Aula 07 existe exatamente para responder a essa pergunta com rigor científico. Seguindo as Diretrizes Institucionais da EPT, este guia apoia você antes da aula (preparando seu olhar crítico), durante a aula (na classificação de exemplos reais e ficcionais em duplas) e após a aula (na consolidação conceitual para a Aula 08 sobre aplicações sociais)."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Abertura: Por que Separar Sistemas Reais de Máquinas Hipotéticas?",
+      "conteudo": "SITUAÇÃO-PROBLEMA DO MÓDULO 2 E FOCO DA AULA 07 Questão do Módulo 2: Como um computador aprende padrões a partir de dados e por que dados incompletos distorcem decisões? Foco da Aula 07: Como distinguir rigorosamente a IA Fraca (estreita, especializada e real), presente nos aplicativos e serviços atuais, da IA Forte (geral, consciente e hipotética), retratada na ficção científica?"
+    },
+    {
+      "tipo": "tabela",
+      "secao": "1. Abertura: Por que Separar Sistemas Reais de Máquinas Hipotéticas?",
+      "legenda": "Tabela 1 — Localização da Aula 07 no percurso do Módulo 2 (História e Funcionamento Intuitivo da IA)",
+      "cabecalho": [
+        "Semana e Aula",
+        "Título da Aula",
+        "Foco Principal de Aprendizagem"
+      ],
+      "linhas": [
+        [
+          "Semana 03 • Aula 05",
+          "Origem da IA",
+          "Contextualização histórica desde 1950 (Turing, Dartmouth, invernos da IA)."
+        ],
+        [
+          "Semana 03 • Aula 06",
+          "Evolução tecnológica",
+          "Papel de dados (Big Data), GPUs e algoritmos no salto recente da IA."
+        ],
+        [
+          "Semana 04 • Aula 07 (HOJE)",
+          "IA Fraca × IA Forte",
+          "Distinção rigorosa entre IA Fraca (real/estreita) e IA Forte (hipotética/geral)."
+        ],
+        [
+          "Semana 04 • Aula 08",
+          "Aplicações sociais",
+          "Benefícios e limites da IA Fraca em saúde, educação, meio ambiente e acessibilidade."
+        ],
+        [
+          "Semanas 05 e 06 • Aulas 09–12",
+          "Funcionamento e AM",
+          "Ciclo dados → padrão → modelo, distorção por dados e AM supervisionado/não supervisionado."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura: Por que Separar Sistemas Reais de Máquinas Hipotéticas?",
+      "texto": "Fonte: Elaboração própria, com base no Currículo da Disciplina — Introdução à Inteligência Artificial (v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "1. Abertura: Por que Separar Sistemas Reais de Máquinas Hipotéticas?",
+      "conteudo": "Descrição Textual Detalhada e Contextualizada da Tabela 1 A Tabela 1 apresenta três colunas simples (Semana e Aula, Título da Aula e Foco Principal de Aprendizagem) e cinco linhas sem células mescladas, situando a Aula 07 no centro da primeira metade do Módulo 2. Após compreender a origem histórica (Aula 05) e o tripé de evolução tecnológica (Aula 06), o estudante chega à Aula 07 para estabelecer o limite conceitual entre sistemas reais e hipotéticos, preparando o terreno para analisar aplicações sociais concretas na Aula 08 e o funcionamento do Aprendizado de Máquina (AM) nas Semanas 05 e 06."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "Para participar ativamente da Aula 07, você mobilizará os conhecimentos construídos na Aula 04 (refutação de mitos sobre consciência e sentimentos da IA) e na Aula 06 (o papel dos dados e do processamento na evolução dos serviços digitais). Ao final dos 50 minutos, você deverá demonstrar três desempenhos observáveis:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "1. Distinguir IA Fraca de IA Forte: separar com clareza a IA Fraca (especializada e real) da IA Forte (hipotética e geral)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "2. Classificar exemplos reais e ficcionais: analisar casos do cotidiano e da ficção sem confusão conceitual."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "3. Explicar o limite dos sistemas atuais: justificar por que toda Inteligência Artificial em uso hoje é IA Fraca, mesmo quando conversa sobre vários assuntos."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "legenda": "Tabela 2 — Roteiro cronológico da Aula 07 (Total: 50 minutos)",
+      "cabecalho": [
+        "Etapa e Duração",
+        "O que o Professor Faz",
+        "O que Você e os Colegas Fazem",
+        "Estratégia e Resultado"
+      ],
+      "linhas": [
+        [
+          "Etapa 1 (12 min)",
+          "Define IA Fraca (estreita) e IA Forte (geral/AGI) com clareza no quadro conceitual.",
+          "Registram as definições e tiram dúvidas conceituais iniciais.",
+          "Exposição dialogada; compreensão dos critérios de distinção."
+        ],
+        [
+          "Etapa 2 (23 min)",
+          "Orienta a classificação de 6 exemplos reais e ficcionais em duplas.",
+          "Analisam cartões de exemplo e preenchem o quadro comparativo com justificativa.",
+          "Classificação em duplas; aplicação prática dos critérios."
+        ],
+        [
+          "Etapa 3 (15 min)",
+          "Debate por que sistemas versáteis de texto ainda são IA Fraca.",
+          "Revisam suas classificações e defendem justificativas no grupo.",
+          "Debate guiado; entrega do quadro comparativo validado."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "Fonte: Elaboração própria, com base no Planejamento Detalhado da Aula 07 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "conteudo": "Descrição Textual Detalhada e Contextualizada da Tabela 2 Estruturada em quatro colunas (Etapa e Duração, Ação do Professor, Ação dos Estudantes e Estratégia/Resultado) e três linhas que somam exatamente 50 minutos, a Tabela 2 mostra que a definição conceitual inicial ocupa 12 minutos, liberando quase metade da aula (23 minutos) para a prática de classificação em duplas e reservando 15 minutos finais para enfrentar a dúvida mais comum da atualidade: por que chats de texto versáteis não configuram IA Forte."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "titulo": "Infográfico 1 — Fluxo dos 50 Minutos da Aula 07 (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: Da Definição ao Debate Crítico: Distribuição dos 50 Minutos na Aula 07",
+        "Função Pedagógica: Visualizar a sequência pedagógica da aula e o protagonismo da turma na classificação e revisão de conceitos.",
+        "Fonte: Elaboração própria, com base no roteiro cronológico da Aula 07 (Currículo da Disciplina, v2.0).",
+        "• Formato visual: Linha horizontal contínua dividida em três blocos proporcionais ao tempo (12 min, 23 min e 15 min), identificados por rótulos numéricos e textuais (sem depender apenas de cor).",
+        "• Bloco 1 — 12 minutos (24% da aula): Rótulo 'Definições Rigorosas'. Apresenta o contraste entre 'IA Fraca (Real / Estreita)' e 'IA Forte (Hipotética / Geral - AGI)'.",
+        "• Bloco 2 — 23 minutos (46% da aula — maior bloco): Rótulo 'Classificação em Duplas'. Ilustra 6 cartões de exemplo passando por uma lupa de verificação ('Há consciência ou tarefa específica?') antes de entrar no Quadro Comparativo.",
+        "• Bloco 3 — 15 minutos (30% da aula): Rótulo 'Debate Guiado: Versatilidade ≠ Consciência'. Mostra um balão de chat de texto sendo conectado ao lado da 'IA Fraca', reforçando a revisão final das justificativas."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Desenvolvimento Conceitual: IA Fraca × IA Forte"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Desenvolvimento Conceitual: IA Fraca × IA Forte",
+      "texto": "No debate público sobre tecnologia, é comum que notícias e filmes tratem qualquer avanço computacional como se fosse um passo imediato rumo a máquinas conscientes. Para atuar com precisão técnica no curso Técnico em Informática, você precisa dominar a separação entre duas categorias fundamentais: IA Fraca e IA Forte."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "3.1 O que é IA Fraca (IA Estreita)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Desenvolvimento Conceitual: IA Fraca × IA Forte",
+      "texto": "A IA Fraca — também chamada de IA Estreita — reúne todos os sistemas reais de Inteligência Artificial existentes hoje. Ela é projetada e treinada para resolver tarefas específicas dentro de limites estatísticos definidos por dados e programação. Mesmo quando alcança alto desempenho em uma tarefa, o sistema não possui consciência, desejos, emoções ou compreensão real do que está fazendo."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Desenvolvimento Conceitual: IA Fraca × IA Forte",
+      "texto": "Diagnóstico por imagem: um sistema treinado para identificar sinais suspeitos em radiografias ou exames médicos analisa padrões visuais em pixels. Ele auxilia profissionais de saúde nessa tarefa específica, mas não entende o sofrimento humano nem sabe gerenciar uma clínica por conta própria."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Desenvolvimento Conceitual: IA Fraca × IA Forte",
+      "texto": "Chat de texto (modelo de linguagem): um assistente conversacional gera respostas coerentes calculando probabilidades de palavras a partir de grandes volumes de texto. Embora converse sobre culinária, física ou poesia, ele continua executando cálculo estatístico especializado em linguagem, sem intenção ou vivência."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "3.2 O que é IA Forte (IA Geral / AGI)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Desenvolvimento Conceitual: IA Fraca × IA Forte",
+      "texto": "A IA Forte — também conhecida como Inteligência Geral Artificial (AGI) — é uma hipótese teórica. Ela descreveria uma máquina capaz de igualar ou superar a cognição humana geral, transferindo aprendizado de forma autônoma entre qualquer domínio, com consciência própria e compreensão genuína do mundo. Até o momento, a IA Forte permanece inexistente na prática atual, habitando obras de ficção científica e discussões filosóficas."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Desenvolvimento Conceitual: IA Fraca × IA Forte",
+      "texto": "Andróides conscientes da ficção: personagens de filmes que sentem medo, criam objetivos próprios, questionam sua existência e aprendem qualquer habilidade humana sem depender de treino específico para cada tarefa pertencem ao campo da IA Forte (hipotética)."
+    },
+    {
+      "tipo": "box",
+      "variante": "conceito-chave",
+      "rotulo": "CONCEITO-CHAVE",
+      "secao": "3. Desenvolvimento Conceitual: IA Fraca × IA Forte",
+      "conteudo": "CONCEITO-CHAVE — Toda IA em Uso Hoje É IA Fraca Não importa o quão impressionante seja a interface de um aplicativo: toda Inteligência Artificial em operação no mundo real — de filtros de spam a diagnósticos por imagem e chats de texto — é IA Fraca (estreita). Ela opera por reconhecimento de padrões estatísticos em tarefas delimitadas, sem consciência."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "3. Desenvolvimento Conceitual: IA Fraca × IA Forte",
+      "conteudo": "ERROS FREQUENTES — Versatilidade Linguística Não É Consciência Equívoco a evitar: Pensar que modelos de linguagem atuais (chats de texto) são IA Forte só porque conseguem conversar sobre diversos assuntos diferentes. Como corrigir: Responder sobre muitos temas em texto continua sendo uma única tarefa especializada — prever e encadear palavras prováveis com base em padrões de dados. O sistema não 'entende' o mundo nem possui consciência; como vimos na Aula 04, trata-se de cálculo estatístico, não de mente humana."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "3. Desenvolvimento Conceitual: IA Fraca × IA Forte",
+      "legenda": "Tabela 3 — Comparação técnica e conceitual entre IA Fraca e IA Forte",
+      "cabecalho": [
+        "Critério de Análise",
+        "IA Fraca (Estreita)",
+        "IA Forte (Geral / AGI)"
+      ],
+      "linhas": [
+        [
+          "Existência atual",
+          "Real e amplamente utilizada no cotidiano e no trabalho.",
+          "Hipotética e teórica; inexistente na prática atual."
+        ],
+        [
+          "Abrangência",
+          "Especializada (estreita): resolve tarefas específicas dentro de limites.",
+          "Geral (AGI): igualaria ou superaria a cognição humana em qualquer área."
+        ],
+        [
+          "Funcionamento",
+          "Modelos estatísticos treinados com dados e parâmetros ajustados.",
+          "Pressuporia compreensão genuína, autonomia e raciocínio geral."
+        ],
+        [
+          "Consciência e emoção",
+          "Ausentes; não sente, não deseja e não tem intenção própria.",
+          "Associada na ficção à consciência, sentimentos e vontade própria."
+        ],
+        [
+          "Exemplos",
+          "Diagnóstico por imagem, chat de texto, filtro de spam, tradutor.",
+          "Andróides conscientes e robôs autônomos de filmes de ficção científica."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Desenvolvimento Conceitual: IA Fraca × IA Forte",
+      "texto": "Fonte: Elaboração própria, com base no Currículo da Disciplina — Introdução à Inteligência Artificial (v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "3. Desenvolvimento Conceitual: IA Fraca × IA Forte",
+      "conteudo": "Descrição Textual Detalhada e Contextualizada da Tabela 3 A Tabela 3 organiza-se em três colunas (Critério de Análise, IA Fraca e IA Forte) e cinco linhas comparativas. A leitura horizontal mostra o contraste direto: enquanto a IA Fraca é real, especializada e baseada em padrões estatísticos sem consciência (como diagnóstico por imagem e chats de texto), a IA Forte permanece uma hipótese teórica associada à inteligência geral e consciente vista na ficção científica."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Desenvolvimento Conceitual: IA Fraca × IA Forte",
+      "titulo": "Ilustração 1 — Especialista Estatística × Mente Hipotética (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: IA Fraca (Real) versus IA Forte (Hipotética): O Limite da Técnica Atual",
+        "Função Pedagógica: Materializar visualmente a diferença entre ferramentas especializadas baseadas em dados e a hipótese ficcional de consciência artificial.",
+        "Fonte: Elaboração própria, fundamentada na Aula 07 (Currículo da Disciplina, v2.0).",
+        "• Composição em dois quadros lado a lado: O painel divide-se verticalmente em 'Lado A: IA Fraca (Real / Estreita)' e 'Lado B: IA Forte (Hipotética / Ficção)'.",
+        "• Lado A (IA Fraca — Realidade): Exibe duas janelas de computador conectadas a um bloco de 'Dados + Padrões Estatísticos': uma mostra uma radiografia com marcação de área suspeita (diagnóstico por imagem) e a outra mostra um chat de texto respondendo a uma pergunta escolar. Um selo textual destaca: 'Alta precisão estatística em tarefas delimitadas — Sem consciência'.",
+        "• Lado B (IA Forte — Hipótese): Exibe a silhueta pontilhada (tracejada, indicando algo que não existe na realidade) de um andróide rodeado por símbolos de emoção, intenção própria e múltiplas tarefas humanas simultâneas. Uma faixa inferior registra: 'Inteligência Geral (AGI) — Conceito teórico / Ficção científica'.",
+        "• Acessibilidade (DUA): As figuras usam contornos sólidos para sistemas reais e linhas tracejadas para a hipótese teórica, acompanhadas de rótulos textuais completos para leitura independente de cor."
+      ]
+    },
+    {
+      "tipo": "box",
+      "variante": "conexao-interdisciplinar",
+      "rotulo": "CONEXÃO INTERDISCIPLINAR",
+      "secao": "3. Desenvolvimento Conceitual: IA Fraca × IA Forte",
+      "conteudo": "CONEXÃO INTERDISCIPLINAR — Filosofia Conceito compartilhado: Limites da mente, intencionalidade e inteligência geral. Como se conecta à Aula 07: Na Filosofia da Mente, ter intencionalidade significa compreender o sentido do que se pensa e vivenciar estados mentais. Um chat de texto produz frases gramaticalmente corretas manipulando probabilidades estatísticas, mas não possui intencionalidade nem consciência sobre o mundo — critério que o mantém estritamente no campo da IA Fraca."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Mão na Massa: Classificando 6 Exemplos (IA Fraca × IA Forte)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Classificando 6 Exemplos (IA Fraca × IA Forte)",
+      "texto": "Na Etapa 2 da Aula 07 (23 minutos), você trabalhará em dupla para analisar 6 cartões de exemplo contendo sistemas reais e ficcionais. O objetivo é classificar cada um corretamente e justificar sua resposta com base nos critérios científicos estudados, e não por intuição ou aparência."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Classificando 6 Exemplos (IA Fraca × IA Forte)",
+      "texto": "1. Analisar o exemplo: leia atentamente a descrição do cartão, identificando o que o sistema faz e qual entrada utiliza."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Classificando 6 Exemplos (IA Fraca × IA Forte)",
+      "texto": "2. Verificar consciência ou generalidade: pergunte se o sistema opera por padrão estatístico em tarefa específica (IA Fraca) ou se pressupõe consciência, sentimentos e inteligência geral humana (IA Forte)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Classificando 6 Exemplos (IA Fraca × IA Forte)",
+      "texto": "3. Justificar no quadro comparativo: registre a classificação e escreva a limitação técnica ou o motivo ficcional que sustenta sua escolha."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "4. Mão na Massa: Classificando 6 Exemplos (IA Fraca × IA Forte)",
+      "legenda": "Tabela 4 — Quadro Comparativo de Classificação para a Atividade da Aula 07 (Duplas)",
+      "cabecalho": [
+        "Exemplo para Análise (Cartão)",
+        "Classificação (IA Fraca / IA Forte)",
+        "Justificativa Técnica (Limites ou Hipótese)"
+      ],
+      "linhas": [
+        [
+          "1. Sistema de diagnóstico por imagem médica (radiografias)",
+          "(IA Fraca ou IA Forte?)",
+          "(Ex.: Analisa padrões em imagens médicas; tarefa específica sem consciência)"
+        ],
+        [
+          "2. Chat de texto que responde dúvidas sobre várias matérias",
+          "(IA Fraca ou IA Forte?)",
+          "(Ex.: Gera texto por probabilidade estatística; versatilidade ≠ consciência)"
+        ],
+        [
+          "3. Andróide de filme que sente medo e decide seu destino",
+          "(IA Fraca ou IA Forte?)",
+          "(Ex.: Pressupõe consciência e vontade própria; hipótese ficcional)"
+        ],
+        [
+          "4. Filtro de spam que bloqueia e-mails suspeitos",
+          "(IA Fraca ou IA Forte?)",
+          "(Justificar com base nos critérios da aula)"
+        ],
+        [
+          "5. Computador fictício que aprende qualquer profissão e tem emoções",
+          "(IA Fraca ou IA Forte?)",
+          "(Justificar com base nos critérios da aula)"
+        ],
+        [
+          "6. Tradutor automático contextual entre idiomas",
+          "(IA Fraca ou IA Forte?)",
+          "(Justificar com base nos critérios da aula)"
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Classificando 6 Exemplos (IA Fraca × IA Forte)",
+      "texto": "Fonte: Elaboração própria, alinhada à Atividade de Aprendizagem e Avaliação da Aula 07 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "4. Mão na Massa: Classificando 6 Exemplos (IA Fraca × IA Forte)",
+      "conteudo": "Descrição Textual Detalhada e Contextualizada da Tabela 4 A Tabela 4 possui três colunas (Exemplo para Análise, Classificação e Justificativa Técnica) e seis linhas correspondentes aos 6 exemplos exigidos na atividade da Aula 07. As três primeiras linhas trazem pistas parciais de raciocínio entre parênteses para orientar o preenchimento inicial das duplas, enquanto as linhas 4 a 6 ficam abertas para autonomia dos estudantes."
+    },
+    {
+      "tipo": "box",
+      "variante": "desafio",
+      "rotulo": "ATIVIDADE PRÁTICA",
+      "secao": "4. Mão na Massa: Classificando 6 Exemplos (IA Fraca × IA Forte)",
+      "conteudo": "ATIVIDADE PRÁTICA — Critérios de Avaliação e Alternativa Acessível (DUA) Critério de desempenho esperado: Classificar 100% dos exemplos reais como IA Fraca e justificar corretamente a diferença entre tarefa específica e inteligência geral. Intervenção pedagógica prevista: Se alguma dupla classificar o chat de texto como IA Forte, o professor retomará o argumento central: versatilidade linguística não é consciência nem compreensão geral. Alternativa offline e acessível (DUA): A atividade funciona integralmente sem internet ou laboratório, usando cartões físicos de papel com texto claro e alto contraste para ordenação em duas pilhas ('IA Fraca' e 'IA Forte'), sem depender apenas de cor, aceitando justificativa oral ou esquema escrito."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. Mão na Massa: Classificando 6 Exemplos (IA Fraca × IA Forte)",
+      "titulo": "Infográfico 2 — Árvore de Decisão: É IA Fraca ou IA Forte? (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: Teste Rápido em 3 Perguntas para Classificar Sistemas de IA",
+        "Função Pedagógica: Fornecer um roteiro lógico de bolso para o estudante verificar exemplos reais e ficcionais durante a atividade da Aula 07.",
+        "Fonte: Elaboração própria, com base nos critérios da Aula 07 (Currículo da Disciplina, v2.0).",
+        "• Estrutura de fluxograma vertical: Três caixas de pergunta em sequência com setas de 'Sim' e 'Não' claramente rotuladas por texto.",
+        "• Pergunta 1: 'O sistema existe hoje e funciona em aplicativos ou equipamentos reais?' → Se SIM, é um forte indício de IA Fraca (siga para a Pergunta 2). Se NÃO (pertence a filmes/hipóteses futuras), verifique a Pergunta 3.",
+        "• Pergunta 2: 'Ele executa tarefas delimitadas (mesmo que complexas, como conversar em texto ou analisar exames) usando dados e estatística?' → Se SIM, classifique como IA Fraca (Estreita).",
+        "• Pergunta 3: 'O exemplo descreve uma máquina com consciência própria, emoções reais e capacidade cognitiva humana geral para qualquer domínio?' → Se SIM, trata-se de IA Forte (Geral / AGI — Hipotética)."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Missão Pós-Aula, Autoavaliação e Síntese"
+    },
+    {
+      "tipo": "box",
+      "variante": "missao-pos-aula",
+      "rotulo": "ATIVIDADE DE CONSOLIDAÇÃO",
+      "secao": "5. Missão Pós-Aula, Autoavaliação e Síntese",
+      "conteudo": "MISSÃO PÓS-AULA — Preparação para a Aula 08 (Aplicações Sociais) O que fazer antes da Aula 08: Pesquise mentalmente ou anote no caderno 1 setor social — como saúde, educação, meio ambiente, agricultura ou acessibilidade — que já seja beneficiado por sistemas de IA Fraca. Por que isso importa: Na Aula 08 (Semana 04 • Módulo 2 — Aplicações sociais), você analisará benefícios reais e limites técnicos desses sistemas em serviços públicos e setores sociais, respondendo inclusive quem pode ser prejudicado se o sistema errar."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Missão Pós-Aula, Autoavaliação e Síntese",
+      "texto": "Marque mentalmente ou no caderno se você já domina os pontos essenciais da Aula 07:"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.2 Síntese da Aula 07"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Missão Pós-Aula, Autoavaliação e Síntese",
+      "texto": "A Aula 07 estabelece uma fronteira conceitual indispensável no Módulo 2: toda Inteligência Artificial existente hoje é IA Fraca (estreita), especializada em tarefas específicas por meio de padrões estatísticos em dados. A IA Forte (geral e consciente) permanece uma hipótese teórica e elemento de ficção científica. Compreender que versatilidade linguística não equivale a consciência evita exageros e prepara você para avaliar benefícios e riscos reais da IA em setores sociais na Aula 08."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "8. Questões de Discussão e Síntese"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Questões de Discussão e Síntese",
+      "texto": "Reflita e debata com sua turma as cinco questões abertas abaixo:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Questões de Discussão e Síntese",
+      "texto": "1. Por que você acha que filmes e séries preferem retratar a IA Forte (andróides conscientes) em vez da IA Fraca que realmente usamos no celular?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Questões de Discussão e Síntese",
+      "texto": "2. Que riscos surgem quando usuários acreditam que um chat de texto tem consciência ou 'entende' seus sentimentos como um amigo humano?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Questões de Discussão e Síntese",
+      "texto": "3. Se um sistema de IA Fraca é muito bom em uma tarefa específica (como analisar radiografias), por que a supervisão humana de um profissional continua indispensável?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Questões de Discussão e Síntese",
+      "texto": "4. Como a distinção entre IA Fraca e IA Forte ajuda um futuro Técnico em Informática a explicar limites de ferramentas digitais para clientes ou colegas?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Questões de Discussão e Síntese",
+      "texto": "5. Pensando no setor social que você escolheu para a Aula 08, que benefício concreto a IA Fraca traz e o que poderia dar errado se o sistema falhar?"
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Fixação) Qual é a principal característica que define a IA Fraca (ou IA Estreita)?"
+    },
+    {
+      "numero": 2,
+      "texto": "(Fixação) O que significa a sigla AGI e qual é a sua relação com o conceito de IA Forte?"
+    },
+    {
+      "numero": 3,
+      "texto": "(Compreensão) Por que o planejamento da Aula 07 afirma que toda IA em uso hoje é IA Fraca?"
+    },
+    {
+      "numero": 4,
+      "texto": "(Análise) Qual é o equívoco conceitual mais comum envolvendo modelos de linguagem (chats de texto) que conversam sobre vários assuntos?"
+    },
+    {
+      "numero": 5,
+      "texto": "(Aplicação) Classifique os dois casos abaixo como IA Fraca ou IA Forte e justifique brevemente: (a) sistema de diagnóstico por imagem em hospital; (b) andróide de cinema que sente ciúmes e decide mudar de profissão."
+    },
+    {
+      "numero": 6,
+      "texto": "(Compreensão de roteiro) No roteiro de 50 minutos da Aula 07, qual é o papel da Etapa 2 (23 minutos) e qual é o critério exigido na entrega do quadro comparativo?"
+    },
+    {
+      "numero": 7,
+      "texto": "(Integração — Filosofia) Como a noção filosófica de 'intencionalidade' ajuda a diferenciar a resposta de um chat de texto da compreensão humana real?"
+    },
+    {
+      "numero": 8,
+      "texto": "(Aplicação / DUA) Como a atividade da Aula 07 pode ser realizada em uma escola sem acesso à internet ou computadores individuais, garantindo acessibilidade (DUA)?"
+    },
+    {
+      "numero": 9,
+      "texto": "(Análise) Um colega afirma: 'Esse aplicativo de tradução acerta quase tudo em 30 idiomas, então já é uma IA Forte'. Que argumento técnico você usaria para corrigir essa afirmação?"
+    },
+    {
+      "numero": 10,
+      "texto": "(Conexão pós-aula) Qual é a atividade de consolidação da Aula 07 e como ela prepara a discussão da Aula 08 (Aplicações sociais)?"
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "Definição de IA Fraca: É a Inteligência Artificial especializada em resolver tarefas específicas dentro de limites estatísticos, sem consciência, sentimentos ou inteligência geral."
+    },
+    {
+      "numero": 2,
+      "texto": "Significado de AGI / IA Forte: AGI significa Inteligência Geral Artificial, sinônimo de IA Forte — a hipótese teórica de uma máquina capaz de igualar ou superar a cognição humana geral com consciência própria, hoje inexistente na prática."
+    },
+    {
+      "numero": 3,
+      "texto": "Toda IA atual é IA Fraca: Porque todos os sistemas reais em operação — de filtros de spam a diagnósticos médicos e assistentes de texto — funcionam por reconhecimento de padrões em dados para tarefas delimitadas, sem compreensão geral do mundo."
+    },
+    {
+      "numero": 4,
+      "texto": "Equívoco sobre chats de texto: Pensar que modelos de linguagem atuais são IA Forte apenas porque conversam sobre múltiplos temas. Versatilidade linguística baseada em probabilidade estatística não é consciência."
+    },
+    {
+      "numero": 5,
+      "texto": "Classificação comentada: (a) Diagnóstico por imagem é IA Fraca (sistema real especializado em analisar padrões visuais médicos); (b) Andróide que sente ciúmes e toma decisões autônomas gerais é IA Forte (hipotética/ficcional)."
+    },
+    {
+      "numero": 6,
+      "texto": "Etapa 2 e critério: Na Etapa 2 (23 minutos), os estudantes trabalham em duplas classificando 6 exemplos reais e ficcionais em cartões; o critério exige classificar 100% dos exemplos reais como IA Fraca com justificativa."
+    },
+    {
+      "numero": 7,
+      "texto": "Filosofia e intencionalidade: Na Filosofia, intencionalidade envolve compreender o significado e ter consciência do que se pensa. O chat de texto apenas calcula palavras prováveis sem vivenciar ou compreender o conteúdo."
+    },
+    {
+      "numero": 8,
+      "texto": "Contingência offline e DUA: Utilizando cartões físicos impressos em texto claro e alto contraste para ordenação em mesa/caderno, sem depender apenas de cores e aceitando justificativa oral ou escrita curta."
+    },
+    {
+      "numero": 9,
+      "texto": "Correção ao colega: Mesmo traduzindo 30 idiomas com alta precisão, o aplicativo executa uma tarefa específica (tradução baseada em padrões de dados). Ele não possui consciência nem realiza outras funções cognitivas humanas gerais por iniciativa própria."
+    },
+    {
+      "numero": 10,
+      "texto": "Ponte para a Aula 08: A missão é pensar em 1 setor social (como saúde, educação ou agricultura) beneficiado por IA Fraca, preparando a análise de benefícios reais e limites técnicos desses sistemas na Aula 08."
+    }
+  ],
+  "autoavaliacao": [
+    "Consigo definir com minhas palavras o que é IA Fraca (estreita) e o que é IA Forte (geral/AGI).",
+    "Sei explicar por que toda IA utilizada atualmente no mundo real é IA Fraca.",
+    "Consigo argumentar por que um chat de texto versátil ainda não possui consciência nem inteligência geral.",
+    "Classifiquei os 6 exemplos da atividade com justificativas baseadas em evidências técnicas e separei 1 setor social para a Aula 08."
+  ],
+  "glossario": [
+    {
+      "termo": "IA Fraca (Estreita)",
+      "definicao": "Sistemas reais de Inteligência Artificial especializados em tarefas específicas dentro de limites estatísticos, sem consciência ou inteligência geral."
+    },
+    {
+      "termo": "IA Forte (Geral / AGI)",
+      "definicao": "Hipótese teórica de máquina com inteligência humana geral e consciência própria; inexistente na prática atual."
+    },
+    {
+      "termo": "Modelo de linguagem (Chat de texto)",
+      "definicao": "Sistema de IA Fraca treinado com grandes volumes de texto para gerar respostas estatisticamente prováveis e coerentes."
+    },
+    {
+      "termo": "Intencionalidade",
+      "definicao": "Conceito filosófico ligado à capacidade da mente humana de compreender significados e direcionar pensamentos com consciência."
+    },
+    {
+      "termo": "DUA (Desenho Universal para a Aprendizagem)",
+      "definicao": "Abordagem pedagógica que prevê múltiplas formas de acesso e expressão da aprendizagem, garantindo acessibilidade (inclusive offline e sem depender apenas de cor)."
+    }
+  ],
+  "referencias": [
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Ensino Médio Integrado: Introdução à Inteligência Artificial. Versão 2.0. Coordenação do Curso Técnico, 09/12/2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Coordenação do Curso Técnico, 02/01/2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
+    "PROMPT INSTITUCIONAL — ELABORAÇÃO DO CURRÍCULO DA DISCIPLINA (Introdução à Inteligência Artificial). Documento orientador institucional."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 10,
+    "qtd_respostas": 10,
+    "alertas": []
+  }
+}

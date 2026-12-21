@@ -1,0 +1,565 @@
+{
+  "arquivo_origem": "15-guia-estudo-aula.docx",
+  "ordem": 15,
+  "slug": "aula-15",
+  "titulo": "Aula 15: Privacidade e Dados",
+  "modulo": 3,
+  "modulo_titulo": "Ética, Sociedade, Privacidade e Mundo do Trabalho",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Curso / Eixo Tecnológico": "Técnico em Informática (Ensino Médio Integrado à EPT) — Informação e Comunicação",
+    "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da trilha de IA)",
+    "Localização no Plano": "Módulo 3 (Ética, Sociedade, Privacidade e Mundo do Trabalho) • Semana 08 • Aula 15 de 40",
+    "Duração e Competência": "50 minutos • Competência H3-PPC (cidadania digital, ética aplicada e pensamento crítico sobre o trabalho)",
+    "Conhecimentos Prévios": "Ética em IA e Viés Algorítmico (Aulas 13 e 14)",
+    "Integração Curricular": "Sociologia e Língua Portuguesa: direitos digitais, cidadania e leitura crítica de termos de uso"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Abertura: Por que Suas Permissões de Aplicativo Importam?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura: Por que Suas Permissões de Aplicativo Importam?",
+      "texto": "Ao instalar um aplicativo gratuito no celular, é comum aparecer uma janela pedindo acesso à câmera, aos contatos, ao microfone e à localização, acompanhada de um botão chamativo escrito \"Aceitar tudo\". Na Aula 15 — Privacidade e Dados, você vai investigar o que realmente acontece quando entregamos informações pessoais sem verificar se o aplicativo precisa delas para funcionar."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura: Por que Suas Permissões de Aplicativo Importam?",
+      "texto": "Seguindo as Diretrizes Institucionais da EPT, este guia apoia três momentos da sua aprendizagem: antes da aula (ativando o que você já percebeu ao instalar aplicativos), durante a aula (orientando a investigação em grupo sobre permissões e a criação da lista de proteção de dados) e após a aula (consolidando conceitos da Lei Geral de Proteção de Dados e preparando o debate sobre responsabilidade humana na Aula 16)."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Abertura: Por que Suas Permissões de Aplicativo Importam?",
+      "conteudo": "[SITUAÇÃO-PROBLEMA DO MÓDULO 3] Quem Responde por Vieses e Invasão de Privacidade? Se sistemas de Inteligência Artificial (IA) refletem dados humanos e escolhas de projeto, quem responde por vieses, invasão de privacidade e mudanças no trabalho? Na Aula 15, o foco recai sobre a proteção dos seus dados pessoais antes mesmo de eles alimentarem modelos e algoritmos."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Objetivos e Roteiro dos 50 Minutos da Aula 15"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 15",
+      "texto": "Nas Aulas 13 e 14, você analisou princípios éticos (transparência, justiça, privacidade e supervisão humana) e viu como bases de dados históricas produzem viés algorítmico. Agora, a Aula 15 aproxima essa discussão do seu uso diário de tecnologia com três objetivos de aprendizagem observáveis:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 15",
+      "texto": "1. Identificar práticas de coleta excessiva e desvio de finalidade em aplicativos digitais do cotidiano."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 15",
+      "texto": "2. Aplicar princípios básicos da LGPD (finalidade, necessidade e consentimento) ao analisar permissões solicitadas por um sistema."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 15",
+      "texto": "3. Elaborar lista prática de proteção de dados pessoais com recomendações concretas e justificadas."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 15",
+      "texto": "Os 50 minutos da aula foram planejados para que metade do tempo (25 minutos) seja dedicada à investigação prática em grupos sobre permissões de aplicativos. A Tabela 1 detalha cada etapa."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 15",
+      "legenda": "Tabela 1 — Roteiro cronológico da Aula 15 (Total: 50 minutos)",
+      "cabecalho": [
+        "Etapa e Duração",
+        "O que o Professor Faz",
+        "O que Você e os Colegas Fazem",
+        "Estratégia e Produto"
+      ],
+      "linhas": [
+        [
+          "Etapa 1 (10 min) Problematização",
+          "Mostra tela de permissões de um app simples (ex.: lanterna pedindo localização).",
+          "Questionam a necessidade daquela permissão para a função do app.",
+          "Problematização; exemplos iniciais de permissões."
+        ],
+        [
+          "Etapa 2 (25 min) Investigação prática",
+          "Orienta a análise de permissões de 3 aplicativos em grupos.",
+          "Avaliam o que é dado necessário versus coleta excessiva.",
+          "Investigação prática; fichas de análise de apps."
+        ],
+        [
+          "Etapa 3 (15 min) Sistematização",
+          "Consolida boas práticas alinhadas à LGPD e orienta a síntese.",
+          "Montam a Lista de Proteção de Dados Pessoais do grupo.",
+          "Sistematização; Lista de proteção de dados."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 15",
+      "texto": "Fonte: Elaboração própria, com base no Planejamento Detalhado da Aula 15 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 15",
+      "texto": "Descrição Textual Detalhada e Contextualizada da Tabela 1: A Tabela 1 apresenta quatro colunas simples (Etapa e Duração, Ação do Professor, Ação dos Estudantes e Estratégia/Produto) e três linhas sem células mescladas. O destaque de carga temporal está na Etapa 2 (25 minutos, 50% da aula), quando os estudantes assumem papel investigativo analisando fichas de aplicativos, conectando a provocação inicial (Etapa 1) ao produto final da aula (Lista de Proteção de Dados na Etapa 3)."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 15",
+      "titulo": "[INFOGRÁFICO 1 — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA] Fluxo dos 50 Minutos da Aula 15: Da Provocação à Lista de Proteção (LGPD)",
+      "detalhes": [
+        "Função Pedagógica: Permitir que o estudante visualize a distribuição proporcional dos 50 minutos e compreenda como a dúvida sobre um aplicativo simples evolui para critérios legais e práticos de proteção de dados.",
+        "Fonte: Elaboração própria, com base no Planejamento Detalhado da Aula 15 (Currículo da Disciplina, v2.0).",
+        "• Estrutura visual: Linha do tempo horizontal proporcional dividida em três blocos sequenciais com ícones e rótulos textuais de alto contraste (azul-acinzentado, verde institucional e verde-água), garantindo leitura independente de cor.",
+        "• Bloco 1 — 10 min (20% da aula) | Problematização: Exibe o desenho esquemático de uma tela de celular com o ícone de uma lanterna e um alerta pedindo 'Permitir acesso à localização?'. Indica a pergunta disparadora: 'Por que uma lanterna precisa saber onde você está?'.",
+        "• Bloco 2 — 25 min (50% da aula) | Investigação em Grupos: Exibe três fichas de aplicativos lado a lado com colunas de checagem ('Necessário' vs. 'Excessivo'). Mostra os estudantes comparando a função prometida pelo app com os dados solicitados.",
+        "• Bloco 3 — 15 min (30% da aula) | Sistematização LGPD: Mostra um escudo com três pilares escritos ('Finalidade', 'Necessidade', 'Consentimento') convergindo para o produto final: a Lista Prática de Proteção de Dados Pessoais."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. O Que a LGPD Diz Sobre Seus Dados: Finalidade, Necessidade e Consentimento"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. O Que a LGPD Diz Sobre Seus Dados: Finalidade, Necessidade e Consentimento",
+      "texto": "No Brasil, a proteção às informações dos cidadãos é regulada pela Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018). Pela LGPD, dados pessoais só devem ser coletados com finalidade clara e mínima necessária. Isso significa que uma empresa, escola ou aplicativo não pode recolher informações sobre você \"por precaução\" ou para usar depois em algo que não foi explicado."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "3.1. Os Três Princípios Básicos Aplicados ao Dia a Dia"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. O Que a LGPD Diz Sobre Seus Dados: Finalidade, Necessidade e Consentimento",
+      "texto": "Para analisar qualquer aplicativo ou serviço digital na Aula 15, você utilizará três princípios básicos da LGPD previstos no planejamento curricular:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. O Que a LGPD Diz Sobre Seus Dados: Finalidade, Necessidade e Consentimento",
+      "texto": "Finalidade: toda coleta de dado deve ter um propósito legítimo, específico e claramente informado ao usuário antes de começar. Quando um sistema coleta dados para uma tarefa e os utiliza para outra sem aviso — por exemplo, vender seu histórico para publicidade — ocorre desvio de finalidade."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. O Que a LGPD Diz Sobre Seus Dados: Finalidade, Necessidade e Consentimento",
+      "texto": "Necessidade (minimização): o sistema deve coletar apenas o mínimo estritamente indispensável para cumprir a finalidade informada. Pedir acesso a contatos, microfone ou localização quando o serviço não depende disso configura coleta excessiva."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. O Que a LGPD Diz Sobre Seus Dados: Finalidade, Necessidade e Consentimento",
+      "texto": "Consentimento: o usuário precisa concordar de forma livre, informada e inequívoca com o uso de seus dados para aquela finalidade específica. Concordar sem entender ou ser forçado a \"aceitar tudo\" para usar funções básicas compromete a proteção."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. O Que a LGPD Diz Sobre Seus Dados: Finalidade, Necessidade e Consentimento",
+      "titulo": "[INFOGRÁFICO 2 — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA] Os 3 Filtros da LGPD Antes de Aceitar Permissões em Aplicativos",
+      "detalhes": [
+        "Função Pedagógica: Sintetizar os três princípios da LGPD trabalhados na Aula 15 em formato de perguntas práticas de checagem que o estudante pode aplicar no celular.",
+        "Fonte: Elaboração própria, com base na Lei nº 13.709/2018 (LGPD) e no Currículo da Disciplina (v2.0).",
+        "• Estrutura visual: Diagrama vertical em funil de três degraus sequenciais, identificados por números (1, 2 e 3) e ícones geométricos distintos, conduzindo à decisão final ('Permitir', 'Restringir' ou 'Recusar/Desinstalar').",
+        "• Degrau 1 — Princípio da Finalidade: Pergunta-chave: 'O aplicativo explicou claramente para que vai usar este dado?'. Alerta lateral: se usar para outro objetivo sem informar, há desvio de finalidade.",
+        "• Degrau 2 — Princípio da Necessidade: Pergunta-chave: 'Este dado é realmente indispensável para a função principal do app?'. Alerta lateral: pedir dados extras sem relação com a tarefa caracteriza coleta excessiva.",
+        "• Degrau 3 — Princípio do Consentimento: Pergunta-chave: 'Eu concordei de forma livre e informada, podendo recusar permissões opcionais?'. Saída do funil: decisão consciente em vez de clique automático."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "3.2. Dado Pessoal versus Dado Pessoal Sensível"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. O Que a LGPD Diz Sobre Seus Dados: Finalidade, Necessidade e Consentimento",
+      "texto": "Nem todo dado oferece o mesmo grau de risco se for vazado ou usado de forma indevida. Durante a avaliação da Aula 15, o professor pode retomar a distinção entre dado pessoal e dado pessoal sensível. O dado pessoal identifica ou permite identificar uma pessoa natural (como nome, CPF, e-mail, endereço ou localização). Já o dado pessoal sensível exige proteção ainda maior porque envolve aspectos íntimos ou que podem gerar discriminação — como dados de saúde, biometria (rosto ou impressão digital), origem racial ou étnica, convicção religiosa ou opinião política."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "3. O Que a LGPD Diz Sobre Seus Dados: Finalidade, Necessidade e Consentimento",
+      "conteudo": "[ERROS FREQUENTES] \"Aceitar Tudo\" Não É Inofensivo Nem Inevitável Um equívoco comum é acreditar que clicar em \"Aceitar tudo\" em termos de uso e permissões não traz consequências ou que é impossível usar o celular de outro jeito. Na prática, permissões excessivas alimentam perfis comerciais, expõem sua rotina (localização e contatos) e podem até fornecer dados para sistemas de IA sem que você saiba como eles serão usados."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Exemplos Comentados: Quando um Aplicativo Pede Mais do que Precisa"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplos Comentados: Quando um Aplicativo Pede Mais do que Precisa",
+      "texto": "Para treinar o olhar técnico antes da atividade em grupo, analise os dois exemplos previstos no planejamento da Aula 15. Observe como a comparação parte sempre da função principal do aplicativo para julgar cada permissão."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "4. Exemplos Comentados: Quando um Aplicativo Pede Mais do que Precisa",
+      "legenda": "Tabela 2 — Exemplos comentados de análise de permissões à luz da LGPD",
+      "cabecalho": [
+        "Aplicativo / Caso",
+        "Permissões Analisadas",
+        "Avaliação (Necessária × Excessiva)",
+        "Justificativa Técnica e Legal (LGPD)"
+      ],
+      "linhas": [
+        [
+          "1. Aplicativo de Lanterna (Problematização — Etapa 1)",
+          "• Controle do flash/câmera • Localização GPS em segundo plano",
+          "• Flash: Necessária • Localização: Excessiva",
+          "Acender o LED do aparelho não depende de saber onde o usuário está. Coletar localização viola o princípio da necessidade e sugere desvio de finalidade."
+        ],
+        [
+          "2. Editor de Imagem (Exemplo Curricular — Aula 15)",
+          "• Acesso à galeria de fotos • Lista de contatos e localização",
+          "• Galeria: Necessária • Contatos e localização: Excessivos",
+          "Editar uma foto exige ler e salvar imagens na galeria, mas não tem relação com a agenda telefônica ou deslocamento do usuário."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplos Comentados: Quando um Aplicativo Pede Mais do que Precisa",
+      "texto": "Fonte: Elaboração própria, com base nos exemplos do Planejamento Detalhado da Aula 15 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplos Comentados: Quando um Aplicativo Pede Mais do que Precisa",
+      "texto": "Descrição Textual Detalhada e Contextualizada da Tabela 2: A Tabela 2 possui quatro colunas (Aplicativo/Caso, Permissões Analisadas, Avaliação e Justificativa) e duas linhas de comparação. Ela demonstra o raciocínio esperado dos estudantes: separar, dentro de um mesmo aplicativo, a permissão legítima (indispensável ao serviço) das permissões abusivas que caracterizam coleta excessiva."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. Exemplos Comentados: Quando um Aplicativo Pede Mais do que Precisa",
+      "titulo": "[ILUSTRAÇÃO 1 — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA] Raio-X de Permissões: O que o Editor de Imagem Precisa vs. O que Ele Pede",
+      "detalhes": [
+        "Função Pedagógica: Tornar visível a diferença entre permissões compatíveis com a função do aplicativo e permissões que configuram coleta excessiva ou desvio de finalidade.",
+        "Fonte: Elaboração própria, fundamentada nos exemplos da Aula 15 (Currículo da Disciplina, v2.0).",
+        "• Composição da cena: Tela dividida ao meio mostrando um mesmo smartphone com um aplicativo de 'Editor de Fotos' aberto no centro.",
+        "• Lado esquerdo — 'Necessário para Funcionar' (marcado com símbolo de verificação [OK]): Uma seta liga o aplicativo apenas ao ícone de 'Galeria de Fotos', acompanhado da legenda: 'Acessar apenas as imagens escolhidas para edição (Princípio da Necessidade)'.",
+        "• Lado direito — 'Coleta Excessiva / Alerta LGPD' (marcado com símbolo de exclamação [!]): Duas setas tracejadas apontam para ícones de 'Agenda de Contatos' e 'Pino de Localização GPS', com a legenda: 'Sem relação com a edição de imagem. Risco de desvio de finalidade e exposição de terceiros'.",
+        "• Acessibilidade (DUA): Todos os status usam marcadores textuais ([OK] e [!]) além das formas e setas, permitindo compreensão plena em impressão monocromática."
+      ]
+    },
+    {
+      "tipo": "box",
+      "variante": "conexao-interdisciplinar",
+      "rotulo": "CONEXÃO INTERDISCIPLINAR",
+      "secao": "4. Exemplos Comentados: Quando um Aplicativo Pede Mais do que Precisa",
+      "conteudo": "[CONEXÃO INTERDISCIPLINAR — SOCIOLOGIA E LÍNGUA PORTUGUESA] Direitos Digitais e Leitura Crítica de Termos de Uso A Aula 15 integra Sociologia (cidadania e direitos digitais garantidos por lei frente à coleta de dados por plataformas) e Língua Portuguesa (leitura crítica de termos de uso e políticas de privacidade, identificando palavras vagas como \"melhorar a experiência\" ou \"parceiros comerciais\" que escondem desvios de finalidade)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Mão na Massa: Análise de 3 Aplicativos e Lista de Proteção de Dados"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise de 3 Aplicativos e Lista de Proteção de Dados",
+      "texto": "Na Etapa 2 (25 minutos) e na Etapa 3 (15 minutos), você e seu grupo atuarão como auditores de privacidade. A tarefa consiste em avaliar 3 aplicativos fictícios ou reais (a partir das fichas impressas distribuídas em sala) e construir uma Lista Prática de Proteção de Dados Pessoais."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.1. Procedimento em Três Passos"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise de 3 Aplicativos e Lista de Proteção de Dados",
+      "texto": "1. Listar permissões: leia a ficha de cada um dos 3 aplicativos e anote todas as permissões ou dados que o aplicativo solicita (câmera, microfone, contatos, localização, CPF, fotos, etc.)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise de 3 Aplicativos e Lista de Proteção de Dados",
+      "texto": "2. Checar finalidade e necessidade: para cada permissão, pergunte: \"O app precisa mesmo desse dado para cumprir sua função principal? A finalidade está clara?\". Classifique como Necessária ou Excessiva."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise de 3 Aplicativos e Lista de Proteção de Dados",
+      "texto": "3. Propor medidas de proteção: registre o que o usuário deve fazer (negar permissão, conceder apenas \"durante o uso\", não inserir dados pessoais sensíveis ou buscar alternativa mais segura) e consolide na Lista de Proteção de Dados do grupo."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "5. Mão na Massa: Análise de 3 Aplicativos e Lista de Proteção de Dados",
+      "legenda": "Tabela 3 — Ficha modelo para análise de permissões dos 3 aplicativos (Grupo)",
+      "cabecalho": [
+        "Aplicativo (Real/Fictício)",
+        "Função Principal Declarada",
+        "Permissões Solicitadas",
+        "Classificação (Necessária / Excessiva) e Justificativa LGPD",
+        "Medida de Proteção Proposta"
+      ],
+      "linhas": [
+        [
+          "App 1: (ex.: Lanterna / Calculadora)",
+          "(Escrever função)",
+          "(Listar permissões)",
+          "(Indicar se há excesso ou desvio de finalidade)",
+          "(Ex.: Negar localização)"
+        ],
+        [
+          "App 2: (ex.: Editor de Imagem)",
+          "(Escrever função)",
+          "(Listar permissões)",
+          "(Indicar se há excesso ou desvio de finalidade)",
+          "(Ex.: Negar contatos)"
+        ],
+        [
+          "App 3: (ex.: Rede Social / Jogo)",
+          "(Escrever função)",
+          "(Listar permissões)",
+          "(Indicar se há excesso ou desvio de finalidade)",
+          "(Ex.: Restringir GPS)"
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise de 3 Aplicativos e Lista de Proteção de Dados",
+      "texto": "Fonte: Elaboração própria, alinhada à Atividade de Aprendizagem da Aula 15 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise de 3 Aplicativos e Lista de Proteção de Dados",
+      "texto": "Descrição Textual Detalhada e Contextualizada da Tabela 3: A Tabela 3 estrutura-se em cinco colunas (Aplicativo, Função Principal, Permissões Solicitadas, Classificação/Justificativa LGPD e Medida de Proteção) e três linhas correspondentes aos três aplicativos avaliados na atividade. Ela guia o estudante a conectar diretamente a função declarada do aplicativo à avaliação legal de finalidade e necessidade."
+    },
+    {
+      "tipo": "box",
+      "variante": "acessibilidade-dua",
+      "rotulo": "ACESSIBILIDADE E ALTERNATIVA OFFLINE (DUA)",
+      "secao": "5. Mão na Massa: Análise de 3 Aplicativos e Lista de Proteção de Dados",
+      "conteudo": "[ACESSIBILIDADE E CONTINGÊNCIA OFFLINE (DUA)] Participação Garantida Sem Internet ou Celular em Sala Conforme o Desenho Universal para a Aprendizagem (DUA) e as normas de contingência offline do currículo, esta atividade funciona integralmente sem internet: você analisará capturas de tela impressas e fichas de permissões em papel em fonte legível e alto contraste. O registro da Lista de Proteção de Dados pode ser entregue em texto comentado, tabela simplificada ou síntese oral apresentada pelo grupo."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.2. Como Você Será Avaliado na Aula 15"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise de 3 Aplicativos e Lista de Proteção de Dados",
+      "texto": "Evidência e Instrumento: Lista de proteção de dados pessoais (avaliada como Lista comentada)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise de 3 Aplicativos e Lista de Proteção de Dados",
+      "texto": "Critério de desempenho: distingue claramente dado necessário de coleta excessiva, justificando os excessos identificados com base nos princípios de finalidade e necessidade da LGPD."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise de 3 Aplicativos e Lista de Proteção de Dados",
+      "texto": "Intervenção pedagógica prevista: caso haja dúvida sobre que dados exigem maior cuidado, o professor apresentará exemplos comparando dado pessoal (nome, e-mail) e dado pessoal sensível (saúde, biometria, origem racial)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Missão Pós-Aula e Preparação para a Aula 16"
+    },
+    {
+      "tipo": "box",
+      "variante": "missao-pos-aula",
+      "rotulo": "ATIVIDADE DE CONSOLIDAÇÃO",
+      "secao": "6. Missão Pós-Aula e Preparação para a Aula 16",
+      "conteudo": "[ATIVIDADE DE CONSOLIDAÇÃO (PÓS-AULA)] Quem Responde Quando uma Tecnologia Falha? Antes da Aula 16 (Semana 08 • Módulo 3) — Responsabilidade Humana, observe uma situação em que um aplicativo ou sistema automatizado toma uma decisão errada ou vaza dados e reflita no caderno: \"Quando uma tecnologia falha ou causa prejuízo a alguém, quem deve responder por isso? O algoritmo, quem o programou, a empresa/escola que o adotou ou quem o utilizou?\" Essa reflexão será o ponto de partida do debate estruturado da próxima aula."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Autoavaliação e Síntese da Aula 15"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Autoavaliação e Síntese da Aula 15",
+      "texto": "Ao concluir seus estudos da Aula 15, verifique se você consegue responder \"sim\" a cada um dos pontos abaixo:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Autoavaliação e Síntese da Aula 15",
+      "texto": "Síntese da Aula 15: A privacidade digital começa na checagem crítica das permissões que concedemos aos aplicativos. Pela LGPD (Lei nº 13.709/2018), nenhum sistema deve coletar dados além do mínimo necessário nem utilizá-los para finalidades ocultas. Ao substituir o hábito automático de \"aceitar tudo\" pela análise de finalidade, necessidade e consentimento, você protege seus dados pessoais e impede o uso indevido de informações por sistemas automatizados."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "10. Questões de Discussão e Síntese"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "Reflita sobre as cinco questões abertas abaixo para debater com sua turma e consolidar sua postura cidadã diante da coleta de dados:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "1. Abra as configurações de privacidade de um aplicativo que você usa diariamente (ou relembre suas permissões). Ele solicita acesso ao microfone, câmera ou localização mesmo quando não está em uso? Como você avalia isso à luz do princípio da necessidade?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "2. Por que muitos aplicativos gratuitos oferecem funções úteis sem cobrar dinheiro em reais, mas pedem permissões amplas de dados? Qual é o valor desses dados para sistemas de recomendação e publicidade?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "3. Se um aplicativo de edição de fotos pede acesso à sua agenda de contatos, ele está expondo apenas os seus dados ou também os dados de amigos e familiares que não deram consentimento?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "4. Como a leitura crítica de termos de uso (Língua Portuguesa) ajuda um Técnico em Informática a proteger não só a si mesmo, mas também os usuários e colegas na escola ou empresa?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "5. Quando um sistema de IA toma uma decisão injusta usando dados coletados sem consentimento claro, o erro é apenas \"da máquina\" ou envolve decisões humanas anteriores?"
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Recordação) Qual é o nome e o número da lei brasileira trabalhada na Aula 15 que regula a proteção de dados pessoais e exige finalidade clara para sua coleta?"
+    },
+    {
+      "numero": 2,
+      "texto": "(Recordação) Quais são os três princípios básicos da LGPD destacados nos objetivos de aprendizagem da Aula 15?"
+    },
+    {
+      "numero": 3,
+      "texto": "(Compreensão) Explique, com suas palavras, a diferença entre coleta excessiva e desvio de finalidade."
+    },
+    {
+      "numero": 4,
+      "texto": "(Aplicação) Durante a problematização da Aula 15, um aplicativo simples de lanterna solicita acesso à localização GPS do aparelho. Essa permissão é necessária ou excessiva? Justifique com base na LGPD."
+    },
+    {
+      "numero": 5,
+      "texto": "(Aplicação) Um aplicativo de edição de imagens pede acesso à sua galeria de fotos, à lista de contatos e à sua localização. Quais dessas permissões devem ser questionadas ou negadas e por quê?"
+    },
+    {
+      "numero": 6,
+      "texto": "(Análise) Por que o planejamento da Aula 15 aponta como equívoco conceitual a ideia de que \"aceitar tudo\" nos termos e permissões de um aplicativo é inofensivo ou inevitável?"
+    },
+    {
+      "numero": 7,
+      "texto": "(Compreensão / Intervenção) Qual é a diferença entre dado pessoal e dado pessoal sensível, e por que ambos exigem atenção na proteção de dados?"
+    },
+    {
+      "numero": 8,
+      "texto": "(Compreensão de roteiro / DUA) Caso a escola ou os estudantes não tenham acesso à internet ou celular durante a Etapa 2 da Aula 15, que alternativa acessível (DUA) garante a realização da atividade de análise de aplicativos?"
+    },
+    {
+      "numero": 9,
+      "texto": "(Integração interdisciplinar) De que maneira a Aula 15 integra conhecimentos de Língua Portuguesa e Sociologia à análise técnica de aplicativos?"
+    },
+    {
+      "numero": 10,
+      "texto": "(Ponte pós-aula) Qual é a questão reflexiva proposta na consolidação da Aula 15 para preparar o debate da Aula 16?"
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "Lei brasileira: Trata-se da Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018)."
+    },
+    {
+      "numero": 2,
+      "texto": "Três princípios básicos: Finalidade, necessidade e consentimento."
+    },
+    {
+      "numero": 3,
+      "texto": "Coleta excessiva × Desvio de finalidade: Coleta excessiva ocorre quando o sistema pede mais dados do que o mínimo indispensável para funcionar (ferindo o princípio da necessidade). Desvio de finalidade ocorre quando o dado coletado para um objetivo informado é usado para outro propósito sem autorização ou transparência."
+    },
+    {
+      "numero": 4,
+      "texto": "Caso do app de lanterna: A permissão de localização é excessiva. A função de lanterna depende apenas de acender o flash do aparelho, não havendo justificativa técnica ou necessidade de rastrear onde o usuário está."
+    },
+    {
+      "numero": 5,
+      "texto": "Caso do editor de imagem: O acesso à galeria de fotos é necessário para carregar e salvar imagens; já o acesso à lista de contatos e à localização é excessivo, pois não possui relação com a função de editar fotos."
+    },
+    {
+      "numero": 6,
+      "texto": "Equívoco do \"aceitar tudo\": Aceitar permissões sem critério entrega dados pessoais e até dados de terceiros (como contatos) para finalidades desconhecidas, aumentando riscos de vazamento, perfilamento e uso indevido em sistemas de IA."
+    },
+    {
+      "numero": 7,
+      "texto": "Dado pessoal × Dado pessoal sensível: Dado pessoal é qualquer informação que identifica ou pode identificar uma pessoa (nome, e-mail, localização). Dado pessoal sensível refere-se a informações íntimas ou ligadas a risco de discriminação (saúde, biometria, origem racial, convicção religiosa ou política)."
+    },
+    {
+      "numero": 8,
+      "texto": "Contingência offline e DUA: A atividade utiliza capturas de tela impressas e fichas de permissões em papel com texto legível e alto contraste, permitindo análise completa sem depender de internet ou celular em sala."
+    },
+    {
+      "numero": 9,
+      "texto": "Integração curricular: Integra Sociologia ao tratar de direitos digitais e cidadania, e Língua Portuguesa ao exercitar a leitura crítica de termos de uso e políticas de privacidade."
+    },
+    {
+      "numero": 10,
+      "texto": "Preparação para a Aula 16: Refletir sobre quem responde quando uma tecnologia falha ou causa prejuízo, preparando o debate estruturado sobre responsabilidade humana (criadores, instituições e usuários)."
+    }
+  ],
+  "autoavaliacao": [
+    "Consigo explicar o que é coleta excessiva e o que é desvio de finalidade em aplicativos digitais?",
+    "Consigo aplicar os três princípios básicos da LGPD (finalidade, necessidade e consentimento) ao revisar as permissões de um aplicativo?",
+    "Sei diferenciar um dado pessoal comum de um dado pessoal sensível?",
+    "Participei da análise dos 3 aplicativos e elaborei uma Lista de Proteção de Dados com medidas concretas?"
+  ],
+  "glossario": [
+    {
+      "termo": "Coleta excessiva",
+      "definicao": "Solicitação ou armazenamento de dados pessoais além do mínimo indispensável para que o aplicativo ou serviço cumpra sua função declarada."
+    },
+    {
+      "termo": "Consentimento",
+      "definicao": "Manifestação livre, informada e inequívoca pela qual o titular concorda com o tratamento de seus dados pessoais para uma finalidade determinada."
+    },
+    {
+      "termo": "Dado pessoal",
+      "definicao": "Informação relacionada a pessoa natural identificada ou identificável (como nome, documento, e-mail ou localização)."
+    },
+    {
+      "termo": "Dado pessoal sensível",
+      "definicao": "Categoria de dado pessoal que exige proteção reforçada por envolver saúde, biometria, origem racial ou étnica, convicção religiosa ou opinião política."
+    },
+    {
+      "termo": "Desvio de finalidade",
+      "definicao": "Uso de dados pessoais para objetivo diferente daquele que foi informado ao usuário no momento da coleta."
+    },
+    {
+      "termo": "LGPD (Lei Geral de Proteção de Dados Pessoais)",
+      "definicao": "Lei nº 13.709/2018, que estabelece regras sobre coleta, armazenamento, tratamento e compartilhamento de dados pessoais no Brasil."
+    },
+    {
+      "termo": "Princípio da finalidade",
+      "definicao": "Exigência legal de que todo tratamento de dados tenha propósito legítimo, específico, explícito e informado ao titular."
+    },
+    {
+      "termo": "Princípio da necessidade",
+      "definicao": "Limitação da coleta e do tratamento de dados ao mínimo estritamente necessário para atingir a finalidade informada."
+    }
+  ],
+  "referencias": [
+    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Ensino Médio Integrado: Introdução à Inteligência Artificial. Versão 2.0. Coordenação do Curso Técnico, 09/12/2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Coordenação do Curso Técnico, 02/01/2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 10,
+    "qtd_respostas": 10,
+    "alertas": []
+  }
+}

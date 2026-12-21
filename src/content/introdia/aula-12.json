@@ -1,0 +1,494 @@
+{
+  "arquivo_origem": "12-guia-estudo-aula.docx",
+  "ordem": 12,
+  "slug": "aula-12",
+  "titulo": "Aula 12: AM Não Supervisionado: Agrupamento por Semelhança Sem Rótulos",
+  "modulo": 2,
+  "modulo_titulo": "História e Funcionamento Intuitivo da IA",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Módulo e Posição": "Módulo 2 — História e Funcionamento Intuitivo da IA (Semana 06 • Aula 12 de 40)",
+    "Tema Central": "Agrupamento por semelhança sem rótulos prévios e comparação com AM supervisionado",
+    "Competência / Habilidade": "H2-PPC (validar código no PPC): compreensão conceitual de dados, modelos e aprendizado de máquina",
+    "Conhecimentos Prévios": "Aprendizado de Máquina (AM) supervisionado e papel dos rótulos de treino (Aula 11)",
+    "Integração Curricular": "Matemática: noção de semelhança, distância e formação de agrupamentos (conjuntos)"
+  },
+  "blocos": [
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Abertura: O Que Acontece Quando Não Existe Gabarito?",
+      "conteudo": "SITUAÇÃO-PROBLEMA DO MÓDULO 2 (FECHAMENTO NA AULA 12) Como um computador aprende padrões a partir de dados e por que dados incompletos distorcem decisões? Foco específico da Aula 12: Se não houver nenhum rótulo ou gabarito prévio nos dados, como o algoritmo consegue organizar informações e descobrir grupos semelhantes por conta própria?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "Para acompanhar a Aula 12 com segurança, o único conhecimento prévio exigido é o conceito de AM supervisionado trabalhado na Aula 11. Ao final dos 50 minutos, você deverá demonstrar três desempenhos observáveis:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "1. Explicar como funciona o Aprendizado de Máquina (AM) não supervisionado, sem necessidade de formalismo matemático."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "2. Propor critérios de agrupamento por semelhança sem utilizar rótulos ou categorias prévias."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "3. Comparar aprendizado supervisionado e não supervisionado em um quadro síntese, encerrando o Módulo 2."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "A distribuição do tempo na Aula 12 reserva metade da carga horária (25 minutos) para a experimentação prática com cartões sem rótulo, garantindo que você teste mais de um critério de agrupamento antes de sistematizar a comparação. A Tabela 1 detalha as três etapas."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "legenda": "Tabela 1 — Roteiro cronológico da Aula 12: AM não supervisionado (Total: 50 minutos)",
+      "cabecalho": [
+        "Etapa e Tempo",
+        "Ação do Professor",
+        "Ação dos Estudantes",
+        "Estratégia e Produto"
+      ],
+      "linhas": [
+        [
+          "Etapa 1 (10 min)",
+          "Entrega um conjunto de objetos ou perfis sem nenhuma etiqueta ou rótulo.",
+          "Observam as características disponíveis nos cartões recebidos.",
+          "Problematização com cartões sem rótulo."
+        ],
+        [
+          "Etapa 2 (25 min)",
+          "Orienta a proposição de 2 critérios diferentes de agrupamento por semelhança.",
+          "Agrupam os cartões em papel e comparam o processo com o método supervisionado.",
+          "Experimentação prática com cartões em papel."
+        ],
+        [
+          "Etapa 3 (15 min)",
+          "Fecha o Módulo 2 consolidando o quadro supervisionado × não supervisionado.",
+          "Preenchem e validam o quadro comparativo síntese.",
+          "Sistematização: Quadro supervisionado × não."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "Fonte: Elaboração própria, com base no Planejamento Detalhado da Aula 12 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "Leitura pedagógica da tabela: A Tabela 1 evidencia o encadeamento investigativo da aula: primeiro o estudante enfrenta a ausência de etiquetas (10 min), depois experimenta construir seus próprios critérios de proximidade (25 min) e, por fim, compara os dois paradigmas do Módulo 2 (15 min)."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "titulo": "Infográfico 1 — Fluxo dos 50 Minutos da Aula 12 (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: Da Ausência de Rótulos ao Quadro Comparativo do Módulo 2",
+        "Função Pedagógica: Permitir que o estudante visualize a sequência temporal da Aula 12 e a progressão entre observação, experimentação e síntese.",
+        "Fonte: Elaboração própria, fundamentada no roteiro cronológico da Aula 12 (Currículo da Disciplina, v2.0).",
+        "• Formato visual: Barra de tempo horizontal proporcional dividida em três blocos contínuos da esquerda para a direita, somando 50 minutos, com setas de transição e rótulos textuais explícitos.",
+        "• Bloco 1 — 10 minutos (20% da aula): Segmento em azul-acinzentado com o título 'Problema Sem Etiqueta'. Mostra ícones de cartões com formas e textos sem nome de categoria, indicando o desafio inicial de observar características.",
+        "• Bloco 2 — 25 minutos (50% da aula — maior segmento): Segmento central em verde institucional com o título 'Experimentação: 2 Critérios de Agrupamento'. Representa os mesmos cartões sendo organizados em conjuntos na primeira rodada (Critério 1) e reorganizados de outro modo na segunda rodada (Critério 2).",
+        "• Bloco 3 — 15 minutos (30% da aula): Segmento final em verde-água com o título 'Fechamento do Módulo 2'. Exibe uma seta ligando a experiência prática ao 'Quadro Supervisionado × Não Supervisionado'."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Como Funciona o Aprendizado Não Supervisionado (Clustering)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Como Funciona o Aprendizado Não Supervisionado (Clustering)",
+      "texto": "No Aprendizado de Máquina (AM) não supervisionado, o sistema não recebe um gabarito prévio com respostas prontas. Em vez de aprender a associar entradas a rótulos humanos conhecidos, o algoritmo analisa as características dos próprios dados e os organiza por proximidade, semelhança ou padrão oculto — técnica conhecida como agrupamento (clustering)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Como Funciona o Aprendizado Não Supervisionado (Clustering)",
+      "texto": "Na prática cotidiana, esse paradigma aparece quando serviços digitais precisam descobrir grupos naturais em grandes volumes de informação sem que alguém tenha nomeado cada grupo antecipadamente. O currículo da disciplina destaca dois exemplos diretos:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Como Funciona o Aprendizado Não Supervisionado (Clustering)",
+      "texto": "Agrupamento de músicas: uma plataforma de áudio identifica faixas com ritmo, andamento ou perfil de escuta semelhantes e forma conjuntos musicais automáticos sem que um operador humano tenha rotulado cada grupo previamente."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Como Funciona o Aprendizado Não Supervisionado (Clustering)",
+      "texto": "Agrupamento de perfis de consumo ou clientes: um sistema observa padrões de comportamento parecidos entre usuários (como horários de acesso ou tipos de itens escolhidos) e reúne perfis próximos em grupos distintos para análise."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "3. Como Funciona o Aprendizado Não Supervisionado (Clustering)",
+      "conteudo": "ERROS FREQUENTES — Agrupamento Livre Não É Classificação Fixa Equívoco a evitar: Confundir agrupamento livre (AM não supervisionado) com classificação em categorias fixas (AM supervisionado). Por que isso importa: Na classificação supervisionada, as categorias já existem antes do treino (por exemplo, 'spam' e 'não spam'). No agrupamento não supervisionado, o algoritmo apenas aproxima itens semelhantes; ele não sabe o 'nome' social do grupo — quem interpreta e dá sentido aos grupos formados é o ser humano."
+    },
+    {
+      "tipo": "box",
+      "variante": "conexao-interdisciplinar",
+      "rotulo": "CONEXÃO INTERDISCIPLINAR",
+      "secao": "3. Como Funciona o Aprendizado Não Supervisionado (Clustering)",
+      "conteudo": "CONEXÃO INTERDISCIPLINAR — Matemática: Semelhança, Distância e Conjuntos Quando você agrupa cartões sem rótulo, está aplicando intuitivamente conceitos matemáticos de conjunto, atributo e distância. Como a Matemática explica o clustering: Dois objetos pertencem ao mesmo grupo quando a 'distância' entre suas características (tamanho, forma, frequência ou valor numérico) é pequena. Mudar o atributo observado altera a medida de semelhança e gera novos conjuntos possíveis."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Como Funciona o Aprendizado Não Supervisionado (Clustering)",
+      "titulo": "Ilustração 1 — Classificação Supervisionada × Agrupamento Não Supervisionado (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: Com Gabarito vs. Sem Gabarito: Como os Dados São Organizados",
+        "Função Pedagógica: Evidenciar visualmente a diferença estrutural entre receber rótulos prévios (Aula 11) e descobrir grupos por semelhança (Aula 12).",
+        "Fonte: Elaboração própria, fundamentada nas Aulas 11 e 12 (Currículo da Disciplina, v2.0).",
+        "• Composição lado a lado: O quadro divide-se em duas cenas verticais separadas por uma linha tracejada central, garantindo leitura clara sem depender exclusivamente de cores.",
+        "• Painel esquerdo — AM Supervisionado (Aula 11): Na entrada aparecem cartões com etiquetas visíveis ('Categoria A' e 'Categoria B'). Um bloco intermediário ('Treino com Gabarito') separa os cartões nas caixas já nomeadas 'A' e 'B'.",
+        "• Painel direito — AM Não Supervisionado (Aula 12): Na entrada aparecem cartões sem nenhuma etiqueta, diferenciados apenas por características próprias (formas geométricas grandes/pequenas e texturas). Um bloco intermediário ('Agrupamento por Semelhança / Clustering') reúne os itens próximos em 'Grupo 1' e 'Grupo 2', acompanhado da legenda: 'Sem gabarito prévio: o algoritmo aproxima itens parecidos; o humano interpreta os grupos.'"
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Como Funciona o Aprendizado Não Supervisionado (Clustering)",
+      "texto": "A Tabela 2 sintetiza os dois paradigmas estudados na Semana 06, destacando o papel dos rótulos, o tipo de tarefa realizada e o papel humano em cada abordagem."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "3. Como Funciona o Aprendizado Não Supervisionado (Clustering)",
+      "legenda": "Tabela 2 — Comparação entre AM Supervisionado e AM Não Supervisionado",
+      "cabecalho": [
+        "Critério de Comparação",
+        "AM Supervisionado (Aula 11)",
+        "AM Não Supervisionado (Aula 12)"
+      ],
+      "linhas": [
+        [
+          "Presença de rótulos (gabarito)",
+          "Sim. Cada exemplo de treino possui um rótulo prévio definido por humanos.",
+          "Não. Os dados chegam sem etiquetas ou categorias pré-definidas."
+        ],
+        [
+          "Objetivo principal",
+          "Aprender a classificar novos exemplos nas categorias conhecidas.",
+          "Agrupar dados por semelhança, proximidade ou padrão oculto (clustering)."
+        ],
+        [
+          "Dependência humana inicial",
+          "Alta na rotulagem prévia de cada exemplo de treino.",
+          "Menor na entrada, mas essencial ao final para interpretar os grupos formados."
+        ],
+        [
+          "Exemplo cotidiano",
+          "Filtro de e-mail treinado com mensagens marcadas como 'spam' ou 'não spam'.",
+          "Agrupar músicas ou perfis de consumo por semelhança sem nomes prévios."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Como Funciona o Aprendizado Não Supervisionado (Clustering)",
+      "texto": "Fonte: Elaboração própria, com base nas Aulas 11 e 12 e no Glossário Técnico do Currículo (v2.0)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Como Funciona o Aprendizado Não Supervisionado (Clustering)",
+      "texto": "Síntese comparativa: O ponto decisivo da Tabela 2 é a presença ou ausência de rótulos prévios: quando já sabemos quais categorias queremos prever, usamos AM supervisionado; quando queremos explorar dados para descobrir agrupamentos por semelhança, usamos AM não supervisionado."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Mão na Massa: Agrupando Cartões Sem Rótulos"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Agrupando Cartões Sem Rótulos",
+      "texto": "Na Etapa 2 da Aula 12 (25 minutos), você e seu grupo receberão um conjunto de cartões em papel contendo objetos, formas ou perfis sem nenhuma etiqueta. A tarefa é descobrir como um mesmo conjunto de dados pode gerar grupos diferentes dependendo do critério de semelhança escolhido."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Agrupando Cartões Sem Rótulos",
+      "texto": "1. Agrupar por Critério 1: Observem os cartões sem rótulo, escolham uma característica em comum (por exemplo, formato ou tipo de uso) e formem os grupos no caderno ou na mesa."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Agrupando Cartões Sem Rótulos",
+      "texto": "2. Reagrupar por Critério 2: Misturen os mesmos cartões e escolham um segundo critério distinto (por exemplo, tamanho, frequência ou contexto) para reorganizar os conjuntos."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Agrupando Cartões Sem Rótulos",
+      "texto": "3. Preencher o quadro comparativo: Registrem os dois agrupamentos obtidos e comparem essa experiência com a classificação rotulada da Aula 11 na Tabela 3."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "4. Mão na Massa: Agrupando Cartões Sem Rótulos",
+      "legenda": "Tabela 3 — Ficha de Registro: Agrupamento Livre e Comparação com a Aula 11",
+      "cabecalho": [
+        "Etapa da Atividade",
+        "Critério Utilizado pelo Grupo",
+        "Grupos Formados (Quantidade e Descrição)",
+        "O Que Mudou em Relação à Aula 11?"
+      ],
+      "linhas": [
+        [
+          "Rodada 1 — Agrupamento livre",
+          "(Ex.: forma / função)",
+          "(Registrar grupos formados)",
+          "(Sem gabarito prévio)"
+        ],
+        [
+          "Rodada 2 — Novo agrupamento",
+          "(Ex.: tamanho / frequência)",
+          "(Registrar novos grupos)",
+          "(Mesmos dados, outro padrão)"
+        ],
+        [
+          "Comparação final (Módulo 2)",
+          "Presença × ausência de rótulos",
+          "Supervisionado vs. Não supervisionado",
+          "(Escrever conclusão do grupo)"
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Agrupando Cartões Sem Rótulos",
+      "texto": "Fonte: Elaboração própria, alinhada à Atividade de Aprendizagem da Aula 12 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "atencao",
+      "rotulo": "ATENÇÃO",
+      "secao": "4. Mão na Massa: Agrupando Cartões Sem Rótulos",
+      "conteudo": "ATENÇÃO — Avaliação, Contingência Offline e Acessibilidade (DUA) Critério de avaliação: O instrumento avaliativo é o Quadro comparativo (Supervisionado × Não Supervisionado). Espera-se que você diferencie claramente os dois paradigmas usando exemplos corretos e destacando a presença versus ausência de rótulos. Alternativa offline e DUA: Esta atividade foi planejada para execução integral em papel, sem depender de computador ou internet. Os cartões utilizam formas geométricas e rótulos textuais nítidos — nunca dependa apenas de cor para agrupar ou diferenciar itens."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Missão Pós-Aula e Fechamento do Módulo 2"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Missão Pós-Aula e Fechamento do Módulo 2",
+      "texto": "A Aula 12 encerra o Módulo 2 — História e Funcionamento Intuitivo da IA (Aulas 05 a 12). Ao longo dessas oito aulas, você percorreu a história da área desde 1950, diferenciou IA Fraca (real) de IA Forte (hipotética), simulou o ciclo dados → padrão → modelo → avaliação, observou como dados incompletos distorcem decisões e comparou o AM supervisionado com o não supervisionado."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Missão Pós-Aula e Fechamento do Módulo 2",
+      "texto": "Atividade de consolidação para a Aula 13: Refletir sobre impactos éticos quando agrupamentos ou classificações geram injustiça. Anote no caderno pelo menos uma situação em que reunir pessoas ou perfis em grupos automáticos pode acabar excluindo ou prejudicando alguém. Essa reflexão abrirá a Aula 13 (Ética em IA), inaugurando o Módulo 3."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "5. Missão Pós-Aula e Fechamento do Módulo 2",
+      "titulo": "Infográfico 2 — Síntese do Módulo 2 e Ponte para o Módulo 3 (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: Do Funcionamento Técnico por Dados à Responsabilidade Ética",
+        "Função Pedagógica: Situar o estudante no encerramento do Módulo 2 (Aula 12) e conectar os conceitos aprendidos à abertura do Módulo 3 (Aula 13).",
+        "Fonte: Elaboração própria, com base na progressão curricular dos Módulos 2 e 3 (Currículo da Disciplina, v2.0).",
+        "• Estrutura visual: Fluxo horizontal em quatro estações conectadas da esquerda para a direita, representando a jornada do Módulo 2 e sua porta de saída para o Módulo 3.",
+        "• Estação 1 (Aulas 05–06): Linha do tempo desde 1950 até o tripé atual: algoritmos + grande volume de dados + capacidade computacional.",
+        "• Estação 2 (Aulas 07–08): Distinção entre IA Fraca (real e especializada, aplicada em setores sociais) e IA Forte (hipotética).",
+        "• Estação 3 (Aulas 09–12): Ciclo dados → padrão → modelo → avaliação, culminando nos dois paradigmas de Aprendizado de Máquina: Supervisionado (com rótulos) e Não Supervisionado (agrupamento sem rótulos).",
+        "• Ponte à direita (Seta de transição para Aula 13): Pergunta de passagem destacada em bloco laranja claro: 'Se os dados definem os padrões e grupos, quem responde quando classificações ou agrupamentos geram injustiça?' — conectando diretamente ao Módulo 3 (Ética, Sociedade, Privacidade e Mundo do Trabalho)."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Autoavaliação e Síntese da Aula 12"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Autoavaliação e Síntese da Aula 12",
+      "texto": "Antes de resolver os exercícios, verifique se você consegue responder \"sim\" aos três pontos abaixo (Diretrizes Institucionais EPT, Seção 21.1):"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Autoavaliação e Síntese da Aula 12",
+      "texto": "Síntese da Aula 12: No Aprendizado de Máquina não supervisionado, não há gabarito prévio: o algoritmo organiza dados por semelhança (clustering), cabendo aos seres humanos interpretar o significado dos grupos formados. Ao dominar a diferença entre classificar com rótulos (Aula 11) e agrupar sem rótulos (Aula 12), você conclui o Módulo 2 pronto para analisar implicações éticas, viés algorítmico e privacidade no Módulo 3."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "9. Questões de Discussão e Síntese"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "As cinco questões abertas abaixo convidam você e sua turma a conectar o agrupamento por semelhança ao cotidiano digital e aos desafios éticos que serão aprofundados no Módulo 3:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "1. Quando uma plataforma de música cria automaticamente uma lista com faixas 'parecidas com as que você ouve', que características das músicas você imagina que o algoritmo compara para formar esse grupo?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "2. Na atividade em sala, o mesmo conjunto de cartões gerou grupos diferentes quando vocês mudaram o critério de semelhança. O que isso revela sobre a suposta 'neutralidade' de agrupamentos automáticos?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "3. Em quais situações da escola ou do trabalho faz mais sentido usar AM supervisionado (com rótulos prontos) e em quais vale mais a pena usar AM não supervisionado (para explorar padrões)?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "4. Se um sistema agrupa perfis de pessoas sem supervisão humana e passa a oferecer oportunidades ou anúncios diferentes para cada grupo, que riscos éticos podem surgir?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "5. Olhando para trás ao longo das Aulas 05 a 12 (Módulo 2), qual conceito mudou mais a sua forma de entender como a Inteligência Artificial funciona por dentro?"
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Recordação) O que caracteriza o Aprendizado de Máquina (AM) não supervisionado quanto à existência de rótulos prévios?"
+    },
+    {
+      "numero": 2,
+      "texto": "(Recordação) Qual termo técnico em inglês aparece no currículo para designar o agrupamento de dados por proximidade ou padrão oculto?"
+    },
+    {
+      "numero": 3,
+      "texto": "(Compreensão) Por que a fundamentação da Aula 12 afirma que, no aprendizado não supervisionado, 'não há gabarito'?"
+    },
+    {
+      "numero": 4,
+      "texto": "(Aplicação) Cite dois exemplos cotidianos mencionados no planejamento da Aula 12 em que o AM não supervisionado é utilizado."
+    },
+    {
+      "numero": 5,
+      "texto": "(Análise) Qual é o principal equívoco conceitual a evitar na Aula 12 ao comparar agrupamento livre com classificação?"
+    },
+    {
+      "numero": 6,
+      "texto": "(Comparação) Em uma tabela comparativa entre AM supervisionado e AM não supervisionado, qual é o papel do ser humano antes e depois do processamento dos dados em cada paradigma?"
+    },
+    {
+      "numero": 7,
+      "texto": "(Aplicação em atividade) Durante a dinâmica da Aula 12, por que os grupos precisam propor dois critérios diferentes para organizar os mesmos cartões sem rótulo?"
+    },
+    {
+      "numero": 8,
+      "texto": "(Integração com Matemática) De que maneira a noção matemática de semelhança, distância e conjuntos ajuda a entender como o agrupamento não supervisionado funciona?"
+    },
+    {
+      "numero": 9,
+      "texto": "(Acessibilidade / DUA) Por que os cartões da atividade prática da Aula 12 utilizam formas e textos em papel em vez de depender exclusivamente de cores ou de acesso à internet?"
+    },
+    {
+      "numero": 10,
+      "texto": "(Transição curricular) Como a atividade de consolidação da Aula 12 prepara a abertura do Módulo 3 na Aula 13 (Ética em IA)?"
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "Ausência de rótulos prévios: No AM não supervisionado, os dados de entrada não possuem etiquetas ou categorias previamente atribuídas por humanos."
+    },
+    {
+      "numero": 2,
+      "texto": "Termo técnico: Clustering (agrupamento por semelhança ou padrão oculto)."
+    },
+    {
+      "numero": 3,
+      "texto": "Sem gabarito: Porque, diferentemente do AM supervisionado (Aula 11), não existem respostas corretas previamente marcadas para guiar o treino; o sistema descobre proximidades entre as características dos próprios dados."
+    },
+    {
+      "numero": 4,
+      "texto": "Exemplos cotidianos: Agrupar clientes por semelhança de consumo e agrupar músicas por características de escuta sem definir previamente nomes de grupos."
+    },
+    {
+      "numero": 5,
+      "texto": "Equívoco conceitual: Confundir agrupamento livre (descobrir conjuntos por semelhança sem nomes prévios) com classificação em categorias fixas (atribuir um rótulo conhecido de antemão)."
+    },
+    {
+      "numero": 6,
+      "texto": "Papel humano: No supervisionado, o humano atua fortemente antes do treino ao rotular os exemplos (gabarito). No não supervisionado, os dados entram sem rótulo, e o humano atua sobretudo após o agrupamento para interpretar o sentido de cada grupo."
+    },
+    {
+      "numero": 7,
+      "texto": "Dois critérios distintos: Testar dois critérios mostra que um mesmo conjunto de dados sem rótulo pode ser organizado de maneiras diferentes conforme a característica escolhida para medir semelhança."
+    },
+    {
+      "numero": 8,
+      "texto": "Integração com Matemática: O algoritmo forma conjuntos aproximando itens cuja 'distância' entre atributos é menor, baseando-se em critérios objetivos de semelhança."
+    },
+    {
+      "numero": 9,
+      "texto": "DUA e contingência offline: Garante que a atividade funcione sem laboratório ou internet e assegura acessibilidade a estudantes com daltonismo ou baixa visão, evitando que a cor seja o único meio de distinção."
+    },
+    {
+      "numero": 10,
+      "texto": "Ponte para o Módulo 3: A consolidação propõe refletir sobre impactos éticos quando agrupamentos ou classificações automáticas geram injustiça, abrindo diretamente o debate de ética, viés e responsabilidade da Aula 13."
+    }
+  ],
+  "autoavaliacao": [
+    "Conceito de AM não supervisionado: Consigo explicar que, sem rótulos prévios, o algoritmo agrupa dados por semelhança ou proximidade (clustering)?",
+    "Múltiplos critérios: Consigo propor pelo menos dois critérios distintos para agrupar um mesmo conjunto de cartões sem etiqueta?",
+    "Comparação de paradigmas: Consigo diferenciar AM supervisionado (com gabarito) de AM não supervisionado (sem gabarito) com exemplos corretos?"
+  ],
+  "glossario": [
+    {
+      "termo": "Agrupamento (Clustering)",
+      "definicao": "Técnica de AM não supervisionado em que o algoritmo reúne dados por proximidade, semelhança ou padrão oculto, sem rótulos prévios."
+    },
+    {
+      "termo": "AM Não Supervisionado",
+      "definicao": "Paradigma de Aprendizado de Máquina em que o sistema organiza dados por semelhança sem receber um gabarito ou rótulo prévio."
+    },
+    {
+      "termo": "AM Supervisionado",
+      "definicao": "Paradigma de treino que utiliza exemplos previamente rotulados (com gabarito) para aprender a classificar novos casos."
+    },
+    {
+      "termo": "Desenho Universal para a Aprendizagem (DUA)",
+      "definicao": "Abordagem pedagógica que prevê múltiplas formas de representação, participação e expressão, incluindo alternativas offline e não dependentes apenas de cor."
+    },
+    {
+      "termo": "Rótulo (Label)",
+      "definicao": "Etiqueta ou categoria correta associada a um exemplo de treino no aprendizado supervisionado (ausente na entrada do aprendizado não supervisionado)."
+    },
+    {
+      "termo": "Semelhança / Proximidade",
+      "definicao": "Critério lógico ou matemático usado para avaliar o quanto dois registros compartilham atributos parecidos e devem integrar o mesmo grupo."
+    }
+  ],
+  "referencias": [
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Ensino Médio Integrado: Introdução à Inteligência Artificial. Versão 2.0. Coordenação do Curso Técnico, 09/12/2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Coordenação do Curso Técnico, 02/01/2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
+    "PROMPT INSTITUCIONAL — ELABORAÇÃO DO CURRÍCULO DA DISCIPLINA (Introdução à Inteligência Artificial). Documento orientador institucional."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 10,
+    "qtd_respostas": 10,
+    "alertas": []
+  }
+}

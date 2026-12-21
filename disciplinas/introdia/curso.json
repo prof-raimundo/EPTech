@@ -1,0 +1,53 @@
+{
+    "id": "introdia",
+    "slug": "introducao-inteligencia-artificial",
+    "titulo": "Introdução à Inteligência Artificial",
+    "curso": "Ensino Técnico Profissionalizante (Informática)",
+    "natureza": "Iniciativa Autoral e Independente de Apoio ao Ensino Técnico",
+    "autor": {
+        "nome": "Prof. Raimundo Nonato de Sousa",
+        "titulacoes": [
+            "Especialista em Docência para a Educação Profissional e Tecnológica",
+            "Especialista em Tecnologias Educacionais para a Educação Básica",
+            "Bacharel em Sistemas de Informação"
+        ],
+        "ano": "2026/2027"
+    },
+    "carga_horaria_total": "40 horas (40 aulas de 50 min)",
+    "total_aulas": 40,
+    "versao_curriculo": "2.0",
+    "design_system": "Tech Education 3.0",
+    "descricao": "Material didático digital interativo sobre fundamentos conceituais, aprendizado de máquina, qualidade e representatividade de dados, ética, vieses algorítmicos e aplicações práticas no mundo do trabalho.",
+    "cor_destaque": "#008241",
+    "icone": "cpu",
+    "modulos": [
+        {
+            "numero": 1,
+            "titulo": "Fundamentos e Letramento Inicial em IA",
+            "semanas": "Semanas 01–02 · Aulas 01–04",
+            "aula_inicio": 1,
+            "aula_fim": 4
+        },
+        {
+            "numero": 2,
+            "titulo": "História e Funcionamento Intuitivo da IA",
+            "semanas": "Semanas 03–06 · Aulas 05–12",
+            "aula_inicio": 5,
+            "aula_fim": 12
+        },
+        {
+            "numero": 3,
+            "titulo": "Ética, Sociedade, Privacidade e Mundo do Trabalho",
+            "semanas": "Semanas 07–10 · Aulas 13–20",
+            "aula_inicio": 13,
+            "aula_fim": 20
+        },
+        {
+            "numero": 4,
+            "titulo": "Experimentação Crítica e Projeto Integrador Social",
+            "semanas": "Semanas 11–20 · Aulas 21–40",
+            "aula_inicio": 21,
+            "aula_fim": 40
+        }
+    ]
+}

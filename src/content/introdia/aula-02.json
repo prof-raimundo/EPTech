@@ -1,0 +1,622 @@
+{
+  "arquivo_origem": "02-guia-estudo-aula.docx",
+  "ordem": 2,
+  "slug": "aula-02",
+  "titulo": "Aula 02: IA × Automação",
+  "modulo": 1,
+  "modulo_titulo": "Fundamentos e Letramento Inicial em IA",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Instituição / Rede": "EEEP Profª. Maria de Jesus Rodrigues Alves (SEDUC-CE) — Ensino Médio Integrado à EPT",
+    "Curso / Eixo Tecnológico": "Técnico em Informática (2ª Série/Ano) — Eixo Informação e Comunicação",
+    "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da trilha de IA • 33h20min / 40 aulas)",
+    "Localização no Plano": "Módulo 1 (Fundamentos e Letramento Inicial em IA) • Semana 01 • Aula 02 de 40 (50 min)"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Abertura, Retomada da Aula 01 e Situação-Problema"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura, Retomada da Aula 01 e Situação-Problema",
+      "texto": "Na Aula 01, você e sua turma mapearam onde a Inteligência Artificial (IA) aparece no cotidiano e receberam a missão de observar 2 aplicativos usados em casa, anotando se eles pareciam \"aprender\" com o uso ou se repetiam sempre as mesmas ações. Hoje, na Aula 02 — IA × Automação, damos o primeiro passo técnico para responder à pergunta central do Módulo 1: como separar uma automação comum de um sistema baseado em Inteligência Artificial?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura, Retomada da Aula 01 e Situação-Problema",
+      "texto": "Muitos aparelhos e programas funcionam sozinhos ao toque de um botão — como um portão eletrônico, um forno de micro-ondas ou um semáforo de trânsito. Por executarem tarefas sem intervenção humana contínua, é comum que sejam chamados de \"inteligentes\". Contudo, nem todo sistema automático utiliza Inteligência Artificial. Saber distinguir regra fixa de aprendizado com dados é uma habilidade essencial para qualquer estudante do Técnico em Informática."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Abertura, Retomada da Aula 01 e Situação-Problema",
+      "conteudo": "SITUAÇÃO-PROBLEMA DO MÓDULO 1 (AULAS 01 A 04) O que realmente é Inteligência Artificial nos aplicativos que usamos todos os dias e como diferenciá-la de uma automação comum?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "Esta aula dá continuidade direta à competência H1-PPC (pensamento crítico e letramento digital inicial — código a ser validado pela Coordenação do Curso Técnico no PPC vigente) e apoia você antes da aula (retomando os exemplos observados em casa), durante a aula (na classificação em grupo) e após a aula (na preparação para a Aula 03)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "2.1. Conhecimentos Prévios e Objetivos da Aula 02"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "Para participar plenamente da Aula 02, você precisa apenas dos exemplos cotidianos levantados na Aula 01 e das suas anotações sobre os 2 aplicativos observados em casa. Ao final dos 50 minutos, espera-se que você alcance três objetivos observáveis:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "1. Diferenciar automação por regras fixas de sistemas baseados em Inteligência Artificial (IA)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "2. Justificar a classificação de sistemas cotidianos com critérios verificáveis."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "3. Reconhecer que nem todo sistema automático utiliza IA."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "2.2. Roteiro Cronológico da Aula 02 (Total: 50 Minutos)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "A distribuição do tempo na Aula 02 reserva a maior parte (25 minutos, metade da aula) para a classificação guiada de 5 sistemas cotidianos em grupos, garantindo que você pratique o critério de decisão antes da sistematização final. Confira a Tabela 1."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "legenda": "Tabela 1 — Roteiro cronológico da Aula 02 (Total: 50 minutos)",
+      "cabecalho": [
+        "Etapa e Duração",
+        "O que o Professor Faz",
+        "O que Você e os Colegas Fazem",
+        "Estratégia e Resultado Esperado"
+      ],
+      "linhas": [
+        [
+          "Etapa 1 (10 min)",
+          "Apresenta o caso do semáforo temporizado vs. semáforo adaptativo.",
+          "Discutem a diferença entre os dois semáforos.",
+          "Problematização; compreensão inicial por meio de exemplo visual."
+        ],
+        [
+          "Etapa 2 (25 min)",
+          "Orienta a classificação de 5 sistemas cotidianos em grupos.",
+          "Analisam os cartões e preenchem a tabela comparativa justificada.",
+          "Classificação guiada; uso de cartões de exemplo."
+        ],
+        [
+          "Etapa 3 (15 min)",
+          "Corrige e consolida os critérios de decisão com a turma.",
+          "Ajustam suas justificativas na tabela comparativa.",
+          "Sistematização; tabela comparativa justificada validada."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "Fonte: Elaboração própria, com base no Planejamento Detalhado da Aula 02 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "conteudo": "Descrição Textual Detalhada e Contextualizada da Tabela A Tabela 1 apresenta quatro colunas simples (Etapa e Duração, O que o Professor Faz, O que Você e os Colegas Fazem, e Estratégia e Resultado Esperado) e três linhas correspondentes às fases da aula, sem células mescladas. A leitura sequencial mostra a transição da problematização inicial (10 minutos) para a atividade prática de classificação em grupos (25 minutos) e o fechamento com consolidação de critérios (15 minutos), somando exatamente 50 minutos."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "titulo": "Infográfico 1 — Anatomia dos 50 Minutos da Aula 02 (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: Distribuição do Tempo na Aula 02: Da Problematização do Semáforo à Tabela Comparativa",
+        "Função Pedagógica: Permitir que o estudante visualize a proporção de tempo dedicada a cada momento da aula e antecipe o que será produzido em grupo.",
+        "Fonte: Elaboração própria, baseada no roteiro cronológico da Aula 02 (Currículo da Disciplina, v2.0).",
+        "• Estrutura visual geral: Barra horizontal proporcional dividida em três blocos contínuos da esquerda para a direita, totalizando 50 minutos, com rótulos textuais de tempo, porcentagem e produto.",
+        "• Bloco 1 — 10 minutos (20% da aula): Bloco em azul-acinzentado intitulado 'Problematização'. Exibe o ícone de dois semáforos lado a lado (um com relógio fixo, outro com sensor de fluxo). Ação discente: observar e debater a diferença.",
+        "• Bloco 2 — 25 minutos (50% da aula — maior bloco): Bloco central em verde institucional intitulado 'Classificação Guiada em Grupos'. Mostra 5 cartões numerados sendo encaminhados para duas caixas rotuladas 'Automação' e 'IA'. Ação discente: ler, verificar critério e justificar.",
+        "• Bloco 3 — 15 minutos (30% da aula): Bloco final em verde-água intitulado 'Sistematização e Ajuste'. Representa uma tabela com marcas de verificação e revisão de justificativas, indicando a consolidação dos critérios de decisão."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Desenvolvimento Conceitual: Regra Fixa × Padrões em Dados"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Desenvolvimento Conceitual: Regra Fixa × Padrões em Dados",
+      "texto": "A distinção central da Aula 02 está na forma como o sistema decide o que fazer. Automação por regra fixa segue instruções pré-programadas e invariáveis do tipo \"se X, então Y\". Já um sistema de Inteligência Artificial (IA) ajusta seu comportamento identificando padrões em dados, sem depender apenas de uma lista rígida de comandos escritos passo a passo para cada caso."
+    },
+    {
+      "tipo": "box",
+      "variante": "conceito-chave",
+      "rotulo": "CONCEITO-CHAVE",
+      "secao": "3. Desenvolvimento Conceitual: Regra Fixa × Padrões em Dados",
+      "conteudo": "CONCEITO-CHAVE — Critério de Separação entre Automação e IA Automação por regra fixa: execução determinística de instruções pré-programadas (se X, então Y), sem aprendizado com novos dados. Sistema de IA: ajusta seu comportamento ou suas respostas identificando padrões em dados de entrada e exemplos."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "3.1. O Caso Problematizador: Semáforo Temporizado × Semáforo Adaptativo"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Desenvolvimento Conceitual: Regra Fixa × Padrões em Dados",
+      "texto": "Na Etapa 1 da aula, o professor compara dois tipos de semáforo de trânsito. Embora ambos mudem as luzes automaticamente sem que um guarda de trânsito precise apertar botões, eles funcionam por princípios opostos. Examine a Ilustração 1 para visualizar essa diferença."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Desenvolvimento Conceitual: Regra Fixa × Padrões em Dados",
+      "titulo": "Ilustração 1 — Semáforo Temporizado × Semáforo Adaptativo (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: Dois Semáforos Automáticos, Dois Princípios Diferentes",
+        "Função Pedagógica: Demonstrar visualmente a diferença entre uma máquina guiada por regra fixa de tempo (automação) e um sistema que ajusta decisões a partir de dados do ambiente (IA / sistema adaptativo).",
+        "Fonte: Elaboração própria, fundamentada na Etapa 1 da Aula 02 (Currículo da Disciplina, v2.0).",
+        "• Composição em cena dupla: Quadro dividido verticalmente ao meio com alto contraste e rótulos textuais explícitos no topo de cada metade, garantindo leitura clara mesmo em impressão preto e branco.",
+        "• Metade esquerda — Semáforo Temporizado (Selo: 'Automação por Regra Fixa'): Mostra um cruzamento vazio em uma rua, com o semáforo exibindo um cronômetro fixo ('Verde: 30s | Vermelho: 45s'). Uma caixa de texto exibe a regra programada: 'SE tempo = 30s, ENTÃO mudar para amarelo'. Mesmo sem nenhum carro na rua transversal, o sistema cumpre exatamente o mesmo tempo.",
+        "• Metade direita — Semáforo Adaptativo (Selo: 'Baseado em Dados / IA'): Mostra um cruzamento com sensores/câmeras captando uma fila longa de veículos em uma via e poucos na outra. Setas indicam o fluxo 'Dados de tráfego → Análise de padrão → Ajuste do tempo de abertura'. A legenda destaca que o sistema adapta a duração conforme o padrão observado nos dados.",
+        "• Acessibilidade (DUA): Todas as luzes e fluxos possuem rótulos escritos ('Verde', 'Amarelo', 'Vermelho', 'Regra fixa', 'Dados em tempo real'), não dependendo apenas da cor para compreensão."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "3.2. Como Classificar Qualquer Sistema em 3 Perguntas"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Desenvolvimento Conceitual: Regra Fixa × Padrões em Dados",
+      "texto": "Para não cair na armadilha de chamar qualquer aparelho moderno de \"inteligente\", utilize o fluxo de verificação descrito no Infográfico 2 e sintetizado na Tabela 2."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Desenvolvimento Conceitual: Regra Fixa × Padrões em Dados",
+      "titulo": "Infográfico 2 — Fluxo de Decisão: É Automação ou IA? (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: Chave de Classificação Verificável em 3 Passos",
+        "Função Pedagógica: Fornecer ao estudante um roteiro lógico passo a passo para analisar os 5 sistemas cotidianos durante a Etapa 2 da aula.",
+        "Fonte: Elaboração própria, alinhada à fundamentação conceitual da Aula 02 (Currículo da Disciplina, v2.0).",
+        "• Formato visual: Fluxograma vertical de cima para baixo com caixas de pergunta em formato retangular de cantos arredondados e setas rotuladas ('Sim' / 'Não') sem dependência exclusiva de cor.",
+        "• Passo 1 (Entrada): Caixa inicial: 'O sistema executa uma tarefa sem intervenção humana contínua?' → Se 'Sim', avança para a pergunta-chave de classificação.",
+        "• Passo 2 (Pergunta-chave): Caixa central: 'O sistema segue apenas regras fixas pré-programadas (se X, então Y)?' → Ramo 'Sim' aponta para a caixa 'Automação por Regra Fixa' (ex.: portão eletrônico, micro-ondas).",
+        "• Passo 3 (Verificação de dados): Ramo 'Não' segue para a caixa: 'Ele ajusta seu comportamento identificando padrões em dados?' → Ramo 'Sim' aponta para a caixa 'Inteligência Artificial (IA)' (ex.: filtro de spam, recomendação musical)."
+      ]
+    },
+    {
+      "tipo": "tabela",
+      "secao": "3. Desenvolvimento Conceitual: Regra Fixa × Padrões em Dados",
+      "legenda": "Tabela 2 — Comparação entre Automação por Regra Fixa e Inteligência Artificial",
+      "cabecalho": [
+        "Critério de Análise",
+        "Automação por Regra Fixa",
+        "Inteligência Artificial (IA)"
+      ],
+      "linhas": [
+        [
+          "Como decide",
+          "Segue instruções determinísticas e fixas (se X, então Y).",
+          "Identifica padrões em dados para ajustar respostas ou previsões."
+        ],
+        [
+          "Comportamento diante de novos casos",
+          "Repete exatamente a mesma ação até que um humano altere o código/regra.",
+          "Adapta suas saídas conforme novos dados e exemplos recebidos."
+        ],
+        [
+          "Relação com dados",
+          "Lê apenas sinais simples previstos na regra (ex.: botão apertado, tempo decorrido).",
+          "Depende de volumes de dados para reconhecer padrões (ex.: histórico de cliques, textos)."
+        ],
+        [
+          "Exemplos previstos na Aula 02",
+          "Semáforo temporizado, portão eletrônico, forno de micro-ondas.",
+          "Semáforo adaptativo, filtro de spam, recomendação musical."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Desenvolvimento Conceitual: Regra Fixa × Padrões em Dados",
+      "texto": "Fonte: Elaboração própria, com base na Aula 02 e no Glossário Técnico (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "3. Desenvolvimento Conceitual: Regra Fixa × Padrões em Dados",
+      "conteudo": "Descrição Textual Detalhada e Contextualizada da Tabela A Tabela 2 compara Automação por Regra Fixa e Inteligência Artificial em três colunas e quatro critérios (Como decide, Comportamento diante de novos casos, Relação com dados e Exemplos previstos na Aula 02). A estrutura paralela permite contrastar diretamente o determinismo do modelo 'se X, então Y' com a adaptação por padrões em dados."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "3. Desenvolvimento Conceitual: Regra Fixa × Padrões em Dados",
+      "conteudo": "ERROS FREQUENTES — Chamar Todo Aparelho Eletrônico de 'Inteligente' Equívoco a evitar: chamar qualquer aparelho eletrônico ou software de \"inteligente\" apenas porque funciona automaticamente ou tem tela digital. Uma calculadora, um micro-ondas ou um portão com controle remoto são úteis e automáticos, mas operam por regras fixas — não por IA."
+    },
+    {
+      "tipo": "box",
+      "variante": "conexao-interdisciplinar",
+      "rotulo": "CONEXÃO INTERDISCIPLINAR",
+      "secao": "3. Desenvolvimento Conceitual: Regra Fixa × Padrões em Dados",
+      "conteudo": "CONEXÃO INTERDISCIPLINAR — Matemática (Lógica Condicional) Na Matemática, a automação por regra fixa corresponde à lógica condicional determinística: dada uma condição verdadeira X, a consequência Y ocorre sempre da mesma maneira (se X, então Y). Já os sistemas de IA trabalham com variação por dados, ajustando critérios conforme a frequência e os padrões encontrados nos exemplos."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Exemplos Comentados: Do Raciocínio à Classificação"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplos Comentados: Do Raciocínio à Classificação",
+      "texto": "Conforme as Diretrizes Institucionais (Seção 17), um exemplo comentado não deve apenas entregar a resposta final, mas demonstrar o raciocínio passo a passo. Analise os quatro exemplos do currículo abaixo observando situação, análise e conclusão:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplos Comentados: Do Raciocínio à Classificação",
+      "texto": "Exemplo 1 — Portão eletrônico (Automação por regra fixa): Ao pressionar o botão do controle remoto, o receptor recebe o sinal codificado e aciona o motor para abrir ou fechar o portão. Análise: há uma regra fixa determinística (SE sinal válido recebido, ENTÃO acionar motor até o fim de curso). O portão não aprende horários nem muda seu comportamento por padrões. Conclusão: Automação."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplos Comentados: Do Raciocínio à Classificação",
+      "texto": "Exemplo 2 — Forno de micro-ondas (Automação por regra fixa): Você escolhe 2 minutos na potência média e aperta \"Iniciar\". Análise: o aparelho segue exatamente o temporizador e a potência programados, desligando quando o contador chega a zero. Conclusão: Automação."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplos Comentados: Do Raciocínio à Classificação",
+      "texto": "Exemplo 3 — Filtro de spam de e-mail (Inteligência Artificial): Ao receber milhares de mensagens, o sistema separa e-mails legítimos de mensagens indesejadas ou golpes. Análise: como os golpistas mudam palavras e formatos o tempo todo, uma regra fixa ficaria obsoleta rapidamente. O filtro analisa padrões em milhões de mensagens marcadas pelos usuários e ajusta o que considera suspeito. Conclusão: IA."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplos Comentados: Do Raciocínio à Classificação",
+      "texto": "Exemplo 4 — Recomendação musical (Inteligência Artificial): Uma plataforma de áudio monta uma lista semanal personalizada para você. Análise: o sistema observa padrões no que você escuta até o fim, no que pula e no que outros ouvintes com gostos parecidos ouvem, ajustando as sugestões continuamente. Conclusão: IA."
+    },
+    {
+      "tipo": "box",
+      "variante": "dica-profissional",
+      "rotulo": "DICA PROFISSIONAL",
+      "secao": "4. Exemplos Comentados: Do Raciocínio à Classificação",
+      "conteudo": "DICA PROFISSIONAL — Como Argumentar Tecnicamente em TI No mercado de Tecnologia da Informação, saber quando não usar IA é tão importante quanto saber aplicá-la. Se um problema pode ser resolvido de forma segura, barata e previsível com uma regra fixa (como acionar um alarme quando a temperatura passa de 40 °C), uma automação simples é a melhor escolha de engenharia."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Mão na Massa: Classificação Guiada de 5 Sistemas"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Classificação Guiada de 5 Sistemas",
+      "texto": "Na Etapa 2 da aula (25 minutos), você e seu grupo receberão cartões de exemplo impressos com a descrição de 5 sistemas do dia a dia (que também podem incluir os aplicativos que você observou após a Aula 01). O objetivo é analisar cada sistema e construir uma Tabela Comparativa Justificada."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.1. Procedimentos da Atividade (3 Passos)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Classificação Guiada de 5 Sistemas",
+      "texto": "1. Ler a descrição: leiam com atenção o cartão de cada um dos 5 sistemas cotidianos, identificando o que entra no sistema e o que ele faz."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Classificação Guiada de 5 Sistemas",
+      "texto": "2. Verificar se há regra fixa ou aprendizado: testem o sistema no fluxo de decisão (Infográfico 2), perguntando se ele apenas obedece a uma regra fixa (se X, então Y) ou se ajusta seu comportamento por padrões em dados."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Classificação Guiada de 5 Sistemas",
+      "texto": "3. Justificar: registrem na tabela a classificação (Automação ou IA) acompanhada de uma justificativa verificável."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "5. Mão na Massa: Classificação Guiada de 5 Sistemas",
+      "legenda": "Tabela 3 — Modelo de Tabela Comparativa Justificada (Atividade da Aula 02)",
+      "cabecalho": [
+        "Sistema",
+        "Descrição Observada",
+        "Regra Fixa ou Dados?",
+        "Classificação",
+        "Justificativa Verificável"
+      ],
+      "linhas": [
+        [
+          "Sistema 1",
+          "(Ler no cartão do grupo)",
+          "(Regra fixa / Padrão em dados)",
+          "(Automação / IA)",
+          "(Explicar o porquê com base no critério)"
+        ],
+        [
+          "Sistema 2",
+          "(Ler no cartão do grupo)",
+          "(Regra fixa / Padrão em dados)",
+          "(Automação / IA)",
+          "(Explicar o porquê com base no critério)"
+        ],
+        [
+          "Sistema 3",
+          "(Ler no cartão do grupo)",
+          "(Regra fixa / Padrão em dados)",
+          "(Automação / IA)",
+          "(Explicar o porquê com base no critério)"
+        ],
+        [
+          "Sistema 4",
+          "(Ler no cartão do grupo)",
+          "(Regra fixa / Padrão em dados)",
+          "(Automação / IA)",
+          "(Explicar o porquê com base no critério)"
+        ],
+        [
+          "Sistema 5",
+          "(Ler no cartão do grupo)",
+          "(Regra fixa / Padrão em dados)",
+          "(Automação / IA)",
+          "(Explicar o porquê com base no critério)"
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Classificação Guiada de 5 Sistemas",
+      "texto": "Fonte: Elaboração própria, alinhada à Atividade de Aprendizagem e Avaliação da Aula 02 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "5. Mão na Massa: Classificação Guiada de 5 Sistemas",
+      "conteudo": "Descrição Textual Detalhada e Contextualizada da Tabela A Tabela 3 apresenta cinco colunas simples (Sistema, Descrição Observada, Regra Fixa ou Dados?, Classificação e Justificativa Verificável) e cinco linhas numeradas de Sistema 1 a Sistema 5, correspondendo exatamente aos 5 sistemas cotidianos analisados na Etapa 2 da aula. Os campos entre parênteses orientam o preenchimento em caderno ou folha impressa."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.2. Avaliação, Recuperação Dirigida e Acessibilidade (DUA)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Classificação Guiada de 5 Sistemas",
+      "texto": "Evidência e instrumento: Tabela comparativa justificada (avaliada como tabela avaliativa)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Classificação Guiada de 5 Sistemas",
+      "texto": "Critério de desempenho: distinguir regra fixa de aprendizado com dados, acertando ao menos 4 de 5 classificações com justificativa."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Classificação Guiada de 5 Sistemas",
+      "texto": "Intervenção pedagógica e recuperação: caso haja confusão entre automatização e IA, o professor apresentará 2 novos exemplos comentados com mediação (seguindo as Diretrizes EPT, que proíbem a recuperação por mera repetição idêntica da mesma tarefa)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Classificação Guiada de 5 Sistemas",
+      "texto": "Alternativa offline e DUA: a atividade utiliza integralmente cartões físicos com texto claro (contingência offline, sem depender de internet ou laboratório). Nenhuma categoria depende isoladamente de cor, e o estudante pode apresentar suas justificativas por texto curto, esquema ou resposta oral."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Missão Pós-Aula e Preparação para a Aula 03"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Missão Pós-Aula e Preparação para a Aula 03",
+      "texto": "Ao sair da Aula 02, você já domina o critério básico que separa automação de Inteligência Artificial. Para conectar esse aprendizado ao próximo encontro — Aula 03 (Semana 02 • Módulo 1) — IA no cotidiano — cumpra a atividade de consolidação prevista no currículo:"
+    },
+    {
+      "tipo": "box",
+      "variante": "missao-pos-aula",
+      "rotulo": "ATIVIDADE DE CONSOLIDAÇÃO",
+      "secao": "6. Missão Pós-Aula e Preparação para a Aula 03",
+      "conteudo": "ATIVIDADE DE CONSOLIDAÇÃO (PÓS-AULA 02 → PRÉ-AULA 03) Anotar 1 recurso de recomendação usado no celular (por exemplo, sugestão de vídeos, músicas, produtos ou contatos) e observar que informação você forneceu ao aplicativo para que aquela recomendação aparecesse. Na Aula 03, vamos classificar três funções centrais da IA no cotidiano: recomendar, reconhecer e prever."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Autoavaliação e Síntese da Aula 02"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Autoavaliação e Síntese da Aula 02",
+      "texto": "Antes de resolver o quiz de fixação, verifique se você já consegue responder \"sim\" a cada um dos pontos abaixo:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Autoavaliação e Síntese da Aula 02",
+      "texto": "Síntese da Aula 02: Nem todo sistema automático possui Inteligência Artificial. Enquanto a automação executa regras fixas pré-programadas (como o portão eletrônico, o micro-ondas e o semáforo temporizado), a IA ajusta seu comportamento identificando padrões em dados (como o filtro de spam, a recomendação musical e o semáforo adaptativo). Esse critério prepara você para investigar as funções de recomendação, reconhecimento e predição na Aula 03."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "10. Questões de Discussão e Síntese"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "As cinco questões abertas abaixo incentivam o debate crítico em grupo sobre tecnologia e mundo do trabalho:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "1. Retome os 2 aplicativos que você observou após a Aula 01. Depois da Aula 02, você mudou de opinião sobre algum deles usar regra fixa ou IA? Por quê?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "2. Em uma pequena empresa ou escola, em que situações uma automação simples por regra fixa (como uma planilha com fórmulas ou um alarme de horário) é melhor e mais confiável do que tentar usar Inteligência Artificial?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "3. Por que empresas e propagandas costumam usar o rótulo 'inteligente' para vender eletrodomésticos comuns que funcionam apenas com temporizadores e sensores simples?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "4. Se um filtro de spam fosse programado apenas com uma lista fixa de 20 palavras proibidas, o que aconteceria ao longo do tempo com a sua caixa de entrada?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "5. Como o critério 'regra fixa × aprendizado por dados' ajuda um futuro Técnico em Informática a analisar softwares com mais rigor técnico?"
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Recordação) Qual é a diferença fundamental entre automação por regra fixa e Inteligência Artificial segundo a fundamentação da Aula 02?"
+    },
+    {
+      "numero": 2,
+      "texto": "(Recordação) Cite os quatro exemplos principais apresentados na Aula 02 para ilustrar automação (2 exemplos) e Inteligência Artificial (2 exemplos)."
+    },
+    {
+      "numero": 3,
+      "texto": "(Compreensão) No caso problematizador da Etapa 1, por que o semáforo temporizado e o semáforo adaptativo representam princípios diferentes, mesmo funcionando ambos sem intervenção humana contínua?"
+    },
+    {
+      "numero": 4,
+      "texto": "(Compreensão) Qual é o principal equívoco conceitual a evitar na Aula 02 e por que ele acontece no dia a dia?"
+    },
+    {
+      "numero": 5,
+      "texto": "(Aplicação) Um forno de micro-ondas programado para aquecer por 90 segundos na potência máxima utiliza IA ou automação por regra fixa? Justifique com o critério da aula."
+    },
+    {
+      "numero": 6,
+      "texto": "(Aplicação) Um aplicativo de música cria uma lista automática combinando faixas que você ouviu até o final com escolhas de usuários de perfil semelhante. Esse recurso é automação por regra fixa ou IA? Justifique."
+    },
+    {
+      "numero": 7,
+      "texto": "(Análise) Um colega afirma: 'Se a porta do shopping abre sozinha quando alguém passa na frente do sensor, ela tem Inteligência Artificial'. Avalie essa afirmação usando a chave de 3 passos do Infográfico 2."
+    },
+    {
+      "numero": 8,
+      "texto": "(Integração — Matemática) Como a Aula 02 conecta o conceito de automação por regra fixa à Matemática?"
+    },
+    {
+      "numero": 9,
+      "texto": "(Avaliação e DUA) Qual é o critério mínimo de desempenho esperado na atividade principal da Aula 02 e que alternativa offline/DUA garante a participação de todos os estudantes?"
+    },
+    {
+      "numero": 10,
+      "texto": "(Continuidade) Qual é a tarefa de consolidação ao final da Aula 02 e como ela prepara você para a Aula 03?"
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "Diferença fundamental: Automação segue instruções fixas pré-programadas (se X, então Y); Inteligência Artificial (IA) ajusta seu comportamento identificando padrões em dados."
+    },
+    {
+      "numero": 2,
+      "texto": "Quatro exemplos principais: Automação: portão eletrônico e forno de micro-ondas. Inteligência Artificial: filtro de spam e recomendação musical."
+    },
+    {
+      "numero": 3,
+      "texto": "Semáforo temporizado × adaptativo: O semáforo temporizado apenas cumpre intervalos fixos de tempo programados, independentemente do trânsito (regra fixa). Já o semáforo adaptativo analisa dados do fluxo de veículos para ajustar o tempo de abertura (comportamento baseado em dados)."
+    },
+    {
+      "numero": 4,
+      "texto": "Equívoco conceitual: Chamar qualquer aparelho eletrônico ou software automático de 'inteligente'. Isso ocorre porque confundimos funcionamento automático (sem ação humana direta) com aprendizado por dados."
+    },
+    {
+      "numero": 5,
+      "texto": "Forno de micro-ondas: Utiliza automação por regra fixa. O aparelho executa exatamente o tempo (90s) e a potência programados, sem identificar padrões nem adaptar seu funcionamento com novos dados."
+    },
+    {
+      "numero": 6,
+      "texto": "Recomendação musical: Utiliza Inteligência Artificial (IA), pois o sistema identifica padrões no histórico de reprodução e nos dados de outros usuários para ajustar continuamente suas sugestões."
+    },
+    {
+      "numero": 7,
+      "texto": "Análise da porta automática: A afirmação está incorreta. Pelo fluxo de decisão, a porta segue uma regra fixa determinística: SE o sensor detectar movimento, ENTÃO abrir a porta. Não há aprendizado com dados."
+    },
+    {
+      "numero": 8,
+      "texto": "Integração com Matemática: Por meio da lógica condicional simples: a automação corresponde à regra fixa determinística (se X, então Y), em contraste com a variação e o ajuste por padrões em dados na IA."
+    },
+    {
+      "numero": 9,
+      "texto": "Critério e alternativa DUA: O critério é acertar ao menos 4 de 5 classificações com justificativa verificável. A alternativa offline/DUA é o uso integral de cartões físicos com texto claro (sem depender de internet ou apenas de cor), aceitando texto curto, esquema ou resposta oral."
+    },
+    {
+      "numero": 10,
+      "texto": "Tarefa pós-aula e Aula 03: Anotar 1 recurso de recomendação usado no celular. Essa observação prepara diretamente a Aula 03 (IA no cotidiano), que explorará funções de recomendação, reconhecimento e predição."
+    }
+  ],
+  "autoavaliacao": [
+    "Consigo explicar a diferença entre automação por regra fixa (se X, então Y) e um sistema baseado em Inteligência Artificial?",
+    "Entendo por que um semáforo temporizado é automação, enquanto um semáforo adaptativo opera com base em dados?",
+    "Consigo justificar a classificação de pelo menos 4 de 5 sistemas cotidianos usando critérios verificáveis?",
+    "Anotei 1 recurso de recomendação usado no celular para levar à Aula 03?"
+  ],
+  "glossario": [
+    {
+      "termo": "Aprendizado de Máquina (AM)",
+      "definicao": "Subárea da IA em que sistemas aprendem padrões a partir de exemplos e dados, ajustando-se por erro e acerto."
+    },
+    {
+      "termo": "Automação por regra fixa",
+      "definicao": "Execução determinística de instruções pré-programadas (se-então), sem aprendizado com novos dados."
+    },
+    {
+      "termo": "Desenho Universal para a Aprendizagem (DUA)",
+      "definicao": "Abordagem que garante múltiplas formas de representação, participação e expressão, incluindo alternativas offline e sem dependência exclusiva de cor."
+    },
+    {
+      "termo": "Inteligência Artificial (IA)",
+      "definicao": "Área da computação voltada a sistemas capazes de identificar padrões em dados e ajustar respostas ou previsões para tarefas específicas."
+    },
+    {
+      "termo": "Lógica condicional",
+      "definicao": "Estrutura lógica do tipo 'se X, então Y', base de funcionamento da automação por regra fixa determinística."
+    },
+    {
+      "termo": "Sistema adaptativo",
+      "definicao": "Sistema que modifica seu comportamento ou suas saídas a partir de dados observados, em contraste com regras fixas invariáveis."
+    }
+  ],
+  "referencias": [
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Ensino Médio Integrado: Introdução à Inteligência Artificial. Versão 2.0. Coordenação do Curso Técnico, 09/12/2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Coordenação do Curso Técnico, 02/01/2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
+    "PROMPT INSTITUCIONAL — ELABORAÇÃO DO CURRÍCULO DA DISCIPLINA (Introdução à Inteligência Artificial). Documento orientador institucional."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 10,
+    "qtd_respostas": 10,
+    "alertas": []
+  }
+}

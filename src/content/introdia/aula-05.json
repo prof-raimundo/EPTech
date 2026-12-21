@@ -1,0 +1,601 @@
+{
+  "arquivo_origem": "05-guia-estudo-aula.docx",
+  "ordem": 5,
+  "slug": "aula-05",
+  "titulo": "Aula 05: Origem da IA",
+  "modulo": 2,
+  "modulo_titulo": "História e Funcionamento Intuitivo da IA",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da trilha de IA — 33h20min / 40 aulas)",
+    "Localização no Plano": "Módulo 2 (História e Funcionamento Intuitivo da IA) • Semana 03 • Aula 05 de 40",
+    "Duração da Aula": "50 minutos (roteiro cronológico flexível em 3 etapas)",
+    "Tema Central": "Contextualização histórica da IA como campo científico cumulativo (desde 1950 até sistemas modernos)",
+    "Conhecimentos Prévios": "Mitos × realidade (Aula 04) e invento antigo da computação lembrado na preparação pré-aula",
+    "Competência / Habilidade": "H2-PPC (código a validar no PPC): compreensão conceitual de dados, modelos e aprendizado de máquina"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. A IA Não Nasceu Ontem: Abertura do Módulo 2"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. A IA Não Nasceu Ontem: Abertura do Módulo 2",
+      "texto": "A Inteligência Artificial (IA) não surgiu repentinamente em 2022 com os assistentes de texto atuais: ela resulta de mais de 70 anos de matemática, ciência da computação e teoria da informação. Na Aula 04, você encerrou o Módulo 1 desmontando mitos sobre consciência e sentimentos em máquinas. Agora, na Aula 05 — Origem da IA, iniciamos o Módulo 2: História e Funcionamento Intuitivo da IA (Semanas 3 a 6, Aulas 05 a 12), para entender como essa área foi construída passo a passo por cientistas, engenheiros e instituições ao longo das décadas."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. A IA Não Nasceu Ontem: Abertura do Módulo 2",
+      "texto": "Seguindo as Diretrizes Institucionais para Materiais Didáticos da EPT, este guia apoia você em três momentos: antes da aula (situando o tema e ativando o invento antigo da computação que você lembrou), durante a aula (como apoio para ordenar os cartões históricos e comentar transições em grupo) e após a aula (para revisar os marcos, resolver o quiz comentado e preparar a observação sobre volume de dados para a Aula 06)."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. A IA Não Nasceu Ontem: Abertura do Módulo 2",
+      "conteudo": "SITUAÇÃO-PROBLEMA DO MÓDULO 2 Como um computador aprende padrões a partir de dados e por que dados incompletos distorcem decisões? Esta questão orienta as Aulas 05 a 12. Na Aula 05, damos o primeiro passo histórico: descobrir por que a IA avançou em ondas, enfrentou períodos de desaceleração (\"invernos da IA\") e dependeu da evolução de dados e hardware para chegar aos sistemas modernos."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "1. A IA Não Nasceu Ontem: Abertura do Módulo 2",
+      "titulo": "Infográfico 1 — Mapa do Módulo 2 e Posição da Aula 05 (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: Da Origem Histórica ao Aprendizado de Máquina: O Percurso do Módulo 2 (Semanas 3 a 6) Função Pedagógica: Localizar o estudante na transição do Módulo 1 para o Módulo 2, mostrando como a Aula 05 inaugura a trilha histórica que prepara os conceitos de dados e Aprendizado de Máquina (AM). Fonte: Elaboração própria, alinhada ao Currículo da Disciplina (v2.0) e ao Anexo K.10 das Diretrizes Institucionais EPT (v1.0).",
+        "Estrutura visual geral: Faixa horizontal progressiva da esquerda para a direita com quatro blocos semanais (Semanas 3, 4, 5 e 6), utilizando alto contraste e rótulos textuais explícitos em cada etapa, sem depender apenas de cor."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. A IA Não Nasceu Ontem: Abertura do Módulo 2",
+      "texto": "Ponto de entrada (Semana 3 — Destaque \"Você está aqui\"): Marcador na Aula 05 (Origem da IA), conectada diretamente à Aula 04 (Mitos e verdades) e seguida pela Aula 06 (Evolução tecnológica: dados + hardware + algoritmos)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. A IA Não Nasceu Ontem: Abertura do Módulo 2",
+      "texto": "Bloco da Semana 4 (Aulas 07 e 08): Retoma a distinção entre IA Fraca (real e especializada) e IA Forte (hipotética) e apresenta aplicações sociais em saúde, educação, meio ambiente e acessibilidade."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. A IA Não Nasceu Ontem: Abertura do Módulo 2",
+      "texto": "Bloco da Semana 5 (Aulas 09 e 10): Apresenta o ciclo intuitivo Dados → Padrão → Modelo → Avaliação e demonstra como dados incompletos distorcem decisões."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. A IA Não Nasceu Ontem: Abertura do Módulo 2",
+      "texto": "Bloco da Semana 6 (Aulas 11 e 12): Compara Aprendizado de Máquina (AM) supervisionado (com rótulos) e não supervisionado (sem rótulos), fechando o Módulo 2."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Objetivos e Roteiro dos 50 Minutos da Aula 05"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 05",
+      "texto": "Para acompanhar a Aula 05, você mobiliza os conhecimentos construídos na Aula 04 (separação entre ficção e sistemas reais) e o exemplo de invento antigo da computação solicitado na tarefa de consolidação anterior. Ao final dos 50 minutos, espera-se que você alcance três objetivos observáveis:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 05",
+      "texto": "1. Situar a Inteligência Artificial como um campo científico cumulativo iniciado na década de 1950."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 05",
+      "texto": "2. Identificar marcos históricos fundamentais (Teste de Turing, Conferência de Dartmouth, sistemas especialistas e aprendizado moderno)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 05",
+      "texto": "3. Ordenar cronologicamente a evolução da área, explicando transições entre períodos de avanço e de limitação técnica."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 05",
+      "legenda": "Tabela 1 — Roteiro cronológico da Aula 05 (Total: 50 minutos)",
+      "cabecalho": [
+        "Etapa e Duração",
+        "Ação do Professor",
+        "Ação dos Estudantes",
+        "Estratégia e Produto Esperado"
+      ],
+      "linhas": [
+        [
+          "Etapa 1 (12 min)",
+          "Apresenta breve panorama da origem da computação e do Teste de Turing.",
+          "Ouvem a explicação e anotam os marcos principais no caderno.",
+          "Exposição dialogada; compreensão da linha do tempo base."
+        ],
+        [
+          "Etapa 2 (23 min)",
+          "Orienta a ordenação de cartões de marcos históricos em grupos.",
+          "Ordenam datas, relacionam marcos às tecnologias e comentam 2 transições.",
+          "Investigação histórica; montagem da linha do tempo com cartões."
+        ],
+        [
+          "Etapa 3 (15 min)",
+          "Destaca períodos de avanço e os \"invernos da IA\" (limites de hardware e dados).",
+          "Registram a síntese final e validam a linha do tempo comentada.",
+          "Sistematização; entrega da linha do tempo comentada."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 05",
+      "texto": "Fonte: Planejamento Detalhado da Aula 05 — Currículo da Disciplina (v2.0)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 05",
+      "texto": "Descrição Textual Detalhada e Contextualizada da Tabela 1: A Tabela 1 organiza-se em quatro colunas (Etapa e Duração, Ação do Professor, Ação dos Estudantes, e Estratégia e Produto Esperado) e três linhas contínuas que somam exatamente 50 minutos. O destaque temporal concentra-se na Etapa 2 (23 minutos), garantindo que os estudantes atuem como investigadores ao ordenar e discutir os cartões históricos antes da sistematização docente sobre os \"invernos da IA\" na Etapa 3."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 05",
+      "titulo": "Infográfico 2 — Anatomia dos 50 Minutos da Aula 05 (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: Distribuição do Tempo e Protagonismo Discente na Aula 05 Função Pedagógica: Visualizar a proporção entre exposição dialogada inicial (24%), investigação histórica em grupo (46%) e sistematização final (30%). Fonte: Elaboração própria, com base no roteiro cronológico da Aula 05 (Currículo da Disciplina, v2.0).",
+        "Formato visual: Barra horizontal proporcional dividida em três blocos sequenciais ligados por setas da esquerda para a direita.",
+        "Bloco 1 — 12 min (24%): Identificado pelo rótulo Panorama Inicial, com ícone de relógio e livro, indicando a apresentação da origem da computação e do Teste de Turing (1950).",
+        "Bloco 2 — 23 min (46% — maior bloco): Identificado pelo rótulo Investigação com Cartões Históricos, exibindo o fluxo em 3 ações: Ordenar datas → Relacionar à tecnologia → Explicar 2 transições.",
+        "Bloco 3 — 15 min (30%): Identificado pelo rótulo Sistematização e Invernos da IA, destacando os limites históricos de hardware/dados e gerando o produto final: Linha do Tempo Comentada."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Mais de 70 Anos de Ciência Cumulativa: Marcos da Origem da IA"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Mais de 70 Anos de Ciência Cumulativa: Marcos da Origem da IA",
+      "texto": "A Inteligência Artificial não apareceu pronta nem foi inventada por uma única empresa. Como campo científico, ela se desenvolveu de forma cumulativa desde a década de 1950, somando avanços da matemática, da ciência da computação e da teoria da informação. Cada geração de pesquisadores testou hipóteses, enfrentou limitações reais de máquinas e dados, e deixou bases para a geração seguinte."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "3. Mais de 70 Anos de Ciência Cumulativa: Marcos da Origem da IA",
+      "conteudo": "ERROS FREQUENTES — Acreditar que a IA Começou em 2022 Equívoco a evitar: pensar que a Inteligência Artificial surgiu apenas com as ferramentas generativas recentes. Os modelos atuais só existem porque décadas de pesquisa anteriores criaram os conceitos matemáticos, os algoritmos e a infraestrutura computacional necessários."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Mais de 70 Anos de Ciência Cumulativa: Marcos da Origem da IA",
+      "texto": "Para compreender essa trajetória sem jargão excessivo, o planejamento da Aula 05 destaca cinco marcos e fases essenciais que explicam como saímos das primeiras perguntas teóricas até os sistemas modernos:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Mais de 70 Anos de Ciência Cumulativa: Marcos da Origem da IA",
+      "texto": "1. Teste de Turing (1950): Proposto no início da computação moderna, formulou uma hipótese teórica fundamental sobre como avaliar se uma máquina consegue exibir comportamento inteligente indistinguível do humano em uma conversa por texto."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Mais de 70 Anos de Ciência Cumulativa: Marcos da Origem da IA",
+      "texto": "2. Conferência de Dartmouth (1956): Marco histórico que consolidou a Inteligência Artificial como campo de pesquisa científico próprio, reunindo pesquisadores interessados em investigar como máquinas poderiam simular aspectos da inteligência."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Mais de 70 Anos de Ciência Cumulativa: Marcos da Origem da IA",
+      "texto": "3. Sistemas Especialistas: Programas desenvolvidos nas décadas seguintes que buscavam reproduzir decisões de especialistas humanos por meio de conjuntos explícitos de regras lógicas (em áreas como diagnóstico e apoio à decisão)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Mais de 70 Anos de Ciência Cumulativa: Marcos da Origem da IA",
+      "texto": "4. Os \"Invernos da IA\": Períodos de desaceleração, corte de financiamento e frustração de expectativas ocorridos quando as promessas teóricas esbarravam em limites concretos de hardware (capacidade de processamento) e escassez de dados."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Mais de 70 Anos de Ciência Cumulativa: Marcos da Origem da IA",
+      "texto": "5. Redes Neurais Modernas e Ascensão do Aprendizado Profundo: Retomada recente da área, em que arquiteturas inspiradas em conexões de redes neurais passaram a funcionar em larga escala graças ao aumento massivo de dados digitais e de poder computacional."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "3. Mais de 70 Anos de Ciência Cumulativa: Marcos da Origem da IA",
+      "legenda": "Tabela 2 — Marcos históricos fundamentais da evolução da Inteligência Artificial",
+      "cabecalho": [
+        "Marco / Fase",
+        "Referência Temporal",
+        "Ideia Central",
+        "Condição Técnica e Limite"
+      ],
+      "linhas": [
+        [
+          "Teste de Turing",
+          "1950",
+          "Hipótese teórica sobre avaliação de comportamento inteligente por máquina.",
+          "Computadores ainda muito limitados; foco conceitual e teórico."
+        ],
+        [
+          "Conferência de Dartmouth",
+          "1956",
+          "Consolidação da IA como área científica dedicada e nomeação do campo.",
+          "Grande otimismo inicial, mas hardware incipiente para problemas complexos."
+        ],
+        [
+          "Sistemas Especialistas",
+          "Décadas seguintes",
+          "Uso de regras explícitas definidas com apoio de especialistas humanos.",
+          "Dificuldade para manter regras manuais em cenários abertos e ambíguos."
+        ],
+        [
+          "Invernos da IA",
+          "Períodos intermediários",
+          "Redução de investimentos e ritmo após expectativas acima da capacidade real.",
+          "Falta de poder computacional (hardware) e volume insuficiente de dados."
+        ],
+        [
+          "Redes Neurais Modernas",
+          "Sistemas modernos",
+          "Aprendizado de padrões em grande escala e ascensão do aprendizado profundo.",
+          "Depende de grandes volumes de dados, hardware paralelo e energia."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Mais de 70 Anos de Ciência Cumulativa: Marcos da Origem da IA",
+      "texto": "Fonte: Elaboração própria, com base no Currículo da Disciplina — Introdução à Inteligência Artificial (v2.0)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Mais de 70 Anos de Ciência Cumulativa: Marcos da Origem da IA",
+      "texto": "Descrição Textual Detalhada e Contextualizada da Tabela 2: A Tabela 2 apresenta quatro colunas (Marco/Fase, Referência Temporal, Ideia Central, e Condição Técnica e Limite) e cinco linhas em ordem cronológica. O principal achado revelado pela quarta coluna é que o avanço da IA nunca dependeu apenas de \"boas ideias\": os \"invernos da IA\" demonstram que hipóteses promissoras estagnaram sempre que faltaram hardware adequado e dados disponíveis."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Mais de 70 Anos de Ciência Cumulativa: Marcos da Origem da IA",
+      "titulo": "Ilustração 1 — Linha do Tempo Comentada: Da Hipótese de 1950 aos Sistemas Modernos (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: Ondas de Avanço e Invernos da IA: 70+ Anos de Construção Científica Função Pedagógica: Representar visualmente o caráter não linear e cumulativo da história da IA, diferenciando a hipótese teórica de 1950 da prática computacional atual. Fonte: Elaboração própria, fundamentada na Aula 05 (Currículo da Disciplina, v2.0).",
+        "Composição visual: Linha ondulada horizontal da esquerda para a direita representando altos (picos de avanço) e baixos (vales chamados \"Invernos da IA\"), com marcadores numerados e rótulos escritos diretamente sobre cada ponto."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Mais de 70 Anos de Ciência Cumulativa: Marcos da Origem da IA",
+      "texto": "Ponto 1 (1950 — Teste de Turing): Ícone de folha com pergunta lógica; legenda indica \"Hipótese teórica inicial\"."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Mais de 70 Anos de Ciência Cumulativa: Marcos da Origem da IA",
+      "texto": "Ponto 2 (1956 — Conferência de Dartmouth): Ícone de grupo reunido; legenda indica \"Nascimento formal do campo científico\"."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Mais de 70 Anos de Ciência Cumulativa: Marcos da Origem da IA",
+      "texto": "Ponto 3 (Sistemas Especialistas): Ícone de fluxograma de regras; seguido por um vale rebaixado com ícone de termômetro/gelo rotulado como \"Invernos da IA: limites de hardware e falta de dados\"."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Mais de 70 Anos de Ciência Cumulativa: Marcos da Origem da IA",
+      "texto": "Ponto 4 (Redes Neurais Modernas): Subida acentuada na extremidade direita com ícones de servidor e base de dados; legenda indica \"Sistemas atuais: dados + hardware + algoritmos\"."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Mais de 70 Anos de Ciência Cumulativa: Marcos da Origem da IA",
+      "texto": "Acessibilidade (DUA): A distinção entre picos e invernos é comunicada pela altura da curva, por ícones e por rótulos textuais completos, permanecendo totalmente legível em impressão em preto e branco."
+    },
+    {
+      "tipo": "box",
+      "variante": "atencao",
+      "rotulo": "ATENÇÃO",
+      "secao": "3. Mais de 70 Anos de Ciência Cumulativa: Marcos da Origem da IA",
+      "conteudo": "ATENÇÃO — Hipótese Teórica de 1950 × Prática Atual O Teste de Turing (1950) foi uma formulação teórica criada quando os computadores ocupavam salas inteiras e tinham capacidade minúscula comparada a um celular atual. Não confunda a pergunta filosófica e científica de 1950 com o funcionamento estatístico das aplicações modernas."
+    },
+    {
+      "tipo": "box",
+      "variante": "dica-profissional",
+      "rotulo": "DICA PROFISSIONAL",
+      "secao": "3. Mais de 70 Anos de Ciência Cumulativa: Marcos da Origem da IA",
+      "conteudo": "DICA PROFISSIONAL — Olhar Histórico no Técnico em Informática Entender os \"invernos da IA\" ajuda você, como futuro Técnico em Informática, a avaliar novidades tecnológicas com pé no chão. Sempre que surgir uma promessa exagerada sobre tecnologia, pergunte: há hardware, dados e infraestrutura reais para sustentar isso na prática?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Mão na Massa: Investigação Histórica e Linha do Tempo Comentada"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Investigação Histórica e Linha do Tempo Comentada",
+      "texto": "Na Etapa 2 da aula (23 minutos), seu grupo realizará uma investigação histórica com cartões impressos, sem depender de internet ou computadores. O objetivo é reconstruir a ordem cronológica da IA e explicar o que provocou a passagem de uma fase para outra."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Investigação Histórica e Linha do Tempo Comentada",
+      "texto": "Siga os três procedimentos previstos no planejamento da aula:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Investigação Histórica e Linha do Tempo Comentada",
+      "texto": "1. Ordenar datas: Organizem os cartões históricos sobre a mesa (ou no caderno) do marco mais antigo ao mais recente."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Investigação Histórica e Linha do Tempo Comentada",
+      "texto": "2. Relacionar marco à tecnologia: Para cada cartão, identifiquem qual era a ideia ou tecnologia principal (hipótese teórica, regras explícitas, limitação técnica ou aprendizado em larga escala)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Investigação Histórica e Linha do Tempo Comentada",
+      "texto": "3. Comentar 2 transições: Escolham duas passagens entre marcos (por exemplo, dos sistemas especialistas para os invernos da IA, ou dos invernos para as redes neurais modernas) e expliquem por que a mudança aconteceu."
+    },
+    {
+      "tipo": "box",
+      "variante": "conexao-interdisciplinar",
+      "rotulo": "CONEXÃO INTERDISCIPLINAR",
+      "secao": "4. Mão na Massa: Investigação Histórica e Linha do Tempo Comentada",
+      "conteudo": "CONEXÃO INTERDISCIPLINAR — História Esta atividade articula a computação à disciplina de História, mostrando que ciência e tecnologia não evoluem no vácuo: são construções históricas condicionadas pelo contexto científico, pelos investimentos e pela infraestrutura material (hardware e dados) disponível em cada época."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "4. Mão na Massa: Investigação Histórica e Linha do Tempo Comentada",
+      "legenda": "Tabela 3 — Modelo de Registro: Linha do Tempo Comentada (Grupo)",
+      "cabecalho": [
+        "Ordem",
+        "Marco Histórico e Data",
+        "Tecnologia / Ideia Principal",
+        "Comentário sobre Transição (Escolher 2)"
+      ],
+      "linhas": [
+        [
+          "1º",
+          "(Ex.: Teste de Turing — 1950)",
+          "(Registrar ideia central)",
+          "(Explicar transição 1 → 2, se escolhida)"
+        ],
+        [
+          "2º",
+          "(Ex.: Conferência de Dartmouth — 1956)",
+          "(Registrar ideia central)",
+          "(Explicar transição, se escolhida)"
+        ],
+        [
+          "3º",
+          "(Ex.: Sistemas Especialistas)",
+          "(Registrar ideia central)",
+          "(Explicar o que mudou para a fase seguinte)"
+        ],
+        [
+          "4º",
+          "(Ex.: Invernos da IA)",
+          "(Registrar limites de hardware/dados)",
+          "(Explicar causa da desaceleração)"
+        ],
+        [
+          "5º",
+          "(Ex.: Redes Neurais Modernas)",
+          "(Registrar ideia central)",
+          "(Explicar o que viabilizou a retomada)"
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Investigação Histórica e Linha do Tempo Comentada",
+      "texto": "Fonte: Elaboração própria, alinhada à Atividade de Aprendizagem da Aula 05 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Investigação Histórica e Linha do Tempo Comentada",
+      "texto": "Descrição Textual Detalhada e Contextualizada da Tabela 3: A Tabela 3 apresenta quatro colunas (Ordem, Marco Histórico e Data, Tecnologia/Ideia Principal e Comentário sobre Transição) e cinco linhas numeradas de 1º a 5º. Os campos orientam o estudante a conectar cronologia, tecnologia e explicação causal de pelo menos duas transições históricas."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 4,
+      "texto": "Avaliação e Alternativa de Acessibilidade (DUA)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Investigação Histórica e Linha do Tempo Comentada",
+      "texto": "A avaliação da Aula 05 verifica o produto Linha do tempo comentada com base em dois critérios: ordem cronológica correta e explicação coerente do caráter cumulativo da IA. Como alternativa offline e acessível (DUA), toda a atividade utiliza cartões físicos em mesa ou registro no caderno, com textos legíveis e sem depender de cor para identificar períodos."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Missão Pós-Aula e Ponte para a Aula 06"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Missão Pós-Aula e Ponte para a Aula 06",
+      "texto": "Sua missão de consolidação antes da próxima aula: observe como computadores antigos e computadores atuais lidam com volume de dados (por exemplo, pense no tamanho de fotos, vídeos ou arquivos que cabiam em aparelhos antigos comparados aos de hoje)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Missão Pós-Aula e Ponte para a Aula 06",
+      "texto": "Na Aula 06 (Semana 03 • Módulo 2) — Evolução tecnológica, você usará essa observação para entender o tripé que impulsionou a IA recente: algoritmos + grandes volumes de dados + capacidade computacional (hardware), comparando o desempenho \"antes e depois\" em 4 serviços digitais."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Autoavaliação e Síntese da Aula 05"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Autoavaliação e Síntese da Aula 05",
+      "texto": "Ao concluir esta aula e revisar este guia, verifique se você já consegue responder \"sim\" aos pontos abaixo:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Autoavaliação e Síntese da Aula 05",
+      "texto": "Síntese da Aula 05: A Aula 05 inaugura o Módulo 2 demonstrando que a Inteligência Artificial possui mais de 70 anos de história cumulativa na matemática, na computação e na teoria da informação. Do Teste de Turing (1950) e da Conferência de Dartmouth (1956) até os sistemas especialistas, os \"invernos da IA\" e as redes neurais modernas, cada avanço dependeu diretamente das condições históricas de hardware e disponibilidade de dados — tema que será aprofundado na Aula 06."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "9. Questões de Discussão e Síntese"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "1. Por que conhecer a história da IA desde 1950 muda a maneira como enxergamos as ferramentas digitais populares de hoje?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "2. Na sua opinião, qual transição histórica da IA foi mais decisiva: a criação do campo na Conferência de Dartmouth (1956) ou a superação dos \"invernos da IA\" com maior poder computacional e dados? Justifique."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "3. Como a limitação de hardware e dados nos \"invernos da IA\" se parece com limitações tecnológicas que você observa hoje na escola, no celular ou na comunidade?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "4. De que modo a compreensão de que a tecnologia depende de infraestrutura e contexto histórico ajuda a evitar visões \"mágicas\" sobre a IA?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "5. Ao trabalhar com cartões físicos em grupo na Aula 05, que vantagem a organização visual em linha do tempo trouxe para entender a evolução da área?"
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Recordação) Em que década a Inteligência Artificial teve seu início como campo científico e quantos anos de pesquisa acumula aproximadamente até os sistemas modernos?"
+    },
+    {
+      "numero": 2,
+      "texto": "(Recordação) Quais são os dois marcos da década de 1950 citados na Aula 05 para situar a origem da IA?"
+    },
+    {
+      "numero": 3,
+      "texto": "(Compreensão) Por que o planejamento da Aula 05 afirma que a IA é um \"campo científico cumulativo\"?"
+    },
+    {
+      "numero": 4,
+      "texto": "(Análise de equívoco) Qual é o principal equívoco conceitual a evitar na Aula 05 em relação às ferramentas generativas recentes (como as de 2022)?"
+    },
+    {
+      "numero": 5,
+      "texto": "(Compreensão) O que caracterizava os \"sistemas especialistas\" na trajetória histórica da IA?"
+    },
+    {
+      "numero": 6,
+      "texto": "(Compreensão) O que foram os chamados \"invernos da IA\" e quais dois fatores técnicos principais os provocaram?"
+    },
+    {
+      "numero": 7,
+      "texto": "(Aplicação a cenário) Um colega afirma: \"Em 1950, Alan Turing já tinha tecnologia para rodar os mesmos sistemas de hoje, só faltava interesse.\" Como você responderia usando a diferença entre hipótese teórica e prática atual?"
+    },
+    {
+      "numero": 8,
+      "texto": "(Integração com História) Como a Aula 05 integra o conteúdo técnico de IA ao componente curricular de História?"
+    },
+    {
+      "numero": 9,
+      "texto": "(Aplicação / DUA) Na atividade prática de 23 minutos da Aula 05, quais são os 3 procedimentos exigidos dos grupos e qual alternativa offline/DUA é prevista?"
+    },
+    {
+      "numero": 10,
+      "texto": "(Ponte pós-aula) Qual é a tarefa de consolidação da Aula 05 e como ela se conecta ao tema da Aula 06?"
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "Início e duração: A IA iniciou-se na década de 1950 e resulta de mais de 70 anos de matemática, ciência da computação e teoria da informação."
+    },
+    {
+      "numero": 2,
+      "texto": "Marcos da década de 1950: O Teste de Turing (1950) e a Conferência de Dartmouth (1956)."
+    },
+    {
+      "numero": 3,
+      "texto": "Campo científico cumulativo: Porque os sistemas atuais não surgiram do nada; eles se apoiam em décadas de avanços acumulados na matemática, na computação e na teoria da informação."
+    },
+    {
+      "numero": 4,
+      "texto": "Equívoco a evitar: Acreditar que a Inteligência Artificial começou apenas com ferramentas generativas recentes (como em 2022), ignorando sua trajetória desde 1950."
+    },
+    {
+      "numero": 5,
+      "texto": "Sistemas especialistas: Sistemas baseados em conjuntos de regras explícitas construídas para reproduzir decisões em áreas específicas, anteriores ao aprendizado moderno em larga escala."
+    },
+    {
+      "numero": 6,
+      "texto": "Invernos da IA: Foram períodos de desaceleração na pesquisa e nos investimentos em IA, causados principalmente por limites de hardware (poder de processamento) e escassez de dados."
+    },
+    {
+      "numero": 7,
+      "texto": "Hipótese de 1950 × prática atual: O Teste de Turing (1950) foi uma hipótese teórica importante, mas a infraestrutura computacional e o volume de dados da época eram muito limitados em comparação com os sistemas modernos."
+    },
+    {
+      "numero": 8,
+      "texto": "Integração com História: Mostrando a ciência e a tecnologia como construções históricas condicionadas pelo contexto e pela infraestrutura disponível em cada período."
+    },
+    {
+      "numero": 9,
+      "texto": "Procedimentos e DUA: Os 3 procedimentos são: (1) ordenar datas, (2) relacionar cada marco à tecnologia e (3) comentar (explicando 2 transições). A alternativa offline/DUA utiliza cartões físicos em mesa ou registro no caderno."
+    },
+    {
+      "numero": 10,
+      "texto": "Tarefa pós-aula e Aula 06: Observar como computadores antigos e atuais lidam com volume de dados, preparando a discussão da Aula 06 (Evolução tecnológica) sobre dados, hardware e algoritmos."
+    }
+  ],
+  "autoavaliacao": [
+    "Consigo explicar por que a IA é um campo científico cumulativo iniciado na década de 1950, e não uma invenção repentina de 2022?",
+    "Sei situar em ordem cronológica marcos como o Teste de Turing (1950), a Conferência de Dartmouth (1956), os sistemas especialistas e as redes neurais modernas?",
+    "Consigo explicar o que foram os \"invernos da IA\" e por que limites de hardware e dados desaceleraram a área?",
+    "Participei da montagem da linha do tempo comentada e anotei minha observação sobre volume de dados em computadores antigos e atuais para a Aula 06?"
+  ],
+  "glossario": [
+    {
+      "termo": "Ciência cumulativa",
+      "definicao": "Construção do conhecimento em que novas descobertas e tecnologias dependem de teorias, experimentos e infraestruturas desenvolvidas por gerações anteriores."
+    },
+    {
+      "termo": "Conferência de Dartmouth (1956)",
+      "definicao": "Encontro científico histórico que consolidou e nomeou a Inteligência Artificial como campo de pesquisa próprio."
+    },
+    {
+      "termo": "Hardware",
+      "definicao": "Conjunto de componentes físicos de processamento, memória e armazenamento de um computador, cujo limite histórico restringiu os primeiros sistemas de IA."
+    },
+    {
+      "termo": "Invernos da IA",
+      "definicao": "Períodos históricos de desaceleração, redução de financiamento e frustração de expectativas na pesquisa em IA devido a limites de hardware e dados."
+    },
+    {
+      "termo": "Redes neurais modernas / Aprendizado profundo",
+      "definicao": "Abordagem recente de Aprendizado de Máquina que ganhou força com o aumento de dados digitais e de poder computacional."
+    },
+    {
+      "termo": "Sistemas especialistas",
+      "definicao": "Programas históricos da IA baseados em regras explícitas definidas para simular decisões de especialistas em domínios específicos."
+    },
+    {
+      "termo": "Teste de Turing (1950)",
+      "definicao": "Proposta teórica clássica que questiona se uma máquina pode exibir comportamento inteligente em diálogo textual."
+    }
+  ],
+  "referencias": [
+    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Ensino Médio Integrado: Introdução à Inteligência Artificial. Versão 2.0. Coordenação do Curso Técnico, 09/12/2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Coordenação do Curso Técnico, 02/01/2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
+    "RUSSELL, Stuart; NORVIG, Peter. Inteligência Artificial. 4. ed. Rio de Janeiro: LTC/Elsevier, 2022.",
+    "SANTAELLA, Lucia. A inteligência artificial e o humano. São Paulo: Paulus, 2018.",
+    "TEIXEIRA, Adriano; MEDEIROS, Luciano. Inteligência Artificial: conceitos, fundamentos e aplicações. São Paulo: Érica, 2021."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 10,
+    "qtd_respostas": 10,
+    "alertas": []
+  }
+}

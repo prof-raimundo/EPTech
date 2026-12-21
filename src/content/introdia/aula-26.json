@@ -1,0 +1,554 @@
+{
+  "arquivo_origem": "26-guia-estudo-aula.docx",
+  "ordem": 26,
+  "slug": "aula-26",
+  "titulo": "Aula 26: Treino de Modelo Simples: Equilíbrio, Variação e Separação de Teste",
+  "modulo": 4,
+  "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Módulo / Semana / Aula": "Módulo 4 (Experimentação Crítica e Projeto Integrador Social) • Semana 13 • Aula 26",
+    "Tema central": "Teste do efeito de exemplos variados e balanceados no treinamento de 2 ou 3 classes.",
+    "Conhecimentos prévios": "Fluxo entrada → padrão aprendido → saída probabilística/confiança (Aula 25) e papel dos rótulos no AM supervisionado (Aula 11).",
+    "Integração curricular": "Matemática: contagem amostral e equilíbrio numérico entre classes.",
+    "Produto esperado na aula": "Registro do modelo (documentação das classes, quantidades, variações e 6 exemplos inéditos reservados para a Aula 27).",
+    "Alternativa offline / DUA": "Cartões rotulados com matriz manual de registros em folha impressa ou caderno, sem depender exclusivamente de cor ou internet."
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Um classificador aprende exatamente o que você mostra — inclusive os erros de coleta"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Um classificador aprende exatamente o que você mostra — inclusive os erros de coleta",
+      "texto": "Na Aula 25, você observou um classificador visual atribuindo porcentagens de confiança a cada classe. Agora chegou o momento de colocar a mão na massa para treinar um modelo simples com 2 ou 3 classes e descobrir por que a qualidade do conjunto de treino define se o sistema realmente reconhece o objeto ou apenas decora o cenário."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Um classificador aprende exatamente o que você mostra — inclusive os erros de coleta",
+      "conteudo": "[SITUAÇÃO-PROBLEMA] O mistério da caneta que só funciona na mesa branca Uma equipe do Curso Técnico em Informática decidiu treinar um classificador visual com duas classes: 'Caderno' e 'Caneta'. Para terminar rápido, os estudantes tiraram 40 fotos do caderno sobre uma mesa azul e apenas 8 fotos da caneta apoiada em uma folha branca, sempre na mesma posição e sob a mesma lâmpada. Quando testaram a caneta na mesa azul ou inclinada na mão de um colega, o sistema indicou 'Caderno — 91% de confiança'. Por que o modelo errou com tanta certeza se os estudantes mostraram a caneta durante o treino?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "1.1 O que você vai dominar ao final desta aula"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Um classificador aprende exatamente o que você mostra — inclusive os erros de coleta",
+      "texto": "Equilíbrio amostral: Montar um conjunto de treino com 2 ou 3 classes equilibradas em quantidade de exemplos."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Um classificador aprende exatamente o que você mostra — inclusive os erros de coleta",
+      "texto": "Variação controlada: Variar ângulos, fundos, distâncias, iluminação ou características dos exemplos durante a coleta."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Um classificador aprende exatamente o que você mostra — inclusive os erros de coleta",
+      "texto": "Documentação e reserva de teste: Registrar de forma organizada a composição do conjunto de treino e separar 6 exemplos inéditos para testar na Aula 27."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "1.2 Roteiro cronológico dos 50 minutos"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Um classificador aprende exatamente o que você mostra — inclusive os erros de coleta",
+      "texto": "A aula está dividida em três etapas para garantir tempo suficiente de coleta variada e o registro obrigatório dos exemplos de teste antes do sinal."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "1. Um classificador aprende exatamente o que você mostra — inclusive os erros de coleta",
+      "legenda": "Tabela 1 — Distribuição do tempo e ações previstas para os 50 minutos da Aula 26",
+      "cabecalho": [
+        "Tempo",
+        "Etapa / Ação Docente",
+        "Sua Ação na Aula",
+        "Estratégia",
+        "Resultado Esperado"
+      ],
+      "linhas": [
+        [
+          "10 min",
+          "Explicação das regras de coleta variada e separação de exemplos para teste.",
+          "Organizar materiais (objetos ou cartões) e definir 2 ou 3 classes simples.",
+          "Orientação inicial",
+          "Roteiro de treino compreendido."
+        ],
+        [
+          "28 min",
+          "Mediação do treino das 2 ou 3 classes simples, verificando equilíbrio e variação.",
+          "Coletar exemplos variados, treinar o modelo e observar o comportamento.",
+          "Experimentação prática",
+          "Modelo treinado (Teachable Machine ou cartões)."
+        ],
+        [
+          "12 min",
+          "Conferência da reserva de 6 exemplos inéditos para a Aula 27.",
+          "Preencher o Registro do Modelo com quantidades e variações usadas.",
+          "Fechamento e registro",
+          "Registro do modelo completo e 6 testes guardados."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Um classificador aprende exatamente o que você mostra — inclusive os erros de coleta",
+      "texto": "Fonte: Currículo da Disciplina — Planejamento Detalhado da Aula 26."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Mapa conceitual: como as decisões de coleta moldam o modelo simples"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Mapa conceitual: como as decisões de coleta moldam o modelo simples",
+      "texto": "Antes de iniciar a prática, observe no mapa conceitual descrito abaixo como os conceitos das Aulas 11 e 25 se conectam diretamente às três decisões técnicas da Aula 26."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "2. Mapa conceitual: como as decisões de coleta moldam o modelo simples",
+      "titulo": "[FIGURA 1 — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA] Mapa Conceitual: Da Coleta de Exemplos ao Modelo Testável",
+      "detalhes": [
+        "Objetivo pedagógico: Visualizar a dependência entre a qualidade da coleta humana (equilíbrio, variação e reserva de teste) e a confiabilidade do modelo treinado.",
+        "Núcleo central (topo): Um retângulo em azul-acinzentado destaca 'TREINO DE MODELO SIMPLES (AM Supervisionado — Aula 26)', conectado para cima ao rótulo 'Exemplos Rotulados (Aula 11)' e 'Fluxo Entrada → Padrão → Confiança (Aula 25)'.",
+        "Ramo esquerdo — Equilíbrio entre classes: Seta identificada com o texto 'mesma ordem de grandeza' aponta para o bloco '2 ou 3 Classes Equilibradas (ex.: 20 Caderno / 20 Caneta)', conectado à caixa de Matemática 'Contagem amostral evita favoritismo estatístico'.",
+        "Ramo central — Variação dos exemplos: Seta identificada com 'mudar cenário' aponta para o bloco 'Diversidade de Fundo, Ângulo e Luz', conectado ao alerta 'Impede que o modelo aprenda a cor da mesa em vez do objeto'.",
+        "Ramo direito — Separação treino × teste: Seta identificada com 'nunca misturar' aponta para o bloco 'Reserva de 6 Exemplos Inéditos', que projeta uma seta pontilhada para a direita com o rótulo 'Avaliação real na Aula 27 (Acertos e Erros)'.",
+        "Síntese inferior: Uma barra horizontal em verde conecta os três ramos até o resultado final: 'Registro do Modelo Documentado e Auditável'."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Os três pilares de um treinamento simples confiável"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Os três pilares de um treinamento simples confiável",
+      "texto": "Em Aprendizado de Máquina (AM) supervisionado, o algoritmo não sabe o que significa a palavra 'caderno' ou 'caneta'. Ele calcula padrões numéricos (como distribuição de cores, contornos e texturas nos pixels) a partir dos exemplos que você entrega. Por isso, três decisões humanas determinam o resultado do treino."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "3.1 Equilíbrio entre classes: evitando o favoritismo por quantidade"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Os três pilares de um treinamento simples confiável",
+      "texto": "Um conjunto de treino é balanceado quando todas as classes possuem quantidades semelhantes de exemplos (por exemplo, 20 amostras da Classe A e 20 amostras da Classe B, ou 15/15/15 em três classes). Quando uma classe tem muito mais exemplos que outra, o modelo tende a atribuir maior probabilidade à classe dominante sempre que encontra dúvida."
+    },
+    {
+      "tipo": "box",
+      "variante": "conexao-interdisciplinar",
+      "rotulo": "CONEXÃO INTERDISCIPLINAR",
+      "secao": "3. Os três pilares de um treinamento simples confiável",
+      "conteudo": "[CONEXÃO INTERDISCIPLINAR — MATEMÁTICA] Contagem amostral e proporção entre classes Se você coleta 45 imagens da Classe 'Caderno' e apenas 5 da Classe 'Caneta', 90% da base pertence a uma única categoria. Mesmo chutando 'Caderno' na maioria das vezes, o sistema pareceria acertar muito nos dados de treino, mas falharia gravemente ao tentar identificar canetas reais."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "3.2 Variação de fundo, ângulo e iluminação: ensinando o objeto, não o cenário"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Os três pilares de um treinamento simples confiável",
+      "texto": "Se todos os exemplos de uma classe forem capturados com o objeto parado no mesmo lugar, o classificador associa os pixels do fundo da sala (como a cor da carteira ou uma mancha na parede) ao rótulo daquela classe. Variar fundo, ângulo, distância e iluminação obriga o modelo a buscar características que permanecem no próprio objeto."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "3. Os três pilares de um treinamento simples confiável",
+      "conteudo": "[ERROS FREQUENTES] Gravar todos os exemplos parados no mesmo lugar O que muitos estudantes fazem: Seguram a caneta imóvel diante da webcam por 3 segundos, gerando 30 fotos quase idênticas sobre a parede branca. Por que isso falha: Na prática, essas 30 fotos valem quase como um único exemplo repetido. Ao mudar o objeto para outra mesa ou girá-lo 45 graus, o padrão de pixels muda e o modelo se confunde. Como evitar: A cada 4 ou 5 amostras, mude a mão de posição, troque a superfície de apoio (mesa clara, mesa escura, caderno aberto), aproxime, afaste e varie a inclinação."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Os três pilares de um treinamento simples confiável",
+      "titulo": "[FIGURA 2 — INFOGRÁFICO EM DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA] Os 3 Pilares de um Conjunto de Treino Simples Confiável",
+      "detalhes": [
+        "Estrutura visual do infográfico: Painel horizontal dividido em três colunas numeradas (1, 2 e 3), com títulos em texto forte, ícones geométricos distintos (balança, câmera girando e cadeado/caixa separada) e exemplos práticos na base de cada coluna — garantindo leitura completa sem depender apenas de cor.",
+        "Coluna 1 — EQUILÍBRIO (Ícone: Balança nivelada): Título: 'Quantidades equivalentes por classe'. Regra prática: '20 exemplos da Classe A e 20 exemplos da Classe B'. Alerta inferior: 'Desbalanceamento gera preferência automática pela classe maior'.",
+        "Coluna 2 — VARIAÇÃO (Ícone: Objeto visto por 3 ângulos): Título: 'Cenários e posições diferentes'. Regra prática: 'Alternar pelo menos 3 fundos, 3 ângulos e 2 condições de luz'. Alerta inferior: 'Sem variação, o modelo aprende a parede ou a mesa em vez do objeto'.",
+        "Coluna 3 — SEPARAÇÃO (Ícone: Duas caixas isoladas): Título: 'Treino separado do Teste'. Regra prática: 'Reservar 6 exemplos inéditos fora do treino antes de testar'. Alerta inferior: 'Testar com as mesmas imagens do treino mascara falhas de generalização'."
+      ]
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Os três pilares de um treinamento simples confiável",
+      "titulo": "[FIGURA 3 — ILUSTRAÇÃO EM DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA] Comparação Visual: Treino Viciado em Fundo Único × Treino Variado ('Caderno' e 'Caneta')",
+      "detalhes": [
+        "Painel Esquerdo — Cenário Inadequado (Treino Viciado): Mostra quatro quadros consecutivos da classe 'Caderno' sempre aberto sobre uma mesa azul-escura sob luz forte, e quatro quadros da classe 'Caneta' sempre sobre uma folha branca. Uma seta aponta para o modelo interno destacando que ele memorizou 'azul = caderno' e 'branco = caneta'. Na cena de teste abaixo, quando a caneta é colocada sobre a mesa azul, a barra de saída marca 'Caderno: 91%'.",
+        "Painel Direito — Cenário Adequado (Treino Variado): Mostra a classe 'Caderno' fotografada em quatro condições distintas: fechado na mesa clara, aberto na mesa escura, segurado na vertical e inclinado próximo à janela. Mostra a classe 'Caneta' fotografada também em quatro condições: sobre a mesa escura, na mão do estudante, sobre livro e em ângulo diagonal. Na cena de teste abaixo, a caneta colocada sobre a mesa azul é classificada corretamente como 'Caneta: 88%'.",
+        "Conclusão da ilustração: A única diferença entre os dois modelos não foi o algoritmo utilizado, mas a diversidade intencional dos dados coletados pelos estudantes."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "3.3 Separar os 6 exemplos inéditos: por que não testar com o que já foi treinado?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Os três pilares de um treinamento simples confiável",
+      "texto": "Se um estudante decora exatamente as 10 perguntas de uma lista de revisão e o professor aplica exatamente as mesmas 10 perguntas na prova, a nota 10 não prova que ele sabe resolver problemas novos. Com modelos de AM acontece o mesmo: testar o classificador com objetos já mostrados no treino mede apenas memorização."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Os três pilares de um treinamento simples confiável",
+      "texto": "Por isso, durante a Aula 26, você deve separar e guardar 6 exemplos inéditos (por exemplo, 3 de cada classe em 2 classes, ou 2 de cada classe em 3 classes) que não serão fotografados nem exibidos ao modelo hoje. Eles serão usados na Aula 27 para medir acertos e erros reais."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "3. Os três pilares de um treinamento simples confiável",
+      "legenda": "Tabela 2 — Efeito das decisões de coleta no comportamento do classificador",
+      "cabecalho": [
+        "Situação na Coleta",
+        "O que o Modelo Tende a Aprender",
+        "Consequência Provável no Teste Inédito"
+      ],
+      "linhas": [
+        [
+          "Classe A com 40 fotos e Classe B com 8 fotos",
+          "Favorece a Classe A diante de qualquer dúvida visual.",
+          "Erros frequentes classificando itens da Classe B como Classe A."
+        ],
+        [
+          "Todos os exemplos no mesmo fundo e ângulo",
+          "Associa pixels do fundo/iluminação fixa ao rótulo.",
+          "Falha quando o objeto muda de mesa, mão ou iluminação."
+        ],
+        [
+          "Classes equilibradas + fundos e ângulos variados",
+          "Extrai características mais consistentes do próprio objeto.",
+          "Maior estabilidade ao enfrentar cenários inéditos na Aula 27."
+        ],
+        [
+          "Testar usando as mesmas amostras do treino",
+          "Apenas recupera padrões já vistos (memorização).",
+          "Gera falsa sensação de 100% de acerto."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Os três pilares de um treinamento simples confiável",
+      "texto": "Fonte: Elaboração própria, com base no planejamento das Aulas 26 e 27 do Currículo."
+    },
+    {
+      "tipo": "box",
+      "variante": "etica",
+      "rotulo": "ÉTICA E PRIVACIDADE",
+      "secao": "3. Os três pilares de um treinamento simples confiável",
+      "conteudo": "[ÉTICA E PRIVACIDADE] Cuidado com rostos, dados pessoais e ambiente escolar ao usar câmera Ao coletar imagens em ferramentas gratuitas como o Teachable Machine, foque exclusivamente nos objetos escolares ou cartões definidos para a atividade. Evite capturar rostos de colegas, crachás, documentos ou informações pessoais ao fundo da sala, respeitando o princípio de minimização de dados da LGPD estudado na Aula 15."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Exemplos comentados: comparando dois planos de coleta"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplos comentados: comparando dois planos de coleta",
+      "texto": "Acompanhe o raciocínio passo a passo em dois planos de coleta para treinar um classificador de 'Caderno' e 'Caneta' com 2 classes."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplos comentados: comparando dois planos de coleta",
+      "texto": "Exemplo 1 (Coleta frágil — o que corrigir): A dupla 1 decidiu fotografar 25 imagens de um único caderno azul fechado sobre a carteira, sem mexer na câmera, e 10 imagens de uma caneta preta sobre uma folha branca. Não separaram nenhum item para testar depois."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplos comentados: comparando dois planos de coleta",
+      "texto": "Diagnóstico: Há desbalanceamento (25 contra 10), falta variação de objeto (só 1 caderno e 1 caneta), falta variação de fundo/ângulo e não houve reserva de exemplos inéditos."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplos comentados: comparando dois planos de coleta",
+      "texto": "Previsão técnica: Se aparecer uma caneta azul ou um caderno aberto sobre outra mesa, o modelo provavelmente confundirá os dois."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplos comentados: comparando dois planos de coleta",
+      "texto": "Exemplo 2 (Coleta robusta — padrão recomendado): A dupla 2 definiu duas classes equilibradas: 20 amostras de 'Caderno' e 20 amostras de 'Caneta'. Para cada classe, usou 3 objetos diferentes da equipe, alternando 3 fundos (mesa, mochila, folha de caderno) e 3 ângulos (de frente, inclinado e de cima). Antes de ligar a câmera, separou dentro do estojo 3 cadernos/capas diferentes e 3 canetas de outras cores/formatos para testar somente na Aula 27."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplos comentados: comparando dois planos de coleta",
+      "texto": "Diagnóstico: Quantidade equilibrada (20/20 = 50% cada classe), variação intencional de cenário e reserva íntegra de 6 casos inéditos."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplos comentados: comparando dois planos de coleta",
+      "texto": "Previsão técnica: O modelo tem chance muito maior de aprender o formato alongado da caneta e o formato retangular/espiral do caderno, independentemente da cor da mesa."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Por que isso importa na formação técnica e no Projeto Integrador"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Por que isso importa na formação técnica e no Projeto Integrador",
+      "texto": "No mundo do trabalho, profissionais que atuam com curadoria de dados, testes de sistemas e controle de qualidade sabem que modelos falham não apenas por defeito de código, mas por bases de treino desbalanceadas ou pouco representativas. Essa mesma lógica será aplicada diretamente no Projeto Integrador Social (Semanas 15 a 20): se sua equipe construir um classificador educativo (por exemplo, para triagem de materiais recicláveis na escola), precisará garantir equilíbrio entre classes e variação real de iluminação e fundo antes de apresentar o protótipo."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Atividade prática guiada: treino e registro de modelo simples"
+    },
+    {
+      "tipo": "box",
+      "variante": "desafio",
+      "rotulo": "ATIVIDADE PRÁTICA",
+      "secao": "6. Atividade prática guiada: treino e registro de modelo simples",
+      "conteudo": "[ATIVIDADE PRÁTICA — ANEXO D] Montagem de 2 ou 3 Classes Equilibradas com Variação Controlada Objetivo: Montar um conjunto de treino com 2 ou 3 classes equilibradas, aplicar variação de ângulo/fundo/iluminação, treinar o modelo e registrar a composição mantendo 6 exemplos inéditos reservados para a Aula 27. Competências mobilizadas: Experimentação crítica em AM, contagem amostral equilibrada e documentação técnica (H4-PPC). Materiais necessários: Opção A (com computador/celular e internet): plataforma gratuita Teachable Machine (modo Imagem ou Áudio/Postura sem criar conta pessoal) + objetos escolares. Opção B (offline/DUA): conjunto de cartões rotulados em papel e Tabela 3 impressa ou copiada no caderno. Tempo previsto: 28 minutos de coleta e treino + 12 minutos de registro final e conferência dos 6 itens inéditos."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "6.1 Passo a passo da execução (Opção com Teachable Machine)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Atividade prática guiada: treino e registro de modelo simples",
+      "texto": "1. Definir 2 ou 3 classes simples: escolha objetos fáceis de manipular na sala (ex.: 'Caderno', 'Caneta' e 'Garrafa'). Evite objetos muito parecidos entre si no primeiro experimento."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Atividade prática guiada: treino e registro de modelo simples",
+      "texto": "2. Reservar primeiro os 6 exemplos inéditos: antes de coletar qualquer dado, escolha 6 itens ou variações que ficarão guardados (ex.: 3 da Classe 1 e 3 da Classe 2; ou 2 de cada classe se usar 3 classes). Anote quais são na Tabela 3 e não os mostre à câmera hoje."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Atividade prática guiada: treino e registro de modelo simples",
+      "texto": "3. Coletar exemplos equilibrados e variados: capture entre 15 e 25 imagens por classe, mantendo exatamente a mesma quantidade em todas as classes. A cada 5 capturas, mude o ângulo, gire o objeto, troque o fundo e altere a distância."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Atividade prática guiada: treino e registro de modelo simples",
+      "texto": "4. Treinar o modelo: clique em 'Treinar modelo' e aguarde o processamento sem fechar a aba."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Atividade prática guiada: treino e registro de modelo simples",
+      "texto": "5. Preencher o Registro do Modelo (Tabela 3): documente todas as quantidades, variações aplicadas e a lista dos 6 exemplos inéditos guardados para a Aula 27."
+    },
+    {
+      "tipo": "box",
+      "variante": "acessibilidade-dua",
+      "rotulo": "ACESSIBILIDADE E ALTERNATIVA OFFLINE (DUA)",
+      "secao": "6. Atividade prática guiada: treino e registro de modelo simples",
+      "conteudo": "[CONTINGÊNCIA OFFLINE E ACESSIBILIDADE (DUA)] Executando a prática com Cartões Rotulados e Matriz Manual Caso a escola esteja sem internet, sem câmera ou haja necessidade de adaptação sensorial/motora: 1. Monte 2 ou 3 classes com cartões de papel: Cada cartão deve conter tanto forma geométrica/desenho quanto rótulo textual claro (ex.: 'CLASSE A: TRIÂNGULO PEQUENO', 'CLASSE B: CÍRCULO LISTRADO'), sem depender exclusivamente de cor. 2. Aplique equilíbrio e variação nos cartões: Crie exatamente 12 cartões para cada classe, variando o tamanho do desenho, a inclinação na folha (vertical, diagonal, horizontal) e a posição no cartão (canto superior, centro, borda). 3. Simule a regra aprendida e reserve 6 cartões inéditos: Escreva em 3 linhas qual característica visual diferencia as classes nos cartões de treino e guarde 6 cartões novos em um envelope/pasta para testar na Aula 27."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "6.2 Ficha de entrega: Registro do Modelo (preencher em aula)"
+    },
+    {
+      "tipo": "tabela",
+      "secao": "6. Atividade prática guiada: treino e registro de modelo simples",
+      "legenda": "Tabela 3 — Registro experimental do conjunto de treino e reserva de teste",
+      "cabecalho": [
+        "Campo do Registro",
+        "Preenchimento da Equipe / Estudante"
+      ],
+      "linhas": [
+        [
+          "Nomes da equipe / Data:",
+          "__________________________________________________________"
+        ],
+        [
+          "Modo utilizado:",
+          "( ) Teachable Machine ( ) Cartões rotulados (offline)"
+        ],
+        [
+          "Classes definidas (2 ou 3):",
+          "Classe 1: _____________ | Classe 2: _____________ | Classe 3 (opc.): _____________"
+        ],
+        [
+          "Quantidade por classe (equilíbrio):",
+          "Classe 1: ____ amostras | Classe 2: ____ amostras | Classe 3: ____ amostras | Total: ____"
+        ],
+        [
+          "Variações aplicadas no treino:",
+          "( ) Fundos diferentes ( ) Ângulos/giros ( ) Distâncias ( ) Iluminação Descreva brevemente: ____________________________________________________"
+        ],
+        [
+          "6 exemplos inéditos reservados para a Aula 27:",
+          "1) _______________ 2) _______________ 3) _______________ 4) _______________ 5) _______________ 6) _______________"
+        ],
+        [
+          "Observação inicial (o que foi mais difícil variar?):",
+          "________________________________________________________________________"
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Atividade prática guiada: treino e registro de modelo simples",
+      "texto": "Fonte: Elaboração própria, alinhada ao produto esperado da Aula 26."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Estudo de caso: o classificador de reciclagem da escola"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Estudo de caso: o classificador de reciclagem da escola",
+      "texto": "Uma turma simulou um classificador para separar 'Garrafa PET' e 'Lata de Alumínio' no pátio da escola. Durante o treino na sala de informática, os alunos fotografaram 20 garrafas perto da janela ensolarada e 20 latas no canto escuro da estante. No dia da demonstração no pátio coberto, qualquer objeto colocado na sombra era classificado como 'Lata de Alumínio', mesmo quando era uma garrafa transparente."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Estudo de caso: o classificador de reciclagem da escola",
+      "texto": "Questão 1: Qual erro de coleta explica o comportamento do modelo no pátio?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Estudo de caso: o classificador de reciclagem da escola",
+      "texto": "Questão 2: Como você corrigiria o conjunto de treino mantendo exatamente 20 exemplos em cada classe?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Estudo de caso: o classificador de reciclagem da escola",
+      "texto": "Resposta comentada: Embora as classes estivessem equilibradas em quantidade (20 e 20), a iluminação estava totalmente associada a uma única classe (sol = garrafa; sombra = lata). Para corrigir, basta fotografar metade das garrafas na sombra e metade na luz, repetindo o mesmo procedimento para as latas."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "9. Síntese visual e autoavaliação"
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "9. Síntese visual e autoavaliação",
+      "titulo": "[FIGURA 4 — SÍNTESE VISUAL EM DESCRIÇÃO TEXTUAL DETALHADA] Fluxograma de Verificação Rápida: Meu Treino Está Pronto para a Aula 27?",
+      "detalhes": [
+        "Passo 1 (Início): Definir 2 ou 3 classes simples → Seguir para Passo 2.",
+        "Passo 2 (Decisão): 'Separei 6 exemplos inéditos fora do treino?' → Se NÃO: separar e guardar agora. Se SIM: seguir para Passo 3.",
+        "Passo 3 (Decisão): 'Todas as classes têm quantidade equilibrada de exemplos?' → Se NÃO: completar a classe menor ou remover excesso repetido. Se SIM: seguir para Passo 4.",
+        "Passo 4 (Decisão): 'Variei fundo, ângulo e iluminação em todas as classes?' → Se NÃO: recoletar parte das amostras em novos cenários. Se SIM: seguir para Passo 5.",
+        "Passo 5 (Fim): Treinar modelo e preencher a Tabela 3 (Registro do Modelo) → Pronto para os testes reais na Aula 27.",
+        "Fonte: Elaboração própria."
+      ]
+    },
+    {
+      "tipo": "box",
+      "variante": "missao-pos-aula",
+      "rotulo": "ATIVIDADE DE CONSOLIDAÇÃO",
+      "secao": "10. Glossário técnico e referências",
+      "conteudo": "[CONSOLIDAÇÃO PARA A PRÓXIMA AULA] Prepare-se para a Aula 27 — Testes, acertos e erros Guarde com cuidado os 6 exemplos inéditos anotados na Tabela 3 (sejam objetos reais ou cartões do modo offline). Na Aula 27, você vai aplicá-los ao seu modelo treinado, calcular a taxa de acerto (%) e formular hipóteses sobre a causa de cada erro observado."
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "[Tipo A — Fixação] O que caracteriza um conjunto de treino balanceado em um classificador de 3 classes? Cite um exemplo numérico válido."
+    },
+    {
+      "numero": 2,
+      "texto": "[Tipo B — Compreensão] Explique com suas palavras por que gravar 30 fotos de um objeto imóvel na mesma posição prejudica a capacidade do modelo de reconhecer esse objeto em outro lugar."
+    },
+    {
+      "numero": 3,
+      "texto": "[Tipo C — Aplicação] Você precisa treinar 2 classes: 'Chave' e 'Moeda'. Liste 3 variações concretas que você aplicaria durante a coleta de dados e indique quais 6 itens guardaria para testar na Aula 27."
+    },
+    {
+      "numero": 4,
+      "texto": "[Tipo D — Análise] Analise o registro de um colega: Classe 'Livro' = 35 amostras (todas sobre mesa verde); Classe 'Estojo' = 9 amostras (todas na mão). Aponte dois problemas técnicos desse treino e descreva o erro provável no teste."
+    },
+    {
+      "numero": 5,
+      "texto": "[Tipo E — Projeto] Imagine que sua equipe do Projeto Integrador Social decida criar um classificador de sinais visuais ou materiais escolares. Quais cuidados de equilíbrio e privacidade devem constar no planejamento da coleta?"
+    },
+    {
+      "numero": 6,
+      "texto": "[Tipo F — Integração com Matemática] Um grupo coletou 18 amostras da Classe 1, 12 amostras da Classe 2 e 30 amostras da Classe 3. Calcule a porcentagem de cada classe no total de 60 amostras e proponha um ajuste para equilibrar as três classes."
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "É um conjunto em que todas as classes têm quantidades iguais ou muito próximas de exemplos. Exemplo válido: 20 amostras para cada uma das 3 classes (total de 60)."
+    },
+    {
+      "numero": 2,
+      "texto": "Porque o modelo passa a associar os pixels do fundo, da luz e da posição fixa ao rótulo, em vez de aprender as características do objeto em si."
+    },
+    {
+      "numero": 3,
+      "texto": "Variações: (1) trocar fundo (mesa, papel, mão); (2) girar ângulos (deitado, inclinado, de perfil); (3) variar distância e luz. Reserva: 3 chaves diferentes e 3 moedas de valores/cores diferentes que não entraram no treino."
+    },
+    {
+      "numero": 4,
+      "texto": "Problemas: forte desbalanceamento (35 vs. 9) e associação rígida de fundo (mesa verde vs. mão). Erro provável: objetos diferentes colocados sobre a mesa verde serão classificados como 'Livro', e o modelo tenderá a favorecer 'Livro' por maioria numérica."
+    },
+    {
+      "numero": 5,
+      "texto": "Definir quantidades equivalentes por categoria, variar locais reais de uso e proibir a captura de rostos, crachás ou dados pessoais identificáveis (LGPD)."
+    },
+    {
+      "numero": 6,
+      "texto": "Total = 60. Classe 1 = 18/60 (30%); Classe 2 = 12/60 (20%); Classe 3 = 30/60 (50%). Ajuste: coletar mais 2 amostras da Classe 1 e 8 da Classe 2 (ficando 20/20/20 após reduzir 10 redundantes da Classe 3) ou completar todas com 30 amostras variadas."
+    }
+  ],
+  "autoavaliacao": [
+    "Explicar por que classes desbalanceadas enviesam as previsões do modelo.",
+    "Coletar exemplos variando fundo, ângulo e iluminação sem deixar o objeto imóvel.",
+    "Separar e registrar 6 exemplos inéditos sem misturá-los ao conjunto de treino.",
+    "Relacionar a contagem de amostras por classe ao conceito matemático de equilíbrio."
+  ],
+  "glossario": [
+    {
+      "termo": "Classe",
+      "definicao": "Categoria definida pelo ser humano para o classificador aprender a distinguir (ex.: 'Caderno', 'Caneta')."
+    },
+    {
+      "termo": "Conjunto de treino",
+      "definicao": "Amostras rotuladas utilizadas pelo algoritmo para identificar padrões visuais ou de dados."
+    },
+    {
+      "termo": "Conjunto de teste (exemplos inéditos)",
+      "definicao": "Amostras separadas fora do treino, usadas apenas para medir acertos e erros reais do modelo."
+    },
+    {
+      "termo": "Desbalanceamento de classes",
+      "definicao": "Diferença acentuada na quantidade de exemplos entre classes, fazendo o modelo favorecer a classe com mais amostras."
+    },
+    {
+      "termo": "Generalização",
+      "definicao": "Capacidade de o modelo classificar corretamente um exemplo inédito diferente dos vistos durante o treino."
+    }
+  ],
+  "referencias": [
+    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo da Disciplina — Introdução à Inteligência Artificial (v2.0). Ceará, 2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado (v1.0). Ceará, 2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
+    "RUSSELL, Stuart; NORVIG, Peter. Inteligência Artificial. 4. ed. Rio de Janeiro: LTC/Elsevier, 2022."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 6,
+    "qtd_respostas": 6,
+    "alertas": []
+  }
+}

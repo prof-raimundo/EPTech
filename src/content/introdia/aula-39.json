@@ -1,0 +1,527 @@
+{
+  "arquivo_origem": "39-guia-estudo-aula.docx",
+  "ordem": 39,
+  "slug": "aula-39",
+  "titulo": "Aula 39: Apresentação Final II: Conclusão das Bancas e Devolutiva Geral",
+  "modulo": 4,
+  "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Módulo / Semana / Aula": "Módulo 4 — Experimentação Crítica e Projeto Integrador Social | Semana 20 | Aula 39 (50 min)",
+    "Tema Central": "Conclusão das defesas do Projeto Integrador Social e checagem individual — Equipes da Parte 2",
+    "Conhecimentos Prévios": "Todo o percurso do Módulo 4 (Aulas 21 a 38), incluindo a dinâmica das bancas iniciada na Aula 38",
+    "Produto / Evidência": "Rubrica final preenchida + registro individual de arguição (1 min) + anotações de devolutiva",
+    "Integração Curricular": "Língua Portuguesa: exposição oral formal e argumentação ética baseada em evidências"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. O segundo bloco de bancas consolida a avaliação e orienta os próximos passos"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. O segundo bloco de bancas consolida a avaliação e orienta os próximos passos",
+      "texto": "Na Aula 38, o primeiro bloco de equipes defendeu seus Projetos Integradores Sociais diante da banca, demonstrando testes reais, cuidados éticos e contribuição individual. Agora, na Aula 39, é a vez das equipes da Parte 2 concluírem as apresentações finais e de toda a turma receber a devolutiva geral consolidada sobre os projetos da disciplina."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. O segundo bloco de bancas consolida a avaliação e orienta os próximos passos",
+      "texto": "Seguindo as Diretrizes Institucionais da EPT, este guia apoia você em três momentos: antes da aula, ajudando na revisão final das estações da Parte 2 ou no preparo da escuta analítica para quem já apresentou; durante os 50 minutos, orientando a defesa, a arguição de 1 minuto e o registro de feedbacks; e após a aula, preparando o balanço pessoal da Aula 40 (Encerramento)."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. O segundo bloco de bancas consolida a avaliação e orienta os próximos passos",
+      "conteudo": "[SITUAÇÃO-PROBLEMA] Como encerrar as bancas com justiça avaliativa e clareza para toda a turma? Imagine que o segundo grupo de equipes conclua suas apresentações no último minuto da aula, o sinal toque e o professor apenas diga: 'Parabéns, todo mundo passou!'. Quem apresentou na Parte 2 não saberia por que recebeu determinado conceito em 'Validação e testes' ou 'Ética e privacidade', e quem apresentou na Aula 38 perderia a chance de comparar seu projeto com as soluções de acessibilidade, combate à desinformação e sustentabilidade dos colegas. Desafio da Aula 39: Como conduzir defesas objetivas no bloco 2, comprovar validação humana e autoria individual na arguição de 1 minuto e registrar uma devolutiva clara por critério da rubrica para encerrar o Projeto Integrador?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Objetivos de aprendizagem e retomada de conhecimentos prévios"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de aprendizagem e retomada de conhecimentos prévios",
+      "texto": "Ao final da Aula 39, você deverá demonstrar os três desempenhos observáveis previstos no Planejamento Detalhado do currículo:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de aprendizagem e retomada de conhecimentos prévios",
+      "texto": "1. Defender com foco social: Concluir as defesas dos Projetos Integradores Sociais (Equipes da Parte 2), apresentando o problema local, o uso pertinente da IA e o protótipo revisado."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de aprendizagem e retomada de conhecimentos prévios",
+      "texto": "2. Comprovar autoria e ética: Evidenciar validação humana, cuidados éticos (sem coleta de dados sensíveis) e contribuição individual durante a arguição de 1 minuto."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de aprendizagem e retomada de conhecimentos prévios",
+      "texto": "3. Consolidar devolutivas: Consolidar a avaliação somativa da turma, registrando a devolutiva por critério da rubrica analítica (Quadro 13)."
+    },
+    {
+      "tipo": "box",
+      "variante": "conceito-chave",
+      "rotulo": "CONCEITO-CHAVE",
+      "secao": "2. Objetivos de aprendizagem e retomada de conhecimentos prévios",
+      "conteudo": "[CONHECIMENTOS PRÉVIOS] O que você precisa mobilizar das Aulas 29 a 38 Da Aula 30 (Canvas) e Aulas 31–32 (Protótipo v1 e v2): Justificativa proporcional do papel da IA e Log de Ajustes comprovando falhas corrigidas. Da Aula 34 (Finalização) e Aula 37 (Mostra): Fontes verificáveis, ausência de dados pessoais (LGPD), estação acessível e plano offline pronto. Da Aula 38 (Apresentação Final I): Dinâmica da banca somativa, os 5 critérios da Rubrica Analítica (Quadro 13) e o formato da arguição individual de 1 minuto."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Roteiro cronológico dos 50 minutos da Aula 39"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Roteiro cronológico dos 50 minutos da Aula 39",
+      "texto": "A distribuição do tempo na Aula 39 reserva 35 minutos para as defesas e arguições das equipes da Parte 2 e garante 10 minutos finais obrigatórios para a consolidação da devolutiva geral:"
+    },
+    {
+      "tipo": "tabela",
+      "secao": "3. Roteiro cronológico dos 50 minutos da Aula 39",
+      "legenda": "Tabela 1 — Roteiro cronológico e papéis na Aula 39 (Total: 50 minutos)",
+      "cabecalho": [
+        "Tempo",
+        "Etapa / Estratégia",
+        "Ação do Professor",
+        "Ação dos Estudantes",
+        "Recurso / Resultado"
+      ],
+      "linhas": [
+        [
+          "5 min",
+          "Abertura",
+          "Abre o bloco 2 retomando os 5 critérios da rubrica analítica (Quadro 13).",
+          "Equipes da Parte 2 organizam estações; Parte 1 prepara escuta.",
+          "Rubrica (Quadro 13) e estações prontas."
+        ],
+        [
+          "35 min",
+          "Apresentação somativa (Bloco 2)",
+          "Avalia as equipes da Parte 2 e conduz a arguição individual de 1 minuto por estudante.",
+          "Defendem a solução com evidências de testes, limites e ética; respondem à arguição.",
+          "Protótipos, impresso de apoio e rubrica."
+        ],
+        [
+          "10 min",
+          "Devolutiva consolidada",
+          "Consolida a devolutiva geral dos projetos sociais por critério da rubrica e encaminha recuperações se necessário.",
+          "Anotam feedbacks individuais e comparativos para o balanço da Aula 40.",
+          "Rubrica final preenchida."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Roteiro cronológico dos 50 minutos da Aula 39",
+      "texto": "Fonte: Elaboração própria, com base no Currículo de Introdução à IA (v2.0)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Mapa conceitual da Aula 39"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mapa conceitual da Aula 39",
+      "texto": "O mapa conceitual a seguir organiza em formato textual estruturado as relações entre a defesa do bloco 2, os eixos temáticos dos projetos e o fechamento avaliativo da disciplina."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. Mapa conceitual da Aula 39",
+      "titulo": "[MAPA CONCEITUAL — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA] Figura 1 — Arquitetura Avaliativa da Apresentação Final II (Aula 39)",
+      "detalhes": [
+        "Nó Central: CONCLUSÃO DAS BANCAS — APRESENTAÇÃO FINAL II (50 min).",
+        "Ramo 1 — Equipes da Parte 2 (35 min): Expõem Problema Local + Papel Proporcional da IA + Protótipo v2 + Log de Testes → passam por Arguição Individual de 1 min (contribuição própria + decisão revisada).",
+        "Ramo 2 — Três Eixos de Aplicação Social (Comparação): Os projetos convergem em Acessibilidade (inclusão e leitura acessível), Combate à Desinformação (checagem e revisão crítica) e Sustentabilidade (triagem de resíduos e consumo consciente).",
+        "Ramo 3 — Rubrica Final (Quadro 13): Avalia 5 critérios em 4 níveis (Insuficiente, Parcialmente Atendido, Atendido, Supera o Esperado) — exigindo evidências reais, não apenas presença.",
+        "Ramo 4 — Devolutiva e Continuidade (10 min): Evita encerrar sem retorno por critério → entrega feedbacks claros → orienta recuperação dirigida (se houver critério insuficiente) e prepara o balanço pessoal da Aula 40."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Desenvolvimento conceitual: fundamentos, comparação social e devolutiva"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.1. O que o encerramento das bancas comprova sobre a IA"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento conceitual: fundamentos, comparação social e devolutiva",
+      "texto": "Ao concluir as apresentações das Equipes da Parte 2, a turma observa na prática o princípio central do currículo: sistemas de Inteligência Artificial (IA) são ferramentas limitadas (IA Fraca) que só geram valor social quando subordinadas a um problema real, a dados éticos e à validação humana contínua. A Aula 39 não mede quem usou a ferramenta mais sofisticada, mas quem demonstrou responsabilidade técnica e social ao testar, limitar e corrigir o sistema."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.2. Comparação entre projetos sociais: acessibilidade, desinformação e sustentabilidade"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento conceitual: fundamentos, comparação social e devolutiva",
+      "texto": "O Planejamento Detalhado destaca três frentes recorrentes nos Projetos Integradores Sociais: acessibilidade, combate à desinformação e sustentabilidade. Observar projetos diferentes permite perceber que cada frente exige cuidados próprios com dados, revisão humana e inclusão."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "5. Desenvolvimento conceitual: fundamentos, comparação social e devolutiva",
+      "titulo": "[INFOGRÁFICO — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA] Infográfico 1 — Comparação dos Três Eixos Sociais no Projeto Integrador",
+      "detalhes": [
+        "Estrutura Visual Descrita: Painel horizontal dividido em três colunas verticais com ícones geométricos distintos (símbolo de acessibilidade universal, lupa sobre texto e folha de reciclagem), garantindo leitura independente de cor.",
+        "Coluna 1 — Acessibilidade Escolar/Comunitária: Foco: orientadores acessíveis, resumos em linguagem simples e leitura assistida. Uso da IA: apoio à estruturação de textos claros ou classificação visual simples. Cuidado ético prioritário: garantir alto contraste, fonte legível, alternativa sem cor isolada e versão impressa (DUA).",
+        "Coluna 2 — Combate à Desinformação: Foco: guias e checklists para verificar notícias e postagens suspeitas. Uso da IA: análise comparativa de rascunhos com revisão crítica humana (como na Aula 22). Cuidado ético prioritário: nunca confiar em resposta automática sem checar fontes reais e nunca inserir dados pessoais de colegas.",
+        "Coluna 3 — Sustentabilidade e Meio Ambiente: Foco: triagem de resíduos recicláveis na escola ou monitoramento de descarte. Uso da IA: classificador visual simples (como nas Aulas 25–27) com fotos variadas e matriz manual offline. Cuidado ético prioritário: documentar erros de classificação por iluminação/fundo e evitar coletar rostos de pessoas nas fotos.",
+        "Síntese do Infográfico: Independentemente do eixo, todo projeto aprovado combina utilidade comunitária, testes documentados e supervisão humana."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.3. Os 5 critérios da Rubrica Analítica (Quadro 13) e a devolutiva final"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento conceitual: fundamentos, comparação social e devolutiva",
+      "texto": "O equívoco conceitual mais grave apontado para a Aula 39 é encerrar as bancas sem uma devolutiva clara por critério da rubrica. Conforme as Diretrizes Institucionais da EPT (Seções 22.3 e 24), a avaliação formativa e somativa precisa indicar exatamente o que foi atendido, o que ficou parcial e qual é o próximo passo."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "5. Desenvolvimento conceitual: fundamentos, comparação social e devolutiva",
+      "legenda": "Tabela 2 — Rubrica Analítica do Projeto Integrador Social (Quadro 13 do Currículo)",
+      "cabecalho": [
+        "Critério",
+        "Insuficiente",
+        "Parcialmente Atendido",
+        "Atendido",
+        "Supera o Esperado"
+      ],
+      "linhas": [
+        [
+          "Problema e escopo",
+          "Vago ou sem ligação escolar/local.",
+          "Descrito, mas amplo demais.",
+          "Claro, situado e viável no componente.",
+          "Delimita afetados, dados e critério de sucesso."
+        ],
+        [
+          "Uso pertinente da IA",
+          "IA usada sem necessidade.",
+          "Função pouco explicada.",
+          "Papel da IA claro e proporcional.",
+          "Compara ganho e limite frente ao modo manual."
+        ],
+        [
+          "Validação e testes",
+          "Sem teste documentado.",
+          "Testa só exemplos fáceis.",
+          "Registra acertos, erros e ajustes.",
+          "Explica causa provável de cada erro."
+        ],
+        [
+          "Ética e privacidade",
+          "Ignora riscos.",
+          "Cita ética de modo genérico.",
+          "Evita dados sensíveis e aponta limites.",
+          "Define medida concreta de mitigação."
+        ],
+        [
+          "Comunicação e autoria",
+          "Leitura mecânica sem domínio.",
+          "Parte do grupo não explica.",
+          "Fala clara com papel individual.",
+          "Responde objeções com evidências."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento conceitual: fundamentos, comparação social e devolutiva",
+      "texto": "Fonte: Elaboração própria, com base no Currículo de Introdução à IA (v2.0)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento conceitual: fundamentos, comparação social e devolutiva",
+      "texto": "Nota de interpretação: Caso algum estudante ou equipe receba conceito 'Insuficiente' em algum critério, as Diretrizes Institucionais (Seções 13.2, 13.3 e 25) determinam o encaminhamento de recuperação dirigida ao critério específico — nunca a repetição idêntica da tarefa que não gerou aprendizagem."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "5. Desenvolvimento conceitual: fundamentos, comparação social e devolutiva",
+      "titulo": "[ILUSTRAÇÃO COMPARATIVA — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA] Ilustração 1 — Encerramento sem Devolutiva versus Consolidação com Devolutiva por Critério",
+      "detalhes": [
+        "Painel Esquerdo — Equívoco a Evitar (Fechamento Genérico): Relógio marcando o fim dos 50 minutos; folhas da rubrica fechadas sobre a mesa sem anotações. O avaliador diz apenas 'Muito bem, encerramos por hoje'. Os estudantes saem da sala com dúvidas: um aluno não sabe se sua fala de 1 minuto comprovou autoria, e outro não entende por que a coleta de dados foi criticada.",
+        "Painel Direito — Prática Recomendada (Devolutiva por Critério): Nos 10 minutos finais, o quadro exibe os 5 critérios do Quadro 13. Cada equipe recebe sua ficha com marcações explícitas e uma recomendação acionável (ex.: 'Uso pertinente da IA: Atendido; Validação e testes: Parcial — faltou explicar a causa do erro no caso 4'). Os estudantes anotam seus pontos fortes e o que levarão para a Aula 40.",
+        "Conclusão Visual: A devolutiva transparente transforma a nota final em aprendizagem real e prepara o terreno para a autoavaliação da Aula 40."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Exemplos comentados: defesas e arguições nos três eixos"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Exemplos comentados: defesas e arguições nos três eixos",
+      "texto": "Analise os dois exemplos abaixo antes da sua apresentação ou durante a escuta das equipes da Parte 2 para entender como evidenciar validação humana, ética e contribuição individual."
+    },
+    {
+      "tipo": "box",
+      "variante": "sustentabilidade",
+      "rotulo": "SUSTENTABILIDADE",
+      "secao": "6. Exemplos comentados: defesas e arguições nos três eixos",
+      "conteudo": "[EXEMPLO COMENTADO 1 — EIXO SUSTENTABILIDADE] Defesa de classificador visual simples de resíduos recicláveis na escola Situação: A Equipe B (Parte 2) construiu um classificador visual simples para orientar a separação de papel e plástico no pátio escolar, com cópia impressa dos cartões para uso offline. Trecho da arguição individual de 1 min (estudante responsável pelos testes): 'Eu organizei os 6 testes inéditos fora do treino e preenchi a tabela de acertos. Na versão v1, o modelo confundiu copo plástico transparente com papel branco sobre a mesa clara, acertando 4 de 6 casos (66,7%). Na revisão v2, decidi variar o fundo das fotos e acrescentar uma placa impressa com regras fixas ao lado da lixeira, porque o classificador sozinho não resolve iluminação ruim.' Por que atende aos critérios (Quadro 13): Demonstra contribuição individual clara, apresenta taxa numérica de acerto, explica a causa provável do erro (fundo claro/iluminação) e combina IA com solução manual simples, sem fotografar rostos de alunos (LGPD)."
+    },
+    {
+      "tipo": "box",
+      "variante": "estudo-caso",
+      "rotulo": "ESTUDO DE CASO / EXEMPLO",
+      "secao": "6. Exemplos comentados: defesas e arguições nos três eixos",
+      "conteudo": "[EXEMPLO COMENTADO 2 — EIXO ACESSIBILIDADE] Devolutiva de banca para guia escolar acessível Situação: A Equipe D apresentou um guia impresso e digital de orientação para novos alunos sobre serviços da escola, usando apoio de ferramenta gratuita de texto para simplificar parágrafos. Registro de devolutiva da banca: Problema e escopo: Atendido (foco claro nos ingressantes). Uso pertinente da IA: Supera o Esperado (comparou texto automático genérico com versão reescrita pelos alunos). Ética e privacidade: Atendido (sem dados pessoais). Validação e testes: Parcialmente Atendido (testado apenas entre integrantes do grupo, sem leitor externo). Encaminhamento prático: A equipe anota que, em projetos futuros e na etapa de IA Aplicada, precisa validar materiais acessíveis com leitores reais fora do grupo produtor (como previsto na Aula 32)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Aplicações profissionais e integração com Língua Portuguesa"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Aplicações profissionais e integração com Língua Portuguesa",
+      "texto": "No mundo do trabalho do Técnico em Informática, defender um projeto diante de clientes, gestores ou usuários exige muito mais do que mostrar uma tela funcionando. Profissionais responsáveis precisam explicar limitações do sistema, justificar por que determinados dados não foram coletados (LGPD) e assumir autoria sobre o que foi entregue."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Aplicações profissionais e integração com Língua Portuguesa",
+      "texto": "Integração com Língua Portuguesa: Exposição oral formal com tempo controlado (arguição de 1 minuto), uso adequado do registro técnico e escuta respeitosa durante a fala dos colegas."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Aplicações profissionais e integração com Língua Portuguesa",
+      "texto": "Argumentação ética: Sustentação de posicionamento ético com base em evidências verificáveis (testes, fontes e logs), evitando respostas vagas ou transferência de culpa à máquina."
+    },
+    {
+      "tipo": "box",
+      "variante": "dica-profissional",
+      "rotulo": "DICA PROFISSIONAL",
+      "secao": "7. Aplicações profissionais e integração com Língua Portuguesa",
+      "conteudo": "[DICA PROFISSIONAL] Postura de escuta ativa para quem já apresentou na Aula 38 Se a sua equipe já defendeu o projeto na Aula 38, seu papel na Aula 39 continua ativo: observe como as equipes da Parte 2 resolveram problemas de acessibilidade, desinformação ou sustentabilidade, anote ao menos uma boa prática de teste que você não usou e compare as devolutivas gerais para enriquecer sua autoavaliação na Aula 40."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "8. Atividade prática guiada: banca do bloco 2 e registro de devolutivas"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Atividade prática guiada: banca do bloco 2 e registro de devolutivas",
+      "texto": "Esta atividade orienta tanto as equipes da Parte 2 (em apresentação) quanto as equipes da Parte 1 (em acompanhamento e consolidação)."
+    },
+    {
+      "tipo": "box",
+      "variante": "desafio",
+      "rotulo": "ATIVIDADE PRÁTICA",
+      "secao": "8. Atividade prática guiada: banca do bloco 2 e registro de devolutivas",
+      "conteudo": "[ATIVIDADE PRÁTICA — PROCEDIMENTOS] Roteiro de execução na Aula 39 (Equipes Parte 2 e Parte 1) Para as Equipes da Parte 2 — Passo 1 (Expor problema e solução): Apresentem o problema escolar/comunitário delimitado, o público afetado e o papel proporcional da IA (sem leitura mecânica). Para as Equipes da Parte 2 — Passo 2 (Mostrar testes e ética): Exponham os testes realizados (acertos, erros e ajustes da v1 para a v2), as fontes verificadas e os cuidados com privacidade (LGPD). Para as Equipes da Parte 2 — Passo 3 (Arguição individual de 1 min): Cada integrante responde em até 1 minuto indicando sua entrega própria e uma decisão em que revisou, corrigiu ou limitou a IA. Para toda a turma — Passo 4 (Registro da devolutiva): Nos 10 minutos finais, preencham a ficha abaixo anotando os conceitos recebidos nos 5 critérios da rubrica e um ponto de melhoria. Alternativa Offline e Acessibilidade (DUA): Caso não haja projetor ou internet, utilize o material impresso (cartazes legíveis, fichas de Canvas, cópia impressa do protótipo e Log de Ajustes em papel). A arguição de 1 minuto pode ser feita com apoio de ficha-tópico em fonte ampliada ou resposta oral assistida, sem dependência de leitura à distância."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "8. Atividade prática guiada: banca do bloco 2 e registro de devolutivas",
+      "legenda": "Tabela 3 — Ficha de Registro da Rubrica Final e Devolutiva Geral (Preencher nos 10 min finais)",
+      "cabecalho": [
+        "Critério do Quadro 13",
+        "Conceito Recebido / Observado",
+        "Evidência Citada na Banca",
+        "Próximo Passo / Melhoria"
+      ],
+      "linhas": [
+        [
+          "1. Problema e escopo",
+          "[ ] Insuf. [ ] Parc. [ ] Atend. [ ] Supera",
+          "",
+          ""
+        ],
+        [
+          "2. Uso pertinente da IA",
+          "[ ] Insuf. [ ] Parc. [ ] Atend. [ ] Supera",
+          "",
+          ""
+        ],
+        [
+          "3. Validação e testes",
+          "[ ] Insuf. [ ] Parc. [ ] Atend. [ ] Supera",
+          "",
+          ""
+        ],
+        [
+          "4. Ética e privacidade",
+          "[ ] Insuf. [ ] Parc. [ ] Atend. [ ] Supera",
+          "",
+          ""
+        ],
+        [
+          "5. Comunicação e autoria",
+          "[ ] Insuf. [ ] Parc. [ ] Atend. [ ] Supera",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Atividade prática guiada: banca do bloco 2 e registro de devolutivas",
+      "texto": "Fonte: Elaboração própria, com base no Currículo de Introdução à IA (v2.0)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "9. Estudo de caso comentado"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Estudo de caso comentado",
+      "texto": "Leia o cenário simulado abaixo e analise como a equipe respondeu às exigências da banca na Aula 39."
+    },
+    {
+      "tipo": "box",
+      "variante": "estudo-caso",
+      "rotulo": "ESTUDO DE CASO / EXEMPLO",
+      "secao": "9. Estudo de caso comentado",
+      "conteudo": "[ESTUDO DE CASO (CENÁRIO SIMULADO)] Quando a falta de energia testa a preparação da equipe na Parte 2 Contexto e Problema: No dia da Aula 39, uma queda rápida de energia deixou o laboratório sem projetor e sem internet durante os 35 minutos das apresentações da Parte 2. A Equipe C havia preparado um protótipo de guia sobre privacidade em aplicativos escolares (baseado na LGPD) e precisava comprovar seus testes diante da banca. Dados Disponíveis: Na Aula 37 (Organização da mostra), a equipe havia seguido o checklist de contingência: imprimiu 2 cópias do guia em fonte 12 pt com alto contraste, trouxe o Log de Ajustes manuscrito (mostrando 3 correções após leitura de colegas) e preparou cartões individuais de 1 minuto. Perguntas Orientadoras: 1) A ausência de projetor impede a avaliação dos 5 critérios da rubrica? 2) Como cada integrante deve comprovar autoria individual nessa situação? 3) Qual critério da rubrica pode até se destacar positivamente nesse cenário? Solução Comentada (para o Estudante): 1) Não impede: a rubrica avalia problema, pertinência da IA, testes, ética e comunicação — todos demonstráveis com o material impresso e a arguição oral (DUA/plano offline). 2) Cada membro usa seu cartão-tópico de 1 minuto para apontar exatamente o trecho que revisou no guia impresso e uma linha do Log de Ajustes. 3) 'Comunicação e autoria' e 'Ética e privacidade' (acessibilidade) se destacam porque o grupo garantiu acesso sem depender de tela ou internet."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "11. Autoavaliação e preparação para a Aula 40 (Encerramento)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "11. Autoavaliação e preparação para a Aula 40 (Encerramento)",
+      "texto": "Antes de chegar à Aula 40 (Encerramento do componente), utilize a lista abaixo para fazer um balanço honesto da sua participação nas bancas:"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "12. Síntese visual: da banca à consolidação final"
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "12. Síntese visual: da banca à consolidação final",
+      "titulo": "[FLUXOGRAMA — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA] Fluxograma 1 — Conexão entre Aula 38, Aula 39 e Aula 40",
+      "detalhes": [
+        "Etapa 1 — Aula 38 (Apresentação Final I): Equipes da Parte 1 defendem seus projetos + arguição individual de 1 minuto → início do preenchimento da rubrica.",
+        "Seta de Continuidade → Etapa 2 — Aula 39 (Apresentação Final II): Equipes da Parte 2 concluem as defesas + arguição individual de 1 minuto → comparação entre eixos sociais (acessibilidade, desinformação, sustentabilidade) → devolutiva geral consolidada por critério nos 10 minutos finais.",
+        "Seta de Encaminhamento → Etapa 3 — Aula 40 (Encerramento): Retrospectiva comparando a Aula 1 com os projetos das Aulas 38–39 → autoavaliação guiada final → preparação para o próximo componente da trilha (Inteligência Artificial Aplicada)."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "[Tipo A — Fixação] Quais são os cinco critérios da Rubrica Analítica do Projeto Integrador Social (Quadro 13) verificados nas Aulas 38 e 39?"
+    },
+    {
+      "numero": 2,
+      "texto": "[Tipo B — Compreensão] Por que encerrar a Aula 39 sem devolutiva clara por critério da rubrica é considerado um equívoco pedagógico nas Diretrizes da EPT?"
+    },
+    {
+      "numero": 3,
+      "texto": "[Tipo C — Aplicação] Durante a arguição individual de 1 minuto, um colega afirma: 'Minha parte foi fazer os slides bonitos, mas os textos a IA escreveu sozinha e não precisei mudar nada'. Como essa resposta seria classificada no critério 'Comunicação e autoria' e como ele deveria reformular sua atuação?"
+    },
+    {
+      "numero": 4,
+      "texto": "[Tipo D — Análise] Compare um projeto de combate à desinformação com um projeto de triagem de resíduos recicláveis: qual risco ético é mais crítico em cada um e que evidência de teste comprova que o risco foi tratado?"
+    },
+    {
+      "numero": 5,
+      "texto": "[Tipo E — Projeto] Suponha que uma equipe da Parte 2 tenha recebido conceito 'Insuficiente' em 'Validação e testes'. Segundo as regras de recuperação das Diretrizes EPT, o professor deve mandar repetir a mesma apresentação sem mudanças ou propor uma atividade dirigida? Justifique."
+    },
+    {
+      "numero": 6,
+      "texto": "[Tipo F — Integração Interdisciplinar] De que maneira a exposição oral da Aula 39 articula conhecimentos técnicos de Inteligência Artificial com competências de Língua Portuguesa?"
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "(Tipo A) Problema e escopo; 2) Uso pertinente da IA; 3) Validação e testes; 4) Ética e privacidade; 5) Comunicação e autoria."
+    },
+    {
+      "numero": 2,
+      "texto": "(Tipo B) Porque a avaliação formativa e somativa deve orientar avanços, dificuldades e próximos passos. Sem retorno por critério, o estudante não identifica onde errou nem como se preparar para a autoavaliação da Aula 40 ou para eventual recuperação."
+    },
+    {
+      "numero": 3,
+      "texto": "(Tipo C) Seria classificada como 'Insuficiente' (ou no máximo 'Parcialmente Atendido' se outro membro compensasse, mas prejudicando a nota individual), pois não demonstra revisão crítica nem domínio do conteúdo. Ele deveria ter verificado os fatos, reescrito trechos com fontes confiáveis e explicado na arguição o que corrigiu."
+    },
+    {
+      "numero": 4,
+      "texto": "(Tipo D) No combate à desinformação, o risco crítico é reproduzir alucinações ou afirmações sem fonte; a evidência é o registro de checagem e reescrita autoral (antes × depois). Na triagem de resíduos, o risco crítico é erro de classificação por fundo/luz ou exposição de pessoas nas fotos; a evidência é a tabela de 6 testes inéditos com taxa de acerto (%) e ausência de rostos."
+    },
+    {
+      "numero": 5,
+      "texto": "(Tipo E) Deve propor uma recuperação dirigida ao critério insuficiente (ex.: aplicar e documentar um roteiro de testes em 6 casos novos explicando as falhas), pois as Seções 13.2, 13.3 e 25 proíbem a recuperação por repetição idêntica da tarefa que não gerou aprendizagem."
+    },
+    {
+      "numero": 6,
+      "texto": "(Tipo F) Articula o domínio técnico (explicar testes, limites da IA e LGPD) à exposição oral formal de Língua Portuguesa: organização lógica da fala de 1 minuto, clareza argumentativa, registro adequado e resposta objetiva a perguntas da banca."
+    }
+  ],
+  "autoavaliacao": [
+    "Consigo explicar em 1 minuto qual foi minha entrega individual no Projeto Integrador e qual saída de IA eu revisei ou limitei.",
+    "Entendi os conceitos recebidos nos 5 critérios da rubrica analítica e anotei a devolutiva do professor.",
+    "Consigo comparar pelo menos dois projetos da turma (ex.: acessibilidade, desinformação ou sustentabilidade) apontando uso pertinente da IA e cuidados éticos.",
+    "Separei minhas anotações da Aula 1 (diagnóstico inicial) ou memórias do início do semestre para redigir meu balanço pessoal na Aula 40."
+  ],
+  "glossario": [
+    {
+      "termo": "Arguição individual",
+      "definicao": "Checagem oral de 1 minuto em que cada integrante comprova sua contribuição própria e uma decisão revisada sobre a IA."
+    },
+    {
+      "termo": "Avaliação somativa",
+      "definicao": "Avaliação realizada ao final de um ciclo (Aulas 38–39) com base em critérios explícitos (rubrica analítica e arguição)."
+    },
+    {
+      "termo": "Devolutiva por critério",
+      "definicao": "Retorno objetivo indicando o nível alcançado em cada dimensão da rubrica, evidências observadas e próximos passos."
+    },
+    {
+      "termo": "DUA",
+      "definicao": "Desenho Universal para a Aprendizagem: oferta de múltiplas formas de acesso, participação e resposta (incluindo versão impressa/offline)."
+    },
+    {
+      "termo": "LGPD",
+      "definicao": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018), que proíbe exposição indevida de dados pessoais e sensíveis."
+    },
+    {
+      "termo": "Recuperação dirigida",
+      "definicao": "Atividade específica voltada ao critério em que houve dificuldade, proibida a repetição idêntica da tarefa anterior."
+    }
+  ],
+  "referencias": [
+    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Introdução à Inteligência Artificial (v2.0). Ceará, 2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Ceará, 2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
+    "RUSSELL, Stuart; NORVIG, Peter. Inteligência Artificial. 4. ed. Rio de Janeiro: LTC/Elsevier, 2022.",
+    "SANTAELLA, Lucia. A inteligência artificial e o humano. São Paulo: Paulus, 2018.",
+    "TEIXEIRA, Adriano; MEDEIROS, Luciano. Inteligência Artificial: conceitos, fundamentos e aplicações. São Paulo: Érica, 2021."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 6,
+    "qtd_respostas": 6,
+    "alertas": []
+  }
+}

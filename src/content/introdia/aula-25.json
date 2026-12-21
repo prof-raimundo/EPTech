@@ -1,0 +1,515 @@
+{
+  "arquivo_origem": "25-guia-estudo-aula.docx",
+  "ordem": 25,
+  "slug": "aula-25",
+  "titulo": "Aula 25: Aprendizado de Máquina (AM) na Prática",
+  "modulo": 4,
+  "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Módulo / Semana / Aula": "Módulo 4 — Experimentação Crítica e Projeto Integrador Social | Semana 13 | Aula 25 (50 minutos)",
+    "Tema Central": "Relação prática entre exemplos de treino, padrão aprendido e erro de classificação.",
+    "Conhecimentos Prévios": "Aprendizado de Máquina (AM) supervisionado e papel dos rótulos (Aula 11).",
+    "Objetivos de Aprendizagem": "1) Observar o funcionamento prático de um classificador visual simples; 2) Relacionar a qualidade dos exemplos ao comportamento do modelo; 3) Representar o fluxo entrada → classificação → confiança em diagrama.",
+    "Integração Curricular": "Matemática: interpretação de porcentagens de probabilidade e distribuição de confiança na saída do modelo.",
+    "Evidência e Avaliação": "Diagrama de fluxo comentado (entrada, modelo/padrão e saída probabilística), validado com apoio da turma e do docente.",
+    "Versão / Fechamento Técnico": "v1.0 — 09/12/2026 | Alinhado ao Currículo v2.0 e às Diretrizes Institucionais EPT (v1.0)."
+  },
+  "blocos": [
+    {
+      "tipo": "box",
+      "variante": "conceito-chave",
+      "rotulo": "CONCEITO-CHAVE",
+      "secao": "Introdução",
+      "conteudo": "[ORIENTAÇÕES AO ESTUDANTE] Como usar este Guia Antes, Durante e Após a Aula Antes da aula: Releia seus apontamentos da Aula 11 sobre rótulos de treino no AM supervisionado e observe como você reconhece objetos na sua mochila mesmo quando a luz muda. Durante a aula: Acompanhe a demonstração do classificador (ou as telas impressas), anote as porcentagens de confiança e construa seu diagrama de fluxo na Etapa 2. Após a aula: Resolva os exercícios graduados, confira o gabarito comentado e defina 2 ou 3 classes simples de objetos ou cartões para treinar seu próprio modelo na Aula 26."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Como os 50 Minutos da Aula Estão Organizados"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Como os 50 Minutos da Aula Estão Organizados",
+      "texto": "A Aula 25 inaugura o bloco experimental de Aprendizado de Máquina do Módulo 4, conectando a teoria dos rótulos vista na Aula 11 à observação direta de um classificador visual em funcionamento."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "1. Como os 50 Minutos da Aula Estão Organizados",
+      "legenda": "Quadro de Dados",
+      "cabecalho": [
+        "Etapa e Tempo",
+        "Ação do Professor",
+        "Sua Ação (Estudante)",
+        "Estratégia e Recurso",
+        "Resultado Esperado"
+      ],
+      "linhas": [
+        [
+          "Etapa 1 12 min",
+          "Demonstra um classificador visual simples em funcionamento diante da turma.",
+          "Observa as imagens de entrada e acompanha a variação das barras de confiança.",
+          "Demonstração com Teachable Machine ou sequência de fichas impressas.",
+          "Perceber como a confiança oscila conforme o exemplo exibido."
+        ],
+        [
+          "Etapa 2 23 min",
+          "Orienta a inspeção guiada da relação entre exemplo, padrão e erro.",
+          "Inspeciona os casos e desenha o diagrama de fluxo do classificador.",
+          "Estudo dirigido com Roteiro de Inspeção.",
+          "Diagrama estruturado mostrando entrada, modelo e saída probabilística."
+        ],
+        [
+          "Etapa 3 15 min",
+          "Prepara a definição de classes equilibradas para o treino da Aula 26.",
+          "Escolhe um tema simples com 2 ou 3 classes e finaliza o diagrama.",
+          "Planejamento orientado para a próxima aula.",
+          "Diagrama de fluxo concluído e tema definido para a Aula 26."
+        ]
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. O Problema Real: Por que o Classificador Erra com Confiança Alta?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. O Problema Real: Por que o Classificador Erra com Confiança Alta?",
+      "texto": "Na entrada do laboratório de informática, um classificador visual treinado para distinguir apenas \"Caderno\" e \"Caneta\" recebe pela câmera um objeto inédito: um estojo escolar azul. Na tela, a barra de confiança dispara para 84% em \"Caderno\", mesmo que o objeto não seja um caderno."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. O Problema Real: Por que o Classificador Erra com Confiança Alta?",
+      "texto": "Essa situação-problema revela o núcleo da Aula 25: um classificador visual não sabe o nome nem a função dos objetos como um ser humano; ele compara padrões numéricos de pixels com os exemplos que recebeu no treino e distribui probabilidades entre as classes conhecidas."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "2.1. Retomando Conhecimentos Prévios (Aula 11)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. O Problema Real: Por que o Classificador Erra com Confiança Alta?",
+      "texto": "Na Aula 11, você aprendeu que o Aprendizado de Máquina (AM) supervisionado depende de exemplos previamente rotulados por humanos. Sem esse gabarito inicial, o sistema não consegue associar uma imagem ou texto a uma categoria."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. O Problema Real: Por que o Classificador Erra com Confiança Alta?",
+      "texto": "Rótulo de treino: etiqueta humana atribuída a cada exemplo (por exemplo, \"Caneta\" ou \"Caderno\") antes de o modelo ser treinado."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. O Problema Real: Por que o Classificador Erra com Confiança Alta?",
+      "texto": "Conjunto de treino: coleção de imagens, sons ou registros usados para que o algoritmo ajuste seus parâmetros internos."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. O Problema Real: Por que o Classificador Erra com Confiança Alta?",
+      "texto": "IA Fraca (Aula 7): todo classificador visual é um sistema especializado em uma tarefa específica, sem consciência nem compreensão do mundo."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Como um Classificador Visual Funciona na Prática"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Como um Classificador Visual Funciona na Prática",
+      "texto": "Quando uma câmera captura um gesto de mão ou um objeto escolar, o classificador transforma a cena em uma grade de valores numéricos (pixels) e busca semelhanças estatísticas com as classes que aprendeu. Entender esse percurso evita atribuir inteligência humana a cálculos probabilísticos."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "3.1. Infográfico Textual: Anatomia de um Classificador Visual Simples"
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Como um Classificador Visual Funciona na Prática",
+      "titulo": "[INFOGRÁFICO 1 — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA] Fluxo Interno de um Classificador Visual (Entrada → Padrão → Classificação → Confiança)",
+      "detalhes": [
+        "Contexto pedagógico: Este infográfico representa, em quatro blocos sequenciais da esquerda para a direita, o caminho percorrido por uma imagem dentro de uma ferramenta educativa como o Teachable Machine (ou em sua versão impressa em cartões).",
+        "Bloco 1 — Entrada (Captura de Pixels): No quadro à esquerda, uma webcam (ou cartão de imagem) captura um objeto escolar sobre a mesa. A imagem não entra como \"palavra\", mas como uma matriz de pontos coloridos (pixels) com brilho, contorno e cor de fundo.",
+        "Bloco 2 — Modelo Treinado (Comparação de Padrões): No segundo bloco, representado por uma engrenagem conectada a miniaturas das classes \"Caderno\" e \"Caneta\", o modelo compara os padrões visuais da nova foto com os padrões médios acumulados durante o treino.",
+        "Bloco 3 — Saída Probabilística (Barras de Confiança): No terceiro bloco, duas barras horizontais exibem porcentagens que somam 100% — por exemplo, \"Caderno: 78%\" (barra longa preenchida com padrão listrado) e \"Caneta: 22%\" (barra curta com padrão pontilhado). As barras indicam grau de semelhança estatística, e não certeza humana.",
+        "Bloco 4 — Validação Humana (Decisão Crítica): À direita, um ícone de estudante com lupa verifica o resultado. Se o objeto mostrado era um estojo (classe ausente no treino), o estudante identifica o erro apesar dos 78% de confiança e decide ampliar ou corrigir os dados de treino.",
+        "Síntese visual: A seta principal só se completa na etapa humana; sem inspeção crítica, uma probabilidade alta pode mascarar uma classificação incorreta."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "3.2. O que Significa \"Confiança (%)\" na Saída do Modelo"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Como um Classificador Visual Funciona na Prática",
+      "texto": "Na saída de ferramentas como o Teachable Machine, cada classe cadastrada recebe uma porcentagem chamada de confiança. Em Matemática, essas porcentagens formam uma distribuição de probabilidade cuja soma total é 100% entre todas as classes existentes no modelo."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Como um Classificador Visual Funciona na Prática",
+      "texto": "Se o modelo foi treinado apenas com \"Gesto A (mão aberta)\" e \"Gesto B (mão fechada)\", qualquer nova imagem será dividida obrigatoriamente entre essas duas opções. Mesmo que você mostre uma folha em branco ou um livro, o classificador não sabe dizer \"não conheço\": ele apenas calcula com qual das duas classes conhecidas a imagem tem maior semelhança de pixels."
+    },
+    {
+      "tipo": "box",
+      "variante": "conceito-chave",
+      "rotulo": "CONCEITO-CHAVE",
+      "secao": "3. Como um Classificador Visual Funciona na Prática",
+      "conteudo": "[CONCEITO-CHAVE] Confiança Alta Não Garante Acerto A porcentagem de confiança mede o quanto a entrada atual se parece com os padrões aprendidos de uma classe em relação às demais classes do treino. Quando um objeto é inédito ou a iluminação muda drasticamente, o modelo pode exibir 85% ou 95% de confiança em uma resposta errada."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "3. Como um Classificador Visual Funciona na Prática",
+      "conteudo": "[ERROS FREQUENTES] Achar que o Classificador \"Enxerga\" o Objeto pelo Nome Equívoco comum: Supor que o computador reconhece o significado de \"caneta\" ou \"caderno\" como uma pessoa faz. Como evitar: Lembre-se de que o modelo analisa padrões de pixels (cores, bordas, sombras e fundo). Se todos os cadernos foram fotografados sobre uma mesa branca e as canetas sobre uma mesa escura, o modelo pode aprender a classificar a cor da mesa em vez do objeto."
+    },
+    {
+      "tipo": "box",
+      "variante": "conexao-interdisciplinar",
+      "rotulo": "CONEXÃO INTERDISCIPLINAR",
+      "secao": "3. Como um Classificador Visual Funciona na Prática",
+      "conteudo": "[CONEXÃO INTERDISCIPLINAR — MATEMÁTICA] Leitura Crítica de Porcentagens e Probabilidade Condicionada ao Treino Em um classificador com 2 classes, P(Classe 1) + P(Classe 2) = 100%. Em um classificador com 3 classes, P(Classe 1) + P(Classe 2) + P(Classe 3) = 100%. Quando duas classes ficam próximas de 50% / 50% (ou ~33% cada em 3 classes), o modelo sinaliza alta incerteza entre os padrões visuais disponíveis."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Inspeção Guiada: Ilustração de Cenários e Exemplos Comentados"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Inspeção Guiada: Ilustração de Cenários e Exemplos Comentados",
+      "texto": "Para compreender na prática como a qualidade dos exemplos de treino afeta a saída, observe três situações reais que ocorrem durante a demonstração em sala de aula."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. Inspeção Guiada: Ilustração de Cenários e Exemplos Comentados",
+      "titulo": "[ILUSTRAÇÃO 1 — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA] Três Cenas de Inspeção em Sala: Luz Adequada, Sombra Forte e Objeto Inédito",
+      "detalhes": [
+        "Contexto da cena: A ilustração divide-se em três quadros verticais lado a lado, mostrando a tela de um computador escolar exibindo um classificador visual treinado para duas classes: \"Mão Aberta\" e \"Mão Fechada\".",
+        "Quadro A (Esquerda — Condição Semelhante ao Treino): Um estudante posiciona a mão aberta bem iluminada diante da câmera, com parede neutra ao fundo. Ao lado da imagem, as barras de saída indicam \"Mão Aberta: 94%\" e \"Mão Fechada: 6%\". O resultado é correto porque iluminação, ângulo e fundo correspondem aos exemplos usados no treino.",
+        "Quadro B (Centro — Variação de Iluminação): O mesmo estudante repete o gesto de mão aberta, agora contra a janela iluminada da sala, criando contraluz e sombra escura sobre os dedos. As barras oscilam para \"Mão Aberta: 52%\" e \"Mão Fechada: 48%\". A queda de confiança mostra que o modelo teve dificuldade para extrair os contornos claros vistos no treino.",
+        "Quadro C (Direita — Entrada Inédita Fora do Treino): Um estojo escolar é colocado diante da câmera. Como o modelo só conhece duas classes, ele não exibe \"Objeto Desconhecido\". As barras marcam \"Mão Fechada: 81%\" e \"Mão Aberta: 19%\". O formato compacto do estojo lembrou estatisticamente o contorno da mão fechada.",
+        "Conclusão da cena: A comparação visual entre os quadros A, B e C comprova que a confiabilidade do modelo depende diretamente da variedade do conjunto de treino e da verificação humana da saída."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "4.1. Exemplos Comentados Passo a Passo"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Inspeção Guiada: Ilustração de Cenários e Exemplos Comentados",
+      "texto": "Analise abaixo como diagnosticar cada saída observada durante a demonstração da Etapa 1 antes de desenhar o diagrama de fluxo."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "4. Inspeção Guiada: Ilustração de Cenários e Exemplos Comentados",
+      "legenda": "Quadro de Dados",
+      "cabecalho": [
+        "Cenário Observado",
+        "Entrada na Câmera / Cartão",
+        "Saída Probabilística (%)",
+        "O Modelo Acertou?",
+        "Diagnóstico Técnico (Por quê?)"
+      ],
+      "linhas": [
+        [
+          "Exemplo 1 Cenário favorável",
+          "Caneta azul sobre mesa clara (iluminação uniforme).",
+          "Caneta: 92% Caderno: 8%",
+          "Sim",
+          "A entrada possui alto contraste e características muito próximas às fotos do treino."
+        ],
+        [
+          "Exemplo 2 Variação de luz",
+          "Caneta azul sob sombra forte do braço.",
+          "Caneta: 54% Caderno: 46%",
+          "Instável (empate técnico)",
+          "A sombra alterou o padrão de pixels e reduziu a separação estatística entre as duas classes."
+        ],
+        [
+          "Exemplo 3 Objeto inédito",
+          "Borracha branca (classe inexistente no treino).",
+          "Caderno: 84% Caneta: 16%",
+          "Não (falso positivo)",
+          "Sem a classe \"Borracha\", o modelo forçou a escolha pela classe visualmente mais próxima em área clara."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Inspeção Guiada: Ilustração de Cenários e Exemplos Comentados",
+      "texto": "O quadro comparativo evidencia que a saída numérica sozinha nunca explica se o sistema compreendeu o objeto: é o cruzamento entre a entrada real e as classes treinadas que revela a causa de cada acerto ou erro."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Aplicações Profissionais e Limites no Mundo do Trabalho"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Aplicações Profissionais e Limites no Mundo do Trabalho",
+      "texto": "Classificadores visuais operam em diversos setores produtivos e sociais, sempre exigindo supervisão humana quando o erro gera risco à saúde, à acessibilidade ou à justiça."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Aplicações Profissionais e Limites no Mundo do Trabalho",
+      "texto": "Triagem de resíduos recicláveis: câmeras em esteiras separam plástico, papel e metal por padrões visuais, mas exigem calibração quando embalagens chegam amassadas ou sujas."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Aplicações Profissionais e Limites no Mundo do Trabalho",
+      "texto": "Acessibilidade assistiva: aplicativos de apoio a pessoas com deficiência visual identificam cédulas, rótulos ou obstáculos, funcionando como suporte — nunca como substituto absoluto da autonomia e da sinalização física."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Aplicações Profissionais e Limites no Mundo do Trabalho",
+      "texto": "Inspeção industrial simples: linhas de produção usam visão computacional para sinalizar peças com defeito aparente para revisão de um técnico responsável."
+    },
+    {
+      "tipo": "box",
+      "variante": "etica",
+      "rotulo": "ÉTICA E PRIVACIDADE",
+      "secao": "5. Aplicações Profissionais e Limites no Mundo do Trabalho",
+      "conteudo": "[ÉTICA E PRIVACIDADE (LGPD)] Cuidado com Rostos e Dados Pessoais em Experimentos Visuais Conforme a Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018) e o currículo do componente, nunca utilize imagens de rostos de colegas sem autorização ou dados pessoais sensíveis em ferramentas externas. Prefira objetos escolares, cartões geométricos ou gestos de mão."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Atividade Prática Guiada: Inspeção e Diagrama de Fluxo"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Atividade Prática Guiada: Inspeção e Diagrama de Fluxo",
+      "texto": "Durante a Etapa 2 (23 minutos) e a Etapa 3 (15 minutos), você irá inspecionar o classificador demonstrado e construir o diagrama de fluxo completo do modelo, além de definir o tema para o treino da Aula 26."
+    },
+    {
+      "tipo": "box",
+      "variante": "desafio",
+      "rotulo": "ATIVIDADE PRÁTICA",
+      "secao": "6. Atividade Prática Guiada: Inspeção e Diagrama de Fluxo",
+      "conteudo": "[ATIVIDADE PRÁTICA — ROTEIRO DE EXECUÇÃO] Inspeção do Classificador e Construção do Diagrama de Fluxo Objetivo: Representar graficamente o funcionamento do classificador observado, explicitando entrada, comparação de padrão no modelo, saída probabilística (%) e verificação humana. Materiais necessários: Caderno ou folha A4, lápis/caneta, régua e observação da demonstração (ou sequência impressa de telas e cartões de probabilidade). Passo 1 — Observar exemplos: Acompanhe 3 testes do classificador (1 objeto típico, 1 objeto com variação de luz/ângulo e 1 objeto inédito). Passo 2 — Anotar confiança: Registre na tabela do caderno qual foi a classe prevista e as porcentagens exatas exibidas em cada teste. Passo 3 — Desenhar o diagrama de fluxo: Construa no caderno o diagrama ligando: [1. Entrada (imagem/pixels)] → [2. Modelo (comparação com padrões do treino)] → [3. Saída Probabilística (% por classe)] → [4. Checagem Humana (acerto ou erro?)]. Passo 4 — Planejar a Aula 26: Em dupla ou trio, escolha 2 ou 3 classes simples de objetos escolares ou cartões (sem rostos) para coletar exemplos equilibrados e treinar na Aula 26. Critérios de avaliação: O diagrama apresenta todas as etapas na ordem correta, diferencia padrão de pixels de compreensão humana e interpreta corretamente as porcentagens de confiança."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "6.1. Modelo de Referência Visual (Descrição Textual) e Ficha de Registro"
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "6. Atividade Prática Guiada: Inspeção e Diagrama de Fluxo",
+      "titulo": "[INFOGRÁFICO 2 — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA] Estrutura-Modelo para o Seu Diagrama de Fluxo no Caderno",
+      "detalhes": [
+        "Orientação espacial: Desenhe quatro caixas retangulares alinhadas horizontalmente (ou em duas linhas de duas caixas ligadas por setas numeradas de 1 a 4), evitando depender apenas de cores para distinguir acertos de erros.",
+        "Caixa 1 — ENTRADA: Escreva o objeto exibido e suas condições visuais (ex.: \"Caneta azul • luz lateral • fundo claro\").",
+        "Caixa 2 — MODELO / PADRÃO: Descreva o que o modelo faz (\"Extrai padrões de pixels e compara com exemplos rotulados do treino\").",
+        "Caixa 3 — SAÍDA (%): Anote as barras com texto e símbolo numérico (ex.: \"Classe A: 84% | Classe B: 16%\").",
+        "Caixa 4 — DECISÃO HUMANA: Registre a verificação crítica com marca textual \"[ACERTO]\" ou \"[ERRO — objeto fora do treino / pouca variação de luz]\"."
+      ]
+    },
+    {
+      "tipo": "tabela",
+      "secao": "6. Atividade Prática Guiada: Inspeção e Diagrama de Fluxo",
+      "legenda": "Quadro de Dados",
+      "cabecalho": [
+        "Teste #",
+        "Objeto / Gesto Exibido",
+        "Condição (Luz / Fundo / Inédito)",
+        "Confiança Classe 1 (%)",
+        "Confiança Classe 2 (%)",
+        "Avaliação Humana (Acerto / Erro e Causa)"
+      ],
+      "linhas": [
+        [
+          "Teste 1",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Teste 2",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Teste 3",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "tipo": "box",
+      "variante": "acessibilidade-dua",
+      "rotulo": "ACESSIBILIDADE E ALTERNATIVA OFFLINE (DUA)",
+      "secao": "6. Atividade Prática Guiada: Inspeção e Diagrama de Fluxo",
+      "conteudo": "[ACESSIBILIDADE E CONTINGÊNCIA OFFLINE (DUA)] Execução sem Internet, sem Projetor e com Múltiplas Formas de Expressão Modo offline / baixo recurso: Se a escola estiver sem internet ou computador em sala, utilize a sequência impressa de telas e os cartões de probabilidade preparados pelo professor, simulando os três testes em mesa. Desenho Universal para a Aprendizagem (DUA): Você pode entregar o diagrama desenhado em papel, em esquema de tópicos numerados ou por explicação oral apoiada na tabela preenchida. Nunca utilize cor isolada para indicar acerto ou erro: use sempre os rótulos \"[ACERTO]\" e \"[ERRO]\"."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "8. Autoavaliação e Preparação para a Próxima Aula"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Autoavaliação e Preparação para a Próxima Aula",
+      "texto": "Antes de iniciar o treinamento do seu próprio modelo na Aula 26, marque os indicadores abaixo para verificar o que já domina e o que precisa revisar."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "8. Autoavaliação e Preparação para a Próxima Aula",
+      "legenda": "Quadro de Dados",
+      "cabecalho": [
+        "Indicador de Aprendizagem (Aula 25)",
+        "Já consigo fazer",
+        "Preciso revisar"
+      ],
+      "linhas": [
+        [
+          "Explico que um classificador visual analisa padrões de pixels, e não o significado do objeto.",
+          "☐ Sim",
+          "☐ Revisar Seção 3"
+        ],
+        [
+          "Interpreto as porcentagens de confiança (%) como distribuição que soma 100% entre as classes.",
+          "☐ Sim",
+          "☐ Revisar Seção 3.2"
+        ],
+        [
+          "Reconheço que confiança alta em objeto inédito não garante acerto.",
+          "☐ Sim",
+          "☐ Revisar Seção 4"
+        ],
+        [
+          "Desenhei o diagrama completo: entrada → modelo/padrão → saída (%) → verificação humana.",
+          "☐ Sim",
+          "☐ Revisar Seção 6"
+        ],
+        [
+          "Defini 2 ou 3 classes simples e seguras (sem dados pessoais) para treinar na Aula 26.",
+          "☐ Sim",
+          "☐ Planejar com a dupla"
+        ]
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "[Fixação — Tipo A] Em um classificador visual treinado para duas classes (\"Caderno\" e \"Régua\"), o que representam as porcentagens exibidas nas barras de saída?\na) O nível de inteligência consciente do computador. b) A probabilidade calculada pelo modelo de a imagem pertencer a cada classe conhecida. c) A quantidade de arquivos salvos no computador. d) A velocidade da conexão com a internet."
+    },
+    {
+      "numero": 2,
+      "texto": "[Compreensão — Tipo B] Explique com suas palavras por que é um equívoco afirmar que um classificador visual \"enxerga e entende o que é uma caneta\" da mesma forma que um estudante."
+    },
+    {
+      "numero": 3,
+      "texto": "[Aplicação — Tipo C] Um modelo treinado apenas com \"Mão Aberta\" e \"Mão Fechada\" recebe a foto de uma mochila e exibe: Mão Fechada (79%) e Mão Aberta (21%). Por que o modelo não respondeu \"Mochila\"?"
+    },
+    {
+      "numero": 4,
+      "texto": "[Análise — Tipo D] Observe os dados de um teste em sala: na luz normal, o modelo marcou \"Lápis: 91% | Borracha: 9%\". Quando a luz da sala foi apagada e restou apenas sombra, marcou \"Lápis: 51% | Borracha: 49%\". Analise o que ocorreu com o padrão visual e com a segurança da decisão."
+    },
+    {
+      "numero": 5,
+      "texto": "[Projeto / Preparação Aula 26 — Tipo E] Proponha um conjunto de 3 classes de objetos escolares para treinar na Aula 26. Indique um cuidado prático que sua dupla deverá tomar ao fotografar os exemplos para evitar que o modelo aprenda o fundo da mesa em vez do objeto."
+    },
+    {
+      "numero": 6,
+      "texto": "[Integração Matemática e Ética — Tipo F] Em um classificador com 3 classes, a soma das porcentagens de confiança é sempre 100%. Se um sistema de triagem escolar classificar um objeto com 68% de confiança, qual é a soma das probabilidades das outras duas classes? Por que uma decisão automática nunca deve dispensar revisão humana apenas por ter porcentagem acima de 50%?"
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "Alternativa b. As barras indicam probabilidades estatísticas atribuídas às classes existentes no treino, somando 100%."
+    },
+    {
+      "numero": 2,
+      "texto": "O classificador não compreende o conceito nem a função do objeto; ele apenas identifica padrões numéricos de pixels (cores, bordas, sombras) semelhantes aos do conjunto de treino."
+    },
+    {
+      "numero": 3,
+      "texto": "Porque o modelo só conhece as classes presentes no treinamento supervisionado. Diante de um objeto inédito, ele distribui 100% da confiança entre as opções disponíveis, gerando erro com confiança aparentemente alta."
+    },
+    {
+      "numero": 4,
+      "texto": "A falta de iluminação alterou os pixels da imagem em relação ao treino. O resultado 51% × 49% revela empate técnico (alta incerteza), mostrando que a decisão não é confiável nessas condições."
+    },
+    {
+      "numero": 5,
+      "texto": "Exemplo válido: \"Caderno\", \"Caneta\" e \"Garrafa\". Cuidado essencial: variar ângulos, posições, iluminação e fundos de mesa em todas as classes para que o modelo aprenda as características do objeto, e não o cenário."
+    },
+    {
+      "numero": 6,
+      "texto": "A soma das outras duas classes é 32% (100% − 68%). Mesmo com 68% (ou mais), o modelo pode estar errando por entrada inédita ou dados de treino limitados; por isso, a validação humana é indispensável."
+    }
+  ],
+  "autoavaliacao": [],
+  "glossario": [
+    {
+      "termo": "Aprendizado de Máquina (AM)",
+      "definicao": "Subárea da IA em que sistemas aprendem padrões a partir de exemplos e dados, ajustando-se por erro e acerto."
+    },
+    {
+      "termo": "AM Supervisionado",
+      "definicao": "Paradigma de treino que utiliza exemplos previamente rotulados (com gabarito humano) para aprender a classificar novos casos."
+    },
+    {
+      "termo": "Classificador Visual",
+      "definicao": "Modelo de AM treinado para atribuir uma imagem de entrada a uma das classes cadastradas no conjunto de treino."
+    },
+    {
+      "termo": "Confiança (%)",
+      "definicao": "Valor probabilístico exibido na saída do modelo indicando o grau de semelhança estatística da entrada com cada classe treinada."
+    },
+    {
+      "termo": "Entrada Inédita",
+      "definicao": "Exemplo novo apresentado durante o teste que não fez parte do conjunto de treino (ou pertence a uma categoria não cadastrada)."
+    },
+    {
+      "termo": "Pixel",
+      "definicao": "Menor unidade pontual de uma imagem digital, contendo informações numéricas de cor e luminosidade."
+    },
+    {
+      "termo": "LGPD",
+      "definicao": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018), que protege dados pessoais e exige finalidade clara e consentimento."
+    }
+  ],
+  "referencias": [
+    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo do Componente Curricular: Introdução à Inteligência Artificial — Ensino Médio Integrado (v2.0). Ceará, 2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado (v1.0). Ceará, 2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
+    "RUSSELL, Stuart; NORVIG, Peter. Inteligência Artificial. 4. ed. Rio de Janeiro: LTC/Elsevier, 2022.",
+    "SANTAELLA, Lucia. A inteligência artificial e o humano. São Paulo: Paulus, 2018.",
+    "TEIXEIRA, Adriano; MEDEIROS, Luciano. Inteligência Artificial: conceitos, fundamentos e aplicações. São Paulo: Érica, 2021."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 6,
+    "qtd_respostas": 6,
+    "alertas": []
+  }
+}

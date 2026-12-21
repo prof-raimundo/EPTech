@@ -1,0 +1,658 @@
+{
+  "arquivo_origem": "28-guia-estudo-aula.docx",
+  "ordem": 28,
+  "slug": "aula-28",
+  "titulo": "Aula 28: AM no Cotidiano",
+  "modulo": 4,
+  "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Módulo / Semana / Aula": "Módulo 4 (Experimentação Crítica e Projeto Integrador Social) • Semana 14 • Aula 28 (50 minutos)",
+    "Tema Central": "Avaliação crítica de quando o Aprendizado de Máquina (AM) simples faz sentido frente a problemas reais",
+    "Pré-requisitos Diretos": "Testes, acertos e erros de AM (Aula 27); treino de modelo simples (Aula 26); automação × IA (Aula 2); ética, viés e LGPD (Módulo 3)",
+    "Produto / Evidência da Aula": "Mapa de Adequação (mapa decisório) justificando viabilidade de dados, ética e escolha técnica para 3 problemas cotidianos",
+    "Integração Curricular": "Sociologia e Matemática (análise de contexto social e disponibilidade real de dados) + Língua Portuguesa (argumentação justificativa)",
+    "Conexão Imediata": "Prepara a escolha do problema escolar ou comunitário do Projeto Integrador Social na Aula 29 (Ideação social)"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Quando Vale a Pena Usar Aprendizado de Máquina no Cotidiano?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Quando Vale a Pena Usar Aprendizado de Máquina no Cotidiano?",
+      "texto": "Nem todo problema da escola ou da comunidade melhora com Inteligência Artificial. Depois de treinar um modelo visual simples na Aula 26 e medir seus acertos e erros com casos inéditos na Aula 27, o próximo passo técnico e cidadão é saber decidir se o Aprendizado de Máquina (AM) faz sentido para um problema real — ou se uma regra fixa ou ação humana direta resolve melhor, com menos custo e menor risco."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Quando Vale a Pena Usar Aprendizado de Máquina no Cotidiano?",
+      "texto": "Este guia apoia você em três momentos: antes da aula, para revisar pré-requisitos; durante os 50 minutos, para preencher o Mapa de Adequação com sua equipe; e após a aula, para consolidar o raciocínio e observar problemas reais da sua escola ou bairro para a Aula 29 (Ideação Social do Projeto Integrador)."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Quando Vale a Pena Usar Aprendizado de Máquina no Cotidiano?",
+      "conteudo": "SITUAÇÃO-PROBLEMA — O Entusiasmo Sem Filtro Cenário escolar: Durante o planejamento da semana de sustentabilidade e organização da escola, surgiram três ideias de projetos: (1) separar fotos de resíduos recicláveis de rejeitos na lixeira do pátio; (2) usar um modelo de IA para dar a nota final de redações reflexivas dos colegas; e (3) disparar o sinal sonoro de troca de aulas exatamente nos horários da grade escolar. Questão orientadora: Em qual dessas três situações o Aprendizado de Máquina simples realmente faz sentido, considerando a disponibilidade de dados reais, o esforço de treino, os riscos éticos e as alternativas mais simples?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Objetivos de Aprendizagem e Conhecimentos Prévios"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Conhecimentos Prévios",
+      "texto": "Ao concluir a Aula 28, você deverá ser capaz de demonstrar três desempenhos observáveis:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Conhecimentos Prévios",
+      "texto": "Objetivo 1: Associar problemas cotidianos da escola ou da comunidade à disponibilidade real de dados (quantidade, variedade e qualidade)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Conhecimentos Prévios",
+      "texto": "Objetivo 2: Avaliar quando o Aprendizado de Máquina (AM) simples é adequado e quando uma regra fixa (automação convencional) ou uma ação humana é a melhor escolha."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Conhecimentos Prévios",
+      "texto": "Objetivo 3: Construir e validar um Mapa de Adequação com justificativas fundamentadas em dados e critérios éticos."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "Checagem Rápida de Conhecimentos Prévios"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Conhecimentos Prévios",
+      "texto": "Antes de analisar os problemas reais, relembre quatro conceitos essenciais já trabalhados no componente:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Conhecimentos Prévios",
+      "texto": "Automação × IA (Aula 2): Automação executa instruções fixas ('se X, então Y') sem aprender com exemplos; IA aprende padrões a partir de dados."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Conhecimentos Prévios",
+      "texto": "Qualidade e representatividade dos dados (Aulas 10 e 26): Dados incompletos, repetidos no mesmo ângulo ou sem variação de grupo geram modelos que falham fora do ambiente de treino."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Conhecimentos Prévios",
+      "texto": "Testes e erros em AM (Aula 27): Taxas de acerto medidas em entradas inéditas revelam onde o modelo falha e quanto esforço humano é preciso para corrigi-lo."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Conhecimentos Prévios",
+      "texto": "Ética, viés e LGPD (Aulas 13 a 16): A Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018) proíbe coleta excessiva ou exposição de dados pessoais sensíveis, e a responsabilidade final é sempre humana."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Mapa Conceitual Inicial: Do Problema Real à Escolha Técnica"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Mapa Conceitual Inicial: Do Problema Real à Escolha Técnica",
+      "texto": "O mapa conceitual a seguir organiza a lógica de decisão que impede o uso gratuito ou inadequado de IA em projetos escolares e profissionais."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Mapa Conceitual Inicial: Do Problema Real à Escolha Técnica",
+      "titulo": "MAPA CONCEITUAL 1 — Descrição Textual Detalhada e Contextualizada: Critérios de Adequação do AM",
+      "detalhes": [
+        "Nó Central (Topo): PROBLEMA COTIDIANO (escolar, comunitário ou profissional) — ponto de partida obrigatório antes de escolher qualquer tecnologia.",
+        "Ramo 1 — Filtro de Regra Fixa (Esquerda): O problema pode ser resolvido por uma regra clara e estável do tipo 'se condição X, então ação Y'? Se SIM → indicação de Automação Convencional (ex.: campainha por horário fixo, soma de notas em planilha). Não exige treino nem coleta de exemplos.",
+        "Ramo 2 — Filtro de Dados Reais (Centro): O problema envolve reconhecer padrões variáveis (como imagens, sons ou categorias complexas) E existem dados suficientes, variados, públicos ou anonimizados para treinar? Se NÃO houver dados viáveis → o AM simples é inviável no contexto.",
+        "Ramo 3 — Filtro Ético e Humano (Direita): Delegar ou apoiar essa decisão com AM respeita a LGPD (sem dados pessoais sensíveis), evita viés injusto e mantém supervisão humana? Se envolver julgamento subjetivo, valores humanos ou risco de exclusão → exige Ação Humana Direta (sem delegar a decisão ao modelo).",
+        "Síntese Convergente (Base): Somente quando um problema exige reconhecimento de padrões + possui dados variados e éticos + mantém supervisão humana, o AM SIMPLES É ADEQUADO [VIÁVEL]. Nos demais casos, adota-se Regra Fixa ou Ação Humana."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Roteiro Cronológico da Aula (50 Minutos)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Roteiro Cronológico da Aula (50 Minutos)",
+      "texto": "A aula segue três etapas encadeadas que transformam os resultados experimentais da Aula 27 em critério prático de decisão para a Aula 29."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "4. Roteiro Cronológico da Aula (50 Minutos)",
+      "legenda": "Quadro 2 — Distribuição do Tempo e Ações na Aula 28 (Total: 50 minutos)",
+      "cabecalho": [
+        "Tempo",
+        "Etapa",
+        "O que o Professor Faz",
+        "O que Você Faz",
+        "Resultado Esperado"
+      ],
+      "linhas": [
+        [
+          "10 min",
+          "1. Revisão",
+          "Retoma aprendizados das Aulas 25–27 sobre esforço de treino e limites de AM.",
+          "Relembra os resultados e erros anotados nas tabelas da Aula 27.",
+          "Conexão clara entre erro de teste e exigência de dados."
+        ],
+        [
+          "24 min",
+          "2. Estudo de Caso",
+          "Orienta a análise de 3 problemas cotidianos e os dados reais disponíveis nas fichas.",
+          "Analisa os 3 problemas em equipe e preenche o Mapa de Adequação.",
+          "Mapa de Adequação preenchido com justificativa técnica e ética."
+        ],
+        [
+          "16 min",
+          "3. Sistematização",
+          "Conecta a análise ao levantamento de problemas para o Projeto Integrador (Aula 29).",
+          "Valida o mapa em plenária e ajusta critérios frágeis.",
+          "Critério consolidado para escolher o tema do Projeto Integrador."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Roteiro Cronológico da Aula (50 Minutos)",
+      "texto": "Fonte: Elaboração própria, conforme Planejamento Detalhado das 40 Aulas."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Desenvolvimento Conceitual: Três Perguntas Antes de Usar AM"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento Conceitual: Três Perguntas Antes de Usar AM",
+      "texto": "Na prática profissional de Informática e em projetos comunitários, propor Aprendizado de Máquina apenas porque 'está na moda' gera desperdício de tempo, sistemas frágeis e riscos éticos. Para evitar esse erro, todo problema cotidiano deve passar por três verificações objetivas."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.1. Classificação do Conhecimento Nesta Aula (Essencial, Complementar e Avançado)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento Conceitual: Três Perguntas Antes de Usar AM",
+      "texto": "Essencial: Saber associar um problema real à disponibilidade real de dados (suficientes, variados e éticos) e distinguir quando usar AM simples, regra fixa ou ação humana."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento Conceitual: Três Perguntas Antes de Usar AM",
+      "texto": "Complementar: Comparar o esforço de coleta e revisão de exemplos observado nas Aulas 25–27 com soluções simples já existentes na escola."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento Conceitual: Três Perguntas Antes de Usar AM",
+      "texto": "Avançado: Aplicar critérios de auditoria comunitária para recusar soluções baseadas em IA quando houver coleta invasiva ou ausência de supervisão humana."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.2. Primeira Verificação: O Problema Exige Regra Fixa ou Padrão Aprendido?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento Conceitual: Três Perguntas Antes de Usar AM",
+      "texto": "Se o comportamento desejado pode ser descrito por uma lista curta e exata de condições ('se horário = 07h30, tocar campainha'; 'se média >= 6,0, aprovado'), uma automação por regra fixa é mais rápida, previsível, barata e transparente. O Aprendizado de Máquina só se justifica quando as regras são difíceis de escrever manualmente — por exemplo, reconhecer um objeto em fotos com diferentes ângulos e iluminações."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.3. Segunda Verificação: Há Dados Reais, Suficientes e Variados?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento Conceitual: Três Perguntas Antes de Usar AM",
+      "texto": "Um modelo de AM simples não cria conhecimento do nada: ele extrai padrões dos exemplos fornecidos. Na Aula 26 e na Aula 27, você observou que exemplos repetidos no mesmo fundo fazem o classificador errar casos inéditos. Portanto, antes de propor AM, é obrigatório perguntar: quem vai coletar os exemplos? Quantas classes equilibradas existem? É possível obter variação real sem invadir a privacidade de ninguém?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.4. Terceira Verificação: O Uso é Ético, Seguro e Proporcional?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento Conceitual: Três Perguntas Antes de Usar AM",
+      "texto": "Mesmo que existam dados, nem tudo deve ser delegado a um modelo estatístico. Decisões que envolvem interpretação humana profunda, afeto, avaliação pedagógica complexa ou dados pessoais sensíveis (como saúde, biometria facial de estudantes ou situação socioeconômica) exigem responsabilidade humana direta e respeito rigoroso à LGPD."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "5. Desenvolvimento Conceitual: Três Perguntas Antes de Usar AM",
+      "conteudo": "ERROS FREQUENTES — O 'Martelo de Ouro' da IA Equívoco a evitar: Propor IA ou Aprendizado de Máquina para qualquer problema escolar sem checar se existem dados disponíveis e se há risco ético. Como prevenir: Sempre teste a alternativa mais simples primeiro. Se um cartaz bem diagramado, uma planilha com filtro ou uma regra fixa resolve o problema com menos risco, escolher essa alternativa é sinal de maturidade técnica, não de atraso."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Recursos Visuais Comentados: Ilustração e Infográfico"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Recursos Visuais Comentados: Ilustração e Infográfico",
+      "texto": "Os dois recursos visuais a seguir traduzem os critérios de decisão em formato acessível (DUA), sem depender apenas de cor para indicar categorias."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "6. Recursos Visuais Comentados: Ilustração e Infográfico",
+      "titulo": "ILUSTRAÇÃO 1 — Descrição Textual Detalhada e Contextualizada: A Balança dos Três Caminhos",
+      "detalhes": [
+        "Cena geral: A ilustração apresenta três bancadas lado a lado em um laboratório escolar do Ensino Médio Integrado, representando três formas diferentes de resolver demandas da escola.",
+        "Bancada 1 — Automação por Regra Fixa (Rótulo textual: [REGRA FIXA]): Um painel mostra um relógio escolar ligado a um interruptor programado com a frase 'Se 09h10 → Tocar intervalo'. Abaixo, um selo indica 'Zero treino de dados • 100% previsível'. Simboliza problemas com critérios exatos.",
+        "Bancada 2 — Aprendizado de Máquina Simples (Rótulo textual: [AM VIÁVEL]): Uma câmera simples aponta para cartões variados de garrafa PET, lata e papel em diferentes posições sobre a mesa, conectados a um classificador visual com barras de confiança e um estudante conferindo o resultado. Selo: 'Padrão visual variável + Dados públicos/sem rostos + Revisão humana'.",
+        "Bancada 3 — Ação Humana Direta (Rótulo textual: [AÇÃO HUMANA]): Uma mesa de leitura onde uma professora e um estudante conversam sobre uma redação reflexiva manuscrita, com anotações de sentido e contexto. Um sinal de alerta com texto 'Não delegar à IA' destaca que julgamento pedagógico, empatia e interpretação crítica são atribuições humanas.",
+        "Significado pedagógico: A cena mostra que a competência técnica não está em forçar o uso da Bancada 2 em tudo, mas em saber encaminhar cada problema para a bancada correta."
+      ]
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "6. Recursos Visuais Comentados: Ilustração e Infográfico",
+      "titulo": "INFOGRÁFICO 1 — Descrição Textual Detalhada e Contextualizada: Fluxograma Decisório de 4 Filtros",
+      "detalhes": [
+        "Título visual do infográfico: Este Problema Pede Aprendizado de Máquina? Siga os 4 Filtros Antes de Construir.",
+        "Filtro 1 — Clareza do Problema: Pergunta: 'O problema é concreto na escola/comunidade e afeta pessoas reais?' Se NÃO → Redefinir o problema. Se SIM → Avançar ao Filtro 2.",
+        "Filtro 2 — Teste da Regra Fixa: Pergunta: 'Uma regra fixa (se-então) ou cartaz/planilha simples já resolve bem?' Se SIM → Escolher [REGRA FIXA / SOLUÇÃO SIMPLES] e encerrar. Se NÃO (exige reconhecer padrões variáveis) → Avançar ao Filtro 3.",
+        "Filtro 3 — Disponibilidade e Qualidade dos Dados: Pergunta: 'Temos acesso a exemplos reais, variados e equilibrados, sem expor dados pessoais sensíveis (LGPD)?' Se NÃO → Marcar [INVIÁVEL PARA AM] e buscar dados públicos/fictícios ou solução não automatizada. Se SIM → Avançar ao Filtro 4.",
+        "Filtro 4 — Ética e Supervisão Humana: Pergunta: 'O erro do modelo é tolerável com revisão humana e sem causar exclusão injusta?' Se NÃO → Marcar [INADEQUADO DELEGAR / AÇÃO HUMANA]. Se SIM → Marcar [AM SIMPLES ADEQUADO], definindo protocolo de testes como na Aula 27."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Exemplos Comentados: Analisando Casos Reais Passo a Passo"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Exemplos Comentados: Analisando Casos Reais Passo a Passo",
+      "texto": "Observe como o fluxograma de 4 filtros funciona na prática ao comparar dois casos citados diretamente no planejamento curricular da disciplina."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "7. Exemplos Comentados: Analisando Casos Reais Passo a Passo",
+      "legenda": "Quadro 3 — Exemplos Comentados de Adequação de AM no Cotidiano",
+      "cabecalho": [
+        "Etapa da Análise",
+        "Caso A: Classificar Resíduos Recicláveis na Escola",
+        "Caso B: Decidir Nota Final de Redação Reflexiva"
+      ],
+      "linhas": [
+        [
+          "1. Problema e tarefa",
+          "Ajudar estudantes a identificar se um item descartado (garrafa, lata, papel) vai para reciclável ou rejeito.",
+          "Atribuir nota final oficial a textos argumentativos e reflexivos produzidos pelos alunos."
+        ],
+        [
+          "2. Regra fixa resolve?",
+          "Não facilmente, pois embalagens variam de cor, formato, amassado e ângulo.",
+          "Não, pois interpretação textual, coerência e repertório crítico não cabem em regra simples."
+        ],
+        [
+          "3. Dados disponíveis",
+          "Sim: é possível fotografar dezenas de objetos limpos em diferentes mesas e iluminações, sem fotografar rostos.",
+          "Sensível: textos autorais exigem compreensão de contexto social, ironia e intenção humana; bases genéricas geram viés."
+        ],
+        [
+          "4. Risco ético e erro",
+          "Baixo risco se houver supervisão humana e cartaz de apoio; um erro apenas pede conferência visual do aluno.",
+          "Alto risco: uma nota injusta afeta o histórico escolar, desestimula o estudante e transfere responsabilidade pedagógica."
+        ],
+        [
+          "5. Decisão final",
+          "[VIÁVEL COM AM SIMPLES] Adequado para protótipo educativo com testes em casos inéditos (como nas Aulas 26–27).",
+          "[INADEQUADO DELEGAR] Deve permanecer como Ação Humana do docente; tecnologia pode no máximo apoiar revisão ortográfica."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Exemplos Comentados: Analisando Casos Reais Passo a Passo",
+      "texto": "Fonte: Elaboração própria, com base nos exemplos do Planejamento Detalhado da Aula 28."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Exemplos Comentados: Analisando Casos Reais Passo a Passo",
+      "texto": "Síntese dos exemplos: O Quadro 3 evidencia uma regra prática fundamental: quanto maior o impacto sobre direitos, notas ou reputação de uma pessoa, menor deve ser a delegação automática e maior deve ser a exigência de julgamento humano."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "8. Aplicações Profissionais e Preparação para o Projeto Integrador"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Aplicações Profissionais e Preparação para o Projeto Integrador",
+      "texto": "No mundo do trabalho do Técnico em Informática, saber dizer 'aqui não precisamos de IA' economiza recursos da organização e protege usuários contra falhas legais. Essa mesma postura crítica será exigida na Aula 29 (Ideação Social) e no Canvas do Projeto Integrador (Aula 30), em que a rubrica avaliativa exige que o papel da IA seja claro, proporcional e livre de dados pessoais sensíveis."
+    },
+    {
+      "tipo": "box",
+      "variante": "dica-profissional",
+      "rotulo": "DICA PROFISSIONAL",
+      "secao": "8. Aplicações Profissionais e Preparação para o Projeto Integrador",
+      "conteudo": "DICA PROFISSIONAL — Proporcionalidade Técnica Na Aula 30 (Canvas) e na banca final (Aulas 38–39), os avaliadores verificarão se a sua equipe comparou o ganho e o limite da IA frente ao modo manual ou à regra fixa. Registrar desde já por que um problema precisa — ou não precisa — de AM fortalece diretamente a nota do seu projeto."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "9. Atividade Prática Guiada: Construção do Mapa de Adequação"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Atividade Prática Guiada: Construção do Mapa de Adequação",
+      "texto": "Esta atividade corresponde à Etapa 2 do roteiro de aula (24 minutos) e gera a evidência principal de aprendizagem da Aula 28."
+    },
+    {
+      "tipo": "box",
+      "variante": "desafio",
+      "rotulo": "ATIVIDADE PRÁTICA",
+      "secao": "9. Atividade Prática Guiada: Construção do Mapa de Adequação",
+      "conteudo": "FICHA DE ATIVIDADE PRÁTICA (Anexo D — EPT) Título: Mapa de Adequação: Quando o Aprendizado de Máquina Faz Sentido? Objetivo: Avaliar 3 problemas cotidianos indicando dados reais necessários, riscos éticos e a decisão técnica mais adequada (AM simples, Regra Fixa ou Ação Humana). Competências mobilizadas: Pensamento crítico, letramento em dados, cidadania digital e argumentação técnica (H4-PPC). Materiais necessários: Este guia impresso ou digital, caneta/lápis e fichas de problemas cotidianos (sem necessidade de computador ou internet). Segurança e ética (LGPD): Não utilize nomes reais de colegas nem proponha coleta de fotos de rostos, biometria ou dados privados escolares. Tempo previsto: 24 minutos para análise e preenchimento em equipe + 16 minutos de validação em plenária. Critérios de avaliação: Justifica a adequação de cada problema com base explícita na disponibilidade real de dados e em critérios éticos."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "9.1. Procedimentos Numerados"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Atividade Prática Guiada: Construção do Mapa de Adequação",
+      "texto": "1. Leia atentamente as três fichas de problemas cotidianos descritas no Quadro 4 abaixo."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Atividade Prática Guiada: Construção do Mapa de Adequação",
+      "texto": "2. Para cada problema, verifique os dados reais disponíveis na escola ou comunidade (quantidade, variação e privacidade)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Atividade Prática Guiada: Construção do Mapa de Adequação",
+      "texto": "3. Aplique os 4 filtros do Infográfico 1 e decida entre: [AM SIMPLES VIÁVEL], [REGRA FIXA / SOLUÇÃO SIMPLES] ou [AÇÃO HUMANA DIRETA]."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Atividade Prática Guiada: Construção do Mapa de Adequação",
+      "texto": "4. Preencha o Mapa de Adequação (Quadro 5) registrando a justificativa técnica e ética de cada escolha."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "9. Atividade Prática Guiada: Construção do Mapa de Adequação",
+      "legenda": "Quadro 4 — Fichas dos 3 Problemas Cotidianos para Análise em Sala",
+      "cabecalho": [
+        "Código",
+        "Problema Cotidiano na Escola ou Comunidade",
+        "Cenário Real de Dados Disponíveis"
+      ],
+      "linhas": [
+        [
+          "P1",
+          "Controle de empréstimo de livros na biblioteca: registrar data de entrega e avisar atraso após 7 dias.",
+          "Planilha com data de retirada, código do livro e prazo fixo de 7 dias corridos."
+        ],
+        [
+          "P2",
+          "Apoio visual para identificar 3 tipos de folhas/plantas medicinais da horta escolar em cartilha educativa.",
+          "Possibilidade de fotografar 40 folhas reais de cada espécie na própria horta, em diferentes ângulos e luz."
+        ],
+        [
+          "P3",
+          "Triagem automática para decidir qual estudante precisa de atendimento psicológico urgente analisando mensagens privadas.",
+          "Conversas pessoais e confidenciais de estudantes em grupos de mensagens."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Atividade Prática Guiada: Construção do Mapa de Adequação",
+      "texto": "Fonte: Elaboração própria (cenários simulados para fins didáticos, conforme Seção 15.3 das Diretrizes EPT)."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "9. Atividade Prática Guiada: Construção do Mapa de Adequação",
+      "legenda": "Quadro 5 — Mapa de Adequação (Espaço de Registro do Estudante)",
+      "cabecalho": [
+        "Prob.",
+        "Dados Necessários e Disponibilidade Real",
+        "Risco Ético / LGPD e Limite",
+        "Decisão: [AM] / [Regra Fixa] / [Humana] + Justificativa"
+      ],
+      "linhas": [
+        [
+          "P1",
+          "",
+          "",
+          ""
+        ],
+        [
+          "P2",
+          "",
+          "",
+          ""
+        ],
+        [
+          "P3",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Atividade Prática Guiada: Construção do Mapa de Adequação",
+      "texto": "Fonte: Elaboração própria. Produto esperado da Aula 28."
+    },
+    {
+      "tipo": "box",
+      "variante": "acessibilidade-dua",
+      "rotulo": "ACESSIBILIDADE E ALTERNATIVA OFFLINE (DUA)",
+      "secao": "9. Atividade Prática Guiada: Construção do Mapa de Adequação",
+      "conteudo": "ACESSIBILIDADE E ALTERNATIVA OFFLINE / DUA Contingência offline: Toda a atividade é executada integralmente em folha impressa ou no caderno, sem depender de internet ou laboratório. Desenho Universal para a Aprendizagem (DUA): As categorias de decisão usam rótulos textuais explícitos ([AM], [Regra Fixa], [Humana]) e não dependem de cor. Estudantes podem responder por tópicos curtos, esquema visual ou apresentação oral em dupla."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "10. Estudo de Caso: O Detector de Uniforme na Portaria"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Estudo de Caso: O Detector de Uniforme na Portaria",
+      "texto": "Analise o estudo de caso abaixo para consolidar a relação entre disponibilidade de dados, contexto social e limites éticos."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Estudo de Caso: O Detector de Uniforme na Portaria",
+      "texto": "Contexto e problema: Uma equipe de estudantes propôs instalar uma câmera ligada a um modelo de Aprendizado de Máquina na portaria da escola para identificar automaticamente se cada aluno está usando o uniforme completo e enviar alertas automáticos às famílias."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Estudo de Caso: O Detector de Uniforme na Portaria",
+      "texto": "Dados disponíveis e limitações: A equipe treinou o modelo com apenas 15 fotos de três colegas da própria sala, em um único corredor iluminado. Não havia autorização das famílias nem política de descarte das imagens."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 4,
+      "texto": "Perguntas Orientadoras e Solução Comentada"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Estudo de Caso: O Detector de Uniforme na Portaria",
+      "texto": "1. Representatividade (Sociologia/Matemática): Os dados de treino são representativos da escola inteira? Resposta comentada: Não. Quinze fotos de três colegas em um único corredor não representam a diversidade de estudantes, tamanhos, casacos de frio ou variações de iluminação na portaria."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Estudo de Caso: O Detector de Uniforme na Portaria",
+      "texto": "2. Privacidade e LGPD: Quais riscos éticos e legais (LGPD) existem? Resposta comentada: Captar imagens contínuas de menores de idade na portaria envolve dados pessoais e biometria/imagem sem consentimento específico, violando o princípio da necessidade e gerando risco de exposição indevida."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Estudo de Caso: O Detector de Uniforme na Portaria",
+      "texto": "3. Decisão técnica final: O AM é adequado aqui? Resposta comentada: Inadequado. O acolhimento na portaria é uma ação humana rápida e contextualizada, que considera justificativas reais (ex.: uniforme molhado pela chuva) sem vigilância automatizada."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "12. Síntese Visual e Autoavaliação"
+    },
+    {
+      "tipo": "tabela",
+      "secao": "12. Síntese Visual e Autoavaliação",
+      "legenda": "Quadro 6 — Síntese Decisória Rápida: Qual Caminho Escolher?",
+      "cabecalho": [
+        "Situação Encontrada no Problema",
+        "Caminho Recomendado",
+        "Motivo Principal"
+      ],
+      "linhas": [
+        [
+          "Critério exato e estável ('se X, então Y')",
+          "Regra Fixa (Automação)",
+          "Previsibilidade total, zero necessidade de treino."
+        ],
+        [
+          "Padrão visual/sonoro variável + dados éticos e variados",
+          "AM Simples + Supervisão",
+          "Difícil de programar por regras; viável testar com casos inéditos."
+        ],
+        [
+          "Sem dados reais, com dados pessoais sensíveis ou alto risco social",
+          "Ação Humana / Solução Simples",
+          "Protege privacidade (LGPD), evita viés e mantém responsabilidade humana."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "12. Síntese Visual e Autoavaliação",
+      "texto": "Fonte: Elaboração própria."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "12. Síntese Visual e Autoavaliação",
+      "texto": "Fonte: Elaboração própria."
+    },
+    {
+      "tipo": "box",
+      "variante": "missao-pos-aula",
+      "rotulo": "ATIVIDADE DE CONSOLIDAÇÃO",
+      "secao": "12. Síntese Visual e Autoavaliação",
+      "conteudo": "PREPARAÇÃO PARA A AULA 29 — Ideação Social do Projeto Integrador Para a próxima aula, observe um problema concreto da sua escola ou comunidade (ex.: combate à desinformação, acessibilidade, sustentabilidade ou organização estudantil) e anote: quem é afetado, quais dados públicos ou não sensíveis existem e se a IA tem papel proporcional para ajudar."
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "[Categoria A — Fixação] Cite os três critérios mínimos que devem ser verificados antes de propor Aprendizado de Máquina simples para um problema cotidiano."
+    },
+    {
+      "numero": 2,
+      "texto": "[Categoria B — Compreensão] Explique, com suas palavras, por que uma automação por regra fixa costuma ser melhor do que AM quando as condições do problema são exatas e estáveis."
+    },
+    {
+      "numero": 3,
+      "texto": "[Categoria C — Aplicação] Uma escola quer organizar automaticamente avisos de eventos por data de vencimento (ex.: 'vence hoje', 'vence em 3 dias'). Que solução você recomendaria no Mapa de Adequação? Justifique."
+    },
+    {
+      "numero": 4,
+      "texto": "[Categoria D — Análise] Compare o uso de AM simples para classificar fotos de folhas saudáveis e com pragas na horta escolar versus seu uso para aprovar ou reprovar pedidos de auxílio estudantil. Onde está a diferença crítica?"
+    },
+    {
+      "numero": 5,
+      "texto": "[Categoria E — Projeto] Imagine um problema real da sua escola que você gostaria de levar para a Aula 29. Liste: (a) qual é o problema; (b) que dados reais, públicos ou anonimizados existem para ele; e (c) se o uso de AM é viável ou se uma solução manual/regra fixa é melhor."
+    },
+    {
+      "numero": 6,
+      "texto": "[Categoria F — Integração Interdisciplinar] Articulando Matemática (amostragem) e Sociologia (desigualdade), explique o que acontece quando um sistema de atendimento público é treinado apenas com dados de bairros centrais e depois aplicado à cidade inteira."
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "(A) Verificar: (1) se uma regra fixa já não resolve; (2) se há dados reais suficientes, variados e representativos; e (3) se o uso respeita a ética, a LGPD e a supervisão humana."
+    },
+    {
+      "numero": 2,
+      "texto": "(B) Porque regras fixas são 100% previsíveis, não dependem de coleta nem rotulagem de dados, consomem menos recursos e não sofrem erros estatísticos com casos novos."
+    },
+    {
+      "numero": 3,
+      "texto": "(C) Regra fixa (planilha ou fórmula de data). Comparar a data do evento com a data atual é cálculo determinístico exato; usar AM seria desnecessário e sujeito a erro."
+    },
+    {
+      "numero": 4,
+      "texto": "(D) Na horta, o erro de um classificador visual tem baixo risco e é facilmente conferido pelo estudante; já o auxílio estudantil envolve direitos sociais, dados sensíveis e impacto humano direto, exigindo decisão humana transparente."
+    },
+    {
+      "numero": 5,
+      "texto": "(E) Resposta aberta orientada: deve delimitar um problema escolar/local concreto, verificar se existem dados sem exposição de pessoas e justificar com honestidade se AM faz sentido ou não."
+    },
+    {
+      "numero": 6,
+      "texto": "(F) Amostra não representativa gera viés algorítmico: o modelo desconhece as demandas e características dos bairros periféricos, reproduzindo exclusão e piorando a qualidade do serviço justamente para quem mais precisa."
+    }
+  ],
+  "autoavaliacao": [
+    "Consigo verificar se há dados reais e variados antes de propor AM.",
+    "Sei diferenciar quando usar regra fixa, AM simples ou ação humana.",
+    "Identifico riscos éticos e de LGPD ao analisar um problema cotidiano.",
+    "Já observei ao menos 1 problema concreto da escola/bairro para a Aula 29."
+  ],
+  "glossario": [
+    {
+      "termo": "Aprendizado de Máquina (AM)",
+      "definicao": "Subárea da IA em que sistemas aprendem padrões a partir de exemplos e dados, ajustando-se por erro e acerto."
+    },
+    {
+      "termo": "Automação por regra fixa",
+      "definicao": "Execução determinística de instruções pré-programadas (se-então), sem aprendizado com novos dados."
+    },
+    {
+      "termo": "Disponibilidade de dados",
+      "definicao": "Existência real de exemplos suficientes, variados, acessíveis e eticamente utilizáveis para treinar um modelo."
+    },
+    {
+      "termo": "LGPD",
+      "definicao": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018), que protege dados pessoais e exige finalidade clara."
+    },
+    {
+      "termo": "Mapa de Adequação",
+      "definicao": "Instrumento decisório que cruza problema real, dados disponíveis e riscos éticos para definir a solução mais proporcional."
+    },
+    {
+      "termo": "Viés algorítmico",
+      "definicao": "Distorção sistemática nas decisões de um sistema, frequentemente originada em dados históricos desiguais ou amostras incompletas."
+    }
+  ],
+  "referencias": [
+    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo da Disciplina — Introdução à Inteligência Artificial (Técnico em Informática — Ensino Médio Integrado). Versão 2.0. Ceará, 2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Ceará, 2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
+    "RUSSELL, Stuart; NORVIG, Peter. Inteligência Artificial. 4. ed. Rio de Janeiro: LTC/Elsevier, 2022.",
+    "SANTAELLA, Lucia. A inteligência artificial e o humano. São Paulo: Paulus, 2018.",
+    "TEIXEIRA, Adriano; MEDEIROS, Luciano. Inteligência Artificial: conceitos, fundamentos e aplicações. São Paulo: Érica, 2021."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 6,
+    "qtd_respostas": 6,
+    "alertas": []
+  }
+}

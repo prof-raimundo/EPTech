@@ -1,0 +1,517 @@
+{
+  "arquivo_origem": "17-guia-estudo-aula.docx",
+  "ordem": 17,
+  "slug": "aula-17",
+  "titulo": "Aula 17: IA e Profissões",
+  "modulo": 3,
+  "modulo_titulo": "Ética, Sociedade, Privacidade e Mundo do Trabalho",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Curso / Eixo Tecnológico": "Técnico em Informática (Ensino Médio Integrado à EPT) — Informação e Comunicação",
+    "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da trilha de IA)",
+    "Localização no Plano": "Módulo 3 • Semana 09 • Aula 17 de 40 (Duração: 50 minutos)",
+    "Tema Central": "Distinção entre tarefa automatizada e ocupação humana, evitando determinismo tecnológico",
+    "Conhecimentos Prévios": "Limites da IA Fraca (Aula 07) e responsabilidade humana (Aula 16)",
+    "Competência / Integração": "H3-PPC (validar código no PPC) • Sociologia e Projeto de Vida"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Abertura: Por Que Entender a Diferença Entre Tarefa e Profissão?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura: Por Que Entender a Diferença Entre Tarefa e Profissão?",
+      "texto": "Manchetes alarmistas costumam afirmar que a Inteligência Artificial (IA) vai eliminar todas as profissões em poucos anos, enquanto discursos apressados defendem que nenhuma ocupação será afetada. A Aula 17 do componente Introdução à Inteligência Artificial substitui esses dois extremos por uma análise técnica e realista: compreender como sistemas inteligentes transformam tarefas específicas dentro de uma profissão sem apagar integralmente a ocupação humana."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura: Por Que Entender a Diferença Entre Tarefa e Profissão?",
+      "texto": "Seguindo as Diretrizes Institucionais para Materiais Didáticos da EPT, este guia apoia você antes da aula (retomando os limites da IA Fraca vistos na Aula 07 e a responsabilidade humana da Aula 16), durante a aula (no mapeamento de mudanças em 5 setores profissionais) e após a aula (na pesquisa preparatória para a Aula 18 sobre carreiras e dados)."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Abertura: Por Que Entender a Diferença Entre Tarefa e Profissão?",
+      "conteudo": "SITUAÇÃO-PROBLEMA DO MÓDULO 3 Se sistemas de IA refletem dados humanos e escolhas de projeto, quem responde por vieses, invasão de privacidade e mudanças no trabalho? Foco da Aula 17: Como separar tarefas repetitivas que podem ser automatizadas das competências humanas que permanecem essenciais e das novas exigências de requalificação profissional?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "Para acompanhar a Aula 17 com segurança, você mobilizará dois conhecimentos já construídos no curso: os limites da IA Fraca, que executa tarefas especializadas sem inteligência geral (Aula 07), e a noção de que sistemas não são agentes autônomos isentos de responsabilidade humana (Aula 16). Ao concluir os 50 minutos, você deverá demonstrar três objetivos observáveis:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "1. Distinguir automação de tarefas específicas da extinção integral de profissões, justificando por que uma ocupação reúne múltiplas atividades técnicas, sociais e decisórias."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "2. Mapear transformações em 5 setores profissionais, identificando o que muda com a IA, o que permanece humano e o que exige requalificação."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "3. Analisar impactos no mundo do trabalho sem catastrofismo nem ingenuidade, evitando o determinismo tecnológico."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "A Tabela 1 apresenta a distribuição cronológica dos 50 minutos da Aula 17, reservando 23 minutos para a análise setorial em grupo e 15 minutos para a plenária de sistematização."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "legenda": "Tabela 1 — Roteiro cronológico da Aula 17 (Total: 50 minutos)",
+      "cabecalho": [
+        "Etapa e Duração",
+        "O Que o Professor Faz",
+        "O Que Você e os Colegas Fazem",
+        "Estratégia e Produto"
+      ],
+      "linhas": [
+        [
+          "Etapa 1 (12 min)",
+          "Diferencia \"tarefa\" de \"ocupação\" com exemplo concreto (atendimento ao cliente).",
+          "Analisam a decomposição de tarefas de uma profissão em partes automatizáveis e humanas.",
+          "Exposição dialogada; construção do Quadro de tarefas."
+        ],
+        [
+          "Etapa 2 (23 min)",
+          "Orienta o mapeamento de mudanças em 5 setores profissionais usando fichas setoriais.",
+          "Identificam em cada setor o que muda, o que permanece humano e o que exige requalificação.",
+          "Análise setorial em grupos; preenchimento das Fichas setoriais."
+        ],
+        [
+          "Etapa 3 (15 min)",
+          "Sistematiza os achados da turma e mostra profissão antiga que se transformou sem desaparecer.",
+          "Apresentam o quadro de mudanças de seus setores e validam critérios coletivos.",
+          "Plenária; consolidação do Quadro de mudanças."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "Fonte: Elaboração própria, com base no Planejamento Detalhado da Aula 17 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "conteudo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — TABELA 1 A Tabela 1 organiza-se em quatro colunas (Etapa e Duração, O Que o Professor Faz, O Que Você e os Colegas Fazem, e Estratégia e Produto) e três linhas contínuas sem células mescladas. Sua leitura mostra que 12 minutos iniciais estabelecem o critério analítico (tarefa versus ocupação), 23 minutos (46% da aula) concentram a investigação ativa dos estudantes em cinco setores e os 15 minutos finais convertem os achados individuais em um Quadro de Mudanças coletivo."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "titulo": "Infográfico 1 — Fluxo dos 50 Minutos da Aula 17 (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "INFOGRÁFICO 1 — ANATOMIA DA AULA 17: DA DECOMPOSIÇÃO DE TAREFAS AO QUADRO DE MUDANÇAS",
+        "Título: Como Analisar o Impacto da IA nas Profissões em 50 Minutos",
+        "Função Pedagógica: Orientar o estudante na transição entre o conceito de decomposição de tarefas, a investigação setorial em grupo e a síntese coletiva sem determinismo tecnológico.",
+        "Fonte: Elaboração própria, baseada no Currículo da Disciplina (v2.0).",
+        "Estrutura visual geral: Linha de tempo horizontal dividida em três blocos proporcionais ao tempo de aula, identificados por numeração, rótulos textuais explícitos e contraste elevado (sem depender apenas de cor).",
+        "Bloco 1 — 12 min (24% da aula) | Decompor antes de concluir: Ícone de engrenagem dividida em três partes. Mostra a pergunta-guia: \"Uma profissão inteira ou algumas tarefas repetitivas?\". Resulta no Quadro de Tarefas.",
+        "Bloco 2 — 23 min (46% da aula) | Análise de 5 Setores: Ícone de cinco fichas organizadas em leque. Em cada ficha aparecem três colunas de investigação: O que muda (tarefas padronizadas) → O que permanece humano (empatia, decisão complexa) → Requalificação necessária.",
+        "Bloco 3 — 15 min (30% da aula) | Plenária Sem Catastrofismo: Ícone de painel coletivo com seta de síntese. Reúne os cinco setores no Quadro de Mudanças e reforça a regra de ouro: tecnologia transforma perfis profissionais e exige atualização contínua."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Tarefa Automatizada × Ocupação Humana: O Fim do Determinismo Tecnológico"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Tarefa Automatizada × Ocupação Humana: O Fim do Determinismo Tecnológico",
+      "texto": "Para analisar o mundo do trabalho com precisão técnica, é indispensável separar dois conceitos que o senso comum costuma misturar: tarefa e ocupação. Uma ocupação (ou profissão) é um conjunto amplo de responsabilidades técnicas, comunicativas, éticas e decisórias exercidas por uma pessoa. Já uma tarefa é uma ação específica dentro dessa rotina."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Tarefa Automatizada × Ocupação Humana: O Fim do Determinismo Tecnológico",
+      "texto": "Como estabelece a fundamentação conceitual da Aula 17, a IA tende a automatizar tarefas repetitivas ou padronizadas dentro de uma profissão, transformando o perfil das ocupações. Isso acontece porque os sistemas atuais são de IA Fraca (Aula 07): eles operam muito bem quando há padrões estáveis e regras claras em grandes volumes de dados, mas falham diante de situações inéditas, contexto humano complexo e julgamento ético."
+    },
+    {
+      "tipo": "box",
+      "variante": "conceito-chave",
+      "rotulo": "CONCEITO-CHAVE",
+      "secao": "3. Tarefa Automatizada × Ocupação Humana: O Fim do Determinismo Tecnológico",
+      "conteudo": "CONCEITO-CHAVE — TAREFA AUTOMATIZADA VERSUS OCUPAÇÃO HUMANA Tarefa automatizável: Atividade pontual, repetitiva ou padronizada (como triagem inicial de mensagens ou conferência básica de dados) que um software pode executar ou acelerar. Ocupação humana: Papel profissional completo que articula múltiplas tarefas, leitura de contexto, empatia, negociação, supervisão e responsabilidade pelas decisões tomadas."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Tarefa Automatizada × Ocupação Humana: O Fim do Determinismo Tecnológico",
+      "texto": "O exemplo clássico trabalhado na Aula 17 vem do atendimento ao cliente. Quando uma empresa adota um sistema automático para responder dúvidas frequentes e encaminhar chamados simples (triagem básica), a tarefa de filtrar pedidos iniciais muda. No entanto, a resolução empática de conflitos, a escuta de um cliente insatisfeito e a decisão sobre casos complexos ou fora do padrão continuam dependendo do profissional humano."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "3. Tarefa Automatizada × Ocupação Humana: O Fim do Determinismo Tecnológico",
+      "conteudo": "ERROS FREQUENTES — O DETERMINISMO TECNOLÓGICO Equívoco a evitar: Acreditar no determinismo tecnológico — a ideia fatalista de que \"todas as profissões vão acabar amanhã\" por causa da IA, como se a tecnologia decidisse o futuro sozinha, sem mediação de leis, empresas, sindicatos, formação técnica e escolhas humanas. Visão equilibrada: Evite tanto o catastrofismo (achar que nenhum emprego existirá) quanto a ingenuidade (achar que nada vai mudar na forma de trabalhar). Profissões antigas já passaram por transformações tecnológicas profundas e se reconfiguraram sem desaparecer."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Tarefa Automatizada × Ocupação Humana: O Fim do Determinismo Tecnológico",
+      "titulo": "Ilustração 1 — Decomposição do Atendimento ao Cliente (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "ILUSTRAÇÃO 1 — TAREFA AUTOMATIZADA × COMPETÊNCIA HUMANA NO ATENDIMENTO",
+        "Título: Por Dentro de Uma Ocupação: O Que Muda e o Que Permanece Humano",
+        "Função Pedagógica: Demonstrar visualmente a diferença entre automatizar uma tarefa específica e substituir toda uma profissão, utilizando o exemplo do atendimento ao cliente.",
+        "Fonte: Elaboração própria, fundamentada na Aula 17 (Currículo da Disciplina, v2.0).",
+        "Composição visual: Quadro dividido em duas colunas integradas sob um único cabeçalho intitulado \"Ocupação: Profissional de Atendimento ao Cliente\".",
+        "Lado esquerdo (Bloco \"Triagem Básica — Tarefa Automatizável\"): Mostra uma tela de chat com três opções padronizadas (\"1. Segunda via de boleto\", \"2. Horário de atendimento\", \"3. Status do pedido\"). Uma legenda indica: \"Fluxo repetitivo e previsível: apoiado por automação ou IA Fraca\".",
+        "Lado direito (Bloco \"Resolução Empática e Casos Complexos — Competência Humana\"): Mostra uma atendente dialogando com um usuário em situação excepcional não prevista no roteiro, consultando registros e tomando decisão responsável. Uma legenda indica: \"Contexto, empatia, negociação e responsabilidade permanecem humanos\".",
+        "Acessibilidade (DUA): Todos os blocos utilizam bordas definidas, ícones simples e rótulos textuais completos, garantindo compreensão plena em impressão monocromática e por leitores de tela."
+      ]
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Tarefa Automatizada × Ocupação Humana: O Fim do Determinismo Tecnológico",
+      "titulo": "Infográfico 2 — Como Ocupações Se Transformam Sem Desaparecer (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "INFOGRÁFICO 2 — DO CATASTROFISMO À REQUALIFICAÇÃO PROFISSIONAL",
+        "Título: Três Caminhos da Mudança no Trabalho: Tarefa, Requalificação e Supervisão",
+        "Função Pedagógica: Sintetizar por que o avanço da IA exige atualização contínua (requalificação) em vez de alimentar o mito da extinção total do trabalho humano.",
+        "Fonte: Elaboração própria, alinhada ao Módulo 3 do Currículo da Disciplina (v2.0).",
+        "Estrutura visual: Diagrama vertical em três degraus ascendentes conectados por setas espessas e rótulos textuais claros.",
+        "Degrau 1 — Rotina Antiga: O profissional executava manualmente tanto tarefas repetitivas quanto decisões complexas, gastando grande parte do tempo em triagens mecânicas.",
+        "Degrau 2 — Entrada da IA em Tarefas Específicas: Sistemas assumem triagens, buscas rápidas ou rascunhos iniciais. Se o profissional não se atualiza, enfrenta risco maior nas funções puramente repetitivas.",
+        "Degrau 3 — Ocupação Transformada (Requalificação): O profissional passa a concentrar tempo em análise crítica, revisão humana, atendimento complexo e uso ético das ferramentas, exigindo novas competências técnicas e cidadãs."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Mão na Massa: Mapeamento de Mudanças em 5 Setores Profissionais"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Mapeamento de Mudanças em 5 Setores Profissionais",
+      "texto": "Na Etapa 2 da Aula 17 (23 minutos), você e seu grupo analisarão cinco setores profissionais para preencher o Quadro de Mudanças. A tarefa é totalmente compatível com execução offline usando fichas impressas e papel pautado."
+    },
+    {
+      "tipo": "box",
+      "variante": "conexao-interdisciplinar",
+      "rotulo": "CONEXÃO INTERDISCIPLINAR",
+      "secao": "4. Mão na Massa: Mapeamento de Mudanças em 5 Setores Profissionais",
+      "conteudo": "CONEXÃO INTERDISCIPLINAR — SOCIOLOGIA E PROJETO DE VIDA Esta atividade articula a formação técnica em Informática à Sociologia (compreendendo a divisão de tarefas no mundo do trabalho e evitando explicações simplistas sobre tecnologia e emprego) e ao Projeto de Vida (identificando quais competências humanas e técnicas precisam de requalificação contínua para sua futura carreira)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Mapeamento de Mudanças em 5 Setores Profissionais",
+      "texto": "Procedimentos em grupo: Siga exatamente os três procedimentos definidos no planejamento da aula:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Mapeamento de Mudanças em 5 Setores Profissionais",
+      "texto": "1. Decompor a ocupação: Para cada um dos 5 setores indicados nas fichas, listem uma profissão conhecida e dividam sua rotina em tarefas menores."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Mapeamento de Mudanças em 5 Setores Profissionais",
+      "texto": "2. Separar tarefas: Classifiquem quais tarefas são repetitivas/padronizadas (passíveis de automação ou apoio de IA) e quais exigem presença, empatia, julgamento ético ou adaptação humana."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Mapeamento de Mudanças em 5 Setores Profissionais",
+      "texto": "3. Identificar requalificação: Registrem que novos conhecimentos ou habilidades o profissional desse setor precisa desenvolver para trabalhar de forma crítica e produtiva."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Mapeamento de Mudanças em 5 Setores Profissionais",
+      "texto": "A Tabela 2 apresenta o modelo do Quadro de Mudanças que você preencherá na aula, trazendo o setor de Atendimento/Comércio preenchido como exemplo comentado e os demais espaços prontos para o registro do seu grupo."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "4. Mão na Massa: Mapeamento de Mudanças em 5 Setores Profissionais",
+      "legenda": "Tabela 2 — Modelo de Quadro de Mudanças Setoriais (5 Setores)",
+      "cabecalho": [
+        "Setor Profissional",
+        "Exemplo de Ocupação",
+        "Tarefas Que Mudam (Padronizadas)",
+        "O Que Permanece Humano",
+        "Requalificação Necessária"
+      ],
+      "linhas": [
+        [
+          "1. Atendimento / Comércio (Exemplo)",
+          "Atendente de suporte ao cliente",
+          "Triagem básica de dúvidas frequentes e encaminhamento inicial.",
+          "Resolução empática, negociação e casos complexos fora do padrão.",
+          "Revisão de respostas automáticas e comunicação assertiva."
+        ],
+        [
+          "2. Saúde",
+          "(Preencher com o grupo)",
+          "(Listar tarefas repetitivas)",
+          "(Listar cuidados e decisões humanas)",
+          "(Indicar aprendizado contínuo)"
+        ],
+        [
+          "3. Educação",
+          "(Preencher com o grupo)",
+          "(Listar tarefas repetitivas)",
+          "(Listar mediação e cuidado humano)",
+          "(Indicar aprendizado contínuo)"
+        ],
+        [
+          "4. Indústria / Logística",
+          "(Preencher com o grupo)",
+          "(Listar tarefas repetitivas)",
+          "(Listar supervisão e manutenção)",
+          "(Indicar aprendizado contínuo)"
+        ],
+        [
+          "5. Tecnologia / Serviços Administrativos",
+          "(Preencher com o grupo)",
+          "(Listar tarefas repetitivas)",
+          "(Listar arquitetura e ética)",
+          "(Indicar aprendizado contínuo)"
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Mapeamento de Mudanças em 5 Setores Profissionais",
+      "texto": "Fonte: Elaboração própria, alinhada à Atividade de Aprendizagem da Aula 17 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "4. Mão na Massa: Mapeamento de Mudanças em 5 Setores Profissionais",
+      "conteudo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — TABELA 2 A Tabela 2 possui cinco colunas (Setor Profissional, Exemplo de Ocupação, Tarefas Que Mudam, O Que Permanece Humano e Requalificação Necessária) e cinco linhas correspondentes aos cinco setores solicitados na aula. A primeira linha traz o exemplo do atendimento ao cliente já modelado para orientar o raciocínio do grupo; as quatro linhas seguintes orientam o preenchimento manual em sala, garantindo comparação direta entre o que é automatizável e o que depende da atuação humana."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "Avaliação da Aula e Alternativas de Acessibilidade (DUA)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Mapeamento de Mudanças em 5 Setores Profissionais",
+      "texto": "A evidência de aprendizagem da Aula 17 é o Quadro de Mudanças preenchido e apresentado na plenária (avaliado por meio de quadro analítico). Os critérios de desempenho observados pelo professor são:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Mapeamento de Mudanças em 5 Setores Profissionais",
+      "texto": "Separação tarefa × ocupação: distinguir claramente tarefas automatizáveis de competências humanas nos 5 setores."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Mapeamento de Mudanças em 5 Setores Profissionais",
+      "texto": "Ausência de determinismo tecnológico: analisar as transformações do trabalho sem catastrofismo nem ingenuidade."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Mapeamento de Mudanças em 5 Setores Profissionais",
+      "texto": "Caso haja dúvida ou confusão entre automação de tarefa e fim da profissão, o professor apresentará o exemplo de uma profissão antiga que se transformou tecnologicamente ao longo da história sem desaparecer. Seguindo o Desenho Universal para a Aprendizagem (DUA), toda a atividade prevê leitura e preenchimento manual em fichas impressas de alto contraste, permitindo também socialização oral para estudantes que necessitem de apoio na escrita."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Missão Pós-Aula e Preparação para a Aula 18"
+    },
+    {
+      "tipo": "box",
+      "variante": "missao-pos-aula",
+      "rotulo": "ATIVIDADE DE CONSOLIDAÇÃO",
+      "secao": "5. Missão Pós-Aula e Preparação para a Aula 18",
+      "conteudo": "ATIVIDADE DE CONSOLIDAÇÃO (PARA A AULA 18 — CARREIRAS E DADOS) Sua missão antes da próxima aula: Pesquise ou identifique 1 nova função profissional ligada a dados ou Inteligência Artificial (por exemplo, analista de dados, revisor de qualidade de conteúdo ou especialista em proteção de dados) e anote no caderno o que essa pessoa faz no dia a dia. Ponte com a Aula 18: Na Aula 18 (Semana 09 • Módulo 3 — Carreiras e dados), você e sua turma analisarão 5 perfis profissionais emergentes ligados ao ecossistema de dados e IA para montar um painel de competências duráveis."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Autoavaliação e Síntese da Aula 17"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Autoavaliação e Síntese da Aula 17",
+      "texto": "Antes de resolver os exercícios de fixação, verifique se você já domina os pontos essenciais da Aula 17:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Autoavaliação e Síntese da Aula 17",
+      "texto": "Síntese da Aula 17: A Aula 17 demonstra que a IA reorganiza tarefas repetitivas e padronizadas dentro das ocupações, mas não elimina a necessidade de julgamento humano, empatia, supervisão ética e requalificação contínua. Ao decompor profissões em tarefas concretas nos cinco setores, você substitui o medo genérico e a ingenuidade por leitura crítica do mundo do trabalho."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "9. Questões de Discussão e Síntese"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "Debata as cinco questões abertas abaixo com sua equipe para aprofundar a relação entre tecnologia, trabalho e cidadania:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "1. Pense em uma profissão exercida por alguém da sua família ou comunidade. Quais tarefas dessa rotina poderiam ser agilizadas por sistemas digitais e quais jamais deveriam perder o contato humano?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "2. Por que notícias sensacionalistas sobre o \"fim de todos os empregos\" costumam gerar mais cliques do que análises equilibradas sobre requalificação profissional?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "3. No caso do atendimento ao cliente, o que acontece com a qualidade do serviço quando uma empresa tenta automatizar 100% do contato sem oferecer opção humana para casos complexos?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "4. Que competências humanas (como escuta, ética, comunicação clara e resolução de problemas inéditos) você considera mais difíceis de serem imitadas por sistemas estatísticos?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "5. Como um estudante do curso Técnico em Informática pode se preparar desde o Ensino Médio para atuar com responsabilidade em um mercado em transformação?"
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Recordação) Qual é o tema central da Aula 17 dentro do Módulo 3 do currículo de Introdução à Inteligência Artificial?"
+    },
+    {
+      "numero": 2,
+      "texto": "(Compreensão) Explique, com suas palavras, a diferença entre \"tarefa automatizável\" e \"ocupação humana\"."
+    },
+    {
+      "numero": 3,
+      "texto": "(Compreensão) Por que o currículo aponta o \"determinismo tecnológico\" como o principal equívoco conceitual a evitar nesta aula?"
+    },
+    {
+      "numero": 4,
+      "texto": "(Aplicação) No exemplo do atendimento ao cliente, que tarefa tende a mudar com a automação ou IA e quais dimensões continuam dependendo do profissional humano?"
+    },
+    {
+      "numero": 5,
+      "texto": "(Compreensão de roteiro) Quais são os três passos do procedimento da atividade prática em grupo na Etapa 2 da Aula 17 (23 minutos)?"
+    },
+    {
+      "numero": 6,
+      "texto": "(Análise) Por que os limites da IA Fraca (estudados na Aula 07) ajudam a explicar por que profissões complexas não são substituídas integralmente por softwares?"
+    },
+    {
+      "numero": 7,
+      "texto": "(Aplicação) Um colega afirma: \"Não adianta estudar mais nada porque a IA vai fazer tudo sozinha daqui a dois anos\". Como você responderia usando os conceitos da Aula 17?"
+    },
+    {
+      "numero": 8,
+      "texto": "(Integração interdisciplinar) De que forma a Aula 17 articula conhecimentos técnicos de Informática com Sociologia e Projeto de Vida?"
+    },
+    {
+      "numero": 9,
+      "texto": "(Análise) Ao preencher o Quadro de Mudanças para um setor, por que é insuficiente listar apenas \"o que muda\" sem incluir a coluna de \"requalificação necessária\"?"
+    },
+    {
+      "numero": 10,
+      "texto": "(Aplicação pós-aula) Qual é a atividade de consolidação proposta para o intervalo entre a Aula 17 e a Aula 18?"
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "Tema central: A distinção entre tarefa automatizada e ocupação humana, evitando o determinismo tecnológico."
+    },
+    {
+      "numero": 2,
+      "texto": "Tarefa × Ocupação: Tarefa é uma ação específica e pontual (muitas vezes repetitiva ou padronizada) que pode ser automatizada; ocupação é o conjunto amplo da profissão, envolvendo contexto, empatia, decisão ética e responsabilidade humana."
+    },
+    {
+      "numero": 3,
+      "texto": "Determinismo tecnológico: É o equívoco de acreditar que a tecnologia determina sozinha o futuro e que \"todas as profissões vão acabar amanhã\", ignorando escolhas sociais, limites técnicos da IA e processos de requalificação."
+    },
+    {
+      "numero": 4,
+      "texto": "Atendimento ao cliente: A triagem básica e respostas padronizadas tendem a mudar com sistemas automáticos; já a resolução empática, a negociação e o tratamento de casos complexos permanecem humanos."
+    },
+    {
+      "numero": 5,
+      "texto": "Três passos da atividade: 1. Decompor a ocupação; 2. Separar tarefas (automatizáveis × humanas); 3. Identificar necessidades de requalificação nos 5 setores."
+    },
+    {
+      "numero": 6,
+      "texto": "Ligação com a Aula 07 (IA Fraca): Como toda IA atual é IA Fraca (especializada em tarefas específicas e sem compreensão geral do mundo), ela apoia ou automatiza partes específicas de uma rotina, mas não substitui o julgamento humano integral."
+    },
+    {
+      "numero": 7,
+      "texto": "Resposta ao catastrofismo: A afirmação reflete determinismo tecnológico. A IA muda tarefas específicas dentro das profissões e exige requalificação contínua, tornando o estudo crítico e técnico ainda mais necessário."
+    },
+    {
+      "numero": 8,
+      "texto": "Integração interdisciplinar: Articula-se à Sociologia ao analisar o mundo do trabalho e a divisão de tarefas sem simplificações, e ao Projeto de Vida ao orientar o planejamento de requalificação profissional."
+    },
+    {
+      "numero": 9,
+      "texto": "Importância da requalificação: Porque analisar mudanças no trabalho sem identificar novas competências mantém o estudante passivo; apontar a requalificação mostra como o profissional se adapta e assume funções de supervisão e análise."
+    },
+    {
+      "numero": 10,
+      "texto": "Consolidação para a Aula 18: Pesquisar 1 nova função ligada a dados ou IA para discutir carreiras emergentes e competências duráveis na Aula 18."
+    }
+  ],
+  "autoavaliacao": [
+    "Distinção conceitual: Consigo explicar a diferença entre automatizar uma tarefa específica e extinguir uma ocupação inteira?",
+    "Crítica ao determinismo: Sei argumentar por que afirmar que \"todas as profissões vão acabar amanhã\" é um equívoco conceitual?",
+    "Análise setorial: Participei do preenchimento do Quadro de Mudanças identificando o que muda, o que permanece humano e o que exige requalificação nos 5 setores?",
+    "Preparação: Anotei 1 função profissional ligada a dados ou IA para levar à Aula 18?"
+  ],
+  "glossario": [
+    {
+      "termo": "Automação de tarefa",
+      "definicao": "Execução automática de uma atividade específica e padronizada dentro de uma rotina de trabalho, seja por regra fixa ou por IA."
+    },
+    {
+      "termo": "Determinismo tecnológico",
+      "definicao": "Visão simplificadora que atribui à tecnologia o poder absoluto e inevitável de extinguir profissões e moldar a sociedade sem participação de escolhas humanas."
+    },
+    {
+      "termo": "IA Fraca (Estreita)",
+      "definicao": "Sistemas reais de Inteligência Artificial especializados em tarefas delimitadas, sem consciência ou inteligência humana geral."
+    },
+    {
+      "termo": "Ocupação humana",
+      "definicao": "Conjunto articulado de tarefas técnicas, sociais, comunicativas e decisórias que compõem uma profissão ou função no mundo do trabalho."
+    },
+    {
+      "termo": "Requalificação profissional",
+      "definicao": "Processo contínuo de atualização de conhecimentos e habilidades para acompanhar transformações tecnológicas e assumir novas responsabilidades com senso crítico."
+    }
+  ],
+  "referencias": [
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Ensino Médio Integrado: Introdução à Inteligência Artificial. Versão 2.0. Coordenação do Curso Técnico, 09/12/2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Coordenação do Curso Técnico, 02/01/2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
+    "PROMPT INSTITUCIONAL — ELABORAÇÃO DO CURRÍCULO DA DISCIPLINA (Introdução à Inteligência Artificial). Documento orientador institucional."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 10,
+    "qtd_respostas": 10,
+    "alertas": []
+  }
+}

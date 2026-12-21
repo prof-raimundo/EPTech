@@ -1,0 +1,570 @@
+{
+  "arquivo_origem": "11-guia-estudo-aula.docx",
+  "ordem": 11,
+  "slug": "aula-11",
+  "titulo": "Aula 11: Aprendizado de Máquina Supervisionado",
+  "modulo": 2,
+  "modulo_titulo": "História e Funcionamento Intuitivo da IA",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Curso / Modalidade": "Técnico em Informática — Ensino Médio Integrado à EPT (2ª Série/Ano)",
+    "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da trilha de IA)",
+    "Localização no Plano": "Módulo 2 (História e Funcionamento Intuitivo da IA) • Semana 06 • Aula 11 de 40",
+    "Duração e Tema Central": "50 minutos • Explicação do papel dos rótulos de treino no Aprendizado de Máquina (AM) supervisionado",
+    "Conhecimentos Prévios": "Ciclo dados → padrão → modelo → avaliação e impacto da qualidade dos dados (Aulas 09 e 10)"
+  },
+  "blocos": [
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Abertura: Como um Sistema Aprende Quando Recebe Gabarito?",
+      "conteudo": "SITUAÇÃO-PROBLEMA DO MÓDULO 2 E FOCO DA AULA 11 Questão do Módulo 2: Como um computador aprende padrões a partir de dados e por que dados incompletos distorcem decisões? Recorte da Aula 11: Qual é o papel dos rótulos humanos prévios (gabarito) no Aprendizado de Máquina supervisionado e que cuidados exigem?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Onde a Aula 11 Se Encaixa e Quais São Seus Objetivos"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Onde a Aula 11 Se Encaixa e Quais São Seus Objetivos",
+      "texto": "O Módulo 2 abrange as Semanas 3 a 6 (Aulas 05 a 12), somando 8 aulas. Depois de situar a origem da IA (Aula 05), o tripé de evolução tecnológica (Aula 06), a diferença entre IA Fraca e IA Forte (Aula 07), as aplicações sociais (Aula 08) e o ciclo com qualidade de dados (Aulas 09 e 10), a Semana 06 compara os dois grandes paradigmas de Aprendizado de Máquina: o AM supervisionado (Aula 11) e o AM não supervisionado (Aula 12). A Tabela 1 situa essa progressão."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "2. Onde a Aula 11 Se Encaixa e Quais São Seus Objetivos",
+      "legenda": "Tabela 1 — Posição da Aula 11 na sequência das Semanas 05 e 06 (Módulo 2)",
+      "cabecalho": [
+        "Semana / Aula",
+        "Tema da Aula",
+        "Conexão com a Aula 11 (AM Supervisionado)"
+      ],
+      "linhas": [
+        [
+          "Semana 05 • Aula 09",
+          "Como a IA aprende",
+          "Apresenta o ciclo dados → padrão → modelo → avaliação por ajuste de erro e acerto."
+        ],
+        [
+          "Semana 05 • Aula 10",
+          "Dados e decisão",
+          "Demonstra que dados faltantes ou enviesados distorcem a saída do modelo."
+        ],
+        [
+          "Semana 06 • Aula 11 (Hoje)",
+          "AM supervisionado",
+          "Explica o papel dos rótulos (gabarito humano) no treino de classificação."
+        ],
+        [
+          "Semana 06 • Aula 12",
+          "AM não supervisionado",
+          "Contrasta o treino com rótulos com o agrupamento por semelhança sem rótulos prévios."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Onde a Aula 11 Se Encaixa e Quais São Seus Objetivos",
+      "texto": "Fonte: Elaboração própria, com base no Currículo da Disciplina — Introdução à Inteligência Artificial (v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "2. Onde a Aula 11 Se Encaixa e Quais São Seus Objetivos",
+      "conteudo": "Descrição Textual Detalhada e Contextualizada da Tabela 1 A Tabela 1 organiza-se em três colunas simples (Semana/Aula, Tema da Aula e Conexão com a Aula 11) e quatro linhas sem células mescladas, garantindo leitura linear por tecnologias assistivas. A leitura sequencial mostra a transição pedagógica: as Aulas 09 e 10 fornecem os pré-requisitos (ciclo de aprendizado e qualidade dos dados), a Aula 11 introduz a supervisão por rótulos humanos e a Aula 12 encerrará o Módulo 2 comparando esse modelo com o agrupamento sem rótulos."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Onde a Aula 11 Se Encaixa e Quais São Seus Objetivos",
+      "texto": "Ao final dos 50 minutos da Aula 11, você deverá ser capaz de alcançar três objetivos de aprendizagem observáveis alinhados à competência H2-PPC (compreensão conceitual de dados, modelos e aprendizado de máquina — código a ser validado no PPC vigente):"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Onde a Aula 11 Se Encaixa e Quais São Seus Objetivos",
+      "texto": "1. Explicar o conceito de Aprendizado de Máquina (AM) supervisionado e o papel dos rótulos de treino."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Onde a Aula 11 Se Encaixa e Quais São Seus Objetivos",
+      "texto": "2. Testar classificação rotulada em uma atividade prática guiada com cartões."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Onde a Aula 11 Se Encaixa e Quais São Seus Objetivos",
+      "texto": "3. Identificar a dependência de rotulagem humana prévia, reconhecendo o custo e o cuidado necessários nesse trabalho."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Roteiro Cronológico dos 50 Minutos da Aula 11"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Roteiro Cronológico dos 50 Minutos da Aula 11",
+      "texto": "Conforme o Planejamento Detalhado da Aula 11, o tempo é distribuído de forma flexível e intencional em três momentos: 12 minutos para compreender o conceito de rótulo, 23 minutos para a prática guiada de classificação com cartões rotulados e 15 minutos para discutir o custo e o cuidado humano na rotulagem e registrar observações. Veja a Tabela 2."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "3. Roteiro Cronológico dos 50 Minutos da Aula 11",
+      "legenda": "Tabela 2 — Roteiro cronológico da Aula 11 (Total: 50 minutos)",
+      "cabecalho": [
+        "Etapa e Tempo",
+        "Ação do Professor",
+        "Ação dos Estudantes",
+        "Estratégia e Produto"
+      ],
+      "linhas": [
+        [
+          "Etapa 1 (12 min)",
+          "Explica o conceito de \"rótulo\" (gabarito) no treino supervisionado.",
+          "Identificam rótulos em exemplos apresentados.",
+          "Exposição dialogada • Exemplos rotulados."
+        ],
+        [
+          "Etapa 2 (23 min)",
+          "Orienta atividade de classificação por cor/forma/texto rotulado.",
+          "Classificam novos itens com base nos rótulos observados.",
+          "Prática guiada • Cartões rotulados."
+        ],
+        [
+          "Etapa 3 (15 min)",
+          "Discute o custo e o cuidado humano ao rotular dados.",
+          "Registram observações e conclusões práticas.",
+          "Sistematização • Registro de observações."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Roteiro Cronológico dos 50 Minutos da Aula 11",
+      "texto": "Fonte: Elaboração própria, com base no Planejamento Detalhado da Aula 11 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "3. Roteiro Cronológico dos 50 Minutos da Aula 11",
+      "conteudo": "Descrição Textual Detalhada e Contextualizada da Tabela 2 A Tabela 2 apresenta quatro colunas (Etapa e Tempo, Ação do Professor, Ação dos Estudantes e Estratégia/Produto) e três linhas correspondentes às fases da aula. O destaque quantitativo está na Etapa 2 (23 minutos — 46% da aula), dedicada à prática guiada em que os estudantes inferem critérios a partir de exemplos rotulados e classificam novos cartões, consolidando o aprendizado na Etapa 3 por meio do Registro de Observações."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Roteiro Cronológico dos 50 Minutos da Aula 11",
+      "titulo": "Infográfico 1 — Fluxo Temporal dos 50 Minutos da Aula 11 (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: Do Gabarito à Classificação: Dinâmica dos 50 Minutos no AM Supervisionado | Função Pedagógica: Mostrar a proporção entre exposição conceitual, experimentação guiada e reflexão crítica sobre o trabalho humano de rotulagem.",
+        "Estrutura visual: Barra horizontal proporcional dividida em três blocos contíguos da esquerda para a direita, com rótulos de tempo, percentual e entrega esperada em cada segmento."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Roteiro Cronológico dos 50 Minutos da Aula 11",
+      "texto": "Segmento 1 — 12 minutos (24%): Bloco azul-acinzentado intitulado \"Conceito de Rótulo (Gabarito)\". Exibe ícone de etiqueta ligada a um exemplo de e-mail (\"Spam\" / \"Não Spam\"). Ação discente: identificar rótulos em exemplos."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Roteiro Cronológico dos 50 Minutos da Aula 11",
+      "texto": "Segmento 2 — 23 minutos (46% — maior bloco): Bloco verde institucional intitulado \"Prática Guiada com Cartões\". Representa três passos em sequência: observar cartões rotulados → inferir critério → classificar cartões novos sem etiqueta."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Roteiro Cronológico dos 50 Minutos da Aula 11",
+      "texto": "Segmento 3 — 15 minutos (30%): Bloco turquesa intitulado \"Custo e Cuidado Humano\". Mostra uma pessoa revisando etiquetas com lupa, convergindo para o produto final: o Registro de Observações."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. O Que É AM Supervisionado e Por Que o Rótulo É o Guia?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. O Que É AM Supervisionado e Por Que o Rótulo É o Guia?",
+      "texto": "No Aprendizado de Máquina (AM) supervisionado, cada exemplo usado no treinamento vem acompanhado de uma resposta correta conhecida — chamada de rótulo (ou etiqueta). Assim como um estudante confere suas respostas em uma prova com gabarito para entender onde acertou e onde errou, o algoritmo compara suas tentativas com os rótulos de treino para ajustar seus parâmetros internos."
+    },
+    {
+      "tipo": "box",
+      "variante": "conceito-chave",
+      "rotulo": "CONCEITO-CHAVE",
+      "secao": "4. O Que É AM Supervisionado e Por Que o Rótulo É o Guia?",
+      "conteudo": "CONCEITO-CHAVE — Aprendizado Supervisionado e Rótulo Aprendizado Supervisionado é o paradigma de treino em que o sistema recebe exemplos previamente rotulados (com gabarito) para aprender padrões que permitam classificar novos casos inéditos. O rótulo é a categoria correta atribuída antes do treino (por exemplo: \"spam\" ou \"não spam\")."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "Exemplo Comentado: Como Funciona um Filtro de Spam?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. O Que É AM Supervisionado e Por Que o Rótulo É o Guia?",
+      "texto": "Imagine uma caixa de entrada de e-mail escolar ou pessoal. O filtro de spam é um exemplo clássico de AM supervisionado previsto no currículo da Aula 11:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. O Que É AM Supervisionado e Por Que o Rótulo É o Guia?",
+      "texto": "1. Coleta de exemplos rotulados: Milhares de mensagens antigas já foram marcadas por usuários humanos como \"Spam\" ou \"Não Spam\"."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. O Que É AM Supervisionado e Por Que o Rótulo É o Guia?",
+      "texto": "2. Identificação de padrões no treino: O sistema analisa palavras, remetentes e estruturas associadas a cada rótulo, ajustando-se por erro e acerto quando sua previsão diverge do gabarito."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. O Que É AM Supervisionado e Por Que o Rótulo É o Guia?",
+      "texto": "3. Classificação de nova mensagem: Quando chega um e-mail inédito (sem rótulo), o modelo usa os padrões aprendidos para prever se ele pertence à classe \"Spam\" ou \"Não Spam\"."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "4. O Que É AM Supervisionado e Por Que o Rótulo É o Guia?",
+      "conteudo": "ERROS FREQUENTES — O Sistema Não Inventa Categorias Sozinho Um equívoco comum é achar que o algoritmo \"descobre\" os nomes das categorias sozinho sem que ninguém tenha rotulado os dados. Na verdade, no AM supervisionado, a definição das categorias e a rotulagem inicial dependem diretamente do trabalho humano. Se alguém rotular mensagens importantes como spam por engano, o modelo aprenderá esse erro."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. O Que É AM Supervisionado e Por Que o Rótulo É o Guia?",
+      "titulo": "Ilustração 1 — Da Rotulagem Humana à Classificação de Novos Itens (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: O Caminho do Gabarito no Filtro de Spam | Função Pedagógica: Tornar visível a dependência de rotulagem humana prévia usando a analogia da prova com gabarito e o exemplo do filtro de e-mail."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. O Que É AM Supervisionado e Por Que o Rótulo É o Guia?",
+      "texto": "Quadro Esquerdo — Treino com Gabarito Humano: Uma pessoa analisa mensagens antigas e cola etiquetas textuais explícitas: \"SPAM\" (com ícone de alerta) em propagandas suspeitas e \"NÃO SPAM\" (com ícone de visto) em avisos escolares. Uma legenda indica: \"Sem rótulos humanos prévios, não há treino supervisionado\"."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. O Que É AM Supervisionado e Por Que o Rótulo É o Guia?",
+      "texto": "Seta Central — Ajuste por Erro e Acerto: Os pares (mensagem + rótulo) entram em um bloco chamado \"Modelo em Treinamento\", com um ciclo interno mostrando que palpites errados são corrigidos pelo gabarito."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. O Que É AM Supervisionado e Por Que o Rótulo É o Guia?",
+      "texto": "Quadro Direito — Teste em Mensagem Inédita: Chega uma nova mensagem sem etiqueta (\"Aviso de matrícula\"). O modelo treinado aplica o padrão aprendido e atribui o rótulo previsto: \"NÃO SPAM\"."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "Custo e Cuidado Humano ao Rotular Dados"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. O Que É AM Supervisionado e Por Que o Rótulo É o Guia?",
+      "texto": "Na Etapa 3 da aula, o foco recai sobre uma realidade pouco visível para quem usa aplicativos: rotular dados dá trabalho, tem custo e exige critério. Criar um conjunto de treino confiável demanda pessoas qualificadas para definir categorias claras, revisar casos duvidosos e evitar rótulos inconsistentes ou enviesados (como veremos em profundidade no Módulo 3)."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. O Que É AM Supervisionado e Por Que o Rótulo É o Guia?",
+      "titulo": "Infográfico 2 — Anatomia do Aprendizado Supervisionado (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: Três Pilares do AM Supervisionado: Rótulo, Critério e Generalização | Função Pedagógica: Sintetizar a relação entre dados rotulados, inferência de padrão e classificação de entradas novas.",
+        "Bloco 1 (Entrada Rotulada): Cartões com características (forma, texto, palavra-chave) + Rótulo conhecido. Alerta: \"Qualidade do rótulo define o teto do modelo\".",
+        "Bloco 2 (Inferência de Padrão): O modelo relaciona as características observadas ao rótulo correspondente, sem receber regras fixas escritas manualmente (diferente da automação vista na Aula 02).",
+        "Bloco 3 (Previsão em Caso Novo): Um item sem rótulo é analisado pelo modelo, que devolve a categoria mais provável segundo o treino."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Mão na Massa: Classificação Guiada com Cartões Rotulados"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Classificação Guiada com Cartões Rotulados",
+      "texto": "Na Etapa 2 (23 minutos), você e seu grupo atuarão como observadores e classificadores em uma prática desplugada (sem precisar de computador ou internet). O objetivo é vivenciar como um conjunto de exemplos rotulados permite inferir critérios para classificar novos itens."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Classificação Guiada com Cartões Rotulados",
+      "texto": "Procedimentos da atividade:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Classificação Guiada com Cartões Rotulados",
+      "texto": "1. Observar exemplos rotulados: Analisem os cartões iniciais que já trazem o rótulo impresso (combinando pistas de forma, texto e/ou cor)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Classificação Guiada com Cartões Rotulados",
+      "texto": "2. Inferir o critério: Conversem em grupo e anotem qual padrão parece separar uma categoria da outra nos exemplos observados."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Classificação Guiada com Cartões Rotulados",
+      "texto": "3. Classificar novos itens: Recebam os cartões novos (sem rótulo), apliquem o critério inferido e registrem as decisões na Ficha de Registro de Observações (Tabela 3)."
+    },
+    {
+      "tipo": "box",
+      "variante": "conexao-interdisciplinar",
+      "rotulo": "CONEXÃO INTERDISCIPLINAR",
+      "secao": "5. Mão na Massa: Classificação Guiada com Cartões Rotulados",
+      "conteudo": "CONEXÃO INTERDISCIPLINAR — Língua Portuguesa Esta atividade integra diretamente o conhecimento técnico à Língua Portuguesa, pois exige definição precisa de categorias e rótulos semânticos. Dar nomes claros às classes e redigir critérios sem ambiguidade evita erros de interpretação tanto por pessoas quanto por sistemas."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "5. Mão na Massa: Classificação Guiada com Cartões Rotulados",
+      "legenda": "Tabela 3 — Modelo de Ficha de Registro de Observações (Aula 11)",
+      "cabecalho": [
+        "Cartão Novo",
+        "Características Observadas (Forma / Texto)",
+        "Rótulo Previsto pelo Grupo",
+        "Justificativa (Critério Inferido)"
+      ],
+      "linhas": [
+        [
+          "Cartão A",
+          "(Anotar forma e texto do cartão)",
+          "(Categoria prevista)",
+          "(Explicar por que pertence a essa classe)"
+        ],
+        [
+          "Cartão B",
+          "(Anotar forma e texto do cartão)",
+          "(Categoria prevista)",
+          "(Explicar por que pertence a essa classe)"
+        ],
+        [
+          "Cartão C",
+          "(Anotar forma e texto do cartão)",
+          "(Categoria prevista)",
+          "(Explicar por que pertence a essa classe)"
+        ],
+        [
+          "Cartão D",
+          "(Anotar forma e texto do cartão)",
+          "(Categoria prevista)",
+          "(Explicar por que pertence a essa classe)"
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Classificação Guiada com Cartões Rotulados",
+      "texto": "Fonte: Elaboração própria, alinhada à Atividade de Aprendizagem da Aula 11 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "5. Mão na Massa: Classificação Guiada com Cartões Rotulados",
+      "conteudo": "Descrição Textual Detalhada e Contextualizada da Tabela 3 A Tabela 3 possui quatro colunas (Cartão Novo, Características Observadas, Rótulo Previsto pelo Grupo e Justificativa) e quatro linhas de preenchimento (Cartões A a D). A coluna de características destaca explicitamente \"Forma / Texto\" para que o registro não dependa exclusivamente de cores, servindo como evidência avaliativa da Aula 11."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "Avaliação e Acessibilidade (DUA)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Classificação Guiada com Cartões Rotulados",
+      "texto": "O instrumento avaliativo é o Registro Prático (Ficha de Observações). Espera-se que você defina corretamente o que é aprendizado supervisionado, explique a função do rótulo e acerte a classificação dos novos cartões. Seguindo o Desenho Universal para a Aprendizagem (DUA), a atividade utiliza cartões físicos por forma e texto em papel (sem depender apenas de cor), garantindo acessibilidade a estudantes com daltonismo ou baixa visão e funcionamento integral mesmo sem internet ou computadores. Caso haja dúvida sobre o papel do rótulo, o professor retomará a analogia da prova com gabarito."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Missão Pós-Aula e Ponte para a Aula 12"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Missão Pós-Aula e Ponte para a Aula 12",
+      "texto": "Ao concluir a Aula 11, leve consigo uma pergunta provocadora prevista no Planejamento Detalhado para preparar a próxima aula:"
+    },
+    {
+      "tipo": "box",
+      "variante": "missao-pos-aula",
+      "rotulo": "ATIVIDADE DE CONSOLIDAÇÃO",
+      "secao": "6. Missão Pós-Aula e Ponte para a Aula 12",
+      "conteudo": "MISSÃO PARA A AULA 12 — AM Não Supervisionado Pergunta orientadora: E quando NÃO temos rótulos prévios? Pense em uma situação do seu dia a dia (como organizar músicas, fotos ou objetos no quarto) em que ninguém colocou etiquetas antes, mas você ainda consegue agrupar os itens por semelhança. Anote 1 exemplo no caderno para a Aula 12 (Semana 06 • Módulo 2) — AM não supervisionado."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Autoavaliação e Síntese da Aula 11"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Autoavaliação e Síntese da Aula 11",
+      "texto": "Marque mentalmente ou no caderno o que você já domina após esta aula:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Autoavaliação e Síntese da Aula 11",
+      "texto": "Síntese da Aula 11: No Aprendizado de Máquina supervisionado, os rótulos humanos funcionam como o gabarito que orienta o sistema a ajustar seus padrões e classificar novos casos — como ocorre em filtros de spam. Compreender essa dependência de rotulagem prévia, seu custo e sua precisão semântica prepara o terreno para contrastá-la, na Aula 12, com o aprendizado sem rótulos (não supervisionado)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "10. Questões de Discussão e Síntese"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "Reflita e debata com seus colegas sobre as cinco questões abertas a seguir:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "1. Quando você marca um e-mail como \"spam\" ou denuncia uma mensagem suspeita em uma plataforma, de que forma está contribuindo como \"rotulador humano\" para um sistema supervisionado?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "2. Em uma situação escolar, quais dificuldades podem surgir se duas pessoas diferentes rotularem os mesmos dados usando critérios distintos em Língua Portuguesa?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "3. Por que é arriscado confiar cegamente em um classificador supervisionado sem saber quem definiu os rótulos de treino?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "4. Que diferença prática existe entre programar regras fixas (\"se tiver a palavra X, é spam\") e treinar um modelo supervisionado com milhares de mensagens rotuladas?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "5. Imagine que você não tem nenhum rótulo pronto para organizar 100 fotos de objetos da escola. Como você agruparia essas fotos por conta própria? (Preparação para a Aula 12)."
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Recordação) O que é um \"rótulo\" no contexto do Aprendizado de Máquina supervisionado?"
+    },
+    {
+      "numero": 2,
+      "texto": "(Recordação) Qual exemplo cotidiano é citado na fundamentação da Aula 11 para ilustrar o funcionamento do AM supervisionado?"
+    },
+    {
+      "numero": 3,
+      "texto": "(Compreensão) Por que o currículo compara o papel dos rótulos no treino supervisionado a uma \"prova com gabarito\"?"
+    },
+    {
+      "numero": 4,
+      "texto": "(Compreensão) Qual é o principal equívoco conceitual a evitar na Aula 11 sobre a origem das categorias em um sistema supervisionado?"
+    },
+    {
+      "numero": 5,
+      "texto": "(Análise) Por que a Etapa 3 da Aula 11 destaca \"custo e cuidado humano ao rotular dados\"? Que problema surge se a rotulagem for feita de modo descuidado?"
+    },
+    {
+      "numero": 6,
+      "texto": "(Aplicação) Um aplicativo escolar quer classificar automaticamente dúvidas de alunos em \"Secretaria\", \"Biblioteca\" ou \"Laboratório\". O que precisa existir antes de treinar um modelo supervisionado para essa tarefa?"
+    },
+    {
+      "numero": 7,
+      "texto": "(Aplicação / DUA) Na prática guiada da Aula 11, por que os cartões físicos utilizam forma e texto além de cor?"
+    },
+    {
+      "numero": 8,
+      "texto": "(Integração Interdisciplinar) Como a Aula 11 se articula de forma concreta com o componente curricular de Língua Portuguesa?"
+    },
+    {
+      "numero": 9,
+      "texto": "(Análise Comparativa) Qual é a relação entre a Aula 10 (Dados e decisão) e a Aula 11 (AM supervisionado) no que diz respeito à qualidade dos dados?"
+    },
+    {
+      "numero": 10,
+      "texto": "(Preparação Pós-Aula) Qual pergunta-chave conecta o encerramento da Aula 11 ao tema da Aula 12?"
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "Função do rótulo: É a resposta correta (categoria ou gabarito) associada previamente a cada exemplo de treino, servindo de guia para o modelo aprender a classificar novos casos."
+    },
+    {
+      "numero": 2,
+      "texto": "Exemplo cotidiano: O filtro de e-mail (spam × não spam), treinado com milhares de mensagens já marcadas como spam ou não spam pelos usuários."
+    },
+    {
+      "numero": 3,
+      "texto": "Analogia da prova com gabarito: Porque, durante o treino, o modelo compara sua previsão com o rótulo correto (gabarito) e ajusta seus parâmetros internos quando erra, exatamente como quem confere respostas para aprender."
+    },
+    {
+      "numero": 4,
+      "texto": "Equívoco conceitual a evitar: Achar que o sistema descobre os nomes das categorias sozinho sem que nenhum ser humano tenha rotulado os exemplos previamente."
+    },
+    {
+      "numero": 5,
+      "texto": "Custo e cuidado humano: Rotular grandes bases exige tempo, trabalho humano e critérios consistentes. Se os rótulos estiverem errados ou inconsistentes, o modelo aprenderá padrões equivocados e cometerá erros nas previsões futuras."
+    },
+    {
+      "numero": 6,
+      "texto": "Aplicação escolar: É necessário reunir um conjunto de mensagens/dúvidas reais (ou simuladas) já rotuladas manualmente por humanos com as três categorias (\"Secretaria\", \"Biblioteca\" e \"Laboratório\") para servir de base de treino."
+    },
+    {
+      "numero": 7,
+      "texto": "Acessibilidade (DUA): Para não depender exclusivamente de percepção cromática, garantindo que estudantes com daltonismo ou baixa visão participem plenamente, além de assegurar funcionamento offline sem computadores."
+    },
+    {
+      "numero": 8,
+      "texto": "Integração com Língua Portuguesa: Ocorre por meio da definição precisa de categorias e rótulos semânticos, evitando nomes ambíguos que prejudicam a classificação."
+    },
+    {
+      "numero": 9,
+      "texto": "Conexão com a Aula 10: Na Aula 10 viu-se que dados incompletos ou desbalanceados distorcem decisões; na Aula 11, percebe-se que além da amostra completa, a qualidade e precisão dos rótulos humanos também determinam a qualidade do modelo."
+    },
+    {
+      "numero": 10,
+      "texto": "Ponte para a Aula 12: A pergunta \"E quando não temos rótulos prévios?\", que introduz o Aprendizado de Máquina não supervisionado (agrupamento por semelhança)."
+    }
+  ],
+  "autoavaliacao": [
+    "Consigo explicar o que é Aprendizado de Máquina supervisionado usando a ideia de exemplos com gabarito (rótulos)?",
+    "Entendo por que o sistema não \"descobre\" os nomes das categorias sozinho sem rotulagem humana prévia?",
+    "Consigo citar um exemplo real (como o filtro de spam) e explicar como ele usa rótulos de treino?",
+    "Reconheço que rotular dados envolve custo, tempo e cuidado humano para evitar erros e distorções?"
+  ],
+  "glossario": [
+    {
+      "termo": "Aprendizado de Máquina (AM)",
+      "definicao": "Subárea da Inteligência Artificial em que sistemas aprendem padrões a partir de exemplos e dados, ajustando-se por erro e acerto."
+    },
+    {
+      "termo": "AM Supervisionado",
+      "definicao": "Paradigma de treino que utiliza exemplos previamente rotulados (com gabarito) para aprender a classificar novos casos."
+    },
+    {
+      "termo": "AM Não Supervisionado",
+      "definicao": "Paradigma em que o sistema agrupa dados por semelhança sem receber rótulos prévios (tema da Aula 12)."
+    },
+    {
+      "termo": "Desenho Universal para a Aprendizagem (DUA)",
+      "definicao": "Abordagem pedagógica que prevê múltiplas formas de representação, participação e expressão, sem depender exclusivamente de cor ou de conexão à internet."
+    },
+    {
+      "termo": "Filtro de spam",
+      "definicao": "Aplicação clássica de AM supervisionado que classifica mensagens como desejadas ou indesejadas com base em exemplos rotulados anteriormente."
+    },
+    {
+      "termo": "Rótulo (de treino)",
+      "definicao": "Categoria ou resposta correta atribuída previamente a um exemplo de treinamento, funcionando como gabarito para o aprendizado supervisionado."
+    }
+  ],
+  "referencias": [
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Ensino Médio Integrado: Introdução à Inteligência Artificial. Versão 2.0. Coordenação do Curso Técnico, 09/12/2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Coordenação do Curso Técnico, 02/01/2027.",
+    "RUSSELL, Stuart; NORVIG, Peter. Inteligência Artificial. 4. ed. Rio de Janeiro: LTC/Elsevier, 2022.",
+    "TEIXEIRA, Adriano; MEDEIROS, Luciano. Inteligência Artificial: conceitos, fundamentos e aplicações. São Paulo: Érica, 2021."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 10,
+    "qtd_respostas": 10,
+    "alertas": []
+  }
+}

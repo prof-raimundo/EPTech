@@ -1,0 +1,470 @@
+{
+  "arquivo_origem": "31-guia-estudo-aula.docx",
+  "ordem": 31,
+  "slug": "aula-31",
+  "titulo": "Aula 31: Desenvolvimento Inicial do Projeto Integrador Social (Protótipo v1)",
+  "modulo": 4,
+  "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Componente / Curso": "Introdução à Inteligência Artificial — Técnico em Informática (Ensino Médio Integrado)",
+    "Módulo / Semana / Aula": "Módulo 4 • Semana 16 • Aula 31 (50 minutos)",
+    "Tema Central": "Construção da primeira versão verificável do protótipo ou guia do Projeto Integrador",
+    "Conhecimentos Prévios": "Canvas do Projeto Integrador aprovado na Aula 30 (escopo, papel da IA e cuidados éticos)",
+    "Produto Esperado": "Protótipo v1 verificável + registro específico da contribuição de cada integrante",
+    "Integração Curricular": "Língua Portuguesa (clareza comunicativa e adequação ao público escolar/comunitário)"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Do Papel ao Artefato Tangível: Por Que Construir um Protótipo v1"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Do Papel ao Artefato Tangível: Por Que Construir um Protótipo v1",
+      "texto": "Na Aula 30, sua equipe preencheu e validou o Canvas enxuto do Projeto Integrador Social, definindo o problema escolar ou comunitário, o papel proporcional da Inteligência Artificial (IA), as ferramentas gratuitas ou métodos offline e os cuidados éticos com privacidade. Nesta Aula 31, o desafio muda de patamar: tirar a ideia do plano e construir a primeira versão verificável — chamada de Protótipo v1 — em uma oficina prática de 50 minutos."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Do Papel ao Artefato Tangível: Por Que Construir um Protótipo v1",
+      "texto": "Um protótipo inicial não precisa estar acabado nem visualmente perfeito, mas precisa ser tangível o suficiente para que colegas e professores consigam lê-lo, testá-lo e apontar melhorias na Aula 32. Mais importante ainda: todo conteúdo gerado com apoio de ferramentas de IA deve passar por revisão crítica humana antes de integrar a versão v1."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Do Papel ao Artefato Tangível: Por Que Construir um Protótipo v1",
+      "conteudo": "SITUAÇÃO-PROBLEMA ORIENTADORA Sua equipe precisa transformar o Canvas aprovado na Aula 30 em uma primeira versão funcional (guia, cartilha, fluxo ou classificador visual) em apenas 32 minutos de oficina prática. Desafio central: Como construir um Protótipo v1 completo o bastante para ser testado na próxima aula sem copiar textos automáticos sem revisão e sem apagar a contribuição individual de cada integrante?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. O Que Você Vai Dominar Nesta Aula"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. O Que Você Vai Dominar Nesta Aula",
+      "texto": "Ao concluir a Aula 31, você deverá ser capaz de demonstrar três desempenhos observáveis que conectam o planejamento do Canvas à etapa de testes:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. O Que Você Vai Dominar Nesta Aula",
+      "texto": "Construir o Protótipo v1: produzir a primeira versão verificável do protótipo ou guia educativo do Projeto Integrador Social."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. O Que Você Vai Dominar Nesta Aula",
+      "texto": "Aplicar revisão crítica humana: verificar fatos, clareza comunicativa, ausência de dados sensíveis e adequação ao público em todo conteúdo produzido."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. O Que Você Vai Dominar Nesta Aula",
+      "texto": "Registrar autoria individual: documentar exatamente qual parte do artefato foi produzida ou revisada por cada estudante da equipe."
+    },
+    {
+      "tipo": "box",
+      "variante": "conceito-chave",
+      "rotulo": "CONCEITO-CHAVE",
+      "secao": "2. O Que Você Vai Dominar Nesta Aula",
+      "conteudo": "CONHECIMENTOS PRÉVIOS NECESSÁRIOS (RETOMADA DA AULA 30) Antes de iniciar a oficina, confira se a equipe tem em mãos o Canvas aprovado contendo: (1) problema delimitado; (2) público afetado; (3) função exata da IA (ou decisão de não usar IA em partes manuais); (4) ferramenta gratuita ou recurso offline escolhido; e (5) divisão de responsabilidades individuais."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Mapa Conceitual: A Arquitetura do Protótipo v1 Verificável"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Mapa Conceitual: A Arquitetura do Protótipo v1 Verificável",
+      "texto": "A construção da versão inicial articula quatro pilares interdependentes que impedem que o projeto se torne apenas uma cópia rápida de respostas automáticas."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "3. Mapa Conceitual: A Arquitetura do Protótipo v1 Verificável",
+      "conteudo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — MAPA CONCEITUAL DA AULA 31 Título visual: Mapa Conceitual: Como Nasce um Protótipo v1 Verificável. Nó central: PROTÓTIPO v1 VERIFICÁVEL (Artefato tangível pronto para receber testes na Aula 32). Ramo 1 — Origem no Canvas (à esquerda): Conecta o nó central ao 'Canvas Aprovado (Aula 30)', destacando que toda tela, página ou classe do protótipo deve responder ao problema escolar/comunitário escolhido e evitar coleta de dados pessoais sensíveis (LGPD). Ramo 2 — Construção Modular (acima): Desdobra-se em 'Estrutura Básica' (título, objetivo, passos ou classes) e 'Suporte Flexível' (editor digital, Teachable Machine ou versão física em cartolina/fichário para contingência offline). Ramo 3 — Filtro de Revisão Humana (à direita): Atua como barreira obrigatória entre qualquer rascunho de IA e o artefato final, exigindo checagem de erros factuais, remoção de clichês genéricos, verificação de fontes e adequação da linguagem ao público. Ramo 4 — Autoria e Continuidade (abaixo): Liga o Protótipo v1 ao 'Registro de Contribuição Individual' (quem fez e revisou o quê) e à 'Lista de Pontos a Testar' que alimentará a oficina de testes da Aula 32. Síntese de leitura: O mapa demonstra que um Protótipo v1 só é considerado pronto quando une materialidade (existe como objeto testável), revisão humana (não é cópia bruta) e rastreabilidade de autoria."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Roteiro Cronológico da Aula (50 Minutos)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Roteiro Cronológico da Aula (50 Minutos)",
+      "texto": "A maior parte do tempo desta aula é dedicada à oficina prática em equipe. Acompanhe a divisão dos 50 minutos para não deixar o fechamento e o registro de autoria para depois."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "4. Roteiro Cronológico da Aula (50 Minutos)",
+      "legenda": "Quadro 2 — Distribuição temporal e ações previstas na Aula 31 (Total: 50 min)",
+      "cabecalho": [
+        "Tempo",
+        "Etapa / Ação do Professor",
+        "Ação dos Estudantes",
+        "Estratégia / Recurso",
+        "Resultado Esperado"
+      ],
+      "linhas": [
+        [
+          "8 min",
+          "Briefing inicial: reforça metas da oficina, foco no essencial do Canvas e cuidado rigoroso com autoria.",
+          "Organizam as equipes, resgatam o Canvas e distribuem tarefas da produção.",
+          "Briefing / Canvas da Aula 30",
+          "Equipe alinhada e papéis confirmados."
+        ],
+        [
+          "32 min",
+          "Mediação da oficina: acompanha o desenvolvimento, lembra a revisão crítica e evita dispersão.",
+          "Produzem guia, cartilha, fluxo ou modelo visual, revisando cada trecho antes de consolidar.",
+          "Oficina prática / Computadores ou papel",
+          "Versão inicial (v1) estruturada e revisada."
+        ],
+        [
+          "10 min",
+          "Fechamento: confere o avanço real de cada grupo e orienta a preparação dos testes da Aula 32.",
+          "Salvam o Protótipo v1, registram contribuições individuais e listam pontos a testar.",
+          "Fechamento / Ficha do Protótipo v1",
+          "Protótipo v1 salvo e lista de testes pronta."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Roteiro Cronológico da Aula (50 Minutos)",
+      "texto": "Fonte: Elaboração própria, conforme Planejamento Detalhado da Aula 31 (Currículo de Introdução à IA, v2.0)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Desenvolvimento Conceitual: Como Produzir um Protótipo v1 com Qualidade"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.1. O que significa 'primeira versão verificável' (Protótipo v1)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento Conceitual: Como Produzir um Protótipo v1 com Qualidade",
+      "texto": "Protótipo v1 é a primeira materialização concreta da solução planejada no Canvas. Ele não é um rascunho solto de ideias nem o produto definitivo que será exposto na mostra final. Sua função pedagógica é tornar a proposta visível para que outras pessoas — colegas de outra equipe ou usuários simulados — possam testar se o material funciona, se a linguagem está clara e se há falhas de viés ou acessibilidade."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento Conceitual: Como Produzir um Protótipo v1 com Qualidade",
+      "texto": "Dependendo do problema escolhido pela equipe, o Protótipo v1 pode assumir diferentes formatos: uma cartilha educativa com orientações passo a passo, um guia de checagem de desinformação, um fluxograma de encaminhamento escolar ou um classificador visual simples de objetos/resíduos com 2 ou 3 classes."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "5. Desenvolvimento Conceitual: Como Produzir um Protótipo v1 com Qualidade",
+      "conteudo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — INFOGRÁFICO: CICLO DE PRODUÇÃO DO PROTÓTIPO v1 Título visual: 4 Passos para Construir seu Protótipo v1 em 32 Minutos. Passo 1 — Esqueleto (8 min): Representado por um ícone de grade estrutural. A equipe define as seções mínimas do guia ou as classes do modelo visual conforme o Canvas, sem perder tempo com decoração. Passo 2 — Produção Assistida ou Manual (12 min): Representado por um lápis e um teclado lado a lado. Cada integrante produz sua parte usando fontes confiáveis, exemplos locais da escola/bairro e, quando previsto no Canvas, apoio de ferramenta gratuita. Passo 3 — Revisão Crítica Humana (7 min): Representado por uma lupa sobre um documento. A equipe lê todo o conteúdo em voz alta ou em dupla para cortar generalizações, corrigir erros factuais e verificar privacidade e acessibilidade. Passo 4 — Empacotamento e Registro (5 min): Representado por uma pasta rotulada 'v1' e uma lista de verificação. O grupo salva o arquivo (ou organiza o fichário físico), assina quem fez o quê e anota 3 pontos para testar na Aula 32. Mensagem de rodapé do infográfico: Qualidade na v1 não é estética perfeita; é clareza, veracidade e capacidade de ser testada."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.2. Revisão crítica humana e adequação ao público (Integração com Língua Portuguesa)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento Conceitual: Como Produzir um Protótipo v1 com Qualidade",
+      "texto": "Quando uma equipe utiliza um modelo de linguagem para gerar sugestões de texto ou roteiros, o resultado costuma vir com frases genéricas, tom impessoal ou dados inventados. Publicar esse material sem revisão viola o princípio de autoria e compromete a utilidade do projeto. Em articulação direta com Língua Portuguesa, revisar criticamente significa adaptar o vocabulário ao público escolar ou comunitário, garantir coesão entre títulos e instruções e confirmar que toda informação técnica tem base verificável."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "5. Desenvolvimento Conceitual: Como Produzir um Protótipo v1 com Qualidade",
+      "conteudo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — ILUSTRAÇÃO COMPARATIVA Título visual: Protótipo v1 Frágil versus Protótipo v1 Verificável. Painel Esquerdo — Protótipo v1 Frágil (Sinalizado com ícone de alerta): Mostra uma folha impressa com texto corrido copiado diretamente de chat automático, contendo frase vaga ('A tecnologia sempre resolve todos os problemas da sociedade'), fonte minúscula de difícil leitura, imagem sem legenda e nenhum nome de integrante responsável. Painel Direito — Protótipo v1 Verificável (Sinalizado com ícone de verificação): Mostra uma cartilha organizada em blocos curtos com título informativo, instrução passo a passo adaptada à realidade da escola, alto contraste e fonte legível (DUA), fonte citada ao final, ausência de dados pessoais e um quadro de rodapé indicando o nome e a entrega específica de cada estudante. Conclusão visual: A diferença entre os dois painéis não está no uso de software caro, mas no trabalho humano de edição, contextualização e responsabilidade."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.3. Equívocos conceituais a evitar e proteção de dados"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento Conceitual: Como Produzir um Protótipo v1 com Qualidade",
+      "texto": "Durante a oficina de desenvolvimento inicial, dois erros comprometem diretamente a nota na rubrica do Projeto Integrador e precisam ser evitados desde o primeiro minuto:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento Conceitual: Como Produzir um Protótipo v1 com Qualidade",
+      "texto": "Copiar sem revisar: colar textos ou imagens gerados por IA diretamente no protótipo sem verificar fatos, corrigir estereótipos ou adaptar ao contexto local."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento Conceitual: Como Produzir um Protótipo v1 com Qualidade",
+      "texto": "Esquecer a autoria individual: entregar um arquivo coletivo sem registrar o que cada integrante pesquisou, redigiu, treinou ou revisou."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento Conceitual: Como Produzir um Protótipo v1 com Qualidade",
+      "texto": "Expor dados sensíveis: incluir fotos de rostos sem autorização, nomes reais de estudantes em exemplos negativos ou dados pessoais em ferramentas online externas."
+    },
+    {
+      "tipo": "box",
+      "variante": "atencao",
+      "rotulo": "ATENÇÃO",
+      "secao": "5. Desenvolvimento Conceitual: Como Produzir um Protótipo v1 com Qualidade",
+      "conteudo": "ATENÇÃO — ÉTICA, LGPD E ACESSIBILIDADE NA VERSÃO v1 Proibido inserir dados pessoais reais, senhas ou documentos escolares em ferramentas gratuitas de IA na internet. Utilize apenas dados públicos, fictícios ou anonimizados. Desenho Universal para a Aprendizagem (DUA): Garanta fonte legível, alto contraste entre texto e fundo e não dependa exclusivamente de cores (como 'clique no botão verde') para dar instruções — combine cor com texto ou símbolo."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Exemplos Comentados de Protótipo v1"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Exemplos Comentados de Protótipo v1",
+      "texto": "Os dois exemplos previstos no currículo ilustram como equipes diferentes transformam o Canvas em uma versão v1 verificável dentro do tempo da aula."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "6. Exemplos Comentados de Protótipo v1",
+      "legenda": "Quadro 3 — Comparação comentada de dois modelos de Protótipo v1",
+      "cabecalho": [
+        "Aspecto do Protótipo v1",
+        "Exemplo A: Cartilha Anti-Desinformação",
+        "Exemplo B: Classificador Visual de Recicláveis"
+      ],
+      "linhas": [
+        [
+          "Problema local",
+          "Circulação de notícias falsas sobre prazos e editais no grupo da escola.",
+          "Descarte incorreto de plástico, papel e metal nos coletores do pátio."
+        ],
+        [
+          "O que é a v1",
+          "Cartilha de 2 páginas com 4 passos de checagem e 2 exemplos comentados.",
+          "Modelo no Teachable Machine (ou cartões rotulados) com 3 classes balanceadas."
+        ],
+        [
+          "Revisão humana aplicada",
+          "Equipe cortou jargões vagos do rascunho e inseriu links/órgãos oficiais da escola.",
+          "Equipe variou iluminação e fundo das fotos para o modelo não decorar a mesa."
+        ],
+        [
+          "O que testar na Aula 32",
+          "Se um colega de outra turma entende os 4 passos sem ajuda oral.",
+          "Testar 6 resíduos inéditos fora do treino e medir taxa de acerto (%)."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Exemplos Comentados de Protótipo v1",
+      "texto": "Fonte: Elaboração própria, com base nos exemplos curriculares da Aula 31."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Atividade Prática Guiada: Oficina de Construção da v1"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Oficina de Construção da v1",
+      "texto": "Siga os três procedimentos abaixo durante os 32 minutos de oficina e utilize os quadros de registro ao final para garantir que sua equipe entregue uma v1 pronta para a Aula 32."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Oficina de Construção da v1",
+      "texto": "Procedimento 1 — Construir a estrutura: abra o editor de texto/apresentação, o Teachable Machine ou organize a cartolina/fichário (no modo offline). Crie primeiro o esqueleto completo definido no Canvas."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Oficina de Construção da v1",
+      "texto": "Procedimento 2 — Revisar o conteúdo: para cada bloco escrito ou exemplo coletado, aplique a checagem humana: há erro factual? há clichê genérico? a linguagem serve ao público da escola? há algum dado pessoal exposto?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Oficina de Construção da v1",
+      "texto": "Procedimento 3 — Registrar a versão v1: salve o arquivo com nome claro (ex.: projeto-v1), preencha a ficha de autoria individual abaixo e liste pelo menos 3 pontos que precisam de teste na Aula 32."
+    },
+    {
+      "tipo": "box",
+      "variante": "acessibilidade-dua",
+      "rotulo": "ACESSIBILIDADE E ALTERNATIVA OFFLINE (DUA)",
+      "secao": "7. Atividade Prática Guiada: Oficina de Construção da v1",
+      "conteudo": "ALTERNATIVA OFFLINE E ACESSIBILIDADE (DUA) Se a escola estiver sem internet ou sem computadores disponíveis, construa o Protótipo v1 em cartolina, papel pautado ou fichário físico organizado por abas (capa, passos da solução, exemplos e cuidados éticos). Estudantes podem contribuir escrevendo textos curtos, desenhando diagramas de fluxo, organizando cartões de exemplo ou revisando oralmente a clareza das instruções."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "7. Atividade Prática Guiada: Oficina de Construção da v1",
+      "legenda": "Quadro 4 — Ficha de Registro de Autoria Individual e Pontos a Testar (Protótipo v1)",
+      "cabecalho": [
+        "Integrante da Equipe",
+        "Entrega Específica na v1 (O que produziu)",
+        "Decisão Revisada (O que corrigiu/melhorou)",
+        "Assinatura / Data"
+      ],
+      "linhas": [
+        [
+          "1.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "4.",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Oficina de Construção da v1",
+      "texto": "Fonte: Elaboração própria, alinhada à exigência de registro individual do Projeto Integrador (Currículo v2.0)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "8. Estudo de Caso: O Guia Escolar Que Parecia Pronto"
+    },
+    {
+      "tipo": "box",
+      "variante": "estudo-caso",
+      "rotulo": "ESTUDO DE CASO / EXEMPLO",
+      "secao": "8. Estudo de Caso: O Guia Escolar Que Parecia Pronto",
+      "conteudo": "CENÁRIO SIMULADO PARA ANÁLISE CRÍTICA Contexto: Uma equipe do 2º ano do Técnico em Informática decidiu criar um guia rápido para ajudar estudantes novatos a identificar golpes em mensagens de celular. Na Aula 31, o grupo pediu a um chatbot gratuito que escrevesse '5 dicas contra golpes digitais', copiou a resposta inteira para um documento, colocou uma capa colorida com texto amarelo claro sobre fundo branco e entregou como Protótipo v1. O que aconteceu na revisão: Ao ler o arquivo, o professor notou três problemas: (1) o texto citava leis e canais de denúncia de outro país; (2) as instruções dependiam da frase 'observe o selo verde' sem texto alternativo; e (3) nenhum integrante sabia dizer quem havia checado as informações. Perguntas orientadoras: 1. Por que esse arquivo ainda não pode ser considerado um Protótipo v1 verificável? 2. Quais duas correções imediatas de revisão humana e acessibilidade (DUA) a equipe precisa aplicar antes da Aula 32?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Estudo de Caso: O Guia Escolar Que Parecia Pronto",
+      "texto": "Solução comentada: (1) O arquivo não é verificável porque reproduz saída bruta de IA com erro contextual (leis de outro país) e sem registro de autoria ou checagem. (2) A equipe deve substituir os canais estrangeiros por orientações reais da escola/legislação brasileira (LGPD/canais locais), trocar o texto amarelo claro por alto contraste escuro e não depender apenas da cor verde nas instruções, além de assinar quem revisou cada dica."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "10. Síntese Visual e Autoavaliação"
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "10. Síntese Visual e Autoavaliação",
+      "conteudo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — FLUXOGRAMA DE CONTINUIDADE Título visual: Fluxograma: Do Canvas (Aula 30) aos Testes (Aula 32). Bloco 1 (Entrada): Canvas Aprovado (Aula 30) entrega escopo, ferramenta gratuita/offline e divisão de papéis. Bloco 2 (Processo — Aula 31): Oficina de Protótipo v1 -> Construção da estrutura básica -> Revisão crítica humana (fatos, clareza, LGPD, DUA). Bloco 3 (Ponto de Decisão): Pergunta de verificação: 'O artefato está completo o bastante para alguém testar e cada integrante assinou sua parte?' Se NÃO, ajustar antes de encerrar a aula; se SIM, avançar. Bloco 4 (Saída): Protótipo v1 salvo + Lista de Pontos a Testar -> Próxima parada: Aula 32 (Testes e ajustes para gerar o Protótipo v2)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Síntese Visual e Autoavaliação",
+      "texto": "Fonte: Elaboração própria, alinhada à Seção 21 das Diretrizes Institucionais EPT."
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "[Tipo A — Fixação] O que caracteriza o Protótipo v1 no desenvolvimento do Projeto Integrador Social? a) Um texto teórico longo sem necessidade de testes. b) A primeira versão tangível e verificável da solução prevista no Canvas, pronta para ser testada. c) A apresentação final na mostra da escola. d) Um código complexo exclusivo da disciplina de IA Aplicada."
+    },
+    {
+      "numero": 2,
+      "texto": "[Tipo B — Compreensão] Por que o Planejamento da Aula 31 proíbe copiar textos gerados por IA sem revisão humana na construção da v1?"
+    },
+    {
+      "numero": 3,
+      "texto": "[Tipo C — Aplicação] Sua equipe está montando um classificador visual v1 de objetos escolares no Teachable Machine (ou em cartões). Cite dois cuidados práticos ao montar os exemplos da v1 para evitar que o modelo falhe nos testes da Aula 32."
+    },
+    {
+      "numero": 4,
+      "texto": "[Tipo D — Análise] Compare duas entregas de Protótipo v1: a Equipe X entregou 10 páginas geradas por IA sem fontes nem assinatura individual; a Equipe Y entregou 2 páginas revisadas, com exemplos da própria escola, fontes verificáveis e registro do papel de cada membro. Qual equipe atende aos critérios da Aula 31 e por quê?"
+    },
+    {
+      "numero": 5,
+      "texto": "[Tipo E — Projeto] Liste 3 perguntas concretas que sua equipe aplicará na Aula 32 para testar se o Protótipo v1 funciona bem para colegas de outra turma."
+    },
+    {
+      "numero": 6,
+      "texto": "[Tipo F — Integração Interdisciplinar] Explique como a revisão crítica em Língua Portuguesa se conecta à ética em IA durante a construção do Protótipo v1."
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "Alternativa b: O Protótipo v1 concretiza o Canvas em um artefato inicial testável, que será avaliado e ajustado na Aula 32."
+    },
+    {
+      "numero": 2,
+      "texto": "Resposta esperada: Porque modelos generativos produzem erros factuais, generalizações e informações fora do contexto local; a revisão humana garante precisão, autoria e adequação ao público."
+    },
+    {
+      "numero": 3,
+      "texto": "Resposta esperada: Manter quantidade equilibrada de exemplos entre as classes e variar ângulos, fundos e iluminação (ou características nos cartões) para que o modelo não aprenda apenas o fundo da mesa."
+    },
+    {
+      "numero": 4,
+      "texto": "Resposta esperada: A Equipe Y. Quantidade de páginas sem revisão e sem registro de autoria descumpre os critérios da oficina; a v1 exige foco no essencial, validação humana e rastreabilidade individual."
+    },
+    {
+      "numero": 5,
+      "texto": "Resposta esperada: Exemplos: (a) Um colega de fora entende as instruções sem ajuda? (b) Há alguma informação confusa ou sem fonte? (c) O material é legível em contraste e sem depender só de cor?"
+    },
+    {
+      "numero": 6,
+      "texto": "Resposta esperada: A revisão textual garante clareza, coesão e precisão de sentido para o público real, evitando que erros ou vieses gerados automaticamente sejam repassados à comunidade como verdade."
+    }
+  ],
+  "autoavaliacao": [
+    "Consigo transformar o plano do Canvas em uma primeira versão testável (v1).",
+    "Revisei criticamente o conteúdo em busca de erros, clichês e dados sensíveis.",
+    "Registrei claramente minha contribuição individual na equipe.",
+    "Listei critérios concretos para testar a v1 na Aula 32."
+  ],
+  "glossario": [
+    {
+      "termo": "Protótipo v1",
+      "definicao": "Primeira versão tangível e verificável de um guia, fluxo ou modelo, construída para passar por testes reais antes da versão final."
+    },
+    {
+      "termo": "Revisão crítica humana",
+      "definicao": "Leitura e checagem ativa feita por pessoas para corrigir erros factuais, generalizações, vieses e problemas de clareza em saídas de IA."
+    },
+    {
+      "termo": "Autoria individual",
+      "definicao": "Registro explícito do que cada integrante da equipe produziu, pesquisou ou revisou em um trabalho colaborativo."
+    },
+    {
+      "termo": "DUA (Desenho Universal para a Aprendizagem)",
+      "definicao": "Princípio pedagógico e editorial que garante múltiplas formas de acesso, compreensão e participação, incluindo alternativas offline e alto contraste."
+    }
+  ],
+  "referencias": [
+    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo da Disciplina — Introdução à Inteligência Artificial (v2.0). Ceará, 2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Ceará, 2027.",
+    "RUSSELL, Stuart; NORVIG, Peter. Inteligência Artificial. 4. ed. Rio de Janeiro: LTC/Elsevier, 2022.",
+    "TEIXEIRA, Adriano; MEDEIROS, Luciano. Inteligência Artificial: conceitos, fundamentos e aplicações. São Paulo: Érica, 2021."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 6,
+    "qtd_respostas": 6,
+    "alertas": []
+  }
+}

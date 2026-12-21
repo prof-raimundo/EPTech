@@ -1,0 +1,623 @@
+{
+  "arquivo_origem": "34-guia-estudo-aula.docx",
+  "ordem": 34,
+  "slug": "aula-34",
+  "titulo": "Aula 34: Finalização",
+  "modulo": 4,
+  "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Componente / Eixo": "Introdução à Inteligência Artificial — Eixo Informação e Comunicação",
+    "Módulo e Semana": "Módulo 4 (Experimentação Crítica e Projeto Integrador Social) • Semana 17",
+    "Aula e Duração": "Aula 34 de 40 — 50 minutos",
+    "Tema Central": "Conferência final de coerência, fontes verificáveis, ausência de dados sensíveis e autoria",
+    "Conhecimentos Prévios": "Protótipo v2 e log de ajustes (Aula 32) e Roteiro de apresentação (Aula 33)",
+    "Produto Esperado": "Pacote final validado, ético e com registro individual de autoria assinado",
+    "Integração Curricular": "Língua Portuguesa: revisão final de ortografia e normalização de fontes"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Por Que Revisar Tudo Antes do Ensaio? Coerência, Fontes e Privacidade"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Por Que Revisar Tudo Antes do Ensaio? Coerência, Fontes e Privacidade",
+      "texto": "Um protótipo bem-intencionado perde credibilidade técnica e ética quando apresenta uma única imagem sem crédito, uma fonte inventada por ferramenta generativa ou um dado pessoal exposto sem autorização. Na Aula 34, sua equipe realiza a auditoria final do Projeto Integrador Social antes de iniciar o ensaio cronometrado da Aula 35."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Por Que Revisar Tudo Antes do Ensaio? Coerência, Fontes e Privacidade",
+      "texto": "Nas aulas anteriores, vocês definiram o problema escolar ou comunitário (Aula 29), planejaram o escopo no Canvas (Aula 30), construíram o Protótipo v1 (Aula 31), aplicaram testes gerando o Protótipo v2 (Aula 32) e organizaram o roteiro de fala da equipe (Aula 33). Agora é o momento de fechar o pacote de entrega com rigor editorial, ético e documental."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Por Que Revisar Tudo Antes do Ensaio? Coerência, Fontes e Privacidade",
+      "conteudo": "[DESAFIO DE SALA] Situação-Problema: O Pacote Está Pronto Para a Banca? Imagine que sua equipe produziu uma cartilha educativa sobre checagem de notícias falsas ou um classificador visual de materiais recicláveis. Faltam apenas uma semana para a mostra e o ensaio cronometrado começa na próxima aula. Questão orientadora: Se um avaliador ou visitante da comunidade abrir seu pacote hoje, ele conseguirá comprovar que o protótipo responde ao problema inicial, que todas as fontes e imagens são reais e autorizadas, que nenhum dado pessoal foi exposto e que cada integrante sabe exatamente o que produziu e revisou?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. O Que Você Vai Conquistar Nesta Aula e O Que Precisa Retomar"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. O Que Você Vai Conquistar Nesta Aula e O Que Precisa Retomar",
+      "texto": "Ao final dos 50 minutos da Aula 34, você deverá demonstrar três entregas verificáveis no pacote final da equipe:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. O Que Você Vai Conquistar Nesta Aula e O Que Precisa Retomar",
+      "texto": "Conferir coerência interna: alinhar problema escolar ou comunitário, Protótipo v2 e roteiro de apresentação da Aula 33, eliminando contradições ou promessas não cumpridas."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. O Que Você Vai Conquistar Nesta Aula e O Que Precisa Retomar",
+      "texto": "Verificar fontes e privacidade: comprovar que todas as informações e imagens têm fonte real e verificável, garantindo ausência absoluta de dados pessoais ou sensíveis."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. O Que Você Vai Conquistar Nesta Aula e O Que Precisa Retomar",
+      "texto": "Assinar o registro individual de contribuição: formalizar por escrito qual foi sua entrega específica, qual saída de IA você revisou ou corrigiu e qual será sua fala de 1 minuto na banca."
+    },
+    {
+      "tipo": "box",
+      "variante": "conceito-chave",
+      "rotulo": "CONCEITO-CHAVE",
+      "secao": "2. O Que Você Vai Conquistar Nesta Aula e O Que Precisa Retomar",
+      "conteudo": "[CONHECIMENTOS PRÉVIOS] Check Rápido: O Que Trazer Para a Auditoria de Hoje 1. Protótipo v2 e Log de Ajustes (Aula 32): versão atualizada do guia, cartilha, fluxo ou classificador visual com registro dos testes e correções aplicadas. 2. Roteiro de Apresentação (Aula 33): sequência dos 4 blocos (problema, uso da IA, testes e ética) com a divisão das falas individuais. 3. Critérios de LGPD e Ética (Módulo 3): regra de finalidade e minimização da Lei nº 13.709/2018 e proibição de citar ferramentas de IA como fonte bibliográfica (Diretrizes EPT, Seção 31.3)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Roteiro Cronológico da Aula (50 Minutos)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Roteiro Cronológico da Aula (50 Minutos)",
+      "texto": "A aula é estruturada em três etapas encadeadas, concentrando 27 minutos na auditoria prática dos entregáveis para que nenhuma equipe avance ao ensaio com pendências éticas ou documentais."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "3. Roteiro Cronológico da Aula (50 Minutos)",
+      "legenda": "Tabela 2 — Distribuição do Tempo, Ações e Entregas da Aula 34",
+      "cabecalho": [
+        "Tempo",
+        "Etapa e Ação Docente",
+        "Ação dos Estudantes",
+        "Estratégia e Recurso",
+        "Resultado Esperado"
+      ],
+      "linhas": [
+        [
+          "8 min",
+          "Briefing: apresenta o checklist de finalização (fontes, ética e autoria).",
+          "Conferem os itens do checklist e organizam o material da equipe.",
+          "Briefing orientado • Checklist impresso ou digital.",
+          "Critérios de auditoria compreendidos por toda a equipe."
+        ],
+        [
+          "27 min",
+          "Auditoria final: orienta o fechamento dos entregáveis, revisão de fontes e privacidade.",
+          "Revisam coerência, verificam fontes e imagens, removem dados sensíveis e assinam o registro individual.",
+          "Auditoria final • Protótipo v2, roteiro, fichas e pasta física/digital.",
+          "Entregáveis revisados e registro individual assinado."
+        ],
+        [
+          "15 min",
+          "Validação: confere os pacotes finais das equipes e libera para o ensaio.",
+          "Entregam o pacote final conferido e registram eventuais ajustes imediatos.",
+          "Validação docente • Checklist de entrega.",
+          "Pacote final validado e pronto para o ensaio da Aula 35."
+        ]
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Arquitetura da Finalização: Mapa Conceitual e Os 4 Pilares"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Arquitetura da Finalização: Mapa Conceitual e Os 4 Pilares",
+      "texto": "O mapa conceitual abaixo organiza as conexões entre os quatro eixos que sustentam a finalização do Projeto Integrador Social, garantindo leitura acessível sem depender de diagramas gráficos fechados."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. Arquitetura da Finalização: Mapa Conceitual e Os 4 Pilares",
+      "titulo": "[MAPA CONCEITUAL (DESCRIÇÃO TEXTUAL DETALHADA)] Figura 1 — Relações Entre Coerência, Fontes, Privacidade e Autoria no Pacote Final",
+      "detalhes": [
+        "Contexto pedagógico: Introduzir a visão integrada da Aula 34 antes do detalhamento técnico de cada etapa de conferência.",
+        "Estrutura espacial e leitura: Diagrama hierárquico de cima para baixo em três níveis, com blocos conectados por setas rotuladas.",
+        "Nível 1 (Núcleo central no topo): Caixa principal intitulada 'PACOTE FINAL DO PROJETO INTEGRADOR (AULA 34)'.",
+        "Nível 2 (Quatro ramos paralelos ligados ao núcleo): Ramo A ('Coerência Interna') -> liga-se pela seta 'alinha' a Problema, Protótipo v2 e Roteiro. Ramo B ('Fontes e Licenças') -> liga-se pela seta 'comprova' a Referências Reais e Créditos de Imagem. Ramo C ('Privacidade e LGPD') -> liga-se pela seta 'protege' a Dados Anonimizados e Zero Rostos sem Autorização. Ramo D ('Autoria Individual') -> liga-se pela seta 'responsabiliza' a Entrega Assinada e Fala de 1 Minuto.",
+        "Nível 3 (Convergência na base): Todas as quatro linhas convergem para a caixa de saída na base: 'LIBERAÇÃO PARA O ENSAIO CRONOMETRADO (AULA 35)', condicionada ao selo 'Sem pendências críticas'.",
+        "Fonte: Elaboração própria, com base no Currículo da Disciplina (Aula 34) e Diretrizes EPT (Seções 30, 31 e 40)."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Desenvolvimento Conceitual: Os Quatro Eixos da Auditoria Final"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento Conceitual: Os Quatro Eixos da Auditoria Final",
+      "texto": "Finalizar um projeto não significa apenas melhorar a aparência dos slides ou da cartilha. Conforme o planejamento curricular da Aula 34 e as Diretrizes Institucionais EPT, a auditoria final verifica quatro dimensões obrigatórias que sustentam a integridade acadêmica e ética do trabalho."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "5. Desenvolvimento Conceitual: Os Quatro Eixos da Auditoria Final",
+      "titulo": "[INFOGRÁFICO 1 (DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA)] Figura 2 — Os 4 Pilares da Auditoria Final do Pacote Integrador",
+      "detalhes": [
+        "Contexto pedagógico: Guiar a equipe durante os 27 minutos da Etapa 2 para que cada integrante saiba exatamente o que inspecionar em cada eixo.",
+        "Layout e organização visual: Painel horizontal dividido em quatro colunas verticais numeradas de 1 a 4, da esquerda para a direita, com ícones textuais de inspeção no topo de cada coluna e um selo de verificação na base.",
+        "Coluna 1 — Pilar 1: Coerência Problema ↔ Protótipo ↔ Roteiro: Pergunta-chave: 'O que prometemos resolver bate com o que construímos e com o que vamos falar?' Verifica se o problema local da Aula 29, os ajustes do Protótipo v2 da Aula 32 e os 4 blocos do Roteiro da Aula 33 contam a mesma história sem exageros.",
+        "Coluna 2 — Pilar 2: Fontes Verificáveis e Créditos: Pergunta-chave: 'Toda afirmação, dado e imagem tem origem real e checada?' Exige autor, título, instituição ou link verificado; proíbe usar ferramenta de IA como fonte bibliográfica isolada.",
+        "Coluna 3 — Pilar 3: Privacidade e Dados Sensíveis (LGPD): Pergunta-chave: 'Há algum dado pessoal, nome real de estudante ou rosto não autorizado?' Exige uso exclusivo de dados públicos, fictícios ou anonimizados, além de capturas de tela limpas.",
+        "Coluna 4 — Pilar 4: Autoria e Contribuição Individual: Pergunta-chave: 'Cada membro sabe explicar o que fez e o que revisou?' Exige registro curto assinado com a entrega individual, uma decisão revisada sobre saída de IA e a fala de 1 minuto.",
+        "Fonte: Elaboração própria, alinhada às Diretrizes EPT (Seções 30–31) e Currículo da Disciplina (Aulas 34 e 38)."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.1. Coerência Entre Problema, Protótipo v2 e Roteiro"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento Conceitual: Os Quatro Eixos da Auditoria Final",
+      "texto": "A coerência interna garante que o produto final responda exatamente ao recorte definido pela equipe. Muitas equipes começam investigando um problema simples da escola, mas, na hora de escrever o roteiro de apresentação, exageram o alcance da solução ou prometem resultados que o Protótipo v2 não testou."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento Conceitual: Os Quatro Eixos da Auditoria Final",
+      "texto": "Para auditar a coerência, compare três documentos lado a lado: o Canvas (Aula 30), o Protótipo v2 com seu log de ajustes (Aula 32) e o Roteiro de Apresentação (Aula 33). Se o roteiro afirma que o protótipo resolveu um problema de acessibilidade, o Protótipo v2 precisa conter evidência concreta desse cuidado — como fonte legível, alto contraste e descrição textual."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.2. Fontes Verificáveis, Imagens e Limite de Uso da IA"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento Conceitual: Os Quatro Eixos da Auditoria Final",
+      "texto": "Rigor editorial e ético exige conferir referências reais para cada dado, definição, estatística ou imagem utilizada no projeto. Pelas Diretrizes Institucionais EPT (Seção 31.3), ferramentas de Inteligência Artificial não constituem fonte bibliográfica por si sós: se um rascunho de IA trouxe um dado ou afirmação, a equipe precisa localizar a fonte original confiável (documento oficial, norma técnica, livro ou instituição reconhecida) ou remover a informação."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento Conceitual: Os Quatro Eixos da Auditoria Final",
+      "texto": "No caso de imagens, ilustrações ou capturas de tela, toda peça visual precisa indicar autoria ou origem e licença de uso. Se a equipe produziu o esboço ou fotografia própria sem expor pessoas, registra-se como 'Elaboração própria'; se usou recurso de terceiros, registra-se o autor, o título e a licença."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.3. Privacidade, Proteção de Dados e Ausência de Dados Sensíveis"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento Conceitual: Os Quatro Eixos da Auditoria Final",
+      "texto": "Conforme a Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018) e o Plano do Projeto Integrador (Quadro 8 do Currículo), é proibido coletar ou expor dados pessoais sensíveis no projeto. Isso inclui nomes completos de colegas ou moradores sem consentimento, CPFs, telefones, endereços, notas escolares reais, prontuários ou fotografias com rostos identificáveis."
+    },
+    {
+      "tipo": "box",
+      "variante": "atencao",
+      "rotulo": "ATENÇÃO",
+      "secao": "5. Desenvolvimento Conceitual: Os Quatro Eixos da Auditoria Final",
+      "conteudo": "[ATENÇÃO] Erro Frequente na Conferência de Capturas de Tela e Fotos O que costuma passar despercebido: capturas de tela de navegador com e-mail pessoal logado no canto superior, planilhas com nomes reais de alunos da turma ou fotos de testes no Teachable Machine onde aparecem rostos de colegas ao fundo. Como corrigir antes da entrega: recorte a área útil da captura, apague ou anonimize nomes usando códigos fictícios (ex.: 'Estudante A', 'Caso 01') e refaça fotos focando apenas objetos, cartões ou mãos sem identificação facial."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.4. Autoria Individual, Revisão Humana e Integração com Língua Portuguesa"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento Conceitual: Os Quatro Eixos da Auditoria Final",
+      "texto": "O Projeto Integrador é colaborativo, mas a avaliação verifica a contribuição individual de cada estudante. Por isso, cada integrante assina um registro curto descrevendo: (1) o que produziu diretamente no projeto, (2) uma decisão em que revisou, corrigiu ou limitou uma saída gerada por IA, e (3) a síntese da sua fala individual de 1 minuto para a banca."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento Conceitual: Os Quatro Eixos da Auditoria Final",
+      "texto": "Essa etapa articula-se diretamente com Língua Portuguesa: revisar a ortografia, a pontuação, a clareza das frases, a concordância e a normalização das referências garante que o material final seja compreensível para toda a comunidade escolar."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Exemplos Comentados: Como Identificar e Corrigir Falhas no Pacote"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Exemplos Comentados: Como Identificar e Corrigir Falhas no Pacote",
+      "texto": "A ilustração textual comparativa a seguir contrapõe um pacote final com falhas críticas a um pacote auditado e aprovado, mostrando na prática o que deve ser corrigido durante os 27 minutos de oficina."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "6. Exemplos Comentados: Como Identificar e Corrigir Falhas no Pacote",
+      "titulo": "[ILUSTRAÇÃO COMPARATIVA (DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA)] Figura 3 — Pacote Final Reprovado na Auditoria × Pacote Final Validado",
+      "detalhes": [
+        "Contexto pedagógico: Demonstrar visualmente os erros mais comuns na Aula 34 e as respectivas correções exigidas antes da Aula 35.",
+        "Composição da cena: Quadro dividido verticalmente em duas metades. À esquerda, sob o rótulo 'PACOTE COM NÃO CONFORMIDADES CRÍTICAS (RETIDO)', vê-se uma pasta aberta com três alertas vermelhos/alaranjados. À direita, sob o rótulo 'PACOTE FINAL VALIDADO (LIBERADO PARA ENSAIO)', vê-se uma pasta organizada com quatro selos de conformidade.",
+        "Lado esquerdo (Erros observados): 1) Cartilha exibe foto de laboratório com rosto de colega visível e legenda vazia ('Imagem do Google'). 2) Seção de referências lista apenas 'ChatGPT (2026)' para uma estatística inventada sobre reciclagem. 3) Folha de autoria tem apenas os nomes do grupo no topo, sem descrever o papel de cada membro.",
+        "Lado direito (Correções aplicadas): 1) Foto substituída por ilustração de objetos sem rostos ou por imagem com crédito completo e autorização/licença livre. 2) Estatística checada em órgão público oficial (com fonte completa e ano) ou removida se não verificável. 3) Registro individual assinado por cada integrante, detalhando entrega, revisão crítica de IA e fala de 1 minuto.",
+        "Fonte: Elaboração própria, com base nas Diretrizes EPT (Seções 30, 31 e 40.2) e Currículo (Aula 34)."
+      ]
+    },
+    {
+      "tipo": "tabela",
+      "secao": "6. Exemplos Comentados: Como Identificar e Corrigir Falhas no Pacote",
+      "legenda": "Tabela 3 — Exemplos Comentados de Auditoria Rápida (Situação → Diagnóstico → Correção)",
+      "cabecalho": [
+        "Item Encontrado no Pacote",
+        "Diagnóstico da Auditoria",
+        "Correção Aplicada Antes da Entrega"
+      ],
+      "linhas": [
+        [
+          "Texto da cartilha cita: 'Segundo estudos recentes, 85% das escolas já usam IA.'",
+          "Dado sem fonte verificável; provável generalização ou alucinação de rascunho automático.",
+          "Buscar dado oficial verificado com autor e ano ou substituir por descrição qualitativa observada na própria escola."
+        ],
+        [
+          "Roteiro promete 'sistema 100% preciso', mas o Log de Testes (Aula 32) registrou 2 erros em 6 testes.",
+          "Incoerência entre o Protótipo v2 e o roteiro de apresentação.",
+          "Ajustar o roteiro para informar a taxa real de acerto (4/6 ou 66,7%) e explicar as causas dos 2 erros."
+        ],
+        [
+          "Tabela de testes inclui nomes reais de colegas que testaram a cartilha.",
+          "Exposição desnecessária de dados pessoais (violação à minimização da LGPD).",
+          "Substituir nomes reais por identificadores anônimos ('Leitor 1', 'Leitor 2') mantendo apenas o feedback técnico."
+        ]
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Aplicação Profissional: Controle de Qualidade no Técnico em Informática"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Aplicação Profissional: Controle de Qualidade no Técnico em Informática",
+      "texto": "No mundo do trabalho de Informação e Comunicação, nenhuma entrega técnica — seja um manual de usuário, um relatório de sistema, um site institucional ou uma apresentação para clientes — vai a público sem revisão de qualidade, verificação de licenças e checagem de privacidade."
+    },
+    {
+      "tipo": "box",
+      "variante": "dica-profissional",
+      "rotulo": "DICA PROFISSIONAL",
+      "secao": "7. Aplicação Profissional: Controle de Qualidade no Técnico em Informática",
+      "conteudo": "[DICA PROFISSIONAL] Do Checklist Escolar à Auditoria de Conformidade em TI Integridade de fontes e licenças: em empresas e órgãos públicos, publicar uma imagem sem licença ou copiar código/texto sem atribuição gera passivo jurídico e viola normas de conformidade. Higiene de dados (LGPD): profissionais técnicos verificam rotineiramente se logs, capturas de tela e relatórios de teste não vazam dados de clientes ou usuários antes do arquivamento ou apresentação."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "8. Atividade Prática Guiada: Auditoria e Fechamento do Pacote Final"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Atividade Prática Guiada: Auditoria e Fechamento do Pacote Final",
+      "texto": "Durante os 27 minutos da Etapa 2, sua equipe executará os três passos de auditoria abaixo para consolidar o Pacote Final e entregá-lo ao professor na Etapa 3."
+    },
+    {
+      "tipo": "box",
+      "variante": "desafio",
+      "rotulo": "ATIVIDADE PRÁTICA",
+      "secao": "8. Atividade Prática Guiada: Auditoria e Fechamento do Pacote Final",
+      "conteudo": "[ATIVIDADE PRÁTICA] Roteiro de Auditoria Final da Equipe (27 min + 15 min de Validação) Objetivo: conferir coerência, fontes verificáveis, proteção de dados pessoais e assinar o registro individual de autoria. Materiais: Protótipo v2 e log de ajustes (Aula 32), Roteiro de apresentação (Aula 33), fichas de registro e pasta física ou digital da equipe. Procedimento 1 — Checar coerência e ortografia (8 min): compare o problema do Canvas com o Protótipo v2 e o Roteiro. Corrija erros de português, siglas sem explicação e promessas incompatíveis com os testes. Procedimento 2 — Checar fontes, imagens e privacidade (11 min): preencha a Tabela 4 (Conferência de Fontes e Licenças) e a Tabela 5 (Auditoria de Privacidade). Remova qualquer dado pessoal, rosto não autorizado ou fonte inventada. Procedimento 3 — Assinar registro individual e fechar pacote (8 min): cada integrante preenche e assina a Ficha de Contribuição Individual (Tabela 6) e confere o Checklist de Entrega (Tabela 7). Alternativa Offline / DUA: em escolas sem internet ou laboratório, organize toda a documentação em uma pasta física com versões impressas ou manuscritas legíveis, alto contraste e etiquetas textuais claras; aceita-se registro escrito curto ou apoio de leitura em voz alta na dupla."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "8. Atividade Prática Guiada: Auditoria e Fechamento do Pacote Final",
+      "legenda": "Tabela 4 — Ficha de Conferência de Fontes, Dados e Imagens (Baseada no Anexo J das Diretrizes EPT)",
+      "cabecalho": [
+        "Recurso / Dado / Imagem Usada",
+        "Autoria / Origem Verificada",
+        "Licença ou Autorização",
+        "Local no Protótipo / Roteiro"
+      ],
+      "linhas": [
+        [
+          "Ex.: Definição de LGPD",
+          "BRASIL. Lei nº 13.709/2018",
+          "Legislação oficial pública",
+          "Slide 4 e Rodapé da Cartilha"
+        ],
+        [
+          "1.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "4.",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "tipo": "tabela",
+      "secao": "8. Atividade Prática Guiada: Auditoria e Fechamento do Pacote Final",
+      "legenda": "Tabela 5 — Ficha de Auditoria de Privacidade e Dados Sensíveis (LGPD)",
+      "cabecalho": [
+        "Ponto de Verificação",
+        "Situação Encontrada",
+        "Ação Realizada (Se Houver Risco)",
+        "Status"
+      ],
+      "linhas": [
+        [
+          "Há nomes reais, telefones, e-mails ou CPFs de estudantes/moradores?",
+          "☐ Sim ☐ Não",
+          "",
+          "☐ OK"
+        ],
+        [
+          "Há fotos ou vídeos com rostos identificáveis sem autorização formal?",
+          "☐ Sim ☐ Não",
+          "",
+          "☐ OK"
+        ],
+        [
+          "As capturas de tela ocultam contas logadas e dados sensíveis?",
+          "☐ Sim ☐ Não",
+          "",
+          "☐ OK"
+        ],
+        [
+          "Os casos de teste usam apenas dados públicos, fictícios ou anonimizados?",
+          "☐ Sim ☐ Não",
+          "",
+          "☐ OK"
+        ]
+      ]
+    },
+    {
+      "tipo": "tabela",
+      "secao": "8. Atividade Prática Guiada: Auditoria e Fechamento do Pacote Final",
+      "legenda": "Tabela 6 — Registro Individual de Contribuição e Autoria (Preenchimento Obrigatório por Estudante)",
+      "cabecalho": [
+        "Campo do Registro Individual",
+        "Preenchimento do Estudante"
+      ],
+      "linhas": [
+        [
+          "Nome completo e equipe",
+          ""
+        ],
+        [
+          "1. O que eu produzi diretamente no Protótipo v2 / Pacote",
+          ""
+        ],
+        [
+          "2. Uma decisão em que revisei, corrigi ou limitei saída de IA",
+          ""
+        ],
+        [
+          "3. Síntese da minha fala individual de 1 minuto na banca",
+          ""
+        ],
+        [
+          "Assinatura e data (Aula 34)",
+          "Assinatura: __________________________ Data: ____/____/______"
+        ]
+      ]
+    },
+    {
+      "tipo": "tabela",
+      "secao": "8. Atividade Prática Guiada: Auditoria e Fechamento do Pacote Final",
+      "legenda": "Tabela 7 — Checklist Final de Liberação do Pacote (Etapa 3 — Validação Docente)",
+      "cabecalho": [
+        "Critério de Entrega",
+        "Verificação da Equipe",
+        "Validação Docente"
+      ],
+      "linhas": [
+        [
+          "Coerência entre problema (A29), Protótipo v2 (A32) e Roteiro (A33)",
+          "☐ Conferido",
+          "☐ Aprovado ☐ Ajustar"
+        ],
+        [
+          "Todas as fontes e imagens têm origem real e crédito completo (sem IA como fonte)",
+          "☐ Conferido",
+          "☐ Aprovado ☐ Ajustar"
+        ],
+        [
+          "Ausência total de dados pessoais, sensíveis ou rostos sem autorização",
+          "☐ Conferido",
+          "☐ Aprovado ☐ Ajustar"
+        ],
+        [
+          "Revisão ortográfica e clareza textual concluídas (Língua Portuguesa)",
+          "☐ Conferido",
+          "☐ Aprovado ☐ Ajustar"
+        ],
+        [
+          "Registro individual de contribuição assinado por 100% dos integrantes",
+          "☐ Conferido",
+          "☐ Aprovado ☐ Ajustar"
+        ]
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "9. Estudo de Caso: Auditoria do Projeto 'Guia de Checagem da Escola'"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Estudo de Caso: Auditoria do Projeto 'Guia de Checagem da Escola'",
+      "texto": "Analise o caso simulado abaixo para treinar o olhar de auditoria antes de revisar o pacote da sua própria equipe."
+    },
+    {
+      "tipo": "box",
+      "variante": "estudo-caso",
+      "rotulo": "ESTUDO DE CASO / EXEMPLO",
+      "secao": "9. Estudo de Caso: Auditoria do Projeto 'Guia de Checagem da Escola'",
+      "conteudo": "[ESTUDO DE CASO (SIMULADO)] Equipe Delta — A Um Passo do Ensaio Cronometrado Contexto: A Equipe Delta criou um guia digital e impresso chamado 'Como Conferir Mensagens Suspeitas no WhatsApp da Comunidade Escolar'. Na Aula 32, testaram o guia com 4 colegas e ajustaram o tamanho da fonte para ficar legível. Problema identificado na Aula 34: Ao abrir o Pacote Final para validação, o professor encontrou três pendências: (a) uma captura de tela mostrava o número de telefone real da tia de uma aluna em uma mensagem encaminhada; (b) o gráfico sobre desinformação citava 'Fonte: Gemini IA'; e (c) apenas o nome de um integrante aparecia no rodapé do documento. Perguntas orientadoras para análise: 1) Qual dos três erros representa risco direto à privacidade pela LGPD e como corrigi-lo? 2) Por que 'Fonte: Gemini IA' não atende às Diretrizes Institucionais? 3) Que documento falta para comprovar a participação dos demais membros da equipe? Solução comentada: 1) Expor o telefone real viola a proteção de dados pessoais; deve-se borrar o número ou recriar a imagem com dado fictício ('+55 85 90000-0000'). 2) Ferramentas de IA não são fontes bibliográficas; o dado deve ser checado em publicação oficial ou substituído por observação verificada. 3) Todos os integrantes precisam assinar o Registro Individual de Contribuição descrevendo sua entrega e revisão crítica."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "11. Síntese Visual e Preparação Para o Ensaio Cronometrado (Aula 35)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "11. Síntese Visual e Preparação Para o Ensaio Cronometrado (Aula 35)",
+      "texto": "Com o Pacote Final validado pelo professor na Etapa 3, sua equipe conclui a fase de produção documental e entra na fase de comunicação e defesa oral."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "11. Síntese Visual e Preparação Para o Ensaio Cronometrado (Aula 35)",
+      "titulo": "[FLUXOGRAMA DE CONTINUIDADE (DESCRIÇÃO TEXTUAL DETALHADA)] Figura 4 — Da Validação do Pacote Final (Aula 34) ao Ensaio Cronometrado (Aula 35)",
+      "detalhes": [
+        "Contexto pedagógico: Visualizar os requisitos de saída da Aula 34 e a tarefa de consolidação para a aula seguinte.",
+        "Sequência linear da esquerda para a direita em 4 blocos: Bloco 1 ('Pacote Auditado na Aula 34': coerência + fontes + zero dados sensíveis + autoria assinada) -> seta 'Validação Docente' -> Bloco 2 ('Pacote Final Arquivado': cópia digital local e pasta física offline pronta) -> seta 'Consolidar Pós-Aula' -> Bloco 3 ('Treino Individual da Fala de 1 Minuto': sem leitura mecânica) -> seta 'Entrada na Aula 35' -> Bloco 4 ('Ensaio Cronometrado e Teste do Plano Offline').",
+        "Fonte: Elaboração própria, alinhada ao Currículo da Disciplina (Aulas 34 e 35)."
+      ]
+    },
+    {
+      "tipo": "box",
+      "variante": "missao-pos-aula",
+      "rotulo": "ATIVIDADE DE CONSOLIDAÇÃO",
+      "secao": "11. Síntese Visual e Preparação Para o Ensaio Cronometrado (Aula 35)",
+      "conteudo": "[CONSOLIDAÇÃO PÓS-AULA] Sua Missão Até a Aula 35 (Ensaio Cronometrado) Treinar a fala individual de 1 minuto: revise o tópico que você assinou no Registro Individual (Tabela 6) e pratique explicá-lo em até 60 segundos sem ler parágrafos longos. Conferir cópia local/impressa: garanta que o material da equipe abre sem depender de internet para testar o plano offline na próxima aula."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "12. Autoavaliação do Estudante"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "12. Autoavaliação do Estudante",
+      "texto": "Marque com honestidade o seu nível atual de domínio antes de avançar para o ensaio da Aula 35:"
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "[Tipo A — Fixação] Qual é o objetivo principal da Aula 34 antes de a equipe iniciar o ensaio cronometrado na Aula 35?"
+    },
+    {
+      "numero": 2,
+      "texto": "[Tipo B — Compreensão] Explique com suas palavras por que uma ferramenta de Inteligência Artificial generativa não pode ser listada como fonte bibliográfica única de um dado ou estatística no Projeto Integrador."
+    },
+    {
+      "numero": 3,
+      "texto": "[Tipo C — Aplicação] Sua equipe tirou uma foto da mesa de testes do classificador visual no Teachable Machine, mas ao fundo aparece um colega usando o crachá escolar com nome completo. Que ação prática você deve aplicar antes de incluir a imagem no Pacote Final?"
+    },
+    {
+      "numero": 4,
+      "texto": "[Tipo D — Análise] Compare as duas situações: (I) Uma equipe entrega um guia impecável visualmente, mas cujo roteiro promete '95% de precisão' sem ter feito testes; (II) Outra equipe entrega um guia simples, com fonte legível, informando que acertou 4 de 6 testes e corrigiu 2 erros de leitura. Qual pacote atende melhor aos critérios da Aula 34 e por quê?"
+    },
+    {
+      "numero": 5,
+      "texto": "[Tipo E — Projeto] Redija um modelo de 3 linhas para o seu Registro Individual de Contribuição, preenchendo: entrega principal, uma saída de IA revisada/corrigida e tema da sua fala de 1 minuto."
+    },
+    {
+      "numero": 6,
+      "texto": "[Tipo F — Integração Interdisciplinar] De que maneira os conhecimentos de Língua Portuguesa (revisão textual e normalização) e de Cidadania/LGPD atuam juntos na auditoria final do curso Técnico em Informática?"
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "(Tipo A): Realizar a conferência final de coerência entre problema, protótipo e roteiro, verificar fontes reais, garantir ausência de dados pessoais/sensíveis e assinar o registro individual de autoria."
+    },
+    {
+      "numero": 2,
+      "texto": "(Tipo B): Porque modelos de linguagem geram texto probabilístico e podem alucinar referências ou estatísticas. A validação exige rastrear uma fonte primária ou institucional verificável."
+    },
+    {
+      "numero": 3,
+      "texto": "(Tipo C): Não publicar a foto com rosto e crachá identificáveis. Deve-se refazer a foto enquadrando apenas os objetos de teste ou anonimizar/recortar completamente a área que identifica a pessoa."
+    },
+    {
+      "numero": 4,
+      "texto": "(Tipo D): O pacote (II), pois demonstra coerência entre testes reais e discurso, transparência sobre limites e acessibilidade, enquanto o pacote (I) fabrica precisão sem evidência."
+    },
+    {
+      "numero": 5,
+      "texto": "(Tipo E): Resposta pessoal estruturada contendo: (a) artefato ou seção produzida; (b) correção factual, de viés ou de clareza feita sobre saída de IA; (c) tópico específico da fala de 1 minuto."
+    },
+    {
+      "numero": 6,
+      "texto": "(Tipo F): Língua Portuguesa assegura clareza, ortografia correta e créditos normalizados; a LGPD assegura que nenhum dado pessoal seja exposto. Juntas, garantem comunicação ética e confiável."
+    }
+  ],
+  "autoavaliacao": [
+    "Conferir se o roteiro está coerente com o problema e os testes do Protótipo v2",
+    "Identificar e substituir fontes inválidas (como citar IA como única referência)",
+    "Detectar e remover dados pessoais ou rostos não autorizados no pacote",
+    "Explicar minha contribuição individual e uma decisão revisada sobre saída de IA"
+  ],
+  "glossario": [
+    {
+      "termo": "Anonimização",
+      "definicao": "Remoção ou substituição de nomes, números e traços que permitam identificar uma pessoa em textos, tabelas ou imagens."
+    },
+    {
+      "termo": "Auditoria final",
+      "definicao": "Conferência sistemática de coerência, fontes, privacidade e autoria realizada antes da entrega ou publicação de um projeto."
+    },
+    {
+      "termo": "Coerência interna",
+      "definicao": "Alinhamento lógico entre o problema escolhido, o que o protótipo realmente faz, os testes registrados e o discurso do roteiro."
+    },
+    {
+      "termo": "Dado pessoal sensível",
+      "definicao": "Informação ligada a uma pessoa que exige proteção reforçada pela LGPD (ex.: saúde, biometria, origem racial, convicção), proibida no projeto."
+    },
+    {
+      "termo": "Fonte verificável",
+      "definicao": "Referência real (livro, lei, norma, instituição ou dado oficial) que qualquer leitor pode localizar e conferir de forma independente."
+    },
+    {
+      "termo": "LGPD",
+      "definicao": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018), que exige finalidade clara e minimização na coleta e uso de dados."
+    },
+    {
+      "termo": "Registro de autoria",
+      "definicao": "Documento curto assinado por cada estudante informando sua entrega específica, revisão crítica de IA e fala individual."
+    }
+  ],
+  "referencias": [
+    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo da Disciplina — Introdução à Inteligência Artificial (Ensino Médio Integrado à EPT). Versão 2.0. Ceará, 2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Ceará, 2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 6,
+    "qtd_respostas": 6,
+    "alertas": []
+  }
+}

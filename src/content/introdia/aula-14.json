@@ -1,0 +1,539 @@
+{
+  "arquivo_origem": "14-guia-estudo-aula.docx",
+  "ordem": 14,
+  "slug": "aula-14",
+  "titulo": "Aula 14: Viés Algorítmico",
+  "modulo": 3,
+  "modulo_titulo": "Ética, Sociedade, Privacidade e Mundo do Trabalho",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Curso / Eixo Tecnológico": "Técnico em Informática (Ensino Médio Integrado à EPT — 2ª Série/Ano) • Informação e Comunicação",
+    "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da trilha de IA • 33h20min / 40 aulas)",
+    "Localização no Plano": "Módulo 3 (Ética, Sociedade, Privacidade e Mundo do Trabalho) • Semana 07 • Aula 14 de 40",
+    "Duração e Competência": "50 minutos • Competência H3-PPC (cidadania digital, ética aplicada e pensamento crítico)",
+    "Conhecimentos Prévios": "Dados incompletos e distorção de decisões (Aula 10) e princípios éticos em IA (Aula 13)"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Abertura: Quando os Números Reproduzem Desigualdades"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura: Quando os Números Reproduzem Desigualdades",
+      "texto": "Um sistema de Inteligência Artificial (IA) não cria preconceitos por vontade própria, mas pode favorecer ou prejudicar determinados grupos de forma sistemática quando aprende a partir de dados históricos desiguais ou escolhas de projeto inadequadas. Compreender esse mecanismo é o foco central da Aula 14, que aprofunda o debate iniciado na Aula 13 sobre ética, transparência e justiça."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura: Quando os Números Reproduzem Desigualdades",
+      "texto": "Na Aula 10, você observou na prática como uma base de dados incompleta ou desbalanceada altera a saída de um modelo — por exemplo, quando se decide a merenda escolar ouvindo apenas uma turma. Na Aula 14, damos um passo além: analisamos como essas distorções nos dados deixam de ser apenas um erro técnico e passam a gerar danos sociais concretos para pessoas reais."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura: Quando os Números Reproduzem Desigualdades",
+      "texto": "Conforme as Diretrizes Institucionais da EPT, este guia apoia seus três momentos de estudo: antes da aula (para relembrar o papel dos dados e dos princípios éticos), durante a aula (como apoio ao roteiro de auditoria e ao relato crítico em grupo) e após a aula (para revisar conceitos, responder ao quiz e preparar o olhar para a Aula 15 sobre privacidade e LGPD)."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Abertura: Quando os Números Reproduzem Desigualdades",
+      "conteudo": "[ATENÇÃO] Situação-Problema do Módulo 3 e Pergunta da Aula 14 Questão orientadora do Módulo 3: Se sistemas de IA refletem dados humanos e escolhas de projeto, quem responde por vieses, invasão de privacidade e mudanças no trabalho? Foco da Aula 14: De onde vem o viés algorítmico, quais grupos são afetados por ele e que ações humanas concretas podem reduzi-lo?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Objetivos e Roteiro dos 50 Minutos da Aula 14"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 14",
+      "texto": "Para acompanhar a Aula 14, você mobilizará os conhecimentos das Aulas 10 (Dados e decisão) e 13 (Ética em IA), além da capacidade de leitura crítica e argumentação. Ao final dos 50 minutos, espera-se que você demonstre três desempenhos observáveis:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 14",
+      "texto": "1. Explicar o conceito de viés algorítmico: descrever com clareza o que é viés algorítmico e como ele reproduz desigualdades presentes nos dados históricos."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 14",
+      "texto": "2. Auditar um caso concreto de viés: analisar uma situação real ou simulada, identificando a origem da distorção nos dados e o grupo social afetado."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 14",
+      "texto": "3. Propor medidas de mitigação humana: indicar ações técnicas e éticas concretas sob responsabilidade humana para corrigir ou reduzir o dano observado."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 14",
+      "texto": "Os 50 minutos da Aula 14 são distribuídos de maneira não mecânica, reservando metade da aula (25 minutos) para a auditoria guiada do caso de viés. A Tabela 1 detalha cada etapa."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 14",
+      "legenda": "Tabela 1 — Roteiro cronológico da Aula 14 (Total: 50 minutos)",
+      "cabecalho": [
+        "Etapa e Duração",
+        "Ação do Professor",
+        "Ação dos Estudantes",
+        "Estratégia e Produto Esperado"
+      ],
+      "linhas": [
+        [
+          "Etapa 1 (10 min) Problematização",
+          "Apresenta caso concreto de viés (ex.: reconhecimento facial ou seleção).",
+          "Analisam o cenário inicial e identificam o dano social causado.",
+          "Problematização a partir de estudo de caso impresso."
+        ],
+        [
+          "Etapa 2 (25 min) Auditoria guiada",
+          "Orienta a auditoria guiada do caso utilizando o roteiro estruturado.",
+          "Rastreiam a origem do viés nos dados e redigem o relato crítico.",
+          "Auditoria de caso; construção do relato crítico de viés."
+        ],
+        [
+          "Etapa 3 (15 min) Discussão crítica",
+          "Conecta o caso com a Sociologia: dados históricos refletem desigualdades reais.",
+          "Compartilham medidas de mitigação humana e validam o relato.",
+          "Discussão crítica; entrega do relato crítico de viés."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 14",
+      "texto": "Fonte: Elaboração própria, com base no Planejamento Detalhado da Aula 14 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 14",
+      "conteudo": "[DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA] Tabela 1 — Estrutura e Fluxo Pedagógico dos 50 Minutos A Tabela 1 organiza-se em quatro colunas (Etapa e Duração, Ação do Professor, Ação dos Estudantes, e Estratégia e Produto Esperado) e três linhas correspondentes aos momentos da aula, sem células mescladas. A leitura sequencial mostra que os 10 minutos iniciais (20% do tempo) ancoram o problema em um caso concreto; os 25 minutos centrais (50% do tempo) concentram o protagonismo estudantil na auditoria dos dados; e os 15 minutos finais (30% do tempo) articulam a análise técnica à reflexão sociológica para consolidar o Relato Crítico de Viés."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 14",
+      "titulo": "Infográfico 1 — Fluxo dos 50 Minutos da Aula 14 (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "[INFOGRÁFICO 1] Anatomia da Aula 14: Do Dano Social à Mitigação Humana em 50 Minutos",
+        "Função pedagógica: Permitir que o estudante visualize a proporção de tempo dedicada à investigação prática e compreenda como cada etapa prepara a entrega do relato crítico.",
+        "Formato visual: Barra horizontal contínua dividida em três blocos proporcionais (10 min + 25 min + 15 min), conectados por setas da esquerda para a direita, com ícones e rótulos textuais de alto contraste (sem depender apenas de cor).",
+        "Bloco 1 — 10 min (20%): Cor azul-acinzentado institucional, título \"Problematização\". Ícone de lupa sobre retrato/ficha. Ação discente: identificar quem foi prejudicado no caso apresentado.",
+        "Bloco 2 — 25 min (50% — maior bloco): Cor verde institucional, título \"Auditoria Guiada do Caso\". Ícone de fluxograma e prancheta. Ação discente: rastrear a origem do viés nos dados históricos e redigir o relato crítico.",
+        "Bloco 3 — 15 min (30%): Cor turquesa institucional, título \"Discussão Crítica e Sociologia\". Ícone de balança e grupo. Ação discente: propor medidas humanas de mitigação e compartilhar conclusões."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. O Que É Viés Algorítmico e Por Que a Matemática Não É Neutra"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. O Que É Viés Algorítmico e Por Que a Matemática Não É Neutra",
+      "texto": "Viés algorítmico ocorre quando um sistema computacional favorece ou prejudica determinados grupos de pessoas de maneira sistemática, em decorrência de dados históricos desiguais ou de escolhas realizadas durante o projeto do sistema. Em termos simples, o sistema aprende padrões a partir dos registros do passado; se esses registros carregam exclusões, lacunas ou desequilíbrios sociais, o modelo tende a automatizar e ampliar essas mesmas distorções."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. O Que É Viés Algorítmico e Por Que a Matemática Não É Neutra",
+      "texto": "Um dos exemplos mais documentados na literatura técnica e citado no planejamento da Aula 14 é o de sistemas de reconhecimento facial que apresentam maior taxa de erro para pessoas negras. Isso acontece porque a base de treino utilizada para ajustar o modelo continha sub-representação desse grupo — ou seja, havia proporcionalmente muito menos imagens de pessoas negras do que de pessoas brancas no conjunto de treinamento."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "3. O Que É Viés Algorítmico e Por Que a Matemática Não É Neutra",
+      "conteudo": "[ERROS FREQUENTES] O Mito do \"Algoritmo Preconceituoso\" ou da \"Matemática Sempre Neutra\" Equívoco a evitar: Achar que o algoritmo \"tem preconceito próprio\" (como se tivesse consciência ou intenção, mito já refutado no Módulo 1) ou acreditar que \"a matemática é sempre neutra\". Explicação técnica: Fórmulas matemáticas aplicam critérios objetivos sobre os dados recebidos, mas a escolha de quais dados coletar, como rotular exemplos e quem está representado na base é sempre uma decisão humana — e frequentemente reflete desigualdades históricas."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. O Que É Viés Algorítmico e Por Que a Matemática Não É Neutra",
+      "texto": "Para compreender a cadeia completa que transforma uma base desigual em um dano social — e onde a intervenção humana deve atuar — examine a Tabela 2 e a Ilustração 1 a seguir."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "3. O Que É Viés Algorítmico e Por Que a Matemática Não É Neutra",
+      "legenda": "Tabela 2 — Cadeia de formação do viés algorítmico e pontos de mitigação humana",
+      "cabecalho": [
+        "Etapa da Cadeia",
+        "O Que Acontece na Prática",
+        "Exemplo Concreto (Aulas 10, 13 e 14)",
+        "Ação de Mitigação Humana"
+      ],
+      "linhas": [
+        [
+          "1. Origem nos dados históricos",
+          "A base de treino reflete desigualdades reais ou possui sub-representação de grupos.",
+          "Base de fotos faciais com poucos rostos de pessoas negras; base de currículos históricos só com homens.",
+          "Auditar representatividade da base e coletar exemplos equilibrados."
+        ],
+        [
+          "2. Aprendizado pelo modelo",
+          "O algoritmo ajusta parâmetros buscando o padrão dominante da amostra recebida.",
+          "O modelo aprende a reconhecer bem o grupo majoritário e erra mais no grupo sub-representado.",
+          "Testar taxas de acerto e erro separadamente por grupo antes da implantação."
+        ],
+        [
+          "3. Decisão automatizada e dano",
+          "O sistema opera em serviço real sem supervisão e gera exclusão sistemática.",
+          "Maior taxa de erro no reconhecimento facial ou recusa injusta de currículo/crédito.",
+          "Manter supervisão humana, revisão de critérios e transparência para contestação."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. O Que É Viés Algorítmico e Por Que a Matemática Não É Neutra",
+      "texto": "Fonte: Elaboração própria, fundamentada nas Aulas 10, 13 e 14 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "3. O Que É Viés Algorítmico e Por Que a Matemática Não É Neutra",
+      "conteudo": "[DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA] Tabela 2 — Da Desigualdade nos Dados ao Dano Social e à Correção Humana A Tabela 2 possui quatro colunas (Etapa da Cadeia, O Que Acontece na Prática, Exemplo Concreto e Ação de Mitigação Humana) e três linhas progressivas. Seu propósito é mostrar que o viés algorítmico não surge do nada na etapa final: ele nasce na coleta e seleção dos dados (Linha 1), consolida-se no treinamento desbalanceado (Linha 2) e manifesta-se como exclusão social na implantação sem controle (Linha 3), podendo ser enfrentado por ações humanas em cada uma dessas fases."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. O Que É Viés Algorítmico e Por Que a Matemática Não É Neutra",
+      "titulo": "Ilustração 1 — Como Dados Desiguais Geram Erro Desigual (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "[ILUSTRAÇÃO 1] O Espelho dos Dados: Sub-representação na Base de Treino e Impacto na Vida Real",
+        "Função pedagógica: Tornar visualmente compreensível o mecanismo pelo qual uma base de treino desbalanceada produz maior taxa de erro para grupos sub-representados no reconhecimento facial.",
+        "Composição em três quadros sequenciais (esquerda para a direita): Cada quadro possui borda nítida, numeração explícita e legendas textuais para leitura independente de cor (DUA).",
+        "Quadro 1 — \"A Base de Treino Desigual\": Representa um grande fichário de fotos alimentando um funil computacional. Dentro do fichário, a grande maioria dos cartões retrata um perfil único, enquanto apenas poucos cartões representam pessoas negras. Legenda abaixo: \"Sub-representação na coleta inicial\".",
+        "Quadro 2 — \"O Modelo Treinado\": Mostra o sistema analisando os cartões e ajustando seus critérios apenas para o perfil que viu em maior quantidade. Um balão técnico indica: \"O modelo generaliza melhor para o padrão mais frequente\".",
+        "Quadro 3 — \"O Dano Social na Saída\": Apresenta uma catraca ou tela de validação facial diante de dois usuários. Para o perfil super-representado, aparece o selo textual \"Reconhecido\"; para a pessoa negra, aparece o alerta textual \"Falha / Erro de identificação — Acesso negado\". Abaixo, uma faixa de síntese conclui: \"Sem auditoria humana e base representativa, a tecnologia reproduz exclusões\"."
+      ]
+    },
+    {
+      "tipo": "box",
+      "variante": "conexao-interdisciplinar",
+      "rotulo": "CONEXÃO INTERDISCIPLINAR",
+      "secao": "3. O Que É Viés Algorítmico e Por Que a Matemática Não É Neutra",
+      "conteudo": "[CONEXÃO INTERDISCIPLINAR] Sociologia — Desigualdade Estrutural Reproduzida em Bases Históricas Diálogo com a Sociologia (Quadro 6 do Currículo): Na Etapa 3 da Aula 14, a análise técnica encontra a Sociologia ao demonstrar que bases de dados não são \"retratos puros da natureza\": elas registram escolhas, oportunidades e desigualdades históricas da sociedade. Impacto prático: Quando rótulos ou registros históricos refletem exclusões passadas (como menor acesso de determinados grupos a certos cargos ou serviços), um sistema treinado sem auditoria crítica tende a repetir e legitimar essa exclusão sob a aparência de decisão técnica."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Mão na Massa: Auditoria Guiada e Relato Crítico de Viés"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Auditoria Guiada e Relato Crítico de Viés",
+      "texto": "Nos 25 minutos da Etapa 2, você e seu grupo realizarão uma auditoria guiada de um caso concreto de viés algorítmico (utilizando o texto do caso impresso entregue em sala). O objetivo não é apenas apontar que o sistema errou, mas rastrear a causa do erro nos dados e propor uma ação concreta de mitigação humana."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Auditoria Guiada e Relato Crítico de Viés",
+      "texto": "Siga rigorosamente os três passos previstos no procedimento da atividade:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Auditoria Guiada e Relato Crítico de Viés",
+      "texto": "1. Ler o caso: faça uma leitura compartilhada do estudo de caso impresso, identificando qual serviço ou decisão automatizada está em análise e qual foi o resultado prejudicial observado."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Auditoria Guiada e Relato Crítico de Viés",
+      "texto": "2. Rastrear o dado enviesado: investigue que tipo de informação entrou no sistema (ex.: fotos de treino, currículos antigos, registros históricos de um só grupo) e explique qual lacuna, desequilíbrio ou rótulo histórico causou a distorção."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Auditoria Guiada e Relato Crítico de Viés",
+      "texto": "3. Propor correção e mitigação: registre pelo menos uma medida técnica ou organizacional sob responsabilidade humana para corrigir a base de dados, testar o sistema por grupos ou garantir supervisão humana antes da decisão final."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Auditoria Guiada e Relato Crítico de Viés",
+      "texto": "A Tabela 3 apresenta o modelo estruturado de ficha que orienta a construção do seu Relato Crítico de Viés, garantindo que nenhum elemento essencial da auditoria fique de fora."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "4. Mão na Massa: Auditoria Guiada e Relato Crítico de Viés",
+      "legenda": "Tabela 3 — Roteiro de Auditoria e Estrutura do Relato Crítico de Viés (Aula 14)",
+      "cabecalho": [
+        "Bloco da Auditoria",
+        "Pergunta Orientadora para o Grupo",
+        "O Que Registrar no Relato Crítico"
+      ],
+      "linhas": [
+        [
+          "1. Identificação do caso e dano social",
+          "Qual sistema está sendo analisado e qual grupo de pessoas foi prejudicado ou excluído?",
+          "Descrever o sistema, a decisão tomada e o impacto social concreto sobre o grupo afetado."
+        ],
+        [
+          "2. Rastreamento da origem nos dados",
+          "Que dados históricos ou critérios de projeto alimentaram o modelo e onde está o desequilíbrio?",
+          "Explicar a falha na base (sub-representação, dado faltante ou rótulo histórico desigual)."
+        ],
+        [
+          "3. Conexão ética e sociológica",
+          "Quais princípios éticos da Aula 13 (transparência, justiça, supervisão) foram violados?",
+          "Indicar o princípio comprometido e como o caso reflete desigualdades sociais prévias."
+        ],
+        [
+          "4. Proposta de mitigação humana",
+          "Que ação concreta desenvolvedores, instituições e gestores devem adotar para corrigir o problema?",
+          "Propor medida verificável (ampliar/equilibrar base, testar por subgrupos, manter revisão humana)."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Auditoria Guiada e Relato Crítico de Viés",
+      "texto": "Fonte: Elaboração própria, alinhada à Atividade de Aprendizagem e Avaliação da Aula 14 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "4. Mão na Massa: Auditoria Guiada e Relato Crítico de Viés",
+      "conteudo": "[DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA] Tabela 3 — Estrutura Acessível para Auditoria e Avaliação Formativa A Tabela 3 organiza o roteiro de auditoria em três colunas (Bloco da Auditoria, Pergunta Orientadora e O Que Registrar no Relato Crítico) e quatro linhas sequenciais. Ela materializa a alternativa acessível (DUA) prevista no currículo: pode ser preenchida em ficha estruturada impressa após leitura compartilhada em grupo, sem exigir acesso à internet ou computador, e orienta diretamente os critérios de avaliação docente (explicar a relação entre base histórica e dano social e propor ação concreta)."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. Mão na Massa: Auditoria Guiada e Relato Crítico de Viés",
+      "titulo": "Infográfico 2 — Guia Visual dos 4 Passos da Auditoria de Viés (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "[INFOGRÁFICO 2] Checklist Rápido do Auditor Júnior em IA: Da Suspeita à Ação Corretiva",
+        "Função pedagógica: Servir de guia rápido durante os 25 minutos da atividade em grupo para que os estudantes saibam exatamente como passar da leitura do caso à redação do relato crítico.",
+        "Estrutura visual: Diagrama em escada ascendente com 4 degraus numerados da esquerda para a direita, utilizando ícones de alerta, lupa, engrenagem e escudo, acompanhados de títulos em negrito e perguntas-chave.",
+        "Degrau 1 — Dano: \"Quem perdeu com a decisão?\" — Verifica se houve erro sistemático contra um grupo específico.",
+        "Degrau 2 — Dado: \"O que faltou na base de treino?\" — Busca sub-representação, dados incompletos ou rótulos históricos desiguais (ponte com a Aula 10).",
+        "Degrau 3 — Projeto: \"Faltou transparência ou teste?\" — Avalia se o sistema foi testado em grupos diversos antes de ser usado.",
+        "Degrau 4 — Mitigação: \"Como o humano corrige?\" — Define equilíbrio da base, auditoria periódica e supervisão humana obrigatória."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "Avaliação da Aula 14 e Acessibilidade (DUA)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Auditoria Guiada e Relato Crítico de Viés",
+      "texto": "A avaliação desta aula é formativa e baseia-se no Relato Crítico de Viés (instrumento: relato auditado). Para demonstrar domínio dos objetivos, seu relato deve explicar claramente a relação entre a base histórica de dados e o dano social produzido, além de propor ao menos uma ação concreta de mitigação."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Auditoria Guiada e Relato Crítico de Viés",
+      "texto": "Caso algum estudante tenha dúvida sobre como uma amostra desigual altera a saída de um sistema, o planejamento prevê intervenção pedagógica imediata retomando o exemplo numérico simples da Aula 10 (amostra incompleta). Em conformidade com o Desenho Universal para a Aprendizagem (DUA), a atividade funciona integralmente offline, por meio de leitura compartilhada do caso impresso e registro em ficha estruturada, sem depender de computador ou de diferenciação exclusiva por cores."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Dica Profissional e Missão Pós-Aula (Ponte para a Aula 15)"
+    },
+    {
+      "tipo": "box",
+      "variante": "dica-profissional",
+      "rotulo": "DICA PROFISSIONAL",
+      "secao": "5. Dica Profissional e Missão Pós-Aula (Ponte para a Aula 15)",
+      "conteudo": "[DICA PROFISSIONAL] Responsabilidade Técnica Diante de Dados Desbalanceados No mundo do trabalho da área de Informação e Comunicação, testar um sistema apenas com a \"média geral de acertos\" pode esconder falhas graves contra minorias ou grupos específicos. Um profissional crítico verifica o desempenho por subgrupos e documenta limitações da base de dados antes que o sistema cause prejuízos reais."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Dica Profissional e Missão Pós-Aula (Ponte para a Aula 15)",
+      "texto": "Atividade de consolidação pós-aula: Antes da Aula 15 (Semana 08 • Módulo 3 — Privacidade e dados), verifique as permissões de um aplicativo instalado no seu celular (por exemplo, se um app simples de edição de fotos ou lanterna solicita acesso a localização, contatos ou microfone). Anote o que você observou para discutir na próxima aula como a coleta excessiva de dados se relaciona à Lei Geral de Proteção de Dados (LGPD)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Autoavaliação e Síntese da Aula 14"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Autoavaliação e Síntese da Aula 14",
+      "texto": "Antes de responder ao quiz de fixação, verifique se você já consegue responder afirmativamente a estes quatro pontos de checagem:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Autoavaliação e Síntese da Aula 14",
+      "texto": "Síntese da Aula 14: O viés algorítmico demonstra que sistemas de Inteligência Artificial não operam em um vácuo neutro: eles herdam lacunas, rótulos e desigualdades históricas presentes nos dados de treinamento e nas decisões humanas de projeto. Auditar bases por grupos, exigir transparência e manter supervisão humana são as ferramentas centrais para impedir que a automação reproduza exclusões sociais."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "9. Questões de Discussão e Síntese"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "Reflita e debata com seus colegas sobre as cinco questões abertas a seguir:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "1. Se uma empresa treina um sistema de seleção de currículos usando apenas contratações dos últimos 20 anos em uma área historicamente dominada por um único perfil, que tipo de recomendação o sistema tenderá a fazer hoje?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "2. Por que testar apenas a \"porcentagem média de acerto\" de um sistema de reconhecimento facial pode mascarar falhas graves contra grupos sub-representados?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "3. Quando um sistema automatizado prejudica um cidadão por causa de um viés na base de dados, quem deve ser responsabilizado: o código ou os humanos que coletaram os dados, aprovaram o projeto e implantaram o sistema? Justifique."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "4. Pensando no seu futuro Projeto Integrador Social (Módulo 4), que cuidados você e sua equipe precisarão tomar para não reproduzir exclusões ao escolher ou testar exemplos de um problema escolar ou comunitário?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "5. De que forma o conhecimento sobre viés algorítmico muda a maneira como você interpreta decisões supostamente \"objetivas\" tomadas por aplicativos, bancos ou plataformas digitais?"
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Recordação) O que é viés algorítmico segundo a fundamentação conceitual da Aula 14?"
+    },
+    {
+      "numero": 2,
+      "texto": "(Compreensão) Por que é um equívoco afirmar que \"o algoritmo tem preconceito próprio\" ou que \"a matemática é sempre neutra\"?"
+    },
+    {
+      "numero": 3,
+      "texto": "(Aplicação a cenário) No exemplo citado no planejamento da Aula 14, por que um sistema de reconhecimento facial pode apresentar maior taxa de erro para pessoas negras?"
+    },
+    {
+      "numero": 4,
+      "texto": "(Conexão curricular) De que maneira a Aula 14 se conecta diretamente ao conteúdo trabalhado na Aula 10 (Dados e decisão)?"
+    },
+    {
+      "numero": 5,
+      "texto": "(Compreensão de roteiro) Qual etapa ocupa a maior parte do tempo (25 de 50 minutos) na Aula 14 e qual produto os estudantes devem produzir nela?"
+    },
+    {
+      "numero": 6,
+      "texto": "(Análise) Quais são os três procedimentos obrigatórios da atividade de auditoria de caso na Aula 14?"
+    },
+    {
+      "numero": 7,
+      "texto": "(Integração interdisciplinar) Como a Sociologia contribui concretamente para a compreensão do viés algorítmico nesta aula?"
+    },
+    {
+      "numero": 8,
+      "texto": "(Aplicação / Mitigação) Cite duas medidas concretas de mitigação humana que podem ser propostas no Relato Crítico de Viés após identificar uma base de treino desbalanceada."
+    },
+    {
+      "numero": 9,
+      "texto": "(Acessibilidade / DUA) Como a Aula 14 garante a participação de estudantes em escolas sem acesso à internet ou com diferentes necessidades de leitura e escrita?"
+    },
+    {
+      "numero": 10,
+      "texto": "(Consolidação pós-aula) Qual é a tarefa pós-aula proposta ao final da Aula 14 e com qual tema da Aula 15 ela se conecta?"
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "Definição de viés algorítmico: É o fenômeno que ocorre quando um sistema favorece ou prejudica grupos de pessoas sistematicamente devido a dados históricos desiguais ou escolhas de projeto."
+    },
+    {
+      "numero": 2,
+      "texto": "Equívoco da neutralidade ou preconceito próprio: Algoritmos não possuem consciência nem intenção moral; por isso não têm \"preconceito próprio\". Da mesma forma, a matemática aplicada aos dados não garante neutralidade se as escolhas humanas de coleta, rotulagem e representatividade da base forem desiguais."
+    },
+    {
+      "numero": 3,
+      "texto": "Caso do reconhecimento facial: A maior taxa de erro para pessoas negras ocorre por sub-representação desse grupo na base de treino, fazendo com que o modelo tenha menos exemplos para aprender suas características visuais."
+    },
+    {
+      "numero": 4,
+      "texto": "Conexão com a Aula 10: Na Aula 10 demonstrou-se que um modelo só reflete os dados que recebe e decide mal quando um grupo está ausente na amostra. A Aula 14 mostra a consequência ética e social dessa lacuna quando aplicada a decisões reais sobre pessoas."
+    },
+    {
+      "numero": 5,
+      "texto": "Etapa central e produto esperado: É a Etapa 2 (25 minutos — Auditoria guiada), na qual os estudantes rastreiam a origem do viés nos dados e redigem o Relato Crítico de Viés."
+    },
+    {
+      "numero": 6,
+      "texto": "Procedimentos da atividade: Os três passos são: (1) ler o caso; (2) rastrear o dado enviesado; e (3) propor uma correção/mitigação."
+    },
+    {
+      "numero": 7,
+      "texto": "Contribuição da Sociologia: A Sociologia evidencia que bases de dados históricas não são neutras, pois registram e reproduzem desigualdades estruturais existentes na sociedade, gerando exclusão quando rótulos enviesados são automatizados."
+    },
+    {
+      "numero": 8,
+      "texto": "Medidas de mitigação humana: Entre as ações possíveis estão ampliar e equilibrar a representatividade dos dados de treino, testar taxas de erro separadamente por grupo antes do uso real e manter supervisão humana com possibilidade de revisão da decisão."
+    },
+    {
+      "numero": 9,
+      "texto": "Alternativa acessível (DUA): A aula utiliza texto do caso impresso em sala, leitura compartilhada em grupo e registro em ficha estruturada, funcionando integralmente offline e sem depender apenas de cor."
+    },
+    {
+      "numero": 10,
+      "texto": "Missão pós-aula e Aula 15: Verificar as permissões de um aplicativo no celular. Essa observação prepara a Aula 15 (Privacidade e dados), que trata de coleta excessiva, desvio de finalidade e LGPD."
+    }
+  ],
+  "autoavaliacao": [
+    "Consigo explicar com minhas palavras o que é viés algorítmico e por que ele não significa que a máquina \"tem preconceito próprio\"?",
+    "Consigo relacionar o exemplo do reconhecimento facial (ou outro caso estudado) à sub-representação na base de treino?",
+    "Sei identificar o grupo afetado, a origem do viés nos dados e propor pelo menos uma medida concreta de mitigação humana?",
+    "Verifiquei as permissões de um aplicativo do celular para levar à discussão da Aula 15 sobre privacidade e LGPD?"
+  ],
+  "glossario": [
+    {
+      "termo": "Auditoria algorítmica",
+      "definicao": "Processo sistemático de investigar um sistema automatizado para verificar se suas entradas, regras ou saídas produzem erros injustos ou discriminação contra grupos específicos."
+    },
+    {
+      "termo": "Base de treino (dados históricos)",
+      "definicao": "Conjunto de exemplos passados fornecidos a um modelo de Aprendizado de Máquina para que ele identifique padrões e ajuste seus parâmetros."
+    },
+    {
+      "termo": "Dano social",
+      "definicao": "Prejuízo concreto causado a pessoas ou grupos (como exclusão, erro de identificação ou negação injusta de oportunidade) em decorrência de decisão automatizada falha ou enviesada."
+    },
+    {
+      "termo": "Desenho Universal para a Aprendizagem (DUA)",
+      "definicao": "Abordagem pedagógica que prevê múltiplas formas de representação, participação e expressão, assegurando acessibilidade a todos os estudantes."
+    },
+    {
+      "termo": "Mitigação humana",
+      "definicao": "Conjunto de ações técnicas, éticas e organizacionais realizadas por pessoas para reduzir vieses em dados e modelos e garantir supervisão antes de decisões finais."
+    },
+    {
+      "termo": "Sub-representação",
+      "definicao": "Situação em que um grupo ou cenário aparece em quantidade proporcionalmente muito menor na base de treino do que na realidade em que o sistema será utilizado."
+    },
+    {
+      "termo": "Viés algorítmico",
+      "definicao": "Distorção sistemática nas decisões de um sistema que favorece ou prejudica determinados grupos, frequentemente originada em dados históricos desiguais ou escolhas de projeto."
+    }
+  ],
+  "referencias": [
+    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Ensino Médio Integrado: Introdução à Inteligência Artificial. Versão 2.0. Coordenação do Curso Técnico, 09/12/2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Coordenação do Curso Técnico, 02/01/2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
+    "RUSSELL, Stuart; NORVIG, Peter. Inteligência Artificial. 4. ed. Rio de Janeiro: LTC/Elsevier, 2022."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 10,
+    "qtd_respostas": 10,
+    "alertas": []
+  }
+}

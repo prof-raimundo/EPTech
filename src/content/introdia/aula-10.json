@@ -1,0 +1,502 @@
+{
+  "arquivo_origem": "10-guia-estudo-aula.docx",
+  "ordem": 10,
+  "slug": "aula-10",
+  "titulo": "Aula 10: Dados e Decisão",
+  "modulo": 2,
+  "modulo_titulo": "História e Funcionamento Intuitivo da IA",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Localização no Currículo": "Módulo 2 (História e Funcionamento Intuitivo da IA) • Semana 05 • Aula 10 de 40",
+    "Duração Prevista": "50 minutos (etapas de 10 min, 25 min e 15 min)",
+    "Tema Central": "Demonstração de como dados incompletos ou desbalanceados distorcem decisões de IA",
+    "Competência / Habilidade": "H2-PPC (código a validar no PPC): compreensão conceitual de dados, modelos e aprendizado de máquina",
+    "Conhecimentos Prévios": "Ciclo de aprendizado: dados → identificação de padrão → modelo → avaliação (Aula 09)",
+    "Integração Interdisciplinar": "Matemática: representatividade amostral e impacto de dados ausentes"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Abertura: Por Que Dados Incompletos Distorcem Decisões de IA?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura: Por Que Dados Incompletos Distorcem Decisões de IA?",
+      "texto": "Na Aula 09, você compreendeu que um sistema de Aprendizado de Máquina (AM) não recebe regras fixas prontas, mas identifica padrões em conjuntos de dados para construir um modelo e passar por avaliação. Na Aula 10, damos o passo seguinte e decisivo: investigar o que acontece quando esses dados de entrada têm lacunas, estão incompletos ou deixam grupos inteiros de fora."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura: Por Que Dados Incompletos Distorcem Decisões de IA?",
+      "texto": "Este guia apoia os três momentos da sua aprendizagem previstos nas Diretrizes Institucionais da EPT: antes da aula (ativando o ciclo da Aula 09), durante a aula (orientando a simulação prática com duas bases distintas e a construção do fluxograma comentado) e após a aula (consolidando o conteúdo com exercícios, gabarito comentado e ponte para o aprendizado supervisionado da Aula 11)."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Abertura: Por Que Dados Incompletos Distorcem Decisões de IA?",
+      "conteudo": "SITUAÇÃO-PROBLEMA DO MÓDULO 2 Como um computador aprende padrões a partir de dados e por que dados incompletos distorcem decisões?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Objetivos e Roteiro Cronológico dos 50 Minutos"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro Cronológico dos 50 Minutos",
+      "texto": "Ao concluir a Aula 10, você deverá demonstrar três desempenhos observáveis previstos no Planejamento Detalhado do componente:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro Cronológico dos 50 Minutos",
+      "texto": "1. Demonstrar como um dado faltante ou enviesado altera a saída de um modelo de Inteligência Artificial."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro Cronológico dos 50 Minutos",
+      "texto": "2. Comparar decisões tomadas a partir de duas bases de dados distintas (uma completa e outra com lacunas)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro Cronológico dos 50 Minutos",
+      "texto": "3. Construir um fluxograma comentado explicando passo a passo a origem e o efeito da distorção."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "2. Objetivos e Roteiro Cronológico dos 50 Minutos",
+      "legenda": "Tabela 1 — Roteiro cronológico da Aula 10 (Total: 50 minutos)",
+      "cabecalho": [
+        "Etapa e Tempo",
+        "Ação do Professor",
+        "Ação dos Estudantes",
+        "Estratégia e Produto"
+      ],
+      "linhas": [
+        [
+          "Etapa 1 (10 min)",
+          "Apresenta duas mini-bases de dados: uma completa e outra com lacunas.",
+          "Analisam as duas bases e preveem o efeito das lacunas na decisão.",
+          "Problematização; uso de fichas de decisão."
+        ],
+        [
+          "Etapa 2 (25 min)",
+          "Orienta a simulação de decisão com as 2 bases distintas.",
+          "Comparam os resultados obtidos nas duas bases e desenham o fluxograma.",
+          "Experimentação com fichas de dados incompletos."
+        ],
+        [
+          "Etapa 3 (15 min)",
+          "Consolida o conceito de qualidade e representatividade de dados.",
+          "Comentam o fluxograma explicando por que a saída divergiu.",
+          "Sistematização; entrega do fluxograma comentado."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro Cronológico dos 50 Minutos",
+      "texto": "Fonte: Elaboração própria, com base no Planejamento Detalhado da Aula 10 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "2. Objetivos e Roteiro Cronológico dos 50 Minutos",
+      "conteudo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — TABELA 1 A Tabela 1 estrutura-se em quatro colunas (Etapa e Tempo, Ação do Professor, Ação dos Estudantes e Estratégia e Produto) e três linhas contínuas sem células mescladas, garantindo leitura linear por leitores de tela. Observa-se que metade exata do tempo da aula (25 de 50 minutos) é reservada à experimentação ativa na Etapa 2, na qual os estudantes testam decisões em duas bases distintas antes da sistematização final na Etapa 3."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "2. Objetivos e Roteiro Cronológico dos 50 Minutos",
+      "titulo": "Infográfico 1 — Fluxo dos 50 Minutos da Aula 10 (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: Da Previsão ao Fluxograma: Como 50 Minutos Revelam Distorções nos Dados Função Pedagógica: Permitir que o estudante visualize a sequência investigativa da aula e compreenda seu papel na comparação entre bases. Fonte: Elaboração própria, alinhada ao Planejamento Detalhado da Aula 10 (Currículo da Disciplina, v2.0).",
+        "Formato visual geral: Barra de tempo horizontal proporcional dividida em três blocos contíguos que totalizam 50 minutos, identificados por rótulos numéricos e textuais explícitos (sem depender apenas de cores).",
+        "Bloco 1 — 10 minutos (20% da aula | Azul-acinzentado): Intitulado \"Problematização: Base Completa × Base com Lacunas\". Mostra dois quadros de mini-bases lado a lado e a pergunta-chave: \"O que muda na decisão quando faltam dados?\". Ação discente: observar e formular hipóteses.",
+        "Bloco 2 — 25 minutos (50% da aula | Verde institucional): Intitulado \"Experimentação: Simulação em Duas Bases\". Representa um caminho bifurcado — Base A (completa) e Base B (incompleta) — conduzindo a resultados opostos e convergindo para o desenho do fluxograma.",
+        "Bloco 3 — 15 minutos (30% da aula | Verde-água): Intitulado \"Sistematização: Qualidade e Representatividade\". Exibe ícones de lupa sobre o fluxograma comentado, destacando a regra central: dados ausentes ou desbalanceados geram decisões distorcidas."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Desenvolvimento Conceitual: Qualidade, Representatividade e Distorção"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Desenvolvimento Conceitual: Qualidade, Representatividade e Distorção",
+      "texto": "Um modelo de Inteligência Artificial só reflete os dados que recebeu durante o treinamento. Se um grupo, perfil ou cenário está ausente ou sub-representado na base de dados, o sistema não tem como aprender sobre ele e, consequentemente, decidirá mal quando precisar lidar com esse grupo no mundo real."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Desenvolvimento Conceitual: Qualidade, Representatividade e Distorção",
+      "texto": "Para visualizar essa regra com clareza, considere o exemplo previsto no currículo da Aula 10: imagine uma escola que decide criar um sistema de recomendação de merenda escolar para orientar o cardápio semanal. Se a base de dados usada para treinar o sistema ouvir apenas uma turma da escola (por exemplo, somente uma turma da manhã com preferências muito específicas), o modelo aprenderá um padrão válido apenas para aquele recorte. Ao aplicar a recomendação para toda a escola, o sistema deixará de atender às necessidades e preferências das demais turmas."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "3. Desenvolvimento Conceitual: Qualidade, Representatividade e Distorção",
+      "conteudo": "ERROS FREQUENTES — A Ilusão da Neutralidade Absoluta dos Dados É um equívoco comum atribuir neutralidade absoluta a decisões apenas porque são \"baseadas em dados\". Dados são coletados por pessoas e processos sujeitos a falhas, lacunas e escolhas de recorte. Se a base está incompleta ou desbalanceada, o cálculo automático apenas reproduz e amplifica essa distorção."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "3. Desenvolvimento Conceitual: Qualidade, Representatividade e Distorção",
+      "legenda": "Tabela 2 — Comparação entre Base A (Representativa) e Base B (Incompleta) no Exemplo da Merenda",
+      "cabecalho": [
+        "Critério Analisado",
+        "Base A — Amostra Completa e Equilibrada",
+        "Base B — Amostra Incompleta (Apenas 1 Turma)"
+      ],
+      "linhas": [
+        [
+          "Composição da base",
+          "Inclui registros de estudantes de todas as turmas e turnos da escola.",
+          "Inclui registros coletados apenas em 1 turma específica."
+        ],
+        [
+          "Padrão identificado",
+          "Reflete a diversidade real de preferências e restrições alimentares.",
+          "Reflete apenas o gosto restrito daquela única turma."
+        ],
+        [
+          "Decisão gerada pelo modelo",
+          "Cardápio equilibrado e aderente à maioria das turmas.",
+          "Cardápio enviesado que ignora as demais turmas da escola."
+        ],
+        [
+          "Risco de falha",
+          "Baixo, desde que os dados continuem atualizados.",
+          "Alto: rejeição da merenda e exclusão de perfis não representados."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Desenvolvimento Conceitual: Qualidade, Representatividade e Distorção",
+      "texto": "Fonte: Elaboração própria, com base no exemplo contextualizado da Aula 10 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "3. Desenvolvimento Conceitual: Qualidade, Representatividade e Distorção",
+      "conteudo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — TABELA 2 A Tabela 2 compara, em três colunas (Critério Analisado, Base A e Base B) e quatro linhas, o efeito direto da representatividade dos dados sobre a saída de um sistema. O contraste mostra que o algoritmo ou regra de cálculo pode ser idêntico nos dois cenários, mas a ausência de diversidade na Base B produz uma decisão falha na prática."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Desenvolvimento Conceitual: Qualidade, Representatividade e Distorção",
+      "titulo": "Ilustração 1 — Mesma Máquina, Bases Diferentes, Decisões Opostas (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: O Efeito Espelho dos Dados: Por Que Lacunas Geram Erros Função Pedagógica: Demonstrar visualmente que a distorção na decisão de um sistema de IA nasce na qualidade da base de entrada, e não de uma \"vontade própria\" do software. Fonte: Elaboração própria, fundamentada na Aula 10 (Currículo da Disciplina, v2.0).",
+        "Composição visual em duas faixas horizontais: A ilustração divide-se em Faixa Superior (Cenário Base A — Completa) e Faixa Inferior (Cenário Base B — Com Lacunas), separadas por linha tracejada horizontal.",
+        "Faixa Superior (Base A — Representativa): À esquerda, quatro grupos distintos de estudantes (representados por silhuetas com etiquetas textuais: Turma 1, Turma 2, Turma 3 e Turma 4) enviam fichas para uma caixa rotulada \"Base de Dados A\". Uma seta leva ao bloco central \"Modelo de IA\" e sai à direita como um cardápio variado com o selo textual \"Decisão Equilibrada\".",
+        "Faixa Inferior (Base B — Incompleta): À esquerda, apenas o grupo \"Turma 1\" envia fichas para a \"Base de Dados B\", enquanto as Turmas 2, 3 e 4 aparecem apagadas com o rótulo \"Dados Ausentes / Não Coletados\". O fluxo passa por um bloco idêntico de \"Modelo de IA\", mas a saída à direita exibe apenas um único prato repetido com o alerta textual \"Decisão Distorcida: Ignora 3 Turmas\".",
+        "Acessibilidade (DUA): Todos os grupos e resultados contam com rótulos textuais explícitos, contornos de alto contraste e símbolos de alerta distintos, dispensando a cor como único indicador."
+      ]
+    },
+    {
+      "tipo": "box",
+      "variante": "conexao-interdisciplinar",
+      "rotulo": "CONEXÃO INTERDISCIPLINAR",
+      "secao": "3. Desenvolvimento Conceitual: Qualidade, Representatividade e Distorção",
+      "conteudo": "CONEXÃO INTERDISCIPLINAR — Matemática: Representatividade Amostral e Média Distorcida Na Matemática, a representatividade amostral explica por que uma amostra incompleta distorce medidas e decisões. Imagine que 4 turmas avaliam um novo lanche de 0 a 10: a Turma 1 dá média 9,0, enquanto as Turmas 2, 3 e 4 dão notas 4,0, 4,0 e 3,0. Se você calcular a média completa das 4 turmas, obtém (9 + 4 + 4 + 3) ÷ 4 = 5,0 (indicando necessidade de melhoria). Porém, se os dados das Turmas 2, 3 e 4 estiverem ausentes na base e o sistema usar apenas a Turma 1, a média calculada será 9,0 — uma distorção grave causada exclusivamente pela amostra incompleta."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Mão na Massa: Simulação com Duas Bases e Fluxograma Comentado"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Simulação com Duas Bases e Fluxograma Comentado",
+      "texto": "Na Etapa 2 da Aula 10 (25 minutos), você e seu grupo receberão fichas de decisão contendo duas mini-bases de dados distintas: a Base A (completa e balanceada) e a Base B (com dados faltantes ou desbalanceados). O objetivo é simular a decisão em cada cenário e construir um fluxograma comentado explicando exatamente onde a lacuna provocou o erro."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Simulação com Duas Bases e Fluxograma Comentado",
+      "texto": "Passo 1 — Decidir com a Base A: Analise os registros da Base A e anote qual decisão o sistema tomaria com base nesses dados completos."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Simulação com Duas Bases e Fluxograma Comentado",
+      "texto": "Passo 2 — Decidir com a Base B: Repita a mesma lógica de decisão usando apenas os registros disponíveis na Base B (com dados incompletos) e registre o novo resultado."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Simulação com Duas Bases e Fluxograma Comentado",
+      "texto": "Passo 3 — Comentar a divergência em fluxograma: Desenhe o fluxo entrada → processamento → saída para os dois casos e escreva um comentário objetivo explicando como a lacuna nos dados causou a divergência."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. Mão na Massa: Simulação com Duas Bases e Fluxograma Comentado",
+      "titulo": "Infográfico 2 — Anatomia do Fluxograma Comentado (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: Como Montar o Fluxograma Comentado da Causa da Distorção Função Pedagógica: Orientar o estudante na organização visual e lógica do produto avaliativo da Aula 10. Fonte: Elaboração própria, alinhada ao procedimento da atividade da Aula 10 (Currículo da Disciplina, v2.0).",
+        "Estrutura em 4 caixas conectadas por setas direcionais (de cima para baixo): Cada caixa traz um título fixo e uma pergunta-guia que o grupo deve responder no caderno ou na ficha.",
+        "Caixa 1 — Dados de Entrada (Base A × Base B): Responde: \"Quais grupos ou informações estão presentes na Base A e quais faltaram na Base B?\".",
+        "Caixa 2 — Padrão Aprendido pelo Modelo: Responde: \"Que regra ou padrão o sistema extraiu a partir dos dados recebidos em cada base?\".",
+        "Caixa 3 — Decisão Gerada (Saída): Responde: \"Qual foi a decisão final na Base A e na Base B? Houve divergência?\".",
+        "Caixa 4 — Comentário Crítico (O \"Porquê\" da Distorção): Conectada por uma seta de destaque com o rótulo \"Análise de Causa\", registra a explicação do grupo relacionando diretamente o dado faltante à decisão distorcida."
+      ]
+    },
+    {
+      "tipo": "tabela",
+      "secao": "4. Mão na Massa: Simulação com Duas Bases e Fluxograma Comentado",
+      "legenda": "Tabela 3 — Ficha de Registro da Simulação (Base A × Base B)",
+      "cabecalho": [
+        "Etapa do Registro",
+        "Cenário Base A (Completa)",
+        "Cenário Base B (Com Lacunas)"
+      ],
+      "linhas": [
+        [
+          "1. Quais dados estão na ficha?",
+          "(Listar grupos/exemplos presentes)",
+          "(Listar grupos presentes e apontar o que falta)"
+        ],
+        [
+          "2. Qual decisão o sistema toma?",
+          "(Registrar decisão obtida na Base A)",
+          "(Registrar decisão obtida na Base B)"
+        ],
+        [
+          "3. Quem é beneficiado ou prejudicado?",
+          "(Avaliar alcance da decisão)",
+          "(Identificar grupo excluído ou mal atendido)"
+        ],
+        [
+          "4. Comentário para o fluxograma",
+          "(Sintetizar por que a Base A funcionou)",
+          "(Explicar como a lacuna causou a distorção)"
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Simulação com Duas Bases e Fluxograma Comentado",
+      "texto": "Fonte: Elaboração própria, alinhada à Atividade de Aprendizagem da Aula 10 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "4. Mão na Massa: Simulação com Duas Bases e Fluxograma Comentado",
+      "conteudo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — TABELA 3 A Tabela 3 apresenta um roteiro de preenchimento com três colunas (Etapa do Registro, Cenário Base A e Cenário Base B) e quatro linhas sequenciais. Os campos entre parênteses guiam o estudante da leitura dos dados até a formulação da explicação causal que será transcrita na última caixa do fluxograma comentado."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "Avaliação da Aula e Alternativas de Acessibilidade (DUA)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Simulação com Duas Bases e Fluxograma Comentado",
+      "texto": "A avaliação desta aula é formativa e utiliza o fluxograma comentado como instrumento e evidência principal. O critério central de desempenho é relacionar com clareza o dado faltante ou desbalanceado à decisão distorcida observada na simulação. Em conformidade com o Desenho Universal para a Aprendizagem (DUA) e a contingência offline, toda a atividade utiliza fichas impressas em papel com texto de alto contraste (sem depender exclusivamente de cor) e aceita resposta oral, esquema simplificado ou texto curto para estudantes que necessitem de adaptação."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Missão Pós-Aula e Preparação para a Aula 11"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Missão Pós-Aula e Preparação para a Aula 11",
+      "texto": "Como atividade de consolidação para a próxima aula, faça uma observação rápida antes da Aula 11 (Semana 06 • Módulo 2) — AM Supervisionado: reflita sobre como rótulos (etiquetas que funcionam como um gabarito prévio, como marcar um e-mail como \"spam\" ou \"não spam\") orientam o aprendizado supervisionado."
+    },
+    {
+      "tipo": "box",
+      "variante": "dica-profissional",
+      "rotulo": "DICA PROFISSIONAL",
+      "secao": "5. Missão Pós-Aula e Preparação para a Aula 11",
+      "conteudo": "DICA PROFISSIONAL — Pensamento Crítico sobre Bases de Dados Antes de confiar no resultado de qualquer sistema inteligente ou planilha automatizada no curso Técnico em Informática, faça três perguntas: \"De onde vieram esses dados?\", \"Quem ficou de fora da coleta?\" e \"As categorias estão equilibradas?\"."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Autoavaliação e Síntese da Aula 10"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Autoavaliação e Síntese da Aula 10",
+      "texto": "Verifique se você domina os pontos essenciais desta aula antes de avançar para o quiz:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Autoavaliação e Síntese da Aula 10",
+      "texto": "Síntese da Aula 10: A qualidade e a representatividade dos dados determinam a qualidade das decisões de um sistema de Inteligência Artificial. Quando uma base apresenta lacunas ou exclui grupos inteiros, o modelo aprende padrões parciais e produz saídas distorcidas, mesmo executando cálculos corretos sobre os dados recebidos."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "9. Questões de Discussão e Síntese"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "Debata as cinco questões abertas abaixo com seus colegas para aprofundar o senso crítico sobre dados e decisões:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "1. Em que situações do cotidiano da sua escola ou bairro uma pesquisa feita com apenas um pequeno grupo poderia levar a uma decisão injusta para o restante da comunidade?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "2. Por que muitas pessoas confiam cegamente em um resultado só porque ele foi gerado por um computador ou \"baseado em dados\"? Como o letramento em IA ajuda a questionar isso?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "3. No caso de um aplicativo de trânsito que só recebe dados de bairros centrais com muitos celulares conectados, o que pode acontecer com as rotas sugeridas para bairros periféricos?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "4. Se você estivesse desenvolvendo um sistema simples para a escola, que cuidados tomaria na etapa de coleta de dados antes de treinar qualquer modelo?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "5. Qual a relação entre o ciclo de erro e acerto visto na Aula 09 e a qualidade dos dados estudada na Aula 10?"
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Recordação) Qual é o tema central da Aula 10 dentro do Módulo 2?"
+    },
+    {
+      "numero": 2,
+      "texto": "(Compreensão) Por que o planejamento afirma que \"um modelo só reflete os dados que recebeu\"?"
+    },
+    {
+      "numero": 3,
+      "texto": "(Aplicação a cenário) No exemplo da recomendação de merenda escolar, o que acontece se a base de dados ouvir apenas uma turma da escola?"
+    },
+    {
+      "numero": 4,
+      "texto": "(Análise) Qual é o principal equívoco conceitual a evitar na Aula 10 em relação às decisões automatizadas?"
+    },
+    {
+      "numero": 5,
+      "texto": "(Compreensão de roteiro) No roteiro de 50 minutos da Aula 10, quanto tempo é destinado à experimentação com as duas bases (Etapa 2) e qual é o produto final entregue na Etapa 3?"
+    },
+    {
+      "numero": 6,
+      "texto": "(Aplicação prática) Quais são os três passos do procedimento da atividade principal da Aula 10?"
+    },
+    {
+      "numero": 7,
+      "texto": "(Integração com Matemática) Se a Turma 1 avaliou um item com nota 9,0 e as Turmas 2, 3 e 4 avaliaram com notas 4,0, 4,0 e 3,0, qual é a média real das 4 turmas e qual distorção ocorre se os dados das três últimas turmas faltarem?"
+    },
+    {
+      "numero": 8,
+      "texto": "(Avaliação e critérios) Qual é o critério principal de desempenho avaliado no fluxograma comentado da Aula 10?"
+    },
+    {
+      "numero": 9,
+      "texto": "(Acessibilidade / DUA) Como a atividade da Aula 10 garante participação em escolas sem internet ou para estudantes com diferentes necessidades de expressão?"
+    },
+    {
+      "numero": 10,
+      "texto": "(Ponte curricular) Qual é a preparação proposta ao final da Aula 10 para conectar o tema à Aula 11?"
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "Tema central: Demonstrar como dados incompletos ou desbalanceados distorcem decisões de sistemas de Inteligência Artificial."
+    },
+    {
+      "numero": 2,
+      "texto": "Reflexo dos dados: Porque o modelo não possui conhecimento prévio do mundo nem bom senso próprio; ele extrai padrões exclusivamente do conjunto de dados fornecido no treinamento. Se um cenário está ausente, o modelo decidirá mal sobre ele."
+    },
+    {
+      "numero": 3,
+      "texto": "Caso da merenda escolar: O sistema aprenderá apenas as preferências daquela única turma e gerará recomendações enviesadas que ignoram as necessidades e gostos das demais turmas da escola."
+    },
+    {
+      "numero": 4,
+      "texto": "Equívoco a evitar: Atribuir neutralidade absoluta a decisões apenas por serem \"baseadas em dados\", ignorando que lacunas e desbalanceamentos na coleta causam distorções."
+    },
+    {
+      "numero": 5,
+      "texto": "Roteiro e produto: A Etapa 2 (Experimentação) ocupa 25 minutos (metade da aula). O produto final sistematizado na Etapa 3 é o fluxograma comentado."
+    },
+    {
+      "numero": 6,
+      "texto": "Procedimentos da atividade: 1. Decidir com a Base A; 2. Decidir com a Base B; 3. Comentar a divergência em um fluxograma."
+    },
+    {
+      "numero": 7,
+      "texto": "Cálculo e distorção amostral: A média real das 4 turmas é (9 + 4 + 4 + 3) ÷ 4 = 5,0. Se faltarem os dados das Turmas 2, 3 e 4, o cálculo com base apenas na Turma 1 resulta em 9,0 — superestimando a aprovação por amostra incompleta."
+    },
+    {
+      "numero": 8,
+      "texto": "Critério de desempenho: Relacionar claramente o dado faltante ou enviesado à decisão distorcida produzida na simulação."
+    },
+    {
+      "numero": 9,
+      "texto": "Contingência offline e DUA: Utiliza fichas de decisão impressas em papel (contingência offline), com alto contraste, sem depender exclusivamente de cor, aceitando também resposta oral, esquema ou texto curto."
+    },
+    {
+      "numero": 10,
+      "texto": "Ponte para a Aula 11: Observar como rótulos (gabaritos prévios) orientam o Aprendizado de Máquina (AM) supervisionado, tema da Aula 11."
+    }
+  ],
+  "autoavaliacao": [
+    "Consigo explicar por que um modelo de IA reflete apenas os dados que recebeu?",
+    "Sei demonstrar, com um exemplo concreto (como a recomendação de merenda ou cálculo de média), como uma base incompleta distorce a decisão?",
+    "Entendo por que decisões \"baseadas em dados\" não são automaticamente neutras?",
+    "Construí e comentei o fluxograma comparando a Base A e a Base B?"
+  ],
+  "glossario": [
+    {
+      "termo": "Base de dados",
+      "definicao": "Conjunto organizado de informações ou exemplos utilizados para treinar, testar ou orientar decisões de um sistema."
+    },
+    {
+      "termo": "Dados incompletos (lacunas)",
+      "definicao": "Registros nos quais faltam informações essenciais, categorias ou grupos importantes da realidade analisada."
+    },
+    {
+      "termo": "Dados desbalanceados",
+      "definicao": "Conjunto de treino em que um grupo ou categoria aparece em quantidade muito maior que outros, distorcendo o padrão aprendido."
+    },
+    {
+      "termo": "Representatividade amostral",
+      "definicao": "Grau em que uma amostra de dados reflete fielmente a diversidade do grupo ou fenômeno real que se deseja analisar."
+    },
+    {
+      "termo": "Distorção de decisão",
+      "definicao": "Erro sistemático ou resultado enviesado gerado por um modelo quando treinado com dados parciais, ausentes ou desiguais."
+    },
+    {
+      "termo": "Fluxograma comentado",
+      "definicao": "Representação visual em etapas conectadas por setas, acompanhada de explicações escritas sobre causas e efeitos observados."
+    }
+  ],
+  "referencias": [
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Ensino Médio Integrado: Introdução à Inteligência Artificial. Versão 2.0. Coordenação do Curso Técnico, 09/12/2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Coordenação do Curso Técnico, 02/01/2027.",
+    "PROMPT INSTITUCIONAL — ELABORAÇÃO DO CURRÍCULO DA DISCIPLINA. Documento orientador institucional para o componente Introdução à Inteligência Artificial."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 10,
+    "qtd_respostas": 10,
+    "alertas": []
+  }
+}

@@ -1,0 +1,696 @@
+{
+  "id": "introdia",
+  "slug": "introducao-inteligencia-artificial",
+  "titulo": "Introdução à Inteligência Artificial",
+  "curso": "Ensino Técnico Profissionalizante (Informática)",
+  "natureza": "Iniciativa Autoral e Independente de Apoio ao Ensino Técnico",
+  "autor": {
+    "nome": "Prof. Raimundo Nonato de Sousa",
+    "titulacoes": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "ano": "2026/2027"
+  },
+  "carga_horaria_total": "40 horas (40 aulas de 50 min)",
+  "total_aulas": 40,
+  "versao_curriculo": "2.0",
+  "design_system": "Tech Education 3.0",
+  "descricao": "Material didático digital interativo sobre fundamentos conceituais, aprendizado de máquina, qualidade e representatividade de dados, ética, vieses algorítmicos e aplicações práticas no mundo do trabalho.",
+  "cor_destaque": "#008241",
+  "icone": "cpu",
+  "modulos": [
+    {
+      "numero": 1,
+      "titulo": "Fundamentos e Letramento Inicial em IA",
+      "semanas": "Semanas 01–02 · Aulas 01–04",
+      "aula_inicio": 1,
+      "aula_fim": 4
+    },
+    {
+      "numero": 2,
+      "titulo": "História e Funcionamento Intuitivo da IA",
+      "semanas": "Semanas 03–06 · Aulas 05–12",
+      "aula_inicio": 5,
+      "aula_fim": 12
+    },
+    {
+      "numero": 3,
+      "titulo": "Ética, Sociedade, Privacidade e Mundo do Trabalho",
+      "semanas": "Semanas 07–10 · Aulas 13–20",
+      "aula_inicio": 13,
+      "aula_fim": 20
+    },
+    {
+      "numero": 4,
+      "titulo": "Experimentação Crítica e Projeto Integrador Social",
+      "semanas": "Semanas 11–20 · Aulas 21–40",
+      "aula_inicio": 21,
+      "aula_fim": 40
+    }
+  ],
+  "aulas": [
+    {
+      "ordem": 1,
+      "slug": "aula-01",
+      "titulo": "Aula 01: Apresentação e Diagnóstico",
+      "modulo": 1,
+      "modulo_titulo": "Fundamentos e Letramento Inicial em IA",
+      "ficha_tecnica": {
+        "Curso": "Técnico em Informática (Ensino Médio Integrado à EPT — 2ª Série/Ano)",
+        "Duração da Aula": "50 minutos (Carga total: 33h20min / 40 aulas)",
+        "Instituição": "EEEP Profª. Maria de Jesus Rodrigues Alves (SEDUC-CE)",
+        "Localização no Plano": "Módulo 1 • Semana 01 • Aula 01"
+      },
+      "qtd_questoes": 10
+    },
+    {
+      "ordem": 2,
+      "slug": "aula-02",
+      "titulo": "Aula 02: IA × Automação",
+      "modulo": 1,
+      "modulo_titulo": "Fundamentos e Letramento Inicial em IA",
+      "ficha_tecnica": {
+        "Instituição / Rede": "EEEP Profª. Maria de Jesus Rodrigues Alves (SEDUC-CE) — Ensino Médio Integrado à EPT",
+        "Curso / Eixo Tecnológico": "Técnico em Informática (2ª Série/Ano) — Eixo Informação e Comunicação",
+        "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da trilha de IA • 33h20min / 40 aulas)",
+        "Localização no Plano": "Módulo 1 (Fundamentos e Letramento Inicial em IA) • Semana 01 • Aula 02 de 40 (50 min)"
+      },
+      "qtd_questoes": 10
+    },
+    {
+      "ordem": 3,
+      "slug": "aula-03",
+      "titulo": "Aula 03: IA no cotidiano",
+      "modulo": 1,
+      "modulo_titulo": "Fundamentos e Letramento Inicial em IA",
+      "ficha_tecnica": {
+        "Curso / Eixo Tecnológico": "Técnico em Informática (Ensino Médio Integrado à EPT — 2ª Série/Ano) • Eixo Informação e Comunicação",
+        "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da trilha de IA • 40 aulas / 33h 20min)",
+        "Localização no Plano": "Módulo 1 (Fundamentos e Letramento Inicial em IA) • Semana 02 • Aula 03 de 40 (50 minutos)",
+        "Tema Central e Conteúdo": "Identificação de funções de recomendação, reconhecimento e predição em serviços digitais",
+        "Conhecimentos Prévios": "Distinção entre automação por regra fixa e sistemas baseados em Inteligência Artificial (Aula 02)",
+        "Competência / Habilidade": "H1-PPC: pensamento crítico e letramento digital inicial (código sujeito à validação no PPC vigente)",
+        "Integração Curricular": "Língua Portuguesa: categorização semântica e síntese informativa aplicada aos serviços digitais"
+      },
+      "qtd_questoes": 10
+    },
+    {
+      "ordem": 4,
+      "slug": "aula-04",
+      "titulo": "Aula 04: Mitos e Verdades",
+      "modulo": 1,
+      "modulo_titulo": "Fundamentos e Letramento Inicial em IA",
+      "ficha_tecnica": {
+        "Curso / Eixo Tecnológico": "Técnico em Informática (Ensino Médio Integrado à EPT — 2ª Série/Ano) • Eixo Informação e Comunicação",
+        "Localização no Plano": "Módulo 1 (Fundamentos e Letramento Inicial em IA) • Semana 02 • Aula 04 de 40",
+        "Duração e Carga Horária": "50 minutos (componente total de 33h 20min / 20 semanas / 2 aulas semanais)",
+        "Tema Central": "Refutação de exageros e mitos sobre consciência, emoção e autonomia absoluta da IA",
+        "Conhecimentos Prévios": "Usos reais e limites iniciais trabalhados nas Aulas 01, 02 e 03",
+        "Competência / Habilidade": "H1-PPC (pensamento crítico e letramento digital inicial — validar código no PPC vigente)",
+        "Integração Curricular": "Filosofia e Língua Portuguesa (análise de falácias e distinção entre simulação de linguagem e consciência)"
+      },
+      "qtd_questoes": 10
+    },
+    {
+      "ordem": 5,
+      "slug": "aula-05",
+      "titulo": "Aula 05: Origem da IA",
+      "modulo": 2,
+      "modulo_titulo": "História e Funcionamento Intuitivo da IA",
+      "ficha_tecnica": {
+        "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da trilha de IA — 33h20min / 40 aulas)",
+        "Localização no Plano": "Módulo 2 (História e Funcionamento Intuitivo da IA) • Semana 03 • Aula 05 de 40",
+        "Duração da Aula": "50 minutos (roteiro cronológico flexível em 3 etapas)",
+        "Tema Central": "Contextualização histórica da IA como campo científico cumulativo (desde 1950 até sistemas modernos)",
+        "Conhecimentos Prévios": "Mitos × realidade (Aula 04) e invento antigo da computação lembrado na preparação pré-aula",
+        "Competência / Habilidade": "H2-PPC (código a validar no PPC): compreensão conceitual de dados, modelos e aprendizado de máquina"
+      },
+      "qtd_questoes": 10
+    },
+    {
+      "ordem": 6,
+      "slug": "aula-06",
+      "titulo": "Aula 06: Evolução Tecnológica",
+      "modulo": 2,
+      "modulo_titulo": "História e Funcionamento Intuitivo da IA",
+      "ficha_tecnica": {
+        "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da trilha de IA — 33h20min / 40 aulas).",
+        "Localização no Plano": "Módulo 2 (História e Funcionamento Intuitivo da IA) • Semana 03 • Aula 06 • Duração: 50 minutos.",
+        "Tema Central": "Relação entre aumento do volume de dados, poder computacional e avanço recente da IA.",
+        "Conhecimentos Prévios": "Marcos históricos da IA e períodos de \"invernos da IA\" (Aula 05).",
+        "Integração Curricular": "História e Matemática (crescimento exponencial de dados e capacidade de processamento)."
+      },
+      "qtd_questoes": 10
+    },
+    {
+      "ordem": 7,
+      "slug": "aula-07",
+      "titulo": "Aula 07: IA Fraca × IA Forte",
+      "modulo": 2,
+      "modulo_titulo": "História e Funcionamento Intuitivo da IA",
+      "ficha_tecnica": {
+        "Instituição": "EEEP Profª. Maria de Jesus Rodrigues Alves (SEDUC-CE)",
+        "Curso / Série": "Técnico em Informática (2ª Série — EPT)",
+        "Componente": "Introdução à Inteligência Artificial (Etapa 1)",
+        "Competência": "H2-PPC (validar código no PPC vigente)",
+        "Conhecimentos Prévios": "Evolução e mitos (Aulas 04 e 06)",
+        "Fechamento Técnico": "09/12/2026 (Currículo v2.0 / Diretrizes v1.0)"
+      },
+      "qtd_questoes": 10
+    },
+    {
+      "ordem": 8,
+      "slug": "aula-08",
+      "titulo": "Aula 08: Aplicações Sociais",
+      "modulo": 2,
+      "modulo_titulo": "História e Funcionamento Intuitivo da IA",
+      "ficha_tecnica": {
+        "Localização no Plano": "Módulo 2 (História e Funcionamento Intuitivo da IA) • Semana 04 • Aula 08 de 40",
+        "Duração e Competência": "50 minutos • Competência H2-PPC (código a validar no PPC vigente)",
+        "Tema Central": "Reconhecimento de benefícios e limites da IA em setores sociais (saúde, educação, meio ambiente, acessibilidade)",
+        "Conhecimentos Prévios": "IA Fraca e aplicações cotidianas (Aulas 03 e 07)",
+        "Integração Curricular": "Sociologia e Geografia: impacto regional e acesso desigual a tecnologias em serviços públicos"
+      },
+      "qtd_questoes": 10
+    },
+    {
+      "ordem": 9,
+      "slug": "aula-09",
+      "titulo": "Aula 09: Como a IA aprende",
+      "modulo": 2,
+      "modulo_titulo": "História e Funcionamento Intuitivo da IA",
+      "ficha_tecnica": {
+        "Curso / Eixo Tecnológico": "Técnico em Informática (Ensino Médio Integrado à EPT) — Informação e Comunicação",
+        "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da trilha de IA)",
+        "Localização no Plano": "Módulo 2 (História e Funcionamento Intuitivo da IA) • Semana 05 • Aula 09 de 40",
+        "Duração / Competência": "50 minutos • H2-PPC: compreensão conceitual de dados, modelos e aprendizado de máquina (validar código no PPC)",
+        "Conhecimentos Prévios": "Papel dos dados no funcionamento da IA (trabalhado nas Aulas 02 e 06)",
+        "Integração Interdisciplinar": "Matemática: noção intuitiva de erro, acerto e ajuste iterativo"
+      },
+      "qtd_questoes": 10
+    },
+    {
+      "ordem": 10,
+      "slug": "aula-10",
+      "titulo": "Aula 10: Dados e Decisão",
+      "modulo": 2,
+      "modulo_titulo": "História e Funcionamento Intuitivo da IA",
+      "ficha_tecnica": {
+        "Localização no Currículo": "Módulo 2 (História e Funcionamento Intuitivo da IA) • Semana 05 • Aula 10 de 40",
+        "Duração Prevista": "50 minutos (etapas de 10 min, 25 min e 15 min)",
+        "Tema Central": "Demonstração de como dados incompletos ou desbalanceados distorcem decisões de IA",
+        "Competência / Habilidade": "H2-PPC (código a validar no PPC): compreensão conceitual de dados, modelos e aprendizado de máquina",
+        "Conhecimentos Prévios": "Ciclo de aprendizado: dados → identificação de padrão → modelo → avaliação (Aula 09)",
+        "Integração Interdisciplinar": "Matemática: representatividade amostral e impacto de dados ausentes"
+      },
+      "qtd_questoes": 10
+    },
+    {
+      "ordem": 11,
+      "slug": "aula-11",
+      "titulo": "Aula 11: Aprendizado de Máquina Supervisionado",
+      "modulo": 2,
+      "modulo_titulo": "História e Funcionamento Intuitivo da IA",
+      "ficha_tecnica": {
+        "Curso / Modalidade": "Técnico em Informática — Ensino Médio Integrado à EPT (2ª Série/Ano)",
+        "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da trilha de IA)",
+        "Localização no Plano": "Módulo 2 (História e Funcionamento Intuitivo da IA) • Semana 06 • Aula 11 de 40",
+        "Duração e Tema Central": "50 minutos • Explicação do papel dos rótulos de treino no Aprendizado de Máquina (AM) supervisionado",
+        "Conhecimentos Prévios": "Ciclo dados → padrão → modelo → avaliação e impacto da qualidade dos dados (Aulas 09 e 10)"
+      },
+      "qtd_questoes": 10
+    },
+    {
+      "ordem": 12,
+      "slug": "aula-12",
+      "titulo": "Aula 12: AM Não Supervisionado: Agrupamento por Semelhança Sem Rótulos",
+      "modulo": 2,
+      "modulo_titulo": "História e Funcionamento Intuitivo da IA",
+      "ficha_tecnica": {
+        "Módulo e Posição": "Módulo 2 — História e Funcionamento Intuitivo da IA (Semana 06 • Aula 12 de 40)",
+        "Tema Central": "Agrupamento por semelhança sem rótulos prévios e comparação com AM supervisionado",
+        "Competência / Habilidade": "H2-PPC (validar código no PPC): compreensão conceitual de dados, modelos e aprendizado de máquina",
+        "Conhecimentos Prévios": "Aprendizado de Máquina (AM) supervisionado e papel dos rótulos de treino (Aula 11)",
+        "Integração Curricular": "Matemática: noção de semelhança, distância e formação de agrupamentos (conjuntos)"
+      },
+      "qtd_questoes": 10
+    },
+    {
+      "ordem": 13,
+      "slug": "aula-13",
+      "titulo": "Aula 13: Ética em IA",
+      "modulo": 3,
+      "modulo_titulo": "Ética, Sociedade, Privacidade e Mundo do Trabalho",
+      "ficha_tecnica": {
+        "Curso / Eixo Tecnológico": "Técnico em Informática (Ensino Médio Integrado à EPT) — Eixo Informação e Comunicação",
+        "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da trilha de IA)",
+        "Tema Central e Conteúdo": "Aplicação dos princípios de transparência, justiça e supervisão humana em sistemas de IA",
+        "Conhecimentos Prévios": "Dados e decisões automatizadas (Módulo 2 — Aulas 09 a 12)",
+        "Competência / Habilidade": "H3-PPC (validar código no PPC): cidadania digital, ética aplicada e pensamento crítico sobre o trabalho"
+      },
+      "qtd_questoes": 10
+    },
+    {
+      "ordem": 14,
+      "slug": "aula-14",
+      "titulo": "Aula 14: Viés Algorítmico",
+      "modulo": 3,
+      "modulo_titulo": "Ética, Sociedade, Privacidade e Mundo do Trabalho",
+      "ficha_tecnica": {
+        "Curso / Eixo Tecnológico": "Técnico em Informática (Ensino Médio Integrado à EPT — 2ª Série/Ano) • Informação e Comunicação",
+        "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da trilha de IA • 33h20min / 40 aulas)",
+        "Localização no Plano": "Módulo 3 (Ética, Sociedade, Privacidade e Mundo do Trabalho) • Semana 07 • Aula 14 de 40",
+        "Duração e Competência": "50 minutos • Competência H3-PPC (cidadania digital, ética aplicada e pensamento crítico)",
+        "Conhecimentos Prévios": "Dados incompletos e distorção de decisões (Aula 10) e princípios éticos em IA (Aula 13)"
+      },
+      "qtd_questoes": 10
+    },
+    {
+      "ordem": 15,
+      "slug": "aula-15",
+      "titulo": "Aula 15: Privacidade e Dados",
+      "modulo": 3,
+      "modulo_titulo": "Ética, Sociedade, Privacidade e Mundo do Trabalho",
+      "ficha_tecnica": {
+        "Curso / Eixo Tecnológico": "Técnico em Informática (Ensino Médio Integrado à EPT) — Informação e Comunicação",
+        "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da trilha de IA)",
+        "Localização no Plano": "Módulo 3 (Ética, Sociedade, Privacidade e Mundo do Trabalho) • Semana 08 • Aula 15 de 40",
+        "Duração e Competência": "50 minutos • Competência H3-PPC (cidadania digital, ética aplicada e pensamento crítico sobre o trabalho)",
+        "Conhecimentos Prévios": "Ética em IA e Viés Algorítmico (Aulas 13 e 14)",
+        "Integração Curricular": "Sociologia e Língua Portuguesa: direitos digitais, cidadania e leitura crítica de termos de uso"
+      },
+      "qtd_questoes": 10
+    },
+    {
+      "ordem": 16,
+      "slug": "aula-16",
+      "titulo": "Aula 16: Responsabilidade Humana",
+      "modulo": 3,
+      "modulo_titulo": "Ética, Sociedade, Privacidade e Mundo do Trabalho",
+      "ficha_tecnica": {
+        "Curso / Eixo Tecnológico": "Técnico em Informática (Ensino Médio Integrado à EPT — 2ª Série/Ano) • Eixo Informação e Comunicação",
+        "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da trilha de IA)",
+        "Localização no Plano": "Módulo 3 (Ética, Sociedade, Privacidade e Mundo do Trabalho) • Semana 08 • Aula 16 de 40",
+        "Duração e Competência": "50 minutos • Competência H3-PPC (cidadania digital, ética aplicada e pensamento crítico sobre o trabalho)",
+        "Conhecimentos Prévios": "Princípios éticos em IA, viés algorítmico e privacidade/LGPD (Aulas 13 a 15)",
+        "Integração Curricular": "Filosofia: responsabilidade moral versus execução técnica automatizada"
+      },
+      "qtd_questoes": 10
+    },
+    {
+      "ordem": 17,
+      "slug": "aula-17",
+      "titulo": "Aula 17: IA e Profissões",
+      "modulo": 3,
+      "modulo_titulo": "Ética, Sociedade, Privacidade e Mundo do Trabalho",
+      "ficha_tecnica": {
+        "Curso / Eixo Tecnológico": "Técnico em Informática (Ensino Médio Integrado à EPT) — Informação e Comunicação",
+        "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da trilha de IA)",
+        "Localização no Plano": "Módulo 3 • Semana 09 • Aula 17 de 40 (Duração: 50 minutos)",
+        "Tema Central": "Distinção entre tarefa automatizada e ocupação humana, evitando determinismo tecnológico",
+        "Conhecimentos Prévios": "Limites da IA Fraca (Aula 07) e responsabilidade humana (Aula 16)",
+        "Competência / Integração": "H3-PPC (validar código no PPC) • Sociologia e Projeto de Vida"
+      },
+      "qtd_questoes": 10
+    },
+    {
+      "ordem": 18,
+      "slug": "aula-18",
+      "titulo": "Aula 18: Carreiras e Dados",
+      "modulo": 3,
+      "modulo_titulo": "Ética, Sociedade, Privacidade e Mundo do Trabalho",
+      "ficha_tecnica": {
+        "Curso / Eixo Tecnológico": "Técnico em Informática (Ensino Médio Integrado — 2ª Série/Ano) • Informação e Comunicação",
+        "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da trilha de IA • 33h20min / 40 aulas)",
+        "Tema Central": "Reconhecimento de funções emergentes e competências duráveis ligadas a dados e Inteligência Artificial",
+        "Conhecimentos Prévios": "Transformações no trabalho e distinção entre tarefa automatizada e ocupação humana (Aula 17)",
+        "Competência / Habilidade": "H3-PPC (código a validar no PPC vigente): cidadania digital, ética aplicada e pensamento crítico sobre o trabalho",
+        "Integração Curricular": "Projeto de Vida: exploração realista de carreiras e competências técnicas e humanas duráveis"
+      },
+      "qtd_questoes": 10
+    },
+    {
+      "ordem": 19,
+      "slug": "aula-19",
+      "titulo": "Aula 19: IA e Formação Técnica",
+      "modulo": 3,
+      "modulo_titulo": "Ética, Sociedade, Privacidade e Mundo do Trabalho",
+      "ficha_tecnica": {
+        "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da trilha de IA — 33h20min / 40 aulas)",
+        "Localização no Plano": "Módulo 3 (Ética, Sociedade, Privacidade e Mundo do Trabalho) • Semana 10 • Aula 19 de 40",
+        "Tema Central": "Conexão do letramento em IA ao perfil do Técnico em Informática sem sobrepor IA Aplicada",
+        "Conhecimentos Prévios": "Carreiras e fundamentos estudados nas Aulas 17 (IA e profissões) e 18 (Carreiras e dados)",
+        "Integração Curricular": "Projeto de Vida e Língua Portuguesa: articulação entre formação técnica e cidadania"
+      },
+      "qtd_questoes": 10
+    },
+    {
+      "ordem": 20,
+      "slug": "aula-20",
+      "titulo": "Aula 20: Projeto de Vida e IA",
+      "modulo": 3,
+      "modulo_titulo": "Ética, Sociedade, Privacidade e Mundo do Trabalho",
+      "ficha_tecnica": {
+        "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da Trilha de IA)",
+        "Localização no Plano": "Módulo 3 (Ética, Sociedade, Privacidade e Mundo do Trabalho) • Semana 10 • Aula 20 de 40",
+        "Duração e Tema Central": "50 minutos • Planejamento realista de estudo contínuo e postura cidadã diante das tecnologias inteligentes",
+        "Conhecimentos Prévios": "Módulo 3 (Aulas 13 a 19: ética, viés algorítmico, LGPD, responsabilidade humana, profissões, carreiras e formação técnica)"
+      },
+      "qtd_questoes": 10
+    },
+    {
+      "ordem": 21,
+      "slug": "aula-21",
+      "titulo": "Aula 21: Ferramentas Gratuitas",
+      "modulo": 4,
+      "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+      "ficha_tecnica": {
+        "Curso / Eixo Tecnológico": "Técnico em Informática (Ensino Médio Integrado à EPT — 2ª Série/Ano) • Informação e Comunicação",
+        "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da trilha de IA)",
+        "Localização no Plano": "Módulo 4 (Experimentação Crítica e Projeto Integrador Social) • Semana 11 • Aula 21 de 40",
+        "Duração e Competência": "50 minutos • H4-PPC (experimentação crítica, comunicação autoral, testes de AM e projeto integrador — validar código no PPC vigente)",
+        "Conhecimentos Prévios": "Fundamentos de IA, funcionamento intuitivo de AM e ética/privacidade/LGPD (Módulos 1 a 3)",
+        "Fechamento Técnico": "09/12/2026 (ferramentas gratuitas e alternativas offline verificadas na versão v2.0 do Currículo)"
+      },
+      "qtd_questoes": 10
+    },
+    {
+      "ordem": 22,
+      "slug": "aula-22",
+      "titulo": "Aula 22: Texto com Revisão Crítica",
+      "modulo": 4,
+      "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+      "ficha_tecnica": {
+        "Módulo / Semana / Aula": "Módulo 4 — Experimentação Crítica e Projeto Integrador Social • Semana 11 • Aula 22",
+        "Duração e Carga": "50 minutos (2ª aula da Semana 11)",
+        "Tema Central": "Identificação de generalizações e erros em saídas automáticas com reescrita autoral",
+        "Conhecimentos Prévios": "Ferramentas gratuitas e limites da IA (Aulas 4 e 21) e marcos históricos da IA (Módulo 2)",
+        "Competência / Integração": "H4-PPC (validar código no PPC) • Integração concreta com Língua Portuguesa (autoria, revisão crítica, coesão e checagem de sentido)",
+        "Produto Esperado": "Versão inicial marcada + versão revisada em folha ou editor, com ao menos 3 marcas de revisão justificadas",
+        "Fechamento Técnico": "09/12/2026 • Diretrizes Institucionais EPT (v1.0) e Currículo da Disciplina (v2.0)"
+      },
+      "qtd_questoes": 4
+    },
+    {
+      "ordem": 23,
+      "slug": "aula-23",
+      "titulo": "Aula 23: Imagem e Comando",
+      "modulo": 4,
+      "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+      "ficha_tecnica": {
+        "Componente / Curso": "Introdução à Inteligência Artificial — Técnico em Informática (Ensino Médio Integrado)",
+        "Localização na Trilha": "Módulo 4 (Experimentação Crítica e Projeto Integrador Social) • Semana 12 • Aula 23 de 40",
+        "Duração / Competência": "50 minutos • H4-PPC (experimentação crítica, comunicação autoral, testes e projeto integrador)",
+        "Tema Central e Conteúdo": "Avaliação da aderência entre descrição textual (prompt) e imagem gerada para fins educativos",
+        "Conhecimentos Prévios": "Revisão crítica de rascunhos e autoria em saídas automáticas (Aula 22)",
+        "Integração Curricular": "Língua Portuguesa: precisão descritiva e vocabulário visual"
+      },
+      "qtd_questoes": 6
+    },
+    {
+      "ordem": 24,
+      "slug": "aula-24",
+      "titulo": "Aula 24: Humano × IA — Contexto, Precisão e Autoria",
+      "modulo": 4,
+      "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+      "ficha_tecnica": {
+        "Curso / Eixo Tecnológico": "Técnico em Informática — Eixo Informação e Comunicação",
+        "Componente Curricular": "Introdução à Inteligência Artificial (33h 20min • 40 aulas de 50 min)",
+        "Unidade / Aula": "Módulo 4 • Semana 12 • Aula 24 — Humano × IA",
+        "Tema Central": "Comparação entre produção manual e produção assistida por IA quanto a contexto, precisão e autoria",
+        "Conhecimentos Prévios": "Texto com revisão crítica (Aula 22) e Imagem e comando (Aula 23)",
+        "Integração Curricular": "Língua Portuguesa (análise estilística e argumentação comparativa)",
+        "Acessibilidade / DUA": "Alternativa offline integral com rascunho impresso genérico e registro em folha pautada",
+        "Versão / Fechamento Técnico": "v1.0 — 09/12/2026 • Produção: Gemini Notebook (conforme Diretrizes EPT)"
+      },
+      "qtd_questoes": 6
+    },
+    {
+      "ordem": 25,
+      "slug": "aula-25",
+      "titulo": "Aula 25: Aprendizado de Máquina (AM) na Prática",
+      "modulo": 4,
+      "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+      "ficha_tecnica": {
+        "Módulo / Semana / Aula": "Módulo 4 — Experimentação Crítica e Projeto Integrador Social | Semana 13 | Aula 25 (50 minutos)",
+        "Tema Central": "Relação prática entre exemplos de treino, padrão aprendido e erro de classificação.",
+        "Conhecimentos Prévios": "Aprendizado de Máquina (AM) supervisionado e papel dos rótulos (Aula 11).",
+        "Objetivos de Aprendizagem": "1) Observar o funcionamento prático de um classificador visual simples; 2) Relacionar a qualidade dos exemplos ao comportamento do modelo; 3) Representar o fluxo entrada → classificação → confiança em diagrama.",
+        "Integração Curricular": "Matemática: interpretação de porcentagens de probabilidade e distribuição de confiança na saída do modelo.",
+        "Evidência e Avaliação": "Diagrama de fluxo comentado (entrada, modelo/padrão e saída probabilística), validado com apoio da turma e do docente.",
+        "Versão / Fechamento Técnico": "v1.0 — 09/12/2026 | Alinhado ao Currículo v2.0 e às Diretrizes Institucionais EPT (v1.0)."
+      },
+      "qtd_questoes": 6
+    },
+    {
+      "ordem": 26,
+      "slug": "aula-26",
+      "titulo": "Aula 26: Treino de Modelo Simples: Equilíbrio, Variação e Separação de Teste",
+      "modulo": 4,
+      "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+      "ficha_tecnica": {
+        "Módulo / Semana / Aula": "Módulo 4 (Experimentação Crítica e Projeto Integrador Social) • Semana 13 • Aula 26",
+        "Tema central": "Teste do efeito de exemplos variados e balanceados no treinamento de 2 ou 3 classes.",
+        "Conhecimentos prévios": "Fluxo entrada → padrão aprendido → saída probabilística/confiança (Aula 25) e papel dos rótulos no AM supervisionado (Aula 11).",
+        "Integração curricular": "Matemática: contagem amostral e equilíbrio numérico entre classes.",
+        "Produto esperado na aula": "Registro do modelo (documentação das classes, quantidades, variações e 6 exemplos inéditos reservados para a Aula 27).",
+        "Alternativa offline / DUA": "Cartões rotulados com matriz manual de registros em folha impressa ou caderno, sem depender exclusivamente de cor ou internet."
+      },
+      "qtd_questoes": 6
+    },
+    {
+      "ordem": 27,
+      "slug": "aula-27",
+      "titulo": "Aula 27: Testes, Acertos e Erros: Medindo o Desempenho de Modelos com Entradas Inéditas",
+      "modulo": 4,
+      "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+      "ficha_tecnica": {
+        "Componente / Curso": "Introdução à Inteligência Artificial • Técnico em Informática (Ensino Médio Integrado)",
+        "Localização na Trilha": "Módulo 4 (Experimentação Crítica e Projeto Integrador Social) • Semana 14 • Aula 27",
+        "Duração e Tema Central": "50 minutos • Medição de acertos e falhas do modelo treinado utilizando entradas inéditas",
+        "Conhecimentos Prévios": "Modelo treinado com 2 ou 3 classes equilibradas e 6 exemplos inéditos reservados (Aula 26)",
+        "Competência / Integração": "H4-PPC (validar código no PPC) • Integração concreta com Matemática (taxa de acerto % e tabelas)"
+      },
+      "qtd_questoes": 6
+    },
+    {
+      "ordem": 28,
+      "slug": "aula-28",
+      "titulo": "Aula 28: AM no Cotidiano",
+      "modulo": 4,
+      "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+      "ficha_tecnica": {
+        "Módulo / Semana / Aula": "Módulo 4 (Experimentação Crítica e Projeto Integrador Social) • Semana 14 • Aula 28 (50 minutos)",
+        "Tema Central": "Avaliação crítica de quando o Aprendizado de Máquina (AM) simples faz sentido frente a problemas reais",
+        "Pré-requisitos Diretos": "Testes, acertos e erros de AM (Aula 27); treino de modelo simples (Aula 26); automação × IA (Aula 2); ética, viés e LGPD (Módulo 3)",
+        "Produto / Evidência da Aula": "Mapa de Adequação (mapa decisório) justificando viabilidade de dados, ética e escolha técnica para 3 problemas cotidianos",
+        "Integração Curricular": "Sociologia e Matemática (análise de contexto social e disponibilidade real de dados) + Língua Portuguesa (argumentação justificativa)",
+        "Conexão Imediata": "Prepara a escolha do problema escolar ou comunitário do Projeto Integrador Social na Aula 29 (Ideação social)"
+      },
+      "qtd_questoes": 6
+    },
+    {
+      "ordem": 29,
+      "slug": "aula-29",
+      "titulo": "Aula 29: Ideação Social",
+      "modulo": 4,
+      "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+      "ficha_tecnica": {
+        "Instituição / Curso": "EEEP Profª. Maria de Jesus Rodrigues Alves • Técnico em Informática (Ensino Médio Integrado)",
+        "Componente Curricular": "Introdução à Inteligência Artificial (33h20min • 40 aulas de 50 min • 20 semanas)",
+        "Módulo e Posição": "Módulo 4 — Experimentação Crítica e Projeto Integrador Social (Início da etapa do Projeto Integrador: Aulas 29 a 39)",
+        "Tema Central": "Escolha de problema escolar ou comunitário concreto para o Projeto Integrador Social",
+        "Pré-requisitos": "Módulos 1 a 3 e experimentação prática das Aulas 21 a 28 (especialmente o Mapa de Adequação da Aula 28)",
+        "Produto Esperado na Aula": "Lista priorizada de ideias (3 problemas levantados + 1 ideia priorizada com justificativa ética e papéis da equipe)"
+      },
+      "qtd_questoes": 6
+    },
+    {
+      "ordem": 30,
+      "slug": "aula-30",
+      "titulo": "Aula 30: Planejamento (Canvas)",
+      "modulo": 4,
+      "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+      "ficha_tecnica": {
+        "Módulo / Semana / Aula": "Módulo 4 (Experimentação Crítica e Projeto Integrador Social) • Semana 15 • Aula 30",
+        "Duração e Carga Horária": "50 minutos (componente de 40 aulas / 33h20min em 20 semanas)",
+        "Tema Central": "Definição de escopo, papel proporcional da IA, ferramenta gratuita e cuidados éticos no Canvas",
+        "Competência / Habilidade": "H4-PPC (validar código no PPC vigente): experimentação crítica, planejamento e projeto integrador",
+        "Produto / Evidência": "Canvas do projeto preenchido e validado (com plano de testes e papéis individuais assinados)",
+        "Integração Curricular": "Língua Portuguesa: síntese textual, objetividade e planejamento estruturado"
+      },
+      "qtd_questoes": 6
+    },
+    {
+      "ordem": 31,
+      "slug": "aula-31",
+      "titulo": "Aula 31: Desenvolvimento Inicial do Projeto Integrador Social (Protótipo v1)",
+      "modulo": 4,
+      "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+      "ficha_tecnica": {
+        "Componente / Curso": "Introdução à Inteligência Artificial — Técnico em Informática (Ensino Médio Integrado)",
+        "Módulo / Semana / Aula": "Módulo 4 • Semana 16 • Aula 31 (50 minutos)",
+        "Tema Central": "Construção da primeira versão verificável do protótipo ou guia do Projeto Integrador",
+        "Conhecimentos Prévios": "Canvas do Projeto Integrador aprovado na Aula 30 (escopo, papel da IA e cuidados éticos)",
+        "Produto Esperado": "Protótipo v1 verificável + registro específico da contribuição de cada integrante",
+        "Integração Curricular": "Língua Portuguesa (clareza comunicativa e adequação ao público escolar/comunitário)"
+      },
+      "qtd_questoes": 6
+    },
+    {
+      "ordem": 32,
+      "slug": "aula-32",
+      "titulo": "Aula 32: Testes e Ajustes: Validando o Protótipo v1 com Leitores Reais e Entradas Inéditas",
+      "modulo": 4,
+      "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+      "ficha_tecnica": {
+        "Módulo / Semana / Aula": "Módulo 4 — Experimentação Crítica e Projeto Integrador Social | Semana 16 | Aula 32 de 40",
+        "Duração / Carga Horária": "50 minutos (distribuídos em 3 etapas: 8 min + 27 min + 15 min)",
+        "Tema Central e Conteúdo": "Aplicação de roteiro de testes para corrigir falhas conceituais, de viés ou acessibilidade",
+        "Conhecimentos Prévios": "Protótipo v1 produzido na Aula 31; noções de testes e taxa de erro (Aula 27)",
+        "Competência / Habilidade": "H4-PPC (validar código específico no PPC vigente): experimentação crítica, testes e projeto integrador",
+        "Produto / Evidência": "Protótipo v2 + log de ajustes (instrumento de avaliação: Log de ajustes)",
+        "Integração Curricular": "Matemática (registro de taxa de erro em %) e Língua Portuguesa (clareza revisional)",
+        "Versão / Fechamento": "v1.0 — 09/12/2026 (alinhado ao Currículo v2.0 e às Diretrizes EPT v1.0)"
+      },
+      "qtd_questoes": 6
+    },
+    {
+      "ordem": 33,
+      "slug": "aula-33",
+      "titulo": "Aula 33: Roteiro de Apresentação",
+      "modulo": 4,
+      "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+      "ficha_tecnica": {
+        "Curso / Eixo Tecnológico": "Técnico em Informática (Ensino Médio Integrado — 2ª Série) • Eixo Informação e Comunicação",
+        "Componente Curricular": "Introdução à Inteligência Artificial (33h 20min • 40 aulas de 50 min • 20 semanas)",
+        "Localização na Trilha": "Módulo 4 — Experimentação Crítica e Projeto Integrador Social • Semana 17 • Aula 33 (50 minutos)",
+        "Tema Central": "Organização da sequência de apresentação cobrindo problema, uso da IA, testes, limites e ética",
+        "Conhecimentos Prévios": "Protótipo v2 e Log de Ajustes produzidos e validados na Aula 32",
+        "Competência / Habilidade": "H4-PPC (validar código no PPC): experimentação crítica, comunicação autoral, testes de AM e projeto integrador",
+        "Produto / Evidência": "Roteiro completo do grupo com divisão de falas e fala individual de 1 minuto definida",
+        "Avaliação e Integração": "Roteiro avaliado (equilíbrio de tempo, ética e limites) • Integração: Língua Portuguesa (exposição oral e coesão)"
+      },
+      "qtd_questoes": 6
+    },
+    {
+      "ordem": 34,
+      "slug": "aula-34",
+      "titulo": "Aula 34: Finalização",
+      "modulo": 4,
+      "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+      "ficha_tecnica": {
+        "Componente / Eixo": "Introdução à Inteligência Artificial — Eixo Informação e Comunicação",
+        "Módulo e Semana": "Módulo 4 (Experimentação Crítica e Projeto Integrador Social) • Semana 17",
+        "Aula e Duração": "Aula 34 de 40 — 50 minutos",
+        "Tema Central": "Conferência final de coerência, fontes verificáveis, ausência de dados sensíveis e autoria",
+        "Conhecimentos Prévios": "Protótipo v2 e log de ajustes (Aula 32) e Roteiro de apresentação (Aula 33)",
+        "Produto Esperado": "Pacote final validado, ético e com registro individual de autoria assinado",
+        "Integração Curricular": "Língua Portuguesa: revisão final de ortografia e normalização de fontes"
+      },
+      "qtd_questoes": 6
+    },
+    {
+      "ordem": 35,
+      "slug": "aula-35",
+      "titulo": "Aula 35: Ensaio Cronometrado",
+      "modulo": 4,
+      "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+      "ficha_tecnica": {
+        "Curso / Eixo Tecnológico": "Técnico em Informática (Ensino Médio Integrado) — Informação e Comunicação",
+        "Componente Curricular": "Introdução à Inteligência Artificial (Carga horária total: 33h 20min / 40 aulas)",
+        "Módulo / Semana / Aula": "Módulo 4 • Semana 18 • Aula 35 de 40 (50 minutos)",
+        "Tema Central": "Ajuste de tempo de exposição, clareza da fala individual e teste de plano offline",
+        "Conhecimentos Prévios": "Pacote final revisado e roteiro do grupo com falas individuais (Aulas 33 e 34)",
+        "Integração Curricular": "Língua Portuguesa: oralidade, postura e objetividade comunicativa",
+        "Fechamento Técnico": "09/12/2026 — Alinhado ao Currículo v2.0 e às Diretrizes Institucionais EPT v1.0"
+      },
+      "qtd_questoes": 6
+    },
+    {
+      "ordem": 36,
+      "slug": "aula-36",
+      "titulo": "Aula 36: Apresentação Parcial",
+      "modulo": 4,
+      "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+      "ficha_tecnica": {
+        "Componente / Curso": "Introdução à Inteligência Artificial — Técnico em Informática (Ensino Médio Integrado)",
+        "Módulo / Semana / Aula": "Módulo 4 — Experimentação Crítica e Projeto Integrador Social | Semana 18 | Aula 36",
+        "Duração e Carga Horária": "50 minutos (integrante da carga horária efetiva de 33h 20min / 40 aulas)",
+        "Tema Central": "Exposição de versão quase final para receber crítica formativa antes das bancas finais",
+        "Conhecimentos Prévios": "Roteiro ajustado e fala individual de 1 minuto treinada no ensaio cronometrado (Aula 35)",
+        "Produto / Evidência": "Registro de melhorias (mínimo de 2 melhorias acionáveis anotadas na ficha formativa)",
+        "Integração Curricular": "Língua Portuguesa: argumentação e escuta qualificada",
+        "Versão e Fechamento": "v1.0 — 09/12/2026 (alinhado ao Currículo v2.0 e às Diretrizes Institucionais EPT v1.0)"
+      },
+      "qtd_questoes": 6
+    },
+    {
+      "ordem": 37,
+      "slug": "aula-37",
+      "titulo": "Aula 37: Organização da Mostra",
+      "modulo": 4,
+      "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+      "ficha_tecnica": {
+        "Componente / Eixo": "Introdução à Inteligência Artificial (Eixo: Informação e Comunicação)",
+        "Módulo / Semana / Aula": "Módulo 4 (Experimentação Crítica e Projeto Integrador Social) • Semana 19 • Aula 37",
+        "Duração / Competência": "50 minutos • H4-PPC (experimentação crítica, comunicação autoral, testes de AM e projeto integrador)",
+        "Tema central": "Garantia de legibilidade, acessibilidade e plano offline nas estações da mostra",
+        "Integração curricular": "Língua Portuguesa: clareza visual e sinalização de exposição",
+        "Produto esperado": "Checklist da mostra preenchido e validado (estação acessível e plano offline testado)"
+      },
+      "qtd_questoes": 6
+    },
+    {
+      "ordem": 38,
+      "slug": "aula-38",
+      "titulo": "Aula 38: Apresentação Final I (Banca Avaliativa — Parte 1)",
+      "modulo": 4,
+      "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+      "ficha_tecnica": {
+        "Componente / Curso": "Introdução à Inteligência Artificial — Técnico em Informática (Ensino Médio Integrado)",
+        "Módulo / Semana / Aula": "Módulo 4 • Semana 19 • Aula 38 de 40 (Duração: 50 minutos)",
+        "Tema Central": "Defesa do Projeto Integrador Social e resposta a perguntas — Equipes da Parte 1",
+        "Conhecimentos Prévios": "Todo o percurso do Módulo 4 (Aulas 21 a 37: ferramentas gratuitas, revisão crítica, AM, Canvas, Protótipo v1/v2, roteiro, ensaio e organização da mostra)",
+        "Estratégia e Produto": "Banca avaliativa (Parte 1) com arguição individual de 1 minuto • Evidência: Rubrica preenchida (Quadro 13)",
+        "Integração Curricular": "Língua Portuguesa: exposição oral formal e defesa baseada em evidências"
+      },
+      "qtd_questoes": 6
+    },
+    {
+      "ordem": 39,
+      "slug": "aula-39",
+      "titulo": "Aula 39: Apresentação Final II: Conclusão das Bancas e Devolutiva Geral",
+      "modulo": 4,
+      "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+      "ficha_tecnica": {
+        "Módulo / Semana / Aula": "Módulo 4 — Experimentação Crítica e Projeto Integrador Social | Semana 20 | Aula 39 (50 min)",
+        "Tema Central": "Conclusão das defesas do Projeto Integrador Social e checagem individual — Equipes da Parte 2",
+        "Conhecimentos Prévios": "Todo o percurso do Módulo 4 (Aulas 21 a 38), incluindo a dinâmica das bancas iniciada na Aula 38",
+        "Produto / Evidência": "Rubrica final preenchida + registro individual de arguição (1 min) + anotações de devolutiva",
+        "Integração Curricular": "Língua Portuguesa: exposição oral formal e argumentação ética baseada em evidências"
+      },
+      "qtd_questoes": 6
+    },
+    {
+      "ordem": 40,
+      "slug": "aula-40",
+      "titulo": "Aula 40: Encerramento",
+      "modulo": 4,
+      "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+      "ficha_tecnica": {
+        "Componente / Curso": "Introdução à Inteligência Artificial — Técnico em Informática (Ensino Médio Integrado)",
+        "Posição na Trilha": "Etapa 1 da trilha de IA (pré-requisito recomendado para Inteligência Artificial Aplicada)",
+        "Módulo / Semana / Aula": "Módulo 4 • Semana 20 • Aula 40 de 40 (50 minutos)",
+        "Tema Central": "Avaliação dos avanços conceituais, postura ética e preparação para Inteligência Artificial Aplicada",
+        "Conhecimentos Prévios": "Todo o percurso do componente curricular (Aulas 1 a 39)",
+        "Produto / Evidência": "Registro final (Ficha de Autoavaliação Guiada com evidências reais e metas)",
+        "Integração Curricular": "Projeto de Vida e Língua Portuguesa (escrita reflexiva e balanço formativo)",
+        "Alternativa Offline / DUA": "Ficha impressa em fonte legível e alto contraste, com opção de entrega escrita curta ou registro oral"
+      },
+      "qtd_questoes": 6
+    }
+  ]
+}

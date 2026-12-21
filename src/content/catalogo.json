@@ -1,0 +1,11 @@
+{
+  "disciplinas": [
+    {
+      "id": "introdia",
+      "titulo": "Introdução à Inteligência Artificial",
+      "curso": "Ensino Técnico Profissionalizante (Informática)",
+      "total_aulas": 40,
+      "cor_destaque": "#008241"
+    }
+  ]
+}

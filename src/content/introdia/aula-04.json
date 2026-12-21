@@ -1,0 +1,558 @@
+{
+  "arquivo_origem": "04-guia-estudo-aula.docx",
+  "ordem": 4,
+  "slug": "aula-04",
+  "titulo": "Aula 04: Mitos e Verdades",
+  "modulo": 1,
+  "modulo_titulo": "Fundamentos e Letramento Inicial em IA",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Curso / Eixo Tecnológico": "Técnico em Informática (Ensino Médio Integrado à EPT — 2ª Série/Ano) • Eixo Informação e Comunicação",
+    "Localização no Plano": "Módulo 1 (Fundamentos e Letramento Inicial em IA) • Semana 02 • Aula 04 de 40",
+    "Duração e Carga Horária": "50 minutos (componente total de 33h 20min / 20 semanas / 2 aulas semanais)",
+    "Tema Central": "Refutação de exageros e mitos sobre consciência, emoção e autonomia absoluta da IA",
+    "Conhecimentos Prévios": "Usos reais e limites iniciais trabalhados nas Aulas 01, 02 e 03",
+    "Competência / Habilidade": "H1-PPC (pensamento crítico e letramento digital inicial — validar código no PPC vigente)",
+    "Integração Curricular": "Filosofia e Língua Portuguesa (análise de falácias e distinção entre simulação de linguagem e consciência)"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Abertura e Contextualização: Separando Ciência de Exageros"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura e Contextualização: Separando Ciência de Exageros",
+      "texto": "Ao longo das três primeiras aulas do Módulo 1, você construiu uma base sólida: mapeou onde percebe a Inteligência Artificial (IA) no cotidiano (Aula 01), aprendeu a diferenciar automação por regra fixa de sistemas adaptativos baseados em dados (Aula 02) e identificou as funções de recomendação, reconhecimento e predição em serviços digitais (Aula 03). Agora, na Aula 04, chegamos ao fechamento do Módulo 1 — Fundamentos e Letramento Inicial em IA."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura e Contextualização: Separando Ciência de Exageros",
+      "texto": "Nas redes sociais, em manchetes sensacionalistas e em filmes de ficção científica, é comum encontrar afirmações de que a IA 'pensa como gente', 'sente emoções' ou 'age por vontade própria'. Como estudante do curso Técnico em Informática, você precisa analisar essas declarações com rigor técnico: o que é fato científico e o que é exagero ou mito?"
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Abertura e Contextualização: Separando Ciência de Exageros",
+      "conteudo": "[SITUAÇÃO-PROBLEMA DO MÓDULO 1] Questão Orientadora para o Fechamento do Módulo O que realmente é Inteligência Artificial nos aplicativos que usamos todos os dias e como diferenciá-la de uma automação comum? Na Aula 04: Para responder a essa pergunta de forma completa, precisamos eliminar o ruído causado por mitos sobre consciência, sentimentos e autonomia absoluta, preparando o terreno científico para o Módulo 2 (História e Funcionamento Intuitivo da IA)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "Para aproveitar plenamente esta aula, retome os exemplos reais e os limites iniciais observados nas Aulas 01 a 03. Ao final dos 50 minutos, você deverá demonstrar três objetivos observáveis de aprendizagem:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "1. Refutar mitos correntes sobre consciência, sentimentos e intenção própria em Inteligência Artificial."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "2. Diferenciar cálculo estatístico de compreensão humana com clareza técnica."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "3. Redigir um registro reflexivo individual fundamentado em evidências, sem jargão vazio."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "legenda": "Tabela 1 — Roteiro cronológico da Aula 04 (Total: 50 minutos)",
+      "cabecalho": [
+        "Etapa e Duração",
+        "O que o Professor Faz",
+        "O que Você e os Colegas Fazem",
+        "Estratégia e Resultado Esperado"
+      ],
+      "linhas": [
+        [
+          "Etapa 1 (10 min)",
+          "Lê 4 manchetes ou afirmações sensacionalistas sobre IA para a turma.",
+          "Votam rapidamente se consideram cada afirmação mito ou verdade.",
+          "Problematização; ativação das opiniões iniciais diante de manchetes reais ou populares."
+        ],
+        [
+          "Etapa 2 (22 min)",
+          "Orienta a análise crítica das 4 afirmações em duplas utilizando um roteiro.",
+          "Buscam evidências técnicas para refutar exageros ou confirmar o que há de real.",
+          "Análise crítica com fichas de afirmações; preparação de argumentos técnicos em dupla."
+        ],
+        [
+          "Etapa 3 (18 min)",
+          "Fecha o Módulo 1 conectando a refutação de mitos à base científica do Módulo 2.",
+          "Escrevem o registro reflexivo individual sintetizando sua conclusão.",
+          "Sistematização; entrega do registro reflexivo individual (avaliação da aula)."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "Fonte: Elaboração própria, com base no Planejamento Detalhado da Aula 04 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "Destaque da tabela: O que mais importa observar na Tabela 1 é que a Etapa 2 (22 minutos) e a Etapa 3 (18 minutos) somam 80% do tempo da aula, priorizando a investigação em duplas e a síntese autoral individual."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "conteudo": "[DESCRIÇÃO TEXTUAL — TABELA 1] Leitura Estruturada do Roteiro Cronológico A Tabela 1 organiza-se em quatro colunas (Etapa e Duração, O que o Professor Faz, O que Você e os Colegas Fazem, e Estratégia e Resultado Esperado) e três linhas correspondentes às fases da aula, sem células mescladas. A progressão evidencia a transição da votação intuitiva (10 min) para a checagem de evidências em duplas (22 min) e a formalização escrita individual (18 min), totalizando exatamente 50 minutos."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "titulo": "Infográfico 1 — Fluxo dos 50 Minutos da Aula 04 (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "[DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA] Anatomia da Aula 04: Da Votação de Manchetes ao Registro Reflexivo (50 min)",
+        "Função Pedagógica: Permitir que o estudante visualize a sequência lógica da aula e compreenda seu papel ativo em cada etapa do fechamento do Módulo 1.",
+        "Fonte: Elaboração própria, com base no roteiro cronológico da Aula 04 (Currículo da Disciplina, v2.0).",
+        "Estrutura visual: Barra de tempo horizontal proporcional dividida em três blocos contínuos que somam 50 minutos, com ícones e rótulos textuais explícitos para leitura acessível.",
+        "Bloco 1 — 10 minutos (20% da aula): Segmento em azul-acinzentado intitulado 'Problematização: Mito ou Verdade?'. Mostra o docente lendo 4 manchetes sensacionalistas e a turma votando inicialmente com as mãos ou cartões.",
+        "Bloco 2 — 22 minutos (44% da aula — maior bloco): Segmento em verde institucional intitulado 'Análise Crítica em Duplas'. Representa duas pessoas examinando fichas impressas com as 4 afirmações, sublinhando exageros e listando evidências técnicas.",
+        "Bloco 3 — 18 minutos (36% da aula): Segmento em verde-água intitulado 'Sistematização e Ponte para o Módulo 2'. Mostra a síntese individual por escrito e uma seta apontando para a Aula 05 (Origem da IA, 1950)."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Desenvolvimento Conceitual: Cálculo Estatístico × Consciência Humana"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Desenvolvimento Conceitual: Cálculo Estatístico × Consciência Humana",
+      "texto": "Sistemas atuais de Inteligência Artificial não possuem consciência, desejos, intenções próprias ou compreensão de mundo. Quando um aplicativo conversa com você, recomenda um vídeo ou completa uma frase, ele executa modelos estatísticos treinados por seres humanos a partir de grandes volumes de dados."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Desenvolvimento Conceitual: Cálculo Estatístico × Consciência Humana",
+      "texto": "O exemplo central previsto para a Aula 04 ajuda a enxergar essa diferença com precisão: imagine que você envia uma mensagem relatando um problema para um assistente virtual (chatbot) e ele responde 'Eu sinto muito pelo que aconteceu com você'. Para um leitor desatento, essa frase parece demonstrar empatia ou tristeza real. No entanto, o sistema não sentiu absolutamente nada — ele realizou uma geração probabilística de texto, calculando quais palavras têm maior probabilidade estatística de aparecer juntas em resposta ao contexto da sua mensagem."
+    },
+    {
+      "tipo": "box",
+      "variante": "conceito-chave",
+      "rotulo": "CONCEITO-CHAVE",
+      "secao": "3. Desenvolvimento Conceitual: Cálculo Estatístico × Consciência Humana",
+      "conteudo": "[CONCEITO-CHAVE] Cálculo Estatístico Não É Compreensão Humana Modelo estatístico em IA: Opera identificando padrões matemáticos e probabilidades em dados de treino (textos, imagens ou registros), sem vivência, intenção ou consciência do significado das palavras. Compreensão humana: Envolve experiência no mundo real, intencionalidade, julgamento ético, sentimentos e consciência sobre o impacto do que se diz ou faz."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "3. Desenvolvimento Conceitual: Cálculo Estatístico × Consciência Humana",
+      "conteudo": "[ERROS FREQUENTES] Cuidado com a Antropomorfização de Sistemas Computacionais O equívoco a evitar: Antropomorfizar sistemas computacionais significa atribuir características humanas — como consciência, emoções, vontade própria ou 'maldade/bondade' — a programas de computador. Por que isso é um problema técnico: Quando você acredita que a máquina 'pensa' ou 'quer' algo por conta própria, deixa de enxergar quem realmente projeta, escolhe os dados de treino, implanta e responde pelas decisões do sistema."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Desenvolvimento Conceitual: Cálculo Estatístico × Consciência Humana",
+      "titulo": "Ilustração 1 — Por Trás do 'Eu Sinto Muito': Simulação Estatística × Consciência Humana (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "[DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA] O Que Acontece Quando um Chatbot Responde 'Eu Sinto Muito'?",
+        "Função Pedagógica: Tornar visível a diferença entre geração probabilística de texto (cálculo estatístico) e compreensão ou sentimento humano, combatendo a antropomorfização.",
+        "Fonte: Elaboração própria, fundamentada na Aula 04 (Currículo da Disciplina, v2.0).",
+        "Composição em dois painéis comparativos (lado a lado): O quadro divide-se verticalmente em duas cenas rotuladas com texto explícito ('O Que Aparece na Tela' × 'O Que Realmente Acontece no Sistema').",
+        "Painel esquerdo — 'A Ilusão da Empatia': Mostra a tela de um celular com o balão de chat exibindo a frase 'Eu sinto muito'. Ao redor, um balão pontilhado com o selo 'Mito' sugere um coração humano, representando a interpretação equivocada de que o programa tem emoções.",
+        "Painel direito — 'A Realidade Técnica': Mostra o interior esquemático do sistema computacional sem rosto nem coração: um fluxo simples 'Texto de entrada → Análise de padrões em dados de treino → Cálculo de palavras prováveis → Saída: Eu sinto muito'. Uma tarja inferior resume: 'Geração probabilística adequada ao contexto, sem consciência nem sentimento'.",
+        "Acessibilidade (DUA): Contornos nítidos, alto contraste e uso de rótulos textuais ('Mito' e 'Evidência Técnica') para garantir leitura clara mesmo em impressão em preto e branco ou por leitores de tela."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Exemplos Comentados: Analisando 4 Afirmações Sobre IA"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplos Comentados: Analisando 4 Afirmações Sobre IA",
+      "texto": "Na dinâmica da Aula 04, você e sua dupla analisarão 4 afirmações populares sobre Inteligência Artificial. O segredo para uma boa análise técnica não é apenas responder 'mito' ou 'verdade', mas identificar onde está o exagero e explicar o funcionamento real com precisão, sem usar jargão vazio. A Tabela 2 apresenta um guia de referência com quatro afirmações representativas do debate público."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "4. Exemplos Comentados: Analisando 4 Afirmações Sobre IA",
+      "legenda": "Tabela 2 — Guia de análise crítica: Mitos populares × Evidências técnicas",
+      "cabecalho": [
+        "Afirmação Popular",
+        "Classificação",
+        "Onde Está o Exagero?",
+        "Explicação Técnica Fundamentada"
+      ],
+      "linhas": [
+        [
+          "1. 'Chatbots que dizem eu sinto muito têm sentimentos reais.'",
+          "MITO",
+          "Atribui emoção e consciência humana a uma resposta textual.",
+          "O sistema gera texto probabilístico combinando palavras frequentes em contextos semelhantes de treino; não há emoção nem vivência."
+        ],
+        [
+          "2. 'A IA tem vontade própria e decide seus objetivos sozinha.'",
+          "MITO",
+          "Supõe autonomia absoluta e intenção própria na máquina.",
+          "Modelos atuais operam dentro de objetivos, dados e parâmetros definidos por humanos; não formulam desejos próprios."
+        ],
+        [
+          "3. 'Se um sistema usa IA, ele entende o mundo como um ser humano.'",
+          "MITO",
+          "Confunde reconhecimento de padrões estatísticos com compreensão.",
+          "A IA identifica correlações em números, pixels ou tokens de texto, mas não compreende o mundo real nem o sentido moral do que processa."
+        ],
+        [
+          "4. 'Sistemas de IA dependem de dados e supervisão humana para funcionar bem.'",
+          "VERDADE",
+          "Não há exagero: reconhece os limites reais da tecnologia.",
+          "Modelos são treinados em dados criados ou selecionados por humanos e podem errar quando recebem dados incompletos ou fora do padrão."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplos Comentados: Analisando 4 Afirmações Sobre IA",
+      "texto": "Fonte: Elaboração própria, alinhada à fundamentação conceitual da Aula 04 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplos Comentados: Analisando 4 Afirmações Sobre IA",
+      "texto": "Síntese analítica: Observe na Tabela 2 que a diferença entre mito e verdade está sempre ancorada no critério de evidência: enquanto os mitos antropomorfizam a máquina, a explicação técnica mostra como dados, parâmetros e decisões humanas sustentam o sistema."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "4. Exemplos Comentados: Analisando 4 Afirmações Sobre IA",
+      "conteudo": "[DESCRIÇÃO TEXTUAL — TABELA 2] Leitura Estruturada do Quadro Comparativo de Mitos e Verdades A Tabela 2 possui quatro colunas (Afirmação Popular, Classificação, Onde Está o Exagero? e Explicação Técnica Fundamentada) e quatro linhas de análise. Cada linha segue a sequência lógica do procedimento da Aula 04: leitura da afirmação, identificação do exagero (como atribuição de sentimentos, vontade própria ou compreensão humana) e justificativa técnica baseada em cálculo estatístico e supervisão humana."
+    },
+    {
+      "tipo": "box",
+      "variante": "dica-profissional",
+      "rotulo": "DICA PROFISSIONAL",
+      "secao": "4. Exemplos Comentados: Analisando 4 Afirmações Sobre IA",
+      "conteudo": "[DICA PROFISSIONAL] Como Argumentar Sem Jargão Vazio no Técnico em Informática Evite frases genéricas como 'a IA é muito avançada' ou 'o algoritmo faz mágica'. Em reuniões técnicas, relatórios ou atendimentos, explique sempre três elementos concretos: (1) qual dado entra no sistema, (2) qual padrão estatístico ele busca e (3) por que a validação humana continua necessária."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Mão na Massa: Análise em Duplas e Registro Reflexivo Individual"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise em Duplas e Registro Reflexivo Individual",
+      "texto": "Durante os 22 minutos da Etapa 2, você e sua dupla receberão fichas impressas com 4 afirmações populares sobre Inteligência Artificial (ou analisarão as manchetes apresentadas pelo professor). Para cumprir a tarefa com rigor, siga exatamente os três passos previstos no planejamento:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise em Duplas e Registro Reflexivo Individual",
+      "texto": "1. Ler afirmação: Leia a frase inteira com atenção, identificando o que ela afirma sobre o comportamento ou a capacidade da IA."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise em Duplas e Registro Reflexivo Individual",
+      "texto": "2. Identificar exagero: Verifique se a afirmação atribui consciência, sentimentos, intenção própria ou autonomia absoluta ao sistema."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise em Duplas e Registro Reflexivo Individual",
+      "texto": "3. Redigir explicação técnica: Escreva uma justificativa clara mostrando por que a afirmação é mito ou verdade, diferenciando cálculo estatístico de compreensão humana."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "5. Mão na Massa: Análise em Duplas e Registro Reflexivo Individual",
+      "legenda": "Tabela 3 — Ficha de Análise das 4 Afirmações e Registro Reflexivo (Modelo para o Estudante)",
+      "cabecalho": [
+        "Afirmação Analisada",
+        "Mito ou Verdade?",
+        "Exagero Identificado (se houver)",
+        "Explicação Técnica da Dupla"
+      ],
+      "linhas": [
+        [
+          "Afirmação 1: (registrar frase)",
+          "( ) Mito ( ) Verdade",
+          "(Apontar exagero ou 'Não há')",
+          "(Justificar com base em dados/estatística)"
+        ],
+        [
+          "Afirmação 2: (registrar frase)",
+          "( ) Mito ( ) Verdade",
+          "(Apontar exagero ou 'Não há')",
+          "(Justificar com base em dados/estatística)"
+        ],
+        [
+          "Afirmação 3: (registrar frase)",
+          "( ) Mito ( ) Verdade",
+          "(Apontar exagero ou 'Não há')",
+          "(Justificar com base em dados/estatística)"
+        ],
+        [
+          "Afirmação 4: (registrar frase)",
+          "( ) Mito ( ) Verdade",
+          "(Apontar exagero ou 'Não há')",
+          "(Justificar com base em dados/estatística)"
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise em Duplas e Registro Reflexivo Individual",
+      "texto": "Fonte: Elaboração própria, alinhada à Atividade de Aprendizagem da Aula 04 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "5. Mão na Massa: Análise em Duplas e Registro Reflexivo Individual",
+      "conteudo": "[DESCRIÇÃO TEXTUAL — TABELA 3] Leitura Estruturada da Ficha de Análise A Tabela 3 apresenta quatro colunas (Afirmação Analisada, Mito ou Verdade?, Exagero Identificado e Explicação Técnica da Dupla) e quatro linhas numeradas para o registro das quatro afirmações da Etapa 2. A coluna 'Mito ou Verdade?' utiliza caixas de seleção textuais para não depender de cores. Após preencher a ficha em dupla, cada estudante redige na Etapa 3 (18 min) o seu Registro Reflexivo Individual em formato de texto curto."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "Avaliação, Critérios de Desempenho e Alternativa Acessível (DUA)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise em Duplas e Registro Reflexivo Individual",
+      "texto": "Na Etapa 3 (18 minutos), o produto avaliado é o seu Registro Reflexivo Individual (instrumento: texto curto). O critério principal de desempenho é verificar se você consegue refutar mitos com argumentos técnicos sem jargão vazio, separando claramente a capacidade estatística dos sistemas computacionais da consciência humana."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise em Duplas e Registro Reflexivo Individual",
+      "texto": "Caso algum estudante tenha dúvida persistente entre algoritmo, dados e consciência, o professor fará uma intervenção pedagógica retomando a definição de algoritmo e dados antes do início do Módulo 2. Em consonância com o Desenho Universal para a Aprendizagem (DUA), a atividade prevê alternativa offline e acessível: discussão oral em dupla com registro em tópicos curtos no caderno."
+    },
+    {
+      "tipo": "box",
+      "variante": "conexao-interdisciplinar",
+      "rotulo": "CONEXÃO INTERDISCIPLINAR",
+      "secao": "5. Mão na Massa: Análise em Duplas e Registro Reflexivo Individual",
+      "conteudo": "[CONEXÃO INTERDISCIPLINAR] Filosofia e Língua Portuguesa na Análise de Mitos sobre IA Filosofia: Ajuda a distinguir simulação de linguagem de consciência real, questionando o que significa 'compreender' ou 'ter intenção'. Língua Portuguesa: Atua na análise de falácias e exageros presentes em manchetes e textos persuasivos, exigindo argumentação objetiva e precisão vocabular."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Missão Pós-Aula e Ponte para o Módulo 2 (Aula 05)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Missão Pós-Aula e Ponte para o Módulo 2 (Aula 05)",
+      "texto": "Com a Aula 04, você conclui o Módulo 1 — Fundamentos e Letramento Inicial em IA. Na próxima semana (Semana 03), iniciamos o Módulo 2 — História e Funcionamento Intuitivo da IA, começando pela Aula 05 (Origem da IA)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Missão Pós-Aula e Ponte para o Módulo 2 (Aula 05)",
+      "texto": "Sua missão antes da Aula 05: Pesquisar ou lembrar 1 invento antigo da computação para contribuir com a construção da linha do tempo na Aula 05. Anote no caderno o nome do invento, a época aproximada e para que ele servia — você não precisa de internet se já conhecer um exemplo (como as primeiras máquinas de calcular, os primeiros computadores eletrônicos ou o Teste de Turing de 1950)."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "6. Missão Pós-Aula e Ponte para o Módulo 2 (Aula 05)",
+      "titulo": "Infográfico 2 — Síntese do Módulo 1 e Transição para o Módulo 2 (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "[DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA] O Que Levamos do Módulo 1 para a História e o Funcionamento da IA",
+        "Função Pedagógica: Consolidar as quatro aprendizagens do Módulo 1 (Aulas 01 a 04) e mostrar como elas servem de pré-requisito para o Módulo 2 (Aulas 05 a 12).",
+        "Fonte: Elaboração própria, com base na Matriz Curricular das 20 Semanas (Currículo da Disciplina, v2.0).",
+        "Estrutura visual: Diagrama horizontal em quatro degraus ascendentes conectados por setas à direita para um portal rotulado 'Módulo 2 — História e Funcionamento Intuitivo da IA'.",
+        "Degrau 1 (Aula 01 — Diagnóstico): Ponto de partida com as percepções reais da turma sobre IA no cotidiano.",
+        "Degrau 2 (Aula 02 — IA × Automação): Separação entre regra fixa determinística (se-então) e aprendizado por padrões em dados.",
+        "Degrau 3 (Aula 03 — IA no Cotidiano): Mapeamento de funções de recomendação, reconhecimento e predição com seus dados de entrada.",
+        "Degrau 4 (Aula 04 — Mitos e Verdades): Filtro crítico contra a antropomorfização, separando cálculo estatístico de consciência humana.",
+        "Transição à direita (Aula 05 — Origem da IA): Mostra que, superados os mitos, o estudante está pronto para situar a IA como campo científico cumulativo desde a década de 1950."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Autoavaliação e Síntese da Aula 04"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Autoavaliação e Síntese da Aula 04",
+      "texto": "Antes de resolver os exercícios de fixação, verifique se você já consegue responder 'sim' aos quatro pontos abaixo:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Autoavaliação e Síntese da Aula 04",
+      "texto": "Síntese da Aula 04: A Aula 04 encerra o Módulo 1 desmontando o mito da máquina consciente: sistemas de IA executam modelos estatísticos treinados por humanos e simulam linguagem por probabilidade, sem sentimentos nem compreensão de mundo. Com essa clareza conceitual, você encerra a etapa de letramento inicial e avança para o Módulo 2 para descobrir como a IA evoluiu historicamente desde 1950 e como o Aprendizado de Máquina funciona na prática."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "10. Questões de Discussão e Síntese"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "As cinco questões abertas abaixo não possuem gabarito fechado e servem para aprofundar o debate em sala ou em grupo:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "1. Por que manchetes sensacionalistas costumam afirmar que a IA 'ganhou consciência' ou 'vai dominar tudo sozinha'? A quem interessa esse tipo de exagero?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "2. Quando alguém confia em um chatbot como se fosse um amigo que 'sente' e 'compreende' seus problemas, quais riscos emocionais ou práticos podem surgir?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "3. Como a distinção entre regra fixa (Aula 02), funções cotidianas (Aula 03) e refutação de mitos (Aula 04) mudou a visão inicial que você trouxe na Aula 01?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "4. Na sua opinião, qual é o papel do Técnico em Informática diante de colegas ou familiares que acreditam em mitos sobre Inteligência Artificial?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "5. Pensando na transição para o Módulo 2, por que é importante conhecer a história da computação desde 1950 em vez de achar que a IA surgiu 'do nada' nos últimos anos?"
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Recordação) Qual é o tema central e a posição curricular da Aula 04 na trilha da disciplina?"
+    },
+    {
+      "numero": 2,
+      "texto": "(Recordação) Quais são os três objetivos de aprendizagem previstos para a Aula 04?"
+    },
+    {
+      "numero": 3,
+      "texto": "(Compreensão) O que significa 'antropomorfizar sistemas computacionais' e por que esse é o principal equívoco a evitar nesta aula?"
+    },
+    {
+      "numero": 4,
+      "texto": "(Compreensão) Explique por que um chatbot que responde 'eu sinto muito' não está demonstrando empatia ou emoção real."
+    },
+    {
+      "numero": 5,
+      "texto": "(Compreensão de roteiro) Como os 50 minutos da Aula 04 são distribuídos entre suas três etapas e qual produto individual é gerado ao final?"
+    },
+    {
+      "numero": 6,
+      "texto": "(Aplicação a cenário) Um colega afirma: 'O aplicativo de vídeo escolhe o que quer me mostrar porque tem intenção própria'. Usando os conteúdos da Aula 04, redija uma refutação técnica curta sem jargão vazio."
+    },
+    {
+      "numero": 7,
+      "texto": "(Análise) Por que o planejamento curricular exige que o estudante diferencie 'cálculo estatístico' de 'compreensão humana' antes de iniciar o Módulo 2?"
+    },
+    {
+      "numero": 8,
+      "texto": "(Aplicação a cenário / DUA) Um estudante tem dificuldade para redigir textos extensos durante a atividade em duplas da Aula 04. Que alternativa acessível (DUA) o plano prevê?"
+    },
+    {
+      "numero": 9,
+      "texto": "(Integração interdisciplinar) De que maneira a Aula 04 articula os conhecimentos técnicos de IA com Filosofia e Língua Portuguesa?"
+    },
+    {
+      "numero": 10,
+      "texto": "(Aplicação pós-aula) Qual é a atividade de consolidação proposta ao final da Aula 04 e qual aula do Módulo 2 ela prepara?"
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "Tema e posição curricular: A Aula 04 (Semana 02 • Módulo 1) trata de 'Mitos e verdades', com foco na refutação de exageros e mitos sobre consciência, emoção e autonomia absoluta da IA, encerrando o Módulo 1 — Fundamentos e Letramento Inicial em IA."
+    },
+    {
+      "numero": 2,
+      "texto": "Três objetivos de aprendizagem: (1) Refutar mitos correntes sobre consciência, sentimentos e intenção própria em IA; (2) Diferenciar cálculo estatístico de compreensão humana; e (3) Redigir registro reflexivo fundamentado em evidências."
+    },
+    {
+      "numero": 3,
+      "texto": "Antropomorfização: É atribuir características humanas (como consciência, emoções, desejos ou intenção própria) a sistemas computacionais. É um equívoco porque oculta que a IA executa modelos estatísticos treinados e configurados por humanos."
+    },
+    {
+      "numero": 4,
+      "texto": "Exemplo do chatbot: Responder 'eu sinto muito' resulta de geração probabilística de texto adequado ao contexto, calculada a partir de padrões nos dados de treino — não indica emoção real nem compreensão do sofrimento humano."
+    },
+    {
+      "numero": 5,
+      "texto": "Roteiro de 50 minutos e produto final: Etapa 1 (10 min): problematização com votação de 4 manchetes; Etapa 2 (22 min): análise crítica das 4 afirmações em duplas; Etapa 3 (18 min): fechamento do Módulo 1 e escrita do Registro Reflexivo Individual."
+    },
+    {
+      "numero": 6,
+      "texto": "Refutação técnica ao cenário: O aplicativo não tem intenção ou vontade própria; ele aplica modelos estatísticos e padrões extraídos de dados de visualização para calcular quais vídeos têm maior probabilidade de reter o usuário."
+    },
+    {
+      "numero": 7,
+      "texto": "Importância para o Módulo 2: Separar cálculo estatístico de compreensão humana evita explicações mágicas e prepara o estudante para compreender, no Módulo 2, a história científica da IA desde 1950 e como o Aprendizado de Máquina ajusta parâmetros a partir de dados."
+    },
+    {
+      "numero": 8,
+      "texto": "Alternativa acessível (DUA): O planejamento prevê a discussão oral em dupla com registro em tópicos curtos, garantindo participação plena sem depender exclusivamente de textos longos."
+    },
+    {
+      "numero": 9,
+      "texto": "Integração com Filosofia e Língua Portuguesa: Conecta-se por meio da análise de falácias em discursos/manchetes (Língua Portuguesa) e da distinção conceitual entre simulação de linguagem e consciência ou intencionalidade (Filosofia)."
+    },
+    {
+      "numero": 10,
+      "texto": "Atividade de consolidação e ponte: Consiste em pesquisar ou lembrar 1 invento antigo da computação para contribuir com a linha do tempo da Aula 05 (Origem da IA), que abre o Módulo 2."
+    }
+  ],
+  "autoavaliacao": [
+    "Consigo explicar por que sistemas atuais de IA não têm consciência, emoções nem vontade própria?",
+    "Sei diferenciar geração probabilística de texto (cálculo estatístico) de compreensão humana real?",
+    "Consigo identificar o exagero em uma manchete sensacionalista sobre IA e refutá-lo sem usar jargão vazio?",
+    "Entreguei meu registro reflexivo individual e anotei 1 invento antigo da computação para a Aula 05?"
+  ],
+  "glossario": [
+    {
+      "termo": "Antropomorfização",
+      "definicao": "Tendência de atribuir características exclusivamente humanas — como consciência, sentimentos, desejos ou intenção própria — a sistemas computacionais e máquinas."
+    },
+    {
+      "termo": "Cálculo estatístico / Geração probabilística",
+      "definicao": "Processo matemático pelo qual um modelo de IA estima padrões e probabilidades em dados (como prever a próxima palavra mais provável em uma frase), sem compreender significados."
+    },
+    {
+      "termo": "Compreensão humana",
+      "definicao": "Capacidade ligada à consciência, experiência vivida, intencionalidade e julgamento ético, ausente nos sistemas atuais de IA."
+    },
+    {
+      "termo": "Falácia",
+      "definicao": "Raciocínio aparentemente convincente, mas logicamente falho ou baseado em premissas exageradas, frequentemente usado em manchetes sensacionalistas sobre tecnologia."
+    },
+    {
+      "termo": "Modelo estatístico",
+      "definicao": "Representação matemática treinada a partir de dados para identificar padrões e gerar previsões ou respostas prováveis."
+    },
+    {
+      "termo": "Simulação de linguagem",
+      "definicao": "Capacidade de um sistema produzir frases gramaticalmente corretas e contextualmente adequadas sem possuir consciência, emoção ou entendimento real do conteúdo."
+    }
+  ],
+  "referencias": [
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Ensino Médio Integrado: Introdução à Inteligência Artificial. Versão 2.0. Coordenação do Curso Técnico, 09/12/2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Coordenação do Curso Técnico, 02/01/2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
+    "PROMPT INSTITUCIONAL — ELABORAÇÃO DO CURRÍCULO DA DISCIPLINA (Introdução à Inteligência Artificial). Documento orientador institucional."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 10,
+    "qtd_respostas": 10,
+    "alertas": []
+  }
+}

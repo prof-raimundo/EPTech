@@ -1,0 +1,522 @@
+{
+  "arquivo_origem": "08-guia-estudo-aula.docx",
+  "ordem": 8,
+  "slug": "aula-08",
+  "titulo": "Aula 08: Aplicações Sociais",
+  "modulo": 2,
+  "modulo_titulo": "História e Funcionamento Intuitivo da IA",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Localização no Plano": "Módulo 2 (História e Funcionamento Intuitivo da IA) • Semana 04 • Aula 08 de 40",
+    "Duração e Competência": "50 minutos • Competência H2-PPC (código a validar no PPC vigente)",
+    "Tema Central": "Reconhecimento de benefícios e limites da IA em setores sociais (saúde, educação, meio ambiente, acessibilidade)",
+    "Conhecimentos Prévios": "IA Fraca e aplicações cotidianas (Aulas 03 e 07)",
+    "Integração Curricular": "Sociologia e Geografia: impacto regional e acesso desigual a tecnologias em serviços públicos"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Do Laboratório à Sociedade: Onde a IA Fraca Ajuda Hoje"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Do Laboratório à Sociedade: Onde a IA Fraca Ajuda Hoje",
+      "texto": "Na Aula 07, você constatou que toda Inteligência Artificial em operação hoje é classificada como IA Fraca: sistemas especializados em tarefas específicas, sem consciência nem sentimentos. A Aula 08 dá o passo seguinte ao investigar como essa IA Fraca atua em setores sociais e serviços públicos — especificamente na saúde, na educação, no meio ambiente e na acessibilidade."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Do Laboratório à Sociedade: Onde a IA Fraca Ajuda Hoje",
+      "texto": "Este guia acompanha você nos três momentos previstos pelas Diretrizes Institucionais da EPT: antes da aula (preparando o olhar para os quatro setores sociais), durante a aula (apoiando o estudo de caso em grupo e a redação do relatório curto) e após a aula (consolidando conceitos por meio de autoavaliação, quiz comentado e preparação para a Aula 09)."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Do Laboratório à Sociedade: Onde a IA Fraca Ajuda Hoje",
+      "conteudo": "SITUAÇÃO-PROBLEMA DO MÓDULO 2 Como um computador aprende padrões a partir de dados e por que dados incompletos distorcem decisões — especialmente quando sistemas de IA são aplicados a serviços públicos e setores sociais?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Objetivos e Roteiro dos 50 Minutos da Aula 08"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 08",
+      "texto": "Para participar da Aula 08 com segurança, você mobilizará apenas o que construiu nas Aulas 03 (IA no cotidiano) e 07 (IA Fraca × IA Forte). Ao final dos 50 minutos, espera-se que você alcance três objetivos de aprendizagem observáveis:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 08",
+      "texto": "1. Identificar benefícios reais da IA em setores sociais e serviços públicos (saúde, educação, meio ambiente e acessibilidade)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 08",
+      "texto": "2. Reconhecer limites técnicos e riscos de uso em cada setor, compreendendo o papel dos dados e da supervisão humana."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 08",
+      "texto": "3. Redigir relatório curto que equilibre potencial social e cautela técnica, sem exageros nem catastrofismo."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 08",
+      "legenda": "Tabela 1 — Roteiro cronológico da Aula 08 (Total: 50 minutos)",
+      "cabecalho": [
+        "Etapa e Duração",
+        "O que o Professor Faz",
+        "O que Você e o Grupo Fazem",
+        "Estratégia e Produto"
+      ],
+      "linhas": [
+        [
+          "Etapa 1 (10 min)",
+          "Apresenta os 4 setores sociais onde a IA Fraca atua hoje (saúde, educação, meio ambiente e acessibilidade).",
+          "Acompanham a apresentação inicial e escolhem 1 setor por grupo.",
+          "Contextualização; definição dos setores por grupo."
+        ],
+        [
+          "Etapa 2 (25 min)",
+          "Orienta o estudo de 1 caso real ou simulado por setor social nas fichas impressas.",
+          "Analisam o caso identificando benefício, dado usado e limite/risco técnico.",
+          "Estudo de caso em grupo; análise nas fichas setoriais."
+        ],
+        [
+          "Etapa 3 (15 min)",
+          "Promove compartilhamento rápido entre os setores e pergunta quem é prejudicado se o sistema errar.",
+          "Apresentam conclusões na plenária e entregam o relatório curto.",
+          "Plenária; entrega do relatório curto equilibrado."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 08",
+      "texto": "Fonte: Elaboração própria, com base no Planejamento Detalhado da Aula 08 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 08",
+      "texto": "Descrição Textual Detalhada e Contextualizada da Tabela 1: A Tabela 1 organiza-se em quatro colunas (Etapa e Duração, Ação do Professor, Ação dos Estudantes e Estratégia/Produto) e três linhas contínuas sem células mescladas. Sua leitura mostra que metade da aula (25 de 50 minutos) concentra-se na investigação ativa de casos setoriais em grupo, enquanto os 15 minutos finais transformam a análise em um relatório curto compartilhado em plenária."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 08",
+      "titulo": "Infográfico 1 — Fluxo dos 50 Minutos da Aula 08 (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: Anatomia da Aula 08: Dos 4 Setores Sociais ao Relatório Curto em 50 Minutos",
+        "Função Pedagógica: Situar o estudante na distribuição proporcional do tempo da aula e explicitar a transição entre contextualização, estudo de caso e plenária.",
+        "Fonte: Elaboração própria, com base no roteiro cronológico da Aula 08 (Currículo da Disciplina, v2.0).",
+        "• Formato visual: Barra horizontal proporcional dividida em três blocos contínuos que somam 50 minutos, com setas direcionais e ícones de setor, lupa e relatório.",
+        "• Bloco 1 — 10 minutos (20% da aula): Segmento em azul-acinzentado intitulado 'Escolha do Setor Social'. Exibe quatro ícones rotulados: Saúde, Educação, Meio Ambiente e Acessibilidade.",
+        "• Bloco 2 — 25 minutos (50% da aula — maior bloco): Segmento central em verde institucional intitulado 'Estudo de Caso Setorial'. Destaca três perguntas-guia em sequência: 1. Qual o benefício? → 2. Qual dado é usado? → 3. Qual o limite ou risco?",
+        "• Bloco 3 — 15 minutos (30% da aula): Segmento final em verde-água intitulado 'Plenária e Relatório Curto'. Mostra os grupos compartilhando seus casos sob a pergunta crítica: 'Quem é prejudicado se o sistema errar?'"
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Aplicações Sociais da IA Fraca: Benefícios, Dados e Limites"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Aplicações Sociais da IA Fraca: Benefícios, Dados e Limites",
+      "texto": "No cotidiano dos serviços públicos e projetos sociais, sistemas de IA Fraca já auxiliam profissionais a ganhar agilidade e ampliar o acesso de pessoas a informações e atendimentos. Como define a fundamentação conceitual da Aula 08, aplicações sociais da IA ampliam a acessibilidade e a triagem — por exemplo, na leitura preliminar de exames ou na legendagem automática —, mas exigem obrigatoriamente supervisão humana e dados representativos para funcionar com segurança."
+    },
+    {
+      "tipo": "box",
+      "variante": "conceito-chave",
+      "rotulo": "CONCEITO-CHAVE",
+      "secao": "3. Aplicações Sociais da IA Fraca: Benefícios, Dados e Limites",
+      "conteudo": "CONCEITO-CHAVE — Condições para o Uso Social da IA A IA aplicada a setores sociais funciona como ferramenta de apoio, nunca como substituta autônoma da decisão humana. Para gerar benefício real sem excluir pessoas, o sistema depende de duas condições: dados representativos (que retratem toda a diversidade da população atendida) e supervisão humana (profissionais capazes de revisar, confirmar ou corrigir a saída da máquina)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Aplicações Sociais da IA Fraca: Benefícios, Dados e Limites",
+      "texto": "A Tabela 2 sintetiza os quatro setores previstos na Aula 08, destacando como cada aplicação depende de um tipo específico de dado e enfrenta limites técnicos próprios."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "3. Aplicações Sociais da IA Fraca: Benefícios, Dados e Limites",
+      "legenda": "Tabela 2 — Benefícios, dados utilizados e limites da IA em 4 setores sociais",
+      "cabecalho": [
+        "Setor Social",
+        "Aplicação e Benefício Real",
+        "Dado Utilizado",
+        "Limite Técnico e Risco de Falha"
+      ],
+      "linhas": [
+        [
+          "Saúde",
+          "Apoio à detecção precoce e triagem em exames médicos, acelerando a priorização de casos urgentes.",
+          "Imagens de exames e registros clínicos históricos.",
+          "Exame fora do padrão ou base pouco diversa pode gerar falso negativo/positivo; exige validação médica."
+        ],
+        [
+          "Acessibilidade",
+          "Ferramentas de leitura de tela e legendagem automática para pessoas com deficiência visual ou auditiva.",
+          "Textos digitais, imagens de tela e faixas de áudio.",
+          "Erros de transcrição em sotaques, termos técnicos ou ruídos ambientais prejudicam a compreensão."
+        ],
+        [
+          "Educação",
+          "Apoio à organização de trilhas de revisão, tradução e adaptação de formatos de leitura.",
+          "Respostas a exercícios, textos e registros de interação.",
+          "Não substitui o acompanhamento docente; respostas genéricas ou dados incompletos podem reforçar lacunas."
+        ],
+        [
+          "Meio Ambiente",
+          "Monitoramento e triagem de padrões ambientais (como identificação de alterações em áreas ou resíduos).",
+          "Imagens, séries de sensores e registros ambientais.",
+          "Mudanças climáticas bruscas ou sensores descalibrados reduzem a precisão sem inspeção técnica."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Aplicações Sociais da IA Fraca: Benefícios, Dados e Limites",
+      "texto": "Fonte: Elaboração própria, fundamentada no Planejamento Detalhado da Aula 08 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Aplicações Sociais da IA Fraca: Benefícios, Dados e Limites",
+      "texto": "Descrição Textual Detalhada e Contextualizada da Tabela 2: A Tabela 2 apresenta quatro colunas (Setor Social, Aplicação e Benefício Real, Dado Utilizado, Limite Técnico e Risco de Falha) e quatro linhas dedicadas a Saúde, Acessibilidade, Educação e Meio Ambiente. A comparação horizontal evidencia que todo ganho social vem acompanhado de dependência direta da qualidade dos dados e da necessidade de revisão humana."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "3. Aplicações Sociais da IA Fraca: Benefícios, Dados e Limites",
+      "conteudo": "ERROS FREQUENTES — Nem Solução Mágica, Nem Ameaça Absoluta Evite os dois extremos comuns ao analisar aplicações sociais da IA: 1) enxergar a IA como solução mágica capaz de resolver sozinha problemas complexos de saúde ou educação; e 2) enxergar a IA apenas como ameaça, ignorando ganhos concretos de triagem e acessibilidade quando há supervisão humana."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Aplicações Sociais da IA Fraca: Benefícios, Dados e Limites",
+      "titulo": "Ilustração 1 — Equilíbrio Crítico: Potencial Social × Limite Técnico (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: A Balança da IA Social: Ganhos de Triagem e Acessibilidade sob Supervisão Humana",
+        "Função Pedagógica: Materializar o equilíbrio exigido pelo relatório curto da Aula 08, combatendo tanto o entusiasmo ingênuo quanto a rejeição sem análise.",
+        "Fonte: Elaboração própria, alinhada à Aula 08 (Currículo da Disciplina, v2.0).",
+        "• Composição visual: Diagrama central em formato de balança de dois pratos equilibrada sobre uma base sólida rotulada 'Dados Representativos + Supervisão Humana'.",
+        "• Prato esquerdo (Potencial Social — verde institucional): Exibe dois cartões com ícones e rótulos: 'Triagem rápida em exames de saúde' e 'Leitura de tela e legendagem para acessibilidade'.",
+        "• Prato direito (Limites e Cautela — azul-acinzentado e marcador laranja): Exibe dois cartões equivalentes: 'Risco de erro em dados incompletos' e 'Pergunta-chave: quem é prejudicado se o sistema errar?'.",
+        "• Acessibilidade (DUA): Traços nítidos, alto contraste e texto completo dentro de cada cartão, permitindo compreensão integral sem depender de cores."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Olhar Interdisciplinar: Impacto Regional e Acesso Desigual"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Olhar Interdisciplinar: Impacto Regional e Acesso Desigual",
+      "texto": "Quando analisamos a IA em serviços públicos, a técnica nunca está isolada do território. O planejamento da Aula 08 articula diretamente os conteúdos técnicos com Sociologia e Geografia para examinar o impacto regional e o acesso desigual às tecnologias."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Olhar Interdisciplinar: Impacto Regional e Acesso Desigual",
+      "texto": "Um sistema de apoio ao diagnóstico médico ou uma ferramenta de acessibilidade digital só produz benefício coletivo se houver infraestrutura, conectividade, equipamentos adequados e dados que representem a população local. Quando essas condições faltam em determinadas regiões ou escolas, a tecnologia pode ampliar desigualdades em vez de reduzi-las."
+    },
+    {
+      "tipo": "box",
+      "variante": "conexao-interdisciplinar",
+      "rotulo": "CONEXÃO INTERDISCIPLINAR",
+      "secao": "4. Olhar Interdisciplinar: Impacto Regional e Acesso Desigual",
+      "conteudo": "CONEXÃO INTERDISCIPLINAR — Sociologia e Geografia Para aprofundar qualquer estudo de caso na Aula 08, faça a pergunta recomendada para a intervenção pedagógica da aula: \"Quem é prejudicado se o sistema errar — ou se não estiver disponível nesta região?\" Avaliar desigualdades territoriais e sociais ajuda a propor soluções técnicas realistas e inclusivas."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Mão na Massa: Estudo de Caso Setorial e Relatório Curto"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Estudo de Caso Setorial e Relatório Curto",
+      "texto": "Na Etapa 2 (25 minutos), seu grupo escolherá um dos quatro setores sociais (Saúde, Educação, Meio Ambiente ou Acessibilidade) e analisará 1 caso real ou simulado apresentado nas fichas impressas. O produto esperado é um relatório curto que equilibre ganhos sociais e limites técnicos."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Estudo de Caso Setorial e Relatório Curto",
+      "texto": "Passo 1 — Ler o caso: Identifique o problema social abordado e o serviço público ou comunitário envolvido."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Estudo de Caso Setorial e Relatório Curto",
+      "texto": "Passo 2 — Identificar benefício e dado: Registre qual ganho a IA proporciona e que tipo de dado alimenta o sistema."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Estudo de Caso Setorial e Relatório Curto",
+      "texto": "Passo 3 — Apontar risco ou limite: Explique o que acontece se os dados forem incompletos e quem é prejudicado se o sistema errar."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "5. Mão na Massa: Estudo de Caso Setorial e Relatório Curto",
+      "legenda": "Tabela 3 — Modelo de Ficha de Estudo de Caso e Relatório Curto (Aula 08)",
+      "cabecalho": [
+        "Campo do Relatório Curto",
+        "Orientação de Preenchimento pelo Grupo"
+      ],
+      "linhas": [
+        [
+          "1. Setor Social Escolhido",
+          "(Marcar: Saúde / Educação / Meio Ambiente / Acessibilidade)"
+        ],
+        [
+          "2. Benefício Social Identificado",
+          "(Descrever como a IA Fraca apoia triagem, acessibilidade ou atendimento)"
+        ],
+        [
+          "3. Dado Utilizado pelo Sistema",
+          "(Indicar quais informações entram no sistema: imagens, áudios, textos, sensores)"
+        ],
+        [
+          "4. Limite Técnico e Risco de Falha",
+          "(Explicar o que pode falhar e quem é prejudicado se o sistema errar)"
+        ],
+        [
+          "5. Cuidado Necessário (Supervisão)",
+          "(Indicar qual revisão humana ou dado representativo evita o prejuízo)"
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Estudo de Caso Setorial e Relatório Curto",
+      "texto": "Fonte: Elaboração própria, alinhada à Atividade de Aprendizagem e Avaliação da Aula 08 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Estudo de Caso Setorial e Relatório Curto",
+      "texto": "Descrição Textual Detalhada e Contextualizada da Tabela 3: A Tabela 3 estrutura o relatório curto em duas colunas (Campo do Relatório Curto e Orientação de Preenchimento) e cinco linhas numeradas. A sequência conduz o grupo da identificação do benefício e do dado até a análise crítica do risco de falha e da supervisão humana."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "5. Mão na Massa: Estudo de Caso Setorial e Relatório Curto",
+      "titulo": "Infográfico 2 — Anatomia do Relatório Curto Equilibrado (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: Critérios de Qualidade do Relatório Curto na Aula 08",
+        "Função Pedagógica: Orientar os estudantes sobre o que será avaliado na entrega da Etapa 3.",
+        "Fonte: Elaboração própria, com base nos critérios de avaliação da Aula 08 (Currículo da Disciplina, v2.0).",
+        "• Estrutura em três pilares conectados: O diagrama mostra três blocos horizontais convergindo para o selo 'Relatório Equilibrado'.",
+        "• Pilar 1 — Dado Utilizado: Nomeia exatamente qual entrada alimenta o sistema (ex.: imagem de exame, áudio para legenda).",
+        "• Pilar 2 — Benefício Real: Explica o ganho concreto de agilidade, triagem ou acessibilidade sem exageros.",
+        "• Pilar 3 — Limite e Risco: Identifica falha possível, impacto desigual e quem é prejudicado se não houver supervisão humana."
+      ]
+    },
+    {
+      "tipo": "box",
+      "variante": "acessibilidade-dua",
+      "rotulo": "ACESSIBILIDADE E ALTERNATIVA OFFLINE (DUA)",
+      "secao": "5. Mão na Massa: Estudo de Caso Setorial e Relatório Curto",
+      "conteudo": "AVALIAÇÃO E ALTERNATIVA OFFLINE / DUA Avaliação formativa: O professor avaliará o Relatório Curto produzido a partir do estudo de caso, verificando se o grupo identificou corretamente o dado utilizado, o benefício e o risco de falha, mantendo equilíbrio entre potencial social e limites técnicos. Acessibilidade (DUA) e contingência offline: A atividade funciona integralmente com fichas impressas em sala, sem depender de internet. Grupos ou estudantes que preferirem podem realizar a leitura compartilhada e síntese em tópicos curtos no caderno ou apresentação oral objetiva."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Missão Pós-Aula e Preparação para a Aula 09"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Missão Pós-Aula e Preparação para a Aula 09",
+      "texto": "Após a Aula 08, você já sabe que sistemas de IA Fraca em setores sociais dependem da qualidade dos dados que recebem. Mas como, exatamente, um computador transforma dados em respostas úteis?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Missão Pós-Aula e Preparação para a Aula 09",
+      "texto": "Sua missão antes da Aula 09: pense em como um sistema computacional aprende a partir de exemplos e anote uma hipótese curta no caderno. Essa reflexão abrirá a Aula 09 (Semana 05 • Módulo 2) — Como a IA aprende, na qual você simulará o ciclo dados → padrão → modelo → avaliação sem formalismo matemático."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Autoavaliação e Síntese da Aula 08"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Autoavaliação e Síntese da Aula 08",
+      "texto": "Conforme as Diretrizes Institucionais da EPT, verifique se você já consegue responder \"sim\" a cada ponto abaixo:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Autoavaliação e Síntese da Aula 08",
+      "texto": "Síntese da Aula 08: A Aula 08 mostra que aplicações sociais da IA Fraca ampliam a triagem e a acessibilidade, mas não operam de forma neutra nem infalível. Equilibrar potencial e cautela — analisando dados utilizados, impacto regional e quem sofre as consequências de um erro — prepara você para compreender, na Aula 09, como os modelos aprendem a partir de exemplos."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "10. Questões de Discussão e Síntese"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "Debata as cinco questões abertas abaixo com seus colegas para conectar o conteúdo da aula à realidade da sua escola e comunidade:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "1. Em qual dos quatro setores (saúde, educação, meio ambiente ou acessibilidade) você considera mais urgente o uso de ferramentas de IA na sua cidade ou escola? Por quê?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "2. Se uma ferramenta de acessibilidade (como leitor de tela ou legendagem) falhar com frequência em expressões regionais, quem fica prejudicado e o que deveria ser ajustado nos dados?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "3. Por que delegar 100% de uma decisão médica ou escolar a um sistema de IA sem revisão humana é arriscado mesmo quando o sistema tem boa taxa de acerto?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "4. Como a desigualdade de acesso à internet e a equipamentos entre diferentes bairros ou regiões pode afetar o alcance dos benefícios sociais da IA?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "5. Pensando no Projeto Integrador Social do Módulo 4, que problema local da escola ou do bairro poderia se inspirar nos cuidados estudados na Aula 08?"
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Recordação) Quais são os quatro setores sociais destacados no tema central da Aula 08?"
+    },
+    {
+      "numero": 2,
+      "texto": "(Recordação) Cite dois exemplos explícitos de aplicações sociais mencionados na fundamentação da Aula 08."
+    },
+    {
+      "numero": 3,
+      "texto": "(Compreensão) Segundo a fundamentação conceitual da Aula 08, quais duas condições são exigidas para que aplicações sociais de IA ampliem acessibilidade e triagem com segurança?"
+    },
+    {
+      "numero": 4,
+      "texto": "(Compreensão) Qual é o principal equívoco conceitual a evitar ao estudar aplicações sociais da IA?"
+    },
+    {
+      "numero": 5,
+      "texto": "(Aplicação) Em um sistema de apoio à detecção precoce em exames médicos, qual é o dado utilizado e por que a supervisão do profissional de saúde continua obrigatória?"
+    },
+    {
+      "numero": 6,
+      "texto": "(Aplicação) Em uma ferramenta de legendagem automática usada para acessibilidade, que falha técnica pode prejudicar o usuário se os dados de treino forem pouco variados?"
+    },
+    {
+      "numero": 7,
+      "texto": "(Análise) Por que o professor utiliza a pergunta 'quem é prejudicado se o sistema errar?' durante a discussão dos casos na Aula 08?"
+    },
+    {
+      "numero": 8,
+      "texto": "(Integração interdisciplinar) De que maneira a Aula 08 articula o estudo técnico da IA com Sociologia e Geografia?"
+    },
+    {
+      "numero": 9,
+      "texto": "(Aplicação / DUA) Quais alternativas o planejamento da Aula 08 prevê para garantir a participação dos estudantes mesmo sem acesso à internet ou com diferentes estilos de escrita?"
+    },
+    {
+      "numero": 10,
+      "texto": "(Preparação pós-aula) Qual é a atividade de consolidação proposta ao final da Aula 08 e com qual aula seguinte ela se conecta?"
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "Quatro setores sociais: Saúde, educação, meio ambiente e acessibilidade."
+    },
+    {
+      "numero": 2,
+      "texto": "Dois exemplos explícitos: Apoio à detecção precoce (leitura/triagem) em exames médicos e ferramentas de leitura de tela e legendagem para acessibilidade."
+    },
+    {
+      "numero": 3,
+      "texto": "Duas condições essenciais: Supervisão humana e dados representativos, garantindo que a triagem ou acessibilidade não gere exclusões ou erros sem revisão."
+    },
+    {
+      "numero": 4,
+      "texto": "Equívoco a evitar: Enxergar a IA apenas como 'solução mágica' (capaz de resolver tudo sozinha) ou apenas como 'ameaça' (ignorando seus benefícios reais)."
+    },
+    {
+      "numero": 5,
+      "texto": "Exames médicos e supervisão: O dado utilizado são as imagens/registros dos exames; a supervisão médica é obrigatória porque o sistema faz apoio à triagem e pode errar diante de casos atípicos ou bases incompletas."
+    },
+    {
+      "numero": 6,
+      "texto": "Legendagem automática: O sistema recebe áudio e pode gerar transcrições erradas diante de sotaques regionais, termos técnicos ou ruído de fundo se esses padrões não estiverem bem representados nos dados."
+    },
+    {
+      "numero": 7,
+      "texto": "Quem é prejudicado se errar: Essa pergunta aprofunda a análise para além da técnica, revelando o impacto humano e social concreto de uma falha algorítmica em serviços públicos."
+    },
+    {
+      "numero": 8,
+      "texto": "Sociologia e Geografia: A integração analisa o impacto regional e o acesso desigual a tecnologias em serviços públicos, mostrando que infraestrutura e território condicionam quem se beneficia da IA."
+    },
+    {
+      "numero": 9,
+      "texto": "Alternativa offline / DUA: Uso de fichas setoriais impressas, leitura em grupo e síntese em tópicos curtos no caderno (ou expressão oral), sem depender de internet nem apenas de cor."
+    },
+    {
+      "numero": 10,
+      "texto": "Missão pós-aula: Pensar em como um sistema aprende a partir de exemplos, preparando diretamente a Aula 09 (Como a IA aprende)."
+    }
+  ],
+  "autoavaliacao": [
+    "Setores sociais: Consigo citar aplicações reais de IA Fraca na saúde, educação, meio ambiente ou acessibilidade?",
+    "Dados e supervisão: Consigo explicar qual dado alimenta cada aplicação e por que a supervisão humana continua indispensável?",
+    "Equilíbrio crítico: Consigo apontar tanto benefícios quanto riscos de falha, respondendo quem é prejudicado se o sistema errar?",
+    "Olhar regional: Compreendo como o acesso desigual a tecnologias afeta o alcance desses serviços públicos?"
+  ],
+  "glossario": [
+    {
+      "termo": "Acessibilidade digital",
+      "definicao": "Conjunto de recursos e práticas (como leitores de tela e legendagem) que garantem o acesso de pessoas com deficiência ou diferentes necessidades à informação."
+    },
+    {
+      "termo": "Dados representativos",
+      "definicao": "Conjunto de exemplos que reflete adequadamente a diversidade de casos, pessoas e contextos reais em que o sistema será utilizado."
+    },
+    {
+      "termo": "IA Fraca (Estreita)",
+      "definicao": "Sistemas reais de Inteligência Artificial especializados em tarefas específicas (como triagem de exames ou legendagem), sem consciência ou inteligência geral."
+    },
+    {
+      "termo": "Impacto regional / acesso desigual",
+      "definicao": "Diferenças territoriais e socioeconômicas na disponibilidade de infraestrutura, conectividade e serviços tecnológicos entre regiões e populações."
+    },
+    {
+      "termo": "Supervisão humana",
+      "definicao": "Acompanhamento, validação e decisão final realizados por pessoas qualificadas sobre as recomendações ou classificações produzidas por um sistema de IA."
+    },
+    {
+      "termo": "Triagem automatizada",
+      "definicao": "Organização ou priorização inicial de casos, exames ou atendimentos apoiada por software para agilizar a análise humana posterior."
+    }
+  ],
+  "referencias": [
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Ensino Médio Integrado: Introdução à Inteligência Artificial. Versão 2.0. Coordenação do Curso Técnico, 09/12/2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Coordenação do Curso Técnico, 02/01/2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
+    "PROMPT INSTITUCIONAL — ELABORAÇÃO DO CURRÍCULO DA DISCIPLINA (Introdução à Inteligência Artificial). Documento orientador institucional."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 10,
+    "qtd_respostas": 10,
+    "alertas": []
+  }
+}

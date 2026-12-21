@@ -1,0 +1,662 @@
+{
+  "arquivo_origem": "33-guia-estudo-aula.docx",
+  "ordem": 33,
+  "slug": "aula-33",
+  "titulo": "Aula 33: Roteiro de Apresentação",
+  "modulo": 4,
+  "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Curso / Eixo Tecnológico": "Técnico em Informática (Ensino Médio Integrado — 2ª Série) • Eixo Informação e Comunicação",
+    "Componente Curricular": "Introdução à Inteligência Artificial (33h 20min • 40 aulas de 50 min • 20 semanas)",
+    "Localização na Trilha": "Módulo 4 — Experimentação Crítica e Projeto Integrador Social • Semana 17 • Aula 33 (50 minutos)",
+    "Tema Central": "Organização da sequência de apresentação cobrindo problema, uso da IA, testes, limites e ética",
+    "Conhecimentos Prévios": "Protótipo v2 e Log de Ajustes produzidos e validados na Aula 32",
+    "Competência / Habilidade": "H4-PPC (validar código no PPC): experimentação crítica, comunicação autoral, testes de AM e projeto integrador",
+    "Produto / Evidência": "Roteiro completo do grupo com divisão de falas e fala individual de 1 minuto definida",
+    "Avaliação e Integração": "Roteiro avaliado (equilíbrio de tempo, ética e limites) • Integração: Língua Portuguesa (exposição oral e coesão)"
+  },
+  "blocos": [
+    {
+      "tipo": "box",
+      "variante": "conceito-chave",
+      "rotulo": "CONCEITO-CHAVE",
+      "secao": "Introdução",
+      "conteudo": "[IMPORTANTE] Como utilizar este Guia de Estudo nos três momentos da aprendizagem Antes da aula: releia o Protótipo v2 e o Log de Ajustes da Aula 32 para ter em mãos os números de testes, acertos, erros e correções feitas pela sua equipe. Durante a aula: acompanhe o roteiro dos 50 minutos, utilize o modelo em 4 blocos para redigir o Roteiro do Grupo e estruture sua fala individual de 1 minuto. Após a aula: resolva os exercícios graduados, faça a autoavaliação e realize a conferência de fontes e privacidade para chegar pronto à Aula 34 (Finalização)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Do Protótipo Testado à Defesa Coesa em Banca"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Do Protótipo Testado à Defesa Coesa em Banca",
+      "texto": "Um projeto técnico bem construído perde força quando a equipe não consegue explicar com clareza qual problema resolveu, por que usou Inteligência Artificial (IA) e o que descobriu ao testar sua solução. Na Aula 32, cada grupo aplicou um roteiro de testes sobre o Protótipo v1, registrou falhas conceituais, de viés ou acessibilidade e construiu o Protótipo v2 acompanhado do Log de Ajustes. Agora, na Aula 33, o foco se desloca da bancada de produção para a comunicação técnica e ética diante de uma banca avaliadora."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Do Protótipo Testado à Defesa Coesa em Banca",
+      "texto": "Nesta etapa do Projeto Integrador Social, o roteiro de apresentação não é um texto decorado para elogiar o próprio trabalho. Ele é um instrumento de transparência que organiza, dentro do tempo disponível, tanto o que funcionou quanto os limites identificados nos testes — garantindo ainda que cada estudante tenha espaço definido para defender sua contribuição individual."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "1.1. Situação-Problema da Aula"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Do Protótipo Testado à Defesa Coesa em Banca",
+      "texto": "Sua equipe concluiu o Protótipo v2 e precisa apresentá-lo na mostra e nas bancas finais (Aulas 38 e 39) em poucos minutos, respondendo aos cinco critérios da rubrica oficial (Quadro 13). Como estruturar uma sequência expositiva clara que articule problema local, papel proporcional da IA, evidências reais de testes e cuidados éticos, assegurando que todos os integrantes — e não apenas um colega — dominem o projeto e cumpram a arguição individual de 1 minuto?"
+    },
+    {
+      "tipo": "box",
+      "variante": "atencao",
+      "rotulo": "ATENÇÃO",
+      "secao": "1. Do Protótipo Testado à Defesa Coesa em Banca",
+      "conteudo": "[ATENÇÃO] O que evitar ao planejar a apresentação do Projeto Integrador Nunca esconda ou apague os erros encontrados nos testes da Aula 32 para fazer o protótipo parecer perfeito. Nunca concentre toda a apresentação em apenas um integrante enquanto os demais apenas seguram cartazes ou leem frases soltas. Nunca dependa exclusivamente de internet ou de leitura mecânica de textos longos na tela ou no papel."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Objetivos de Aprendizagem e Conhecimentos Prévios"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Conhecimentos Prévios",
+      "texto": "Ao final dos 50 minutos da Aula 33, você e sua equipe deverão demonstrar três desempenhos observáveis previstos no planejamento curricular:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Conhecimentos Prévios",
+      "texto": "Estruturar roteiro de apresentação claro e dentro do tempo: organizar a fala da equipe em blocos lógicos com distribuição equilibrada de minutos entre os participantes."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Conhecimentos Prévios",
+      "texto": "Explicitar problema, papel da IA, testes, limites e ética: conectar o problema escolar/comunitário ao Protótipo v2, exibindo acertos, falhas do Log de Ajustes e medidas contra exposição de dados."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Conhecimentos Prévios",
+      "texto": "Definir a fala individual de 1 minuto de cada integrante: delimitar o que cada estudante produziu e qual decisão tomada ou revisada sobre saída de IA será defendida na arguição individual."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Conhecimentos Prévios",
+      "texto": "Para acompanhar esta aula sem dificuldades, certifique-se de ter em mãos os três registros construídos nas aulas anteriores: (1) o Canvas aprovado (Aula 30); (2) o Protótipo v2 e o Log de Ajustes com a contagem de acertos e erros (Aula 32); e (3) o registro de contribuição individual de cada membro da equipe (Aula 31)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Mapa Conceitual Inicial"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Mapa Conceitual Inicial",
+      "texto": "O mapa conceitual abaixo organiza os elementos que compõem o Roteiro de Apresentação e mostra como cada bloco da fala se conecta à avaliação em banca."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Mapa Conceitual Inicial",
+      "titulo": "Figura 1 — Mapa Conceitual Inicial — Arquitetura do Roteiro de Apresentação e Defesa em Banca",
+      "detalhes": [
+        "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA",
+        "Contexto e organização visual: Esquema hierárquico em formato de árvore horizontal da esquerda para a direita. No centro à esquerda encontra-se o nó principal \"Roteiro de Apresentação (Aula 33)\", que se ramifica em dois grandes eixos: \"Estrutura Coletiva em 4 Blocos\" (ramo superior) e \"Protagonismo e Defesa Individual\" (ramo inferior), convergindo à direita para \"Rubrica Analítica do Projeto Integrador (Quadro 13)\".",
+        "• Ramo Superior — Bloco 1 (Problema Local): Conecta-se a \"Quem é afetado na escola/comunidade\" e \"Por que o problema importa\", alimentando o critério Problema e Escopo.",
+        "• Ramo Superior — Bloco 2 (Papel da IA): Conecta-se a \"Ferramenta gratuita ou método offline\", \"Por que usar ou limitar a IA\" e \"Comparação com o modo manual\", alimentando o critério Uso Pertinente da IA.",
+        "• Ramo Superior — Bloco 3 (Testes e Ajustes v1 → v2): Conecta-se a \"Exemplos inéditos testados\", \"Erros descobertos no Log de Ajustes\" e \"Correções aplicadas na v2\", alimentando o critério Validação e Testes.",
+        "• Ramo Superior — Bloco 4 (Ética, Privacidade e Limites): Conecta-se a \"Ausência de dados sensíveis (LGPD)\", \"Prevenção de viés e acessibilidade\" e \"O que o protótipo NÃO faz\", alimentando o critério Ética e Privacidade.",
+        "• Ramo Inferior — Fala Individual de 1 Minuto: Ramifica-se em \"Contribuição técnica própria\", \"1 decisão em que corrigiu ou limitou a saída da IA\" e \"Coesão nas transições entre colegas\", alimentando o critério Comunicação e Autoria.",
+        "Síntese interpretativa (o que observar): Nenhum bloco é acessório: se a equipe suprimir o Bloco 3 (erros dos testes) ou o Bloco 4 (limites e ética), ou se um integrante não tiver fala técnica definida no ramo inferior, o roteiro deixa lacunas diretas na avaliação final.",
+        "Fonte: Elaboração própria, com base no Currículo de Introdução à IA (Aulas 33, 38 e 39; Quadro 13)."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Dinâmica da Aula em 50 Minutos"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Dinâmica da Aula em 50 Minutos",
+      "texto": "A Aula 33 distribui os 50 minutos em três etapas progressivas, equilibrando orientação inicial, planejamento colaborativo em equipe e revisão crítica antes da entrega do roteiro."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "4. Dinâmica da Aula em 50 Minutos",
+      "legenda": "Tabela 1 — Roteiro cronológico da Aula 33 (Total: 50 minutos)",
+      "cabecalho": [
+        "Tempo",
+        "Etapa e Ação do Professor",
+        "Ação dos Estudantes",
+        "Estratégia e Recurso",
+        "Resultado Esperado"
+      ],
+      "linhas": [
+        [
+          "10 min",
+          "Orientação: Apresenta a estrutura sugerida em 4 blocos e os tópicos obrigatórios (problema, IA, testes, limites e ética).",
+          "Anotam os tópicos obrigatórios e conferem os critérios do Quadro 13.",
+          "Exposição breve com Modelo de Roteiro impresso ou projetado.",
+          "Compreensão da sequência e da exigência da fala de 1 minuto."
+        ],
+        [
+          "25 min",
+          "Planejamento: Orienta a elaboração do roteiro completo e a divisão equilibrada das falas entre todos os integrantes.",
+          "Montam a sequência dos 4 blocos, definem transições e redigem a fala individual de 1 minuto de cada membro.",
+          "Planejamento colaborativo em roteiro impresso, digital ou fichas manuscritas.",
+          "Rascunho completo do Roteiro do Grupo com tempos marcados."
+        ],
+        [
+          "15 min",
+          "Revisão: Revisa os roteiros verificando presença explícita de limites, cuidados éticos e equilíbrio de tempo.",
+          "Ajustam falas, cortam excessos e garantem que todos tenham participação técnica clara.",
+          "Revisão orientada com checklist de verificação.",
+          "Roteiro do Grupo validado e pronto para conferência de fontes (Aula 34)."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Dinâmica da Aula em 50 Minutos",
+      "texto": "Fonte: Currículo da Disciplina — Introdução à Inteligência Artificial (Aula 33)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Como Estruturar uma Apresentação Técnica com Rigor Ético"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.1. Transparência como Força Técnica"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Como Estruturar uma Apresentação Técnica com Rigor Ético",
+      "texto": "Uma apresentação sólida de tecnologia mostra tanto o que funcionou quanto os limites identificados durante os testes. No campo da Computação e da Inteligência Artificial, nenhum sistema é infalível: modelos classificam errado diante de iluminação diferente ou fundo novo, e ferramentas gerativas produzem generalizações vagas quando não há revisão humana. Quando uma equipe oculta falhas para parecer \"perfeita\", demonstra falta de rigor metodológico; ao contrário, quando apresenta o Log de Ajustes (v1 → v2) e explica por que determinado erro ocorreu, comprova domínio científico do problema."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.2. A Sequência Obrigatória em Quatro Blocos"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Como Estruturar uma Apresentação Técnica com Rigor Ético",
+      "texto": "Para evitar exposições dispersas ou excessivamente longas em introduções teóricas, o planejamento curricular propõe uma sequência expositiva direta em quatro blocos encadeados: (1) Problema local; (2) Por que usar (ou limitar) a IA; (3) Como testamos; e (4) O que aprendemos de ética e limites."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "5. Como Estruturar uma Apresentação Técnica com Rigor Ético",
+      "titulo": "Infográfico 1 — Anatomia da Apresentação em 4 Blocos e Conexão com a Rubrica",
+      "detalhes": [
+        "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA",
+        "Contexto e organização visual: Painel horizontal dividido em quatro colunas numeradas sequencialmente da esquerda para a direita (Blocos 1 a 4), unidas por setas de transição contínua, e uma faixa inferior transversal intitulada \"Fala Individual de 1 Minuto por Integrante\". Cada bloco exibe título, pergunta-guia, evidência visual sugerida e tempo proporcional de referência para uma exposição coletiva de 5 a 6 minutos (antes das arguições).",
+        "• Bloco 1 — Problema Local (~20% do tempo | 1 min): Pergunta-guia: Qual problema real da escola ou comunidade motivou o projeto e quem é afetado? Evidência sugerida: dado local ou cena concreta do cotidiano escolar (sem nomes reais de alunos).",
+        "• Bloco 2 — Papel Proporcional da IA (~25% do tempo | 1 min 30s): Pergunta-guia: Que ferramenta gratuita (ou método offline) foi usada, o que a IA faz exatamente e onde ela foi limitada frente ao trabalho humano? Evidência sugerida: esquema Entrada → Processo → Saída ou quadro comparativo Manual × IA.",
+        "• Bloco 3 — Como Testamos: v1 → v2 (~30% do tempo | 1 min 45s): Pergunta-guia: Quantos casos inéditos ou leitores reais testaram a v1, quais erros ou barreiras surgiram e o que mudou na v2? Evidência sugerida: tabela resumida do Log de Ajustes e taxa de acerto/erro.",
+        "• Bloco 4 — Ética, Privacidade e Limites (~25% do tempo | 1 min 15s): Pergunta-guia: Como garantimos que não há dados sensíveis (LGPD), como mitigamos vieses/acessibilidade e o que o protótipo NÃO resolve? Evidência sugerida: lista de 2 ou 3 cuidados concretos e versão impressa de contingência.",
+        "• Faixa Inferior — Arguição Individual (1 min por integrante): Cada membro explica brevemente sua entrega específica no grupo e relata uma decisão concreta em que corrigiu, filtrou ou limitou uma saída de IA.",
+        "Síntese interpretativa (o que observar): Observe que o Bloco 3 (Testes) recebe a maior fatia de tempo (30%), pois é nele que a equipe comprova empiricamente que validou o protótipo em vez de apenas copiar resultados automáticos.",
+        "Fonte: Elaboração própria, com base no Currículo de Introdução à IA (Aulas 33 e 38; Quadros 8 e 13)."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.3. Fala Individual de 1 Minuto e Coesão Discursiva"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Como Estruturar uma Apresentação Técnica com Rigor Ético",
+      "texto": "Nos Projetos Integradores da Educação Profissional e Tecnológica, a avaliação não se limita à entrega do produto coletivo: ela exige identificar a contribuição individual de cada estudante. Por isso, o currículo estabelece que todos os integrantes devem ter fala técnica definida no roteiro e cumprir uma arguição individual de 1 minuto nas bancas finais (Aulas 38 e 39), respondendo sobre sua entrega e sobre uma decisão em que revisou ou limitou a saída da IA."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Como Estruturar uma Apresentação Técnica com Rigor Ético",
+      "texto": "Para que a troca de microfone ou de turno entre os colegas não pareça uma colagem de frases isoladas, utilize conectivos de transição planejados em Língua Portuguesa. Em vez de encerrar dizendo \"Agora é a Maria\", o falante anterior conclui ligando o assunto: \"Definido o papel limitado da IA nesse guia, a colega Maria vai mostrar o que aconteceu quando testamos a primeira versão com leitores reais\"."
+    },
+    {
+      "tipo": "box",
+      "variante": "conexao-interdisciplinar",
+      "rotulo": "CONEXÃO INTERDISCIPLINAR",
+      "secao": "5. Como Estruturar uma Apresentação Técnica com Rigor Ético",
+      "conteudo": "[CONEXÃO INTERDISCIPLINAR] Língua Portuguesa: Planejamento de exposição oral e coesão discursiva Em uma exposição oral formal, o roteiro funciona como um gênero textual de apoio (não um texto para leitura palavra por palavra). Use marcadores de coesão sequencial (\"Em seguida...\", \"Para verificar essa hipótese...\", \"Diante desse limite identificado nos testes...\") para manter a unidade argumentativa entre os integrantes. Substitua adjetivos vagos (\"muito bom\", \"super útil\", \"revolucionário\") por verbos de ação e evidências verificáveis (\"reduziu 3 erros de leitura\", \"identificou 2 falhas de contraste\")."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "5. Como Estruturar uma Apresentação Técnica com Rigor Ético",
+      "titulo": "Ilustração 1 — Cena Comparativa — Apresentação Fragmentada versus Defesa Coesa e Equilibrada",
+      "detalhes": [
+        "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA",
+        "Contexto e organização visual: Ilustração didática dividida em dois quadros lado a lado (Quadro A à esquerda e Quadro B à direita), representando duas equipes diante de uma mesa de banca avaliadora em sala de aula.",
+        "• Quadro A (Esquerda) — Defesa Fragmentada: Um único estudante lê um texto longo diretamente da tela do celular, enquanto dois colegas permanecem em silêncio ao fundo sem material de apoio. O cartaz atrás deles traz apenas frases elogiosas sem números de teste. Balão de pensamento da banca indica: \"Qual foi a contribuição dos demais? Que erros apareceram nos testes?\".",
+        "• Quadro B (Direita) — Defesa Coesa e Equilibrada: Os quatro integrantes formam um semicírculo voltado para a banca e para a turma. Cada um segura um cartão-guia pequeno com tópicos em fonte grande. Um cartaz legível exibe o gráfico/tabela simples do Log de Ajustes (v1 → v2) e há uma cópia impressa do protótipo sobre a mesa (plano offline). Um estudante conclui sua fala fazendo um gesto de transição para o colega ao lado.",
+        "Síntese interpretativa (o que observar): A diferença central não está em ter equipamentos caros, mas em planejar o roteiro com tópicos curtos, dividir o protagonismo técnico entre todos e manter evidências visuais legíveis (inclusive em papel).",
+        "Fonte: Elaboração própria, alinhada às Diretrizes EPT (Anexo K.10 e K.11)."
+      ]
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "5. Como Estruturar uma Apresentação Técnica com Rigor Ético",
+      "conteudo": "[ERROS FREQUENTES] Armadilhas que reduzem a clareza do roteiro 1. Gastar 70% do tempo explicando o que é IA em geral: a banca já conhece o conceito; vá direto ao problema local da sua escola ou comunidade. 2. Escrever roteiro como redação para ler em voz alta: ler parágrafos inteiros tira o contato visual e passa insegurança. Prefira fichas com 3 a 5 tópicos-chave por bloco. 3. Esquecer o plano offline: se o projetor ou a internet falharem no dia da mostra, o roteiro precisa prever como mostrar o Protótipo v2 em cópia impressa ou cartaz."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Exemplos Comentados de Roteiro e Fala Individual"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "6.1. Exemplo Comentado 1 — Roteiro Modelo (Projeto Simulado)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Exemplos Comentados de Roteiro e Fala Individual",
+      "texto": "O exemplo a seguir é um caso simulado de uma equipe de 4 estudantes que desenvolveu um \"Guia Escolar de Checagem de Desinformação\" (proposta prevista no Quadro 8 do currículo). Observe como o tempo é distribuído e como cada integrante assume um bloco e uma evidência concreta."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "6. Exemplos Comentados de Roteiro e Fala Individual",
+      "legenda": "Tabela 2 — Exemplo comentado de Roteiro do Grupo (Caso Simulado: 5 min 30s)",
+      "cabecalho": [
+        "Bloco e Tempo",
+        "Responsável",
+        "Ideia Central e Evidência Exibida",
+        "Frase de Transição Oral"
+      ],
+      "linhas": [
+        [
+          "Bloco 1: Problema Local (1 min)",
+          "Integrante 1 (Ana)",
+          "Relata que boatos sobre datas de provas e benefícios estudantis circulam em grupos da escola. Mostra 2 exemplos anonimizados de mensagens confusas.",
+          "\"Para enfrentar esse ruído sem depender de achismos, o Pedro explica como usamos — e limitamos — a IA no nosso guia.\""
+        ],
+        [
+          "Bloco 2: Uso e Limite da IA (1 min 30s)",
+          "Integrante 2 (Pedro)",
+          "Explica que usaram assistente de texto gratuito apenas para gerar um rascunho inicial de perguntas de checagem, mas toda verificação factual foi feita manualmente pelos alunos em fontes oficiais.",
+          "\"Com o rascunho pronto, precisávamos saber se outros colegas entendiam o guia; a Carla mostra agora os testes da v1 para a v2.\""
+        ],
+        [
+          "Bloco 3: Testes e Ajustes v1 → v2 (1 min 45s)",
+          "Integrante 3 (Carla)",
+          "Apresenta o Log de Ajustes: 4 colegas de outra turma testaram a v1; 2 não entenderam o termo \"fonte primária\" e a tabela tinha fonte pequena. Na v2, trocaram o termo por exemplo prático e aumentaram a fonte.",
+          "\"Além da clareza, cuidamos para que o guia não expusesse ninguém; o Lucas apresenta nossos cuidados éticos e limites.\""
+        ],
+        [
+          "Bloco 4: Ética, Privacidade e Limites (1 min 15s)",
+          "Integrante 4 (Lucas)",
+          "Garante que nenhum print exibiu nomes ou números de telefone (LGPD), explica que há versão impressa na estação (plano offline) e reconhece o limite: o guia não substitui a secretaria escolar.",
+          "\"Ficamos à disposição da banca para as perguntas e para nossa arguição individual.\""
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Exemplos Comentados de Roteiro e Fala Individual",
+      "texto": "Fonte: Elaboração própria, com base no Currículo de Introdução à IA (Aulas 32, 33 e Quadro 8)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Exemplos Comentados de Roteiro e Fala Individual",
+      "texto": "Exemplo de Fala Individual de 1 Minuto (Integrante 3 — Carla): \"Na equipe, fiquei responsável por aplicar o roteiro de testes do Protótipo v1 com quatro colegas de outra turma e organizar o Log de Ajustes da v2. Uma decisão importante em que precisei corrigir a saída da IA aconteceu quando o rascunho gerado automaticamente trouxe cinco passos técnicos em linguagem difícil e citava um site inexistente para checagem de notícias. Eu cortei a referência inventada, substituí os termos técnicos por três perguntas diretas — quem publicou, qual a data e onde está o documento oficial — e testei novamente na v2, quando todos os leitores conseguiram completar a checagem sem ajuda.\""
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "6.2. Exemplo Comentado 2 — Do Discurso Vago à Defesa Baseada em Evidências"
+    },
+    {
+      "tipo": "tabela",
+      "secao": "6. Exemplos Comentados de Roteiro e Fala Individual",
+      "legenda": "Tabela 3 — Comparação entre fala vaga e fala técnica baseada em evidências",
+      "cabecalho": [
+        "Trecho Frágil (Evitar)",
+        "Diagnóstico do Problema",
+        "Trecho Revisado com Evidência (Adotar)"
+      ],
+      "linhas": [
+        [
+          "\"Nosso projeto usa IA para resolver tudo sobre reciclagem na escola e ficou 100% perfeito.\"",
+          "Exagero sem evidência, não delimita o papel da IA e omite erros dos testes.",
+          "\"Treinamos um classificador visual com 3 classes (papel, plástico e metal) em 2 fundos distintos; nos 6 testes inéditos da v1, acertou 4 e errou 2 por reflexo de luz.\""
+        ],
+        [
+          "\"Todo mundo ajudou um pouco em tudo.\"",
+          "Não comprova autoria individual para a arguição de 1 minuto.",
+          "\"Eu coletei as amostras de teste fora do conjunto de treino e documentei os 2 erros de classificação na tabela da Aula 32.\""
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Exemplos Comentados de Roteiro e Fala Individual",
+      "texto": "Fonte: Elaboração própria."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Conexão com o Mundo do Trabalho e Critérios da Banca"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Conexão com o Mundo do Trabalho e Critérios da Banca",
+      "texto": "No exercício profissional do Técnico em Informática, saber apresentar uma solução é tão importante quanto construí-la. Ao defender um sistema, um fluxo de atendimento ou um relatório técnico para gestores e usuários, o profissional precisa justificar por que escolheu determinada tecnologia, demonstrar os testes realizados, apontar riscos de privacidade (LGPD) e declarar com honestidade as limitações do sistema. O roteiro da Aula 33 treina exatamente essa postura."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "7. Conexão com o Mundo do Trabalho e Critérios da Banca",
+      "legenda": "Tabela 4 — Alinhamento entre o Roteiro da Aula 33 e a Rubrica Analítica (Quadro 13)",
+      "cabecalho": [
+        "Critério da Rubrica (Quadro 13)",
+        "Onde Aparece no Roteiro",
+        "O que Garante o Nível \"Supera o Esperado\""
+      ],
+      "linhas": [
+        [
+          "1. Problema e escopo",
+          "Bloco 1 — Problema Local",
+          "Delimita claramente quem é afetado, quais dados públicos/fictícios foram usados e o critério de sucesso."
+        ],
+        [
+          "2. Uso pertinente da IA",
+          "Bloco 2 — Papel da IA",
+          "Explica o que a IA faz, por que é proporcional e compara o ganho e o limite frente ao modo manual."
+        ],
+        [
+          "3. Validação e testes",
+          "Bloco 3 — Testes (v1 → v2)",
+          "Apresenta acertos, erros e ajustes documentados no Log, explicando a causa provável de cada erro."
+        ],
+        [
+          "4. Ética e privacidade",
+          "Bloco 4 — Ética e Limites",
+          "Comprova ausência de dados pessoais sensíveis e define medida concreta de mitigação de viés/exclusão."
+        ],
+        [
+          "5. Comunicação e autoria",
+          "Transições + Fala de 1 min",
+          "Fala clara sem leitura mecânica, papel individual bem definido e resposta a objeções com evidências."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Conexão com o Mundo do Trabalho e Critérios da Banca",
+      "texto": "Fonte: Currículo da Disciplina — Introdução à Inteligência Artificial (Quadro 13)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "8. Atividade Prática Guiada — Construção do Roteiro do Grupo"
+    },
+    {
+      "tipo": "box",
+      "variante": "desafio",
+      "rotulo": "ATIVIDADE PRÁTICA",
+      "secao": "8. Atividade Prática Guiada — Construção do Roteiro do Grupo",
+      "conteudo": "[ATIVIDADE PRÁTICA] Roteiro do Grupo e Planejamento da Fala Individual (25 min + 15 min revisão) Objetivo: redigir o roteiro completo da equipe com distribuição de tempos, evidências dos testes, cuidados éticos e definição da fala individual de 1 minuto de cada integrante. Recursos: fichas impressas abaixo, caderno ou editor de texto local; Protótipo v2 e Log de Ajustes (Aula 32). Procedimento 1 — Estruturar os 4 blocos: preencha a Tabela 5 definindo problema local, uso/limite da IA, resultados dos testes (v1 → v2) e cuidados éticos/acessibilidade. Procedimento 2 — Distribuir falas e tempos: atribua cada bloco a um integrante (ou divida blocos em grupos maiores) e escreva a frase de transição para o colega seguinte. Procedimento 3 — Definir a fala de 1 minuto e revisar: cada integrante preenche a Tabela 6. Nos últimos 15 minutos, a equipe aplica o Checklist da Tabela 7 para equilibrar tempos e conferir ética/limites. Alternativa Offline e Acessibilidade (DUA): toda a atividade pode ser feita integralmente em fichas manuscritas no caderno ou em cartões numerados com letra ampliada. Estudantes com maior dificuldade de exposição oral podem apoiar a fala em esquema visual legível ou tópicos-chave curtos."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "8. Atividade Prática Guiada — Construção do Roteiro do Grupo",
+      "legenda": "Tabela 5 — Ficha de trabalho: Roteiro Coletivo do Grupo",
+      "cabecalho": [
+        "Bloco do Roteiro",
+        "Responsável e Tempo",
+        "Tópicos-Chave e Evidência (v1 → v2)",
+        "Frase de Transição"
+      ],
+      "linhas": [
+        [
+          "1. Problema local e afetados",
+          "Nome: ____________ Tempo: ___ min",
+          "• Problema: • Quem é afetado:",
+          ""
+        ],
+        [
+          "2. Papel e limites da IA",
+          "Nome: ____________ Tempo: ___ min",
+          "• Ferramenta / modo offline: • Por que a IA é proporcional:",
+          ""
+        ],
+        [
+          "3. Testes e ajustes (Log)",
+          "Nome: ____________ Tempo: ___ min",
+          "• Casos testados / acertos e erros: • O que mudou na v2:",
+          ""
+        ],
+        [
+          "4. Ética, privacidade e limites",
+          "Nome: ____________ Tempo: ___ min",
+          "• Dados (sem dados sensíveis): • Acessibilidade e limite do projeto:",
+          ""
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Atividade Prática Guiada — Construção do Roteiro do Grupo",
+      "texto": "Fonte: Elaboração própria, com base na Aula 33 do Currículo de Introdução à IA."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "8. Atividade Prática Guiada — Construção do Roteiro do Grupo",
+      "legenda": "Tabela 6 — Ficha individual: Planejamento da fala de 1 minuto",
+      "cabecalho": [
+        "Campo da Arguição Individual (1 Minuto)",
+        "Registro Pessoal do Estudante"
+      ],
+      "linhas": [
+        [
+          "Meu nome e meu papel na equipe",
+          ""
+        ],
+        [
+          "Minha contribuição técnica específica (o que eu produzi ou testei)",
+          ""
+        ],
+        [
+          "Uma decisão em que corrigi, filtrei ou limitei a saída da IA (com base em evidência)",
+          ""
+        ],
+        [
+          "Possível pergunta da banca sobre nosso limite/erro e como vou responder",
+          ""
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Atividade Prática Guiada — Construção do Roteiro do Grupo",
+      "texto": "Fonte: Elaboração própria, alinhada ao Projeto Integrador (Aulas 33 e 38–39)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Atividade Prática Guiada — Construção do Roteiro do Grupo",
+      "texto": "Fonte: Elaboração própria."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "9. Estudo de Caso Comentado"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Estudo de Caso Comentado",
+      "texto": "Contexto (Caso Simulado): A equipe \"ReciclaEEEP\" desenvolveu um classificador visual v2 no Teachable Machine para ajudar alunos do 1º ano a separar papel, plástico e metal. Nos 6 testes inéditos realizados na Aula 32, o modelo acertou 4 casos (66,7%) e errou 2 vezes quando uma garrafa plástica transparente estava sobre mesa branca com reflexo de janela. Durante a Aula 33, dois impasses surgiram na montagem do roteiro: (1) um integrante propôs omitir os 2 erros na apresentação para não parecer que o modelo falhou; (2) outro integrante, mais tímido, pediu para ficar apenas passando os slides enquanto o colega mais falante apresentava tudo."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Estudo de Caso Comentado",
+      "texto": "Questão A: 1. Por que omitir os 2 erros prejudicaria a equipe na Rubrica Analítica (Quadro 13)?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Estudo de Caso Comentado",
+      "texto": "Questão B: 2. Como a equipe deve organizar a participação do integrante tímido sem violar a exigência de fala individual?"
+    },
+    {
+      "tipo": "box",
+      "variante": "dica-profissional",
+      "rotulo": "DICA PROFISSIONAL",
+      "secao": "9. Estudo de Caso Comentado",
+      "conteudo": "[DICA PROFISSIONAL] Solução comentada do Estudo de Caso Sobre a Questão A: omitir falhas reduz o desempenho no critério \"Validação e testes\" para o nível Parcialmente Atendido (\"testa só exemplos fáceis\"). Ao apresentar os 4 acertos e explicar que os 2 erros ocorreram por reflexo de luz sobre fundo branco — propondo como mitigação instruir o usuário a fotografar sobre fundo escuro —, a equipe demonstra domínio técnico e alcança o nível \"Supera o Esperado\". Sobre a Questão B: ninguém pode ficar sem fala técnica definida. A equipe deve atribuir ao colega tímido um bloco objetivo e curto (por exemplo, apresentar a tabela de 6 testes com apoio de cartão de tópicos em fonte grande) e treinar com ele sua fala individual de 1 minuto em formato de tópicos diretos, garantindo segurança sem improvisação nem leitura mecânica."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "11. Síntese Visual e Autoavaliação"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "11. Síntese Visual e Autoavaliação",
+      "texto": "Diagrama 1 — Fluxograma de Continuidade — Da Aula 33 (Roteiro) às Bancas Finais (Aulas 38 e 39)"
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "11. Síntese Visual e Autoavaliação",
+      "conteudo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA Contexto e organização visual: Fluxograma linear horizontal com 6 caixas conectadas por setas direcionais da esquerda para a direita, representando a reta final do Projeto Integrador Social nas Semanas 17 a 20. • Caixa 1 — Aula 33 (Hoje): Roteiro de Apresentação: Define os 4 blocos, os limites/ética e a fala individual de 1 minuto. • Caixa 2 — Aula 34: Finalização: Confere coerência entre problema, protótipo e roteiro, verifica fontes e garante zero dados sensíveis. • Caixa 3 — Aula 35: Ensaio Cronometrado: Cronometra a exposição, testa o plano offline e ajusta o ritmo sem leitura mecânica. • Caixa 4 — Aula 36: Apresentação Parcial: Exposição prévia para receber crítica formativa de colegas e professor antes da nota final. • Caixa 5 — Aula 37: Organização da Mostra: Valida legibilidade (fonte grande e contraste) e versão impressa nas estações. • Caixa 6 — Aulas 38 e 39: Apresentação Final I e II: Defesa do Projeto Integrador Social diante da banca com Rubrica Analítica (Quadro 13) e arguição de 1 minuto. Síntese interpretativa (o que observar): O roteiro construído hoje é o mapa que guia todas as etapas finais: quanto mais claro e realista ele estiver agora, mais produtivas serão a conferência da Aula 34 e o ensaio cronometrado da Aula 35."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "11. Síntese Visual e Autoavaliação",
+      "texto": "Fonte: Elaboração própria, com base no Currículo de Introdução à IA (Aulas 33 a 39)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "11. Síntese Visual e Autoavaliação",
+      "texto": "Fonte: Elaboração própria (Diretrizes EPT, Seção 21.1)."
+    },
+    {
+      "tipo": "box",
+      "variante": "missao-pos-aula",
+      "rotulo": "ATIVIDADE DE CONSOLIDAÇÃO",
+      "secao": "11. Síntese Visual e Autoavaliação",
+      "conteudo": "[PESQUISA] Atividade de consolidação pós-aula (Preparação para a Aula 34 — Finalização) Antes da próxima aula, reúna todas as fontes consultadas pela equipe (livros, sites oficiais, cartilhas ou leis citadas) e confira se há alguma imagem ou dado sem crédito. Faça uma varredura no Protótipo v2 e nos slides/cartazes para confirmar que nenhum nome real, telefone, e-mail ou foto não autorizada permaneceu no material."
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "[Tipo A — Fixação] Quais são os quatro blocos obrigatórios que devem estruturar o roteiro de apresentação do Projeto Integrador Social?"
+    },
+    {
+      "numero": 2,
+      "texto": "[Tipo B — Compreensão] Explique por que uma apresentação considerada sólida deve mostrar explicitamente os erros e limites encontrados nos testes, em vez de exibir apenas os acertos."
+    },
+    {
+      "numero": 3,
+      "texto": "[Tipo C — Aplicação] Um grupo concluiu que seu guia impresso sobre privacidade em aplicativos não precisa de IA para funcionar, mas usou um assistente gratuito para gerar ideias de exemplos iniciais que depois foram reescritos. Como esse grupo deve preencher o Bloco 2 (\"Uso da IA\") de forma honesta e proporcional?"
+    },
+    {
+      "numero": 4,
+      "texto": "[Tipo D — Análise] Analise a seguinte situação: em uma equipe de 3 estudantes, apenas o Aluno 1 fala durante 4 minutos e meio sobre o problema e o código, enquanto os Alunos 2 e 3 dizem apenas \"Obrigado pela atenção\" no final. Identifique duas falhas graves desse roteiro em relação às diretrizes da Aula 33 e da Rubrica (Quadro 13)."
+    },
+    {
+      "numero": 5,
+      "texto": "[Tipo E — Projeto] Redija, em 3 a 4 linhas, uma frase de transição oral que conecte o Bloco 3 (Testes e Log de Ajustes) ao Bloco 4 (Ética, Privacidade e Limites) para o projeto da sua própria equipe."
+    },
+    {
+      "numero": 6,
+      "texto": "[Tipo F — Integração Interdisciplinar] Articulando Língua Portuguesa (coesão discursiva) e Ética/LGPD, explique por que usar \"exemplos reais de alunos sem autorização\" em um slide de apresentação compromete simultaneamente a ética do projeto e a qualidade comunicativa diante da banca."
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "(Tipo A) Os quatro blocos obrigatórios são: (1) Problema local; (2) Por que usar (ou limitar) a IA; (3) Como testamos (v1 → v2); e (4) O que aprendemos de ética, privacidade e limites."
+    },
+    {
+      "numero": 2,
+      "texto": "(Tipo B) Porque mostrar erros e limites comprova que o protótipo foi realmente testado com casos inéditos ou leitores reais, evidencia rigor científico e fundamenta os ajustes realizados entre a v1 e a v2, critério avaliado diretamente na rubrica."
+    },
+    {
+      "numero": 3,
+      "texto": "(Tipo C) Deve declarar que a IA atuou apenas como apoio de ideação inicial, que todo conteúdo final foi verificado e reescrito manualmente pelos estudantes (autoria humana) e que o produto entregue aos colegas funciona sem depender de IA ou internet."
+    },
+    {
+      "numero": 4,
+      "texto": "(Tipo D) Falha 1: desequilíbrio de tempo e ausência de fala técnica definida para os Alunos 2 e 3, prejudicando a avaliação individual (arguição de 1 minuto). Falha 2: omissão dos blocos obrigatórios de testes (Log de Ajustes) e de ética/limites."
+    },
+    {
+      "numero": 5,
+      "texto": "(Tipo E) Resposta pessoal (critério de validação: deve citar o resultado dos testes já apresentado pelo colega anterior e introduzir explicitamente a questão ética, de privacidade ou de limite que o colega seguinte vai explicar)."
+    },
+    {
+      "numero": 6,
+      "texto": "(Tipo F) Sob a ótica da LGPD e da ética, expor dados pessoais ou imagens sem autorização viola a privacidade e configura falha crítica do projeto. Sob a ótica da Língua Portuguesa e da comunicação técnica, desvia o foco do problema coletivo para casos individuais expostos indevidamente, demonstrando falta de critério editorial e rigor profissional."
+    }
+  ],
+  "autoavaliacao": [
+    "Todos os integrantes têm fala técnica definida e tempo equilibrado?",
+    "O roteiro mostra acertos E erros/limites descobertos nos testes da Aula 32?",
+    "Há comprovação de que nenhum dado pessoal sensível foi usado (LGPD)?",
+    "Existe plano offline (versão impressa/cartaz) caso falte internet ou projetor?",
+    "Cada membro planejou sua fala individual de 1 minuto sem leitura mecânica?",
+    "Sei organizar os 4 blocos obrigatórios do roteiro na sequência lógica.",
+    "Consigo explicar acertos, erros e ajustes do Protótipo v2 sem esconder falhas.",
+    "Garanti que meu roteiro explicita limites do projeto e proteção de dados (LGPD).",
+    "Minha fala individual de 1 minuto está definida com contribuição e decisão revisada.",
+    "Previ uma alternativa offline para apresentar o protótipo caso falte internet/projetor."
+  ],
+  "glossario": [
+    {
+      "termo": "Arguição individual",
+      "definicao": "Momento de 1 minuto na banca final em que cada estudante explica sua contribuição técnica e uma decisão em que corrigiu ou limitou a saída da IA."
+    },
+    {
+      "termo": "Coesão discursiva",
+      "definicao": "Ligação lógica e fluida entre as falas dos integrantes de uma equipe por meio de conectivos e retomadas de ideias."
+    },
+    {
+      "termo": "Evidência de teste",
+      "definicao": "Registro concreto (tabela de acertos/erros, observação de leitor ou Log de Ajustes) que comprova como o protótipo se comportou fora do treino ou rascunho."
+    },
+    {
+      "termo": "Log de ajustes",
+      "definicao": "Documento construído na Aula 32 que registra falhas encontradas na versão v1, causas prováveis e correções aplicadas na versão v2."
+    },
+    {
+      "termo": "Plano offline",
+      "definicao": "Estratégia de contingência (materiais impressos, cartazes ou arquivos locais) que permite apresentar e demonstrar o projeto sem internet ou projetor."
+    },
+    {
+      "termo": "Rubrica analítica",
+      "definicao": "Instrumento de avaliação com critérios explícitos e níveis de desempenho (Insuficiente a Supera o Esperado) conhecido pelos alunos antes da banca."
+    }
+  ],
+  "referencias": [
+    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo da Disciplina — Introdução à Inteligência Artificial (v2.0). Coordenação do Curso Técnico em Informática. Ceará, 09 dez. 2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Ceará, 2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
+    "RUSSELL, Stuart; NORVIG, Peter. Inteligência Artificial. 4. ed. Rio de Janeiro: LTC/Elsevier, 2022.",
+    "SANTAELLA, Lucia. A inteligência artificial e o humano. São Paulo: Paulus, 2018.",
+    "TEIXEIRA, Adriano; MEDEIROS, Luciano. Inteligência Artificial: conceitos, fundamentos e aplicações. São Paulo: Érica, 2021."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 6,
+    "qtd_respostas": 6,
+    "alertas": []
+  }
+}

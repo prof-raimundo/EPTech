@@ -1,0 +1,481 @@
+{
+  "arquivo_origem": "22-guia-estudo-aula.docx",
+  "ordem": 22,
+  "slug": "aula-22",
+  "titulo": "Aula 22: Texto com Revisão Crítica",
+  "modulo": 4,
+  "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Módulo / Semana / Aula": "Módulo 4 — Experimentação Crítica e Projeto Integrador Social • Semana 11 • Aula 22",
+    "Duração e Carga": "50 minutos (2ª aula da Semana 11)",
+    "Tema Central": "Identificação de generalizações e erros em saídas automáticas com reescrita autoral",
+    "Conhecimentos Prévios": "Ferramentas gratuitas e limites da IA (Aulas 4 e 21) e marcos históricos da IA (Módulo 2)",
+    "Competência / Integração": "H4-PPC (validar código no PPC) • Integração concreta com Língua Portuguesa (autoria, revisão crítica, coesão e checagem de sentido)",
+    "Produto Esperado": "Versão inicial marcada + versão revisada em folha ou editor, com ao menos 3 marcas de revisão justificadas",
+    "Fechamento Técnico": "09/12/2026 • Diretrizes Institucionais EPT (v1.0) e Currículo da Disciplina (v2.0)"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Rascunhos de IA Parecem Prontos, Mas Exigem Revisão Humana"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Rascunhos de IA Parecem Prontos, Mas Exigem Revisão Humana",
+      "texto": "Ferramentas de Inteligência Artificial generativa produzem textos bem estruturados em segundos, mas velocidade e fluência gramatical não garantem verdade factual nem adequação ao contexto escolar. Na Aula 21, você comparou finalidade, tipo de entrada, limites e cuidados de privacidade em ferramentas gratuitas. Nesta Aula 22, o foco muda da geração rápida para a leitura crítica e a reescrita autoral."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Rascunhos de IA Parecem Prontos, Mas Exigem Revisão Humana",
+      "texto": "Quando um estudante copia um rascunho automático sem verificar datas, conceitos ou generalizações, entrega um texto vazio e assume responsabilidade por erros que não percebeu. Saber localizar falhas sutis, consultar fontes confiáveis e reescrever trechos com voz própria é uma habilidade essencial tanto em Língua Portuguesa quanto na formação do Técnico em Informática."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Rascunhos de IA Parecem Prontos, Mas Exigem Revisão Humana",
+      "conteudo": "SITUAÇÃO-PROBLEMA DA AULA Cenário: Você pediu a um assistente de texto gratuito um parágrafo explicando a história e os impactos da Inteligência Artificial para um trabalho escolar. O texto veio sem erros de ortografia, mas traz frases como 'a IA revoluciona tudo desde sempre' e afirmações genéricas sem data ou fonte. Desafio central: Como auditar esse rascunho automático, identificar pelo menos 3 falhas (generalizações, clichês ou erros factuais) e reescrever o texto com precisão conceitual e autoria verificável?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Objetivos de Aprendizagem e Conexão com Aulas Anteriores"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Conexão com Aulas Anteriores",
+      "texto": "Ao concluir os 50 minutos desta aula, você deverá demonstrar três desempenhos observáveis, conectados diretamente ao que já construiu nos Módulos 1, 2 e no início do Módulo 4:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Conexão com Aulas Anteriores",
+      "texto": "Objetivo 1 — Diagnosticar falhas: Identificar generalizações, clichês e erros factuais em um rascunho gerado por Inteligência Artificial."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Conexão com Aulas Anteriores",
+      "texto": "Objetivo 2 — Reescrever com autoria: Reescrever trechos problemáticos assumindo autoria, clareza e precisão conceitual com apoio de fontes confiáveis."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Conexão com Aulas Anteriores",
+      "texto": "Objetivo 3 — Documentar a revisão: Registrar marcas de revisão explícitas comparando a versão inicial com a versão revisada."
+    },
+    {
+      "tipo": "box",
+      "variante": "conceito-chave",
+      "rotulo": "CONCEITO-CHAVE",
+      "secao": "2. Objetivos de Aprendizagem e Conexão com Aulas Anteriores",
+      "conteudo": "CONHECIMENTOS PRÉVIOS: O QUE VOCÊ JÁ SABE PARA ESTA AULA Da Aula 4 (Mitos e verdades): Modelos de linguagem geram texto de forma probabilística, sem consciência, intenção própria ou compreensão real do mundo. Do Módulo 2 (Aulas 5 e 6): A IA é um campo científico cumulativo iniciado na década de 1950 (Teste de Turing em 1950, Conferência de Dartmouth em 1956) e passou por períodos de avanço e 'invernos da IA'. Da Aula 21 (Ferramentas gratuitas): Nenhuma ferramenta gratuita substitui a verificação humana e nunca se deve inserir dados pessoais ou sensíveis em prompts de teste."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Roteiro Cronológico da Aula (50 Minutos)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Roteiro Cronológico da Aula (50 Minutos)",
+      "texto": "O tempo da aula está organizado em três blocos complementares que conduzem da identificação coletiva de um erro sutil até a revisão em dupla."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "3. Roteiro Cronológico da Aula (50 Minutos)",
+      "legenda": "Quadro 2 — Distribuição do Tempo e Atividades na Aula 22",
+      "cabecalho": [
+        "Tempo",
+        "Etapa e Ação Docente",
+        "Sua Ação como Estudante",
+        "Estratégia e Produto"
+      ],
+      "linhas": [
+        [
+          "8 min",
+          "Mostra exemplo de texto genérico gerado por IA contendo um erro sutil.",
+          "Lê o exemplo em voz alta ou silenciosamente e aponta falhas visíveis e ocultas.",
+          "Problematização • Texto exemplo comentado"
+        ],
+        [
+          "27 min",
+          "Orienta a geração ou leitura do rascunho e conduz a oficina de reescrita crítica.",
+          "Grifa erros, clichês e generalizações no rascunho e reescreve com base em fontes confiáveis.",
+          "Oficina de revisão • Rascunho marcado + versão revisada"
+        ],
+        [
+          "15 min",
+          "Organiza duplas para comparar versões iniciais e revisadas.",
+          "Compara as marcas de revisão com o colega e valida se houve ganho real de precisão e clareza.",
+          "Revisão por pares • Versão inicial + revisada validada"
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Roteiro Cronológico da Aula (50 Minutos)",
+      "texto": "Fonte: Currículo da Disciplina — Introdução à Inteligência Artificial (Planejamento Detalhado da Aula 22)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Por Que Rascunhos Automáticos Falham e Como Revisá-los"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Por Que Rascunhos Automáticos Falham e Como Revisá-los",
+      "texto": "Modelos de linguagem usados em assistentes gratuitos funcionam estimando qual palavra ou sequência tem maior probabilidade estatística de aparecer após outra. Como não consultam a realidade nem verificam fatos por conta própria, esses sistemas tendem a preencher lacunas com frases amplas demais, expressões repetitivas e imprecisões históricas ou locais."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Por Que Rascunhos Automáticos Falham e Como Revisá-los",
+      "texto": "Quando o usuário aceita esse rascunho sem checagem, ocorre perda dupla: o texto fica vago e o estudante abre mão da própria autoria. Revisar criticamente significa transformar um rascunho probabilístico em comunicação técnica verificável."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "4.1 Infográfico 1 — Anatomia das Falhas em Rascunhos Automáticos (Descrição Textual Detalhada)"
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. Por Que Rascunhos Automáticos Falham e Como Revisá-los",
+      "titulo": "INFOGRÁFICO 1 (DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA): OS 4 SINAIS DE ALERTA EM TEXTOS DE IA",
+      "detalhes": [
+        "Formato visual sugerido: Painel vertical em 4 faixas horizontais numeradas de [1] a [4], com ícones geométricos distintos e códigos textuais (garantindo acessibilidade DUA sem depender apenas de cor).",
+        "[1] Triângulo de Alerta — GENERALIZAÇÃO VAGA [VAGO]: Exibe frases absolutas sem recorte de tempo, lugar ou dado, como 'desde sempre', 'revoluciona tudo', 'todos os setores'. Pergunta de auditoria: 'Quem, onde, quando e com base em qual evidência?'.",
+        "[2] Balão Vazio — CLICHÊ AUTOMÁTICO [CLICHÊ]: Destaca expressões gastas e ornamentais que não explicam funcionamento algum, como 'no mundo moderno em constante evolução' ou 'ferramenta mágica do futuro'. Pergunta de auditoria: 'Se eu apagar esta frase, o leitor perde alguma informação técnica?'.",
+        "[3] Xis em Círculo — ERRO FACTUAL OU ANACRONISMO [ERRO]: Sinaliza datas trocadas, invenção de eventos ou afirmações contrárias à ciência — por exemplo, dizer que a IA surgiu apenas em 2022 ou que algoritmos possuem sentimentos. Pergunta de auditoria: 'Isso confere com o material do Módulo 1 e do Módulo 2?'.",
+        "[4] Lupa sobre Página — AUSÊNCIA DE CONTEXTO OU FONTE [SEM FONTE]: Aponta afirmações atribuídas a pesquisas não citadas ou desconhecimento da realidade local da escola e do curso Técnico em Informática. Pergunta de auditoria: 'Qual fonte confiável sustenta este dado?'.",
+        "Rodapé do Infográfico: Regra de ouro da revisão: marcar o código ao lado do trecho → consultar fonte confiável → reescrever com precisão → comparar antes e depois."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "4.2 Ilustração 1 — Da Cópia Acrítica à Autoria Responsável (Descrição Textual Detalhada)"
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. Por Que Rascunhos Automáticos Falham e Como Revisá-los",
+      "titulo": "ILUSTRAÇÃO 1 (DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA): DUAS POSTURAS DIANTE DO RASCUNHO DE IA",
+      "detalhes": [
+        "Cena em dois quadros lado a lado: A ilustração compara a mesa de trabalho de dois estudantes do Ensino Médio Integrado diante do mesmo rascunho gerado em um navegador.",
+        "Quadro Esquerdo — Cópia Acrítica (O que evitar): Um estudante pressiona Ctrl+C e Ctrl+V diretamente da tela para um documento em branco, sem caderno ou material de apoio por perto. Sobre o papel aparecem marcas de interrogação indicando frases genéricas ('a IA muda tudo desde sempre') e um erro de data não percebido. Um selo textual acima registra: 'SEM CHECAGEM = RESPONSABILIDADE PELO ERRO'.",
+        "Quadro Direito — Revisão Crítica e Autoria (O que praticar): Uma estudante imprime ou copia o rascunho em folha pautada, usa lápis e marcadores textuais ([VAGO], [CLICHÊ], [ERRO]), mantém ao lado o caderno com anotações do Módulo 2 (Turing 1950, Dartmouth 1956) e escreve uma nova versão mais curta, clara e exata. Um selo textual acima registra: 'REVISÃO + FONTE = AUTORIA REAL'.",
+        "Função pedagógica: Demonstrar visualmente que a ferramenta gratuita funciona apenas como ponto de partida provisório; o trabalho intelectual de checagem e escrita pertence ao estudante."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "4.3 Quadro Comparativo: Rascunho Automático × Reescrita Autoral"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Por Que Rascunhos Automáticos Falham e Como Revisá-los",
+      "texto": "A comparação direta entre um texto bruto gerado por IA e um texto revisado por você revela por que a reescrita melhora tanto a precisão técnica quanto a clareza comunicativa."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "4. Por Que Rascunhos Automáticos Falham e Como Revisá-los",
+      "legenda": "Quadro 3 — Comparação entre Rascunho Automático e Reescrita Autoral",
+      "cabecalho": [
+        "Critério de Qualidade",
+        "Rascunho Automático Bruto",
+        "Texto com Revisão Crítica e Autoria"
+      ],
+      "linhas": [
+        [
+          "Precisão histórica e conceitual",
+          "Tende a comprimir ou distorcer datas e misturar automação fixa com IA.",
+          "Distingue conceitos com exatidão (ex.: Teste de Turing em 1950, Dartmouth em 1956, IA Fraca)."
+        ],
+        [
+          "Vocabulário e clareza",
+          "Usa clichês vazios ('revoluciona tudo', 'desde os primórdios') para parecer profundo.",
+          "Emprega termos técnicos corretos e frases objetivas adequadas ao leitor."
+        ],
+        [
+          "Fontes e verificação",
+          "Afirma fatos sem indicar origem verificável ou inventa referências genéricas.",
+          "Apoia-se em materiais conferidos (currículo, livros didáticos, LGPD, caderno)."
+        ],
+        [
+          "Contexto local (EPT / escola)",
+          "Desconhece a realidade da escola, da turma e do curso Técnico em Informática.",
+          "Conecta o tema ao contexto real da comunidade e às práticas do curso."
+        ],
+        [
+          "Responsabilidade e autoria",
+          "Texto padronizado que qualquer pessoa obteria com o mesmo comando.",
+          "Produção autoral defensável pelo estudante em qualquer arguição."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Por Que Rascunhos Automáticos Falham e Como Revisá-los",
+      "texto": "Fonte: Elaboração própria, alinhada ao Módulo 4 (Aula 22) e Quadro 6 do Currículo da Disciplina."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Exemplo Comentado: Como Transformar uma Frase Vaga em Texto Preciso"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Exemplo Comentado: Como Transformar uma Frase Vaga em Texto Preciso",
+      "texto": "Observe na prática como aplicar o método de três passos previsto no planejamento da Aula 22 ao exemplo central indicado no currículo da disciplina."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "5. Exemplo Comentado: Como Transformar uma Frase Vaga em Texto Preciso",
+      "legenda": "Quadro 4 — Exemplo Comentado de Auditoria e Reescrita Textual",
+      "cabecalho": [
+        "Etapa da Revisão",
+        "Trecho Analisado e Ação Executada",
+        "Justificativa Técnica e Conceitual"
+      ],
+      "linhas": [
+        [
+          "Passo 1 — Leitura do rascunho inicial:",
+          "\"No mundo moderno em constante evolução, a IA revoluciona tudo desde sempre, pois as máquinas pensam como humanos para resolver qualquer problema.\"",
+          "O parágrafo soa fluente, mas acumula clichê, generalização temporal e erro conceitual sobre cognição."
+        ],
+        [
+          "Passo 2 — Marcas de revisão (3 falhas):",
+          "[1 - CLICHÊ] 'No mundo moderno em constante evolução' (preenchimento vazio). [2 - VAGO] 'revoluciona tudo desde sempre' (não situa quando começou nem o que mudou). [3 - ERRO] 'as máquinas pensam como humanos para resolver qualquer problema' (confunde IA Fraca com IA Forte/consciência).",
+          "As três marcas identificam exatamente o que precisa ser cortado, datado e corrigido com base nos Módulos 1 e 2."
+        ],
+        [
+          "Passo 3 — Reescrita autoral revisada:",
+          "\"A Inteligência Artificial é um campo científico cumulativo iniciado na década de 1950, com marcos como o Teste de Turing (1950) e a Conferência de Dartmouth (1956). Os sistemas atuais pertencem à IA Fraca: identificam padrões em dados para tarefas específicas, sem consciência ou pensamento humano.\"",
+          "Substitui clichês e exageros por marcos históricos verificáveis e pela definição correta de IA Fraca."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Exemplo Comentado: Como Transformar uma Frase Vaga em Texto Preciso",
+      "texto": "Fonte: Elaboração própria, com base no exemplo da Aula 22 e conteúdos dos Módulos 1 e 2 do Currículo."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "5. Exemplo Comentado: Como Transformar uma Frase Vaga em Texto Preciso",
+      "conteudo": "ERROS FREQUENTES: O QUE NÃO FAZER AO REVISAR TEXTOS DE IA Trocar apenas sinônimos: Substituir 'revoluciona' por 'transforma' mantém a frase vaga se você não explicar o que mudou, quando e por quê. Corrigir só vírgulas e ortografia: Um texto pode estar gramaticalmente perfeito e ainda assim conter erros factuais graves sobre história da IA ou funcionamento de algoritmos. Esquecer de registrar o antes e o depois: Sem as marcas de revisão justificadas, não há evidência de análise crítica — apenas um texto final sem rastreabilidade."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Aplicação Profissional no Técnico em Informática"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Aplicação Profissional no Técnico em Informática",
+      "texto": "Na atuação técnica em Informação e Comunicação, profissionais frequentemente usam assistentes digitais para rascunhar manuais de usuário, avisos escolares, resumos de reuniões ou orientações educativas. Em qualquer desses cenários, quem assina ou publica o documento responde integralmente pela exatidão das informações."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Aplicação Profissional no Técnico em Informática",
+      "texto": "Além disso, conforme as Diretrizes Institucionais (Seção 31.3 a 31.6) e a Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018), ferramentas de IA não são fontes bibliográficas por si sós e nunca devem receber dados pessoais, notas de colegas, nomes reais ou informações confidenciais da escola durante a geração de rascunhos."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Atividade Prática Guiada — Oficina de Revisão Crítica (27 min + 15 min)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada — Oficina de Revisão Crítica (27 min + 15 min)",
+      "texto": "Siga os procedimentos abaixo na oficina de revisão. Caso a sala esteja sem internet ou computadores individuais, utilize diretamente o Rascunho-Modelo Pré-Impresso abaixo (contingência offline e Desenho Universal para a Aprendizagem — DUA)."
+    },
+    {
+      "tipo": "box",
+      "variante": "desafio",
+      "rotulo": "ATIVIDADE PRÁTICA",
+      "secao": "7. Atividade Prática Guiada — Oficina de Revisão Crítica (27 min + 15 min)",
+      "conteudo": "PROCEDIMENTOS NUMERADOS DA ATIVIDADE (CRITÉRIO: MÍNIMO DE 3 MARCAS JUSTIFICADAS) 1. Ler o rascunho inicial: Leia o texto completo abaixo (ou o rascunho gerado em ferramenta gratuita sem dados pessoais) antes de fazer qualquer alteração. 2. Marcar erros, clichês e trechos vagos: Use sublinhado, colchetes e códigos textuais ([VAGO], [CLICHÊ], [ERRO], [SEM FONTE]) numerados de [1] a [4] diretamente sobre o texto. Não dependa apenas de marcação por cor. 3. Reescrever o trecho com autoria: Consulte suas anotações dos Módulos 1, 2 e 3 e redija uma versão revisada clara, objetiva e tecnicamente correta. 4. Revisar em dupla (15 min finais): Troque sua folha com um colega. Verifique se todas as marcas têm justificativa clara e se alguma generalização passou despercebida."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "7.1 Rascunho-Modelo Pré-Impresso para Marcação à Mão (DUA / Offline)"
+    },
+    {
+      "tipo": "box",
+      "variante": "desafio",
+      "rotulo": "ATIVIDADE PRÁTICA",
+      "secao": "7. Atividade Prática Guiada — Oficina de Revisão Crítica (27 min + 15 min)",
+      "conteudo": "TEXTO PARA AUDITORIA (MARQUE PELO MENOS 3 FALHAS COM CÓDIGOS [1], [2], [3]...) \"Atualmente, no mundo digital cada vez mais conectado, a Inteligência Artificial surgiu recentemente para facilitar toda a vida humana. Qualquer sistema automático, como um portão eletrônico ou um micro-ondas, já funciona com IA porque executa tarefas sozinho. Além disso, os modelos de aprendizado de máquina sempre tomam decisões neutras e justas, pois os números nunca erram e não sofrem influência da sociedade. Por isso, em qualquer projeto escolar, basta pedir o texto pronto para a ferramenta e entregar sem perda de tempo.\""
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "7.2 Ficha de Registro — Marcas de Revisão e Reescrita Autoral"
+    },
+    {
+      "tipo": "tabela",
+      "secao": "7. Atividade Prática Guiada — Oficina de Revisão Crítica (27 min + 15 min)",
+      "legenda": "Quadro 5 — Registro das Marcas de Revisão Justificadas",
+      "cabecalho": [
+        "Nº",
+        "Trecho Marcado no Rascunho",
+        "Tipo de Falha ([CLICHÊ] / [VAGO] / [ERRO])",
+        "Justificativa Técnica (Por que está errado ou vago?)"
+      ],
+      "linhas": [
+        [
+          "[1]",
+          "____________________________________",
+          "_____________________________",
+          "__________________________________________________"
+        ],
+        [
+          "[2]",
+          "____________________________________",
+          "_____________________________",
+          "__________________________________________________"
+        ],
+        [
+          "[3]",
+          "____________________________________",
+          "_____________________________",
+          "__________________________________________________"
+        ],
+        [
+          "[4]",
+          "____________________________________",
+          "_____________________________",
+          "__________________________________________________"
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada — Oficina de Revisão Crítica (27 min + 15 min)",
+      "texto": "Fonte: Elaboração própria (modelo para registro impresso ou digital na Aula 22)."
+    },
+    {
+      "tipo": "box",
+      "variante": "desafio",
+      "rotulo": "ATIVIDADE PRÁTICA",
+      "secao": "7. Atividade Prática Guiada — Oficina de Revisão Crítica (27 min + 15 min)",
+      "conteudo": "ESPAÇO PARA A VERSÃO REVISADA AUTORAL (REESCRITA COMPLETA) ________________________________________________________________________________________ ________________________________________________________________________________________ ________________________________________________________________________________________ ________________________________________________________________________________________ Validação na revisão por pares (Dupla): Colega revisor(a): ________________________ | Apontou alguma generalização restante? ( ) Sim ( ) Não | Ajuste feito: ________________________"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "9. Síntese Visual, Autoavaliação e Próximo Passo"
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "9. Síntese Visual, Autoavaliação e Próximo Passo",
+      "titulo": "SÍNTESE VISUAL (DESCRIÇÃO TEXTUAL DETALHADA): FLUXO DA REVISÃO CRÍTICA EM 4 ETAPAS",
+      "detalhes": [
+        "Representação em fluxograma linear horizontal da esquerda para a direita:",
+        "Caixa 1 [Entrada]: Rascunho Automático (texto probabilístico, sujeito a clichês, generalizações e erros) → seta para:",
+        "Caixa 2 [Auditoria]: Leitura Crítica com Marcas ([VAGO], [CLICHÊ], [ERRO], [SEM FONTE]) → seta para:",
+        "Caixa 3 [Verificação]: Checagem em Fontes Confiáveis (caderno, currículo, obras de referência) → seta para:",
+        "Caixa 4 [Saída Autoral]: Texto Revisado + Validação em Dupla (clareza, precisão conceitual e responsabilidade humana).",
+        "Fonte: Elaboração própria."
+      ]
+    },
+    {
+      "tipo": "box",
+      "variante": "missao-pos-aula",
+      "rotulo": "ATIVIDADE DE CONSOLIDAÇÃO",
+      "secao": "9. Síntese Visual, Autoavaliação e Próximo Passo",
+      "conteudo": "ATIVIDADE DE CONSOLIDAÇÃO (PREPARAÇÃO PARA A AULA 23 — IMAGEM E COMANDO) Para fazer após esta aula: Pense em uma cena educativa ligada ao seu curso ou à sua escola (por exemplo, estudantes organizando coleta seletiva ou revisando informações em sala) e anote em 3 linhas como você a descreveria em um comando visual detalhado para a Aula 23."
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Categoria A — Fixação) Ao revisar um rascunho automático, qual procedimento garante evidência concreta de revisão crítica conforme a Aula 22?\na) Trocar a fonte do documento e manter o texto original intacto. b) Registrar marcas de revisão comparando a versão inicial e a versão reescrita com justificativa. c) Pedir para outra ferramenta gerar o mesmo texto novamente. d) Apagar apenas as vírgulas que parecerem repetidas."
+    },
+    {
+      "numero": 2,
+      "texto": "(Categoria B — Compreensão) Por que a frase 'a IA revoluciona tudo desde sempre' é considerada inadequada em um texto técnico?\na) Porque é uma generalização vaga que omite marcos históricos reais, contexto e limites técnicos. b) Porque a IA só funciona em computadores antigos sem internet. c) Porque palavras como 'revoluciona' são proibidas pela LGPD. d) Porque a frase é curta demais para ser lida por algoritmos."
+    },
+    {
+      "numero": 3,
+      "texto": "(Categoria D — Análise) Leia o trecho: 'Um portão eletrônico possui Inteligência Artificial porque abre automaticamente ao receber o sinal do controle.' Qual falha conceitual ocorre nessa afirmação?\na) Erro de concordância verbal entre sujeito e predicado. b) Confusão entre automação por regras fixas (se-então) e sistemas adaptativos baseados em dados. c) Uso indevido de IA Forte em ambiente doméstico. d) Violação de direitos autorais de fabricantes de portões."
+    },
+    {
+      "numero": 4,
+      "texto": "(Categoria F — Integração com Língua Portuguesa) Em um trabalho interdisciplinar, um estudante gerou um rascunho de 10 linhas sobre viés algorítmico. O que ele deve fazer para assumir autoria real do texto?"
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "Resposta B: A evidência da Aula 22 exige comparar a versão inicial e a revisada com ao menos 3 marcas de revisão justificadas."
+    },
+    {
+      "numero": 2,
+      "texto": "Resposta A: Generalizações amplas escondem lacunas de informação. O rigor exige situar marcos reais (ex.: 1950/1956) e limites da IA Fraca."
+    },
+    {
+      "numero": 3,
+      "texto": "Resposta B: Retomando a Aula 2, um portão eletrônico executa regra fixa programada, não aprende padrões a partir de dados."
+    },
+    {
+      "numero": 4,
+      "texto": "Padrão de resposta esperado: Identificar clichês, generalizações e eventuais erros factuais no rascunho, checar os conceitos em fontes confiáveis (como o material da Aula 14 e livros de referência) e reescrever os trechos com clareza, coesão e voz própria."
+    }
+  ],
+  "autoavaliacao": [
+    "Consigo diferenciar um clichê ou generalização vaga de uma explicação técnica precisa.",
+    "Sei registrar marcas de revisão justificadas comparando rascunho inicial e texto final.",
+    "Verifico fatos e conceitos em fontes confiáveis antes de entregar qualquer texto assistido por IA."
+  ],
+  "glossario": [
+    {
+      "termo": "Alucinação (em IA generativa)",
+      "definicao": "Erro factual ou invenção plausível produzida por um modelo probabilístico de texto sem base real."
+    },
+    {
+      "termo": "Autoria",
+      "definicao": "Responsabilidade intelectual, ética e técnica por um texto produzido ou revisado criticamente pelo estudante."
+    },
+    {
+      "termo": "Clichê",
+      "definicao": "Expressão repetitiva e vazia que ocupa espaço sem acrescentar informação técnica ou conceitual."
+    },
+    {
+      "termo": "Generalização vaga",
+      "definicao": "Afirmação ampla demais ('sempre', 'tudo', 'todos') sem recorte histórico, dado ou evidência."
+    },
+    {
+      "termo": "Marca de revisão",
+      "definicao": "Sinalização explícita no rascunho (código, sublinhado e justificativa) que registra o que foi corrigido."
+    }
+  ],
+  "referencias": [
+    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo da Disciplina — Introdução à Inteligência Artificial (v2.0). Ceará, 2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado (v1.0). Ceará, 2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
+    "RUSSELL, Stuart; NORVIG, Peter. Inteligência Artificial. 4. ed. Rio de Janeiro: LTC/Elsevier, 2022.",
+    "SANTAELLA, Lucia. A inteligência artificial e o humano. São Paulo: Paulus, 2018.",
+    "TEIXEIRA, Adriano; MEDEIROS, Luciano. Inteligência Artificial: conceitos, fundamentos e aplicações. São Paulo: Érica, 2021."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 4,
+    "qtd_respostas": 4,
+    "alertas": []
+  }
+}

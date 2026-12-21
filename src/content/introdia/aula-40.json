@@ -1,0 +1,499 @@
+{
+  "arquivo_origem": "40-guia-estudo-aula.docx",
+  "ordem": 40,
+  "slug": "aula-40",
+  "titulo": "Aula 40: Encerramento",
+  "modulo": 4,
+  "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Componente / Curso": "Introdução à Inteligência Artificial — Técnico em Informática (Ensino Médio Integrado)",
+    "Posição na Trilha": "Etapa 1 da trilha de IA (pré-requisito recomendado para Inteligência Artificial Aplicada)",
+    "Módulo / Semana / Aula": "Módulo 4 • Semana 20 • Aula 40 de 40 (50 minutos)",
+    "Tema Central": "Avaliação dos avanços conceituais, postura ética e preparação para Inteligência Artificial Aplicada",
+    "Conhecimentos Prévios": "Todo o percurso do componente curricular (Aulas 1 a 39)",
+    "Produto / Evidência": "Registro final (Ficha de Autoavaliação Guiada com evidências reais e metas)",
+    "Integração Curricular": "Projeto de Vida e Língua Portuguesa (escrita reflexiva e balanço formativo)",
+    "Alternativa Offline / DUA": "Ficha impressa em fonte legível e alto contraste, com opção de entrega escrita curta ou registro oral"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. O encerramento consolida o letramento crítico e abre caminho para a IA Aplicada"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. O encerramento consolida o letramento crítico e abre caminho para a IA Aplicada",
+      "texto": "Ao longo de 20 semanas e 40 aulas de 50 minutos, você percorreu quatro módulos progressivos: desconstruiu mitos sobre a Inteligência Artificial (IA), entendeu como modelos aprendem padrões a partir de dados, debateu ética, viés algorítmico e privacidade à luz da Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018) e defendeu um Projeto Integrador Social diante da banca. A Aula 40 não é uma despedida protocolar: ela é o momento de comparar o que você pensava na Aula 1 com o que conseguiu provar na Aula 39 e organizar o próximo passo da sua formação técnica."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. O encerramento consolida o letramento crítico e abre caminho para a IA Aplicada",
+      "texto": "Conforme as Diretrizes Institucionais da EPT, este guia apoia três momentos complementares: prepara você antes da aula para resgatar suas entregas e registros da Aula 1; orienta a retrospectiva e a redação da autoavaliação guiada durante os 50 minutos em sala; e consolida após a aula os critérios éticos e técnicos que acompanharão você no componente Inteligência Artificial Aplicada."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. O encerramento consolida o letramento crítico e abre caminho para a IA Aplicada",
+      "conteudo": "[SITUAÇÃO-PROBLEMA] Como saber se você realmente aprendeu IA ou apenas decorou nomes de ferramentas? Na Aula 1, muitos estudantes escreveram na ficha diagnóstica que 'IA é um robô inteligente que pensa sozinho e resolve qualquer tarefa'. Na Semana 20, depois de auditar casos de viés algorítmico, revisar textos automáticos, treinar um classificador com 6 testes inéditos e defender um Projeto Integrador Social, essa visão mudou — mas como comprovar essa evolução com fatos concretos? Desafio da Aula 40: Como realizar um balanço formativo honesto das suas 20 semanas de estudo, identificando avanços comprovados por entregas reais, lacunas que ainda precisam de consolidação e critérios éticos indispensáveis para a próxima etapa do curso Técnico em Informática?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. O que você precisa demonstrar nesta aula e o que já construiu até aqui"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. O que você precisa demonstrar nesta aula e o que já construiu até aqui",
+      "texto": "O Planejamento Detalhado da Aula 40 define três objetivos observáveis que orientam a retrospectiva, a autoavaliação guiada e a transição curricular:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. O que você precisa demonstrar nesta aula e o que já construiu até aqui",
+      "texto": "Objetivo 1: Avaliar os próprios avanços conceituais e críticos ao longo das 20 semanas, comparando concepções iniciais com evidências reais."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. O que você precisa demonstrar nesta aula e o que já construiu até aqui",
+      "texto": "Objetivo 2: Identificar lacunas pessoais e encaminhamentos concretos de revisão para o componente Inteligência Artificial Aplicada."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. O que você precisa demonstrar nesta aula e o que já construiu até aqui",
+      "texto": "Objetivo 3: Consolidar postura cidadã e ética diante de tecnologias inteligentes na escola, na comunidade e no mundo do trabalho."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. O que você precisa demonstrar nesta aula e o que já construiu até aqui",
+      "texto": "Para cumprir esses três objetivos, você mobiliza os conhecimentos prévios de toda a disciplina (Aulas 1 a 39), organizados no mapa conceitual e no roteiro cronológico a seguir."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Mapa conceitual da Aula 40 e roteiro dos 50 minutos"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Mapa conceitual da Aula 40 e roteiro dos 50 minutos",
+      "texto": "O mapa conceitual abaixo conecta o ponto de partida da disciplina (Aula 1) ao ponto de chegada (Aula 39) e projeta os critérios aprendidos para a Etapa 2 da trilha técnica."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Mapa conceitual da Aula 40 e roteiro dos 50 minutos",
+      "titulo": "[MAPA CONCEITUAL — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA] Mapa Conceitual 1 — Arquitetura da Trajetória Formativa (Aula 1 → Aula 40 → IA Aplicada)",
+      "detalhes": [
+        "Nó Central: BALANÇO FORMATIVO E TRANSIÇÃO CURRICULAR (Aula 40 • 50 min).",
+        "Ramo 1 — Ponto de Partida (Aula 1): Liga-se ao nó central pela relação 'compara-se com'. Contém a Ficha Diagnóstica Inicial, onde surgiram percepções cotidianas e mitos sobre consciência ou autonomia absoluta da IA.",
+        "Ramo 2 — Evidências das 20 Semanas (Aulas 2 a 39): Liga-se ao nó central pela relação 'comprova avanços por meio de'. Agrupa quatro blocos: (a) Distinção Automação × IA e IA Fraca × IA Forte; (b) Ciclo dados → padrão → modelo → avaliação e AM supervisionado/não supervisionado; (c) Ética, viés algorítmico, LGPD, responsabilidade humana e mundo do trabalho; (d) Revisão crítica de texto/imagem, testes de AM e Projeto Integrador Social.",
+        "Ramo 3 — Autoavaliação Guiada (Instrumento da Aula 40): Conecta o Ramo 1 e o Ramo 2 para gerar três saídas observáveis: Avanços Comprovados + Postura Ética Consolidada + Lacunas e Metas de Consolidação.",
+        "Ramo 4 — Próxima Etapa (IA Aplicada): Parte do Ramo 3 pela relação 'prepara criticamente para'. Mostra que os critérios de transparência, não exposição de dados pessoais e validação humana acompanham o estudante nas rotinas técnicas de TI (planilhas, logs, documentação e segurança operacional)."
+      ]
+    },
+    {
+      "tipo": "tabela",
+      "secao": "3. Mapa conceitual da Aula 40 e roteiro dos 50 minutos",
+      "legenda": "Quadro 2 — Roteiro cronológico da Aula 40 (Total: 50 minutos)",
+      "cabecalho": [
+        "Tempo",
+        "Etapa / Ação do Professor",
+        "Ação dos Estudantes",
+        "Estratégia",
+        "Recurso e Resultado"
+      ],
+      "linhas": [
+        [
+          "12 min",
+          "Compara o diagnóstico da Aula 1 com os projetos apresentados nas bancas (Aulas 38–39).",
+          "Observam a própria trajetória e resgatam registros iniciais.",
+          "Retrospectiva dialogada",
+          "Registros da Aula 1 e projetos da turma."
+        ],
+        [
+          "23 min",
+          "Orienta a redação da autoavaliação guiada final com foco em evidências reais.",
+          "Preenchem a ficha citando entregas, critérios éticos e pontos a revisar.",
+          "Autoavaliação guiada",
+          "Ficha de autoavaliação impressa ou local."
+        ],
+        [
+          "15 min",
+          "Conecta o fechamento à etapa seguinte (IA Aplicada) e encerra o componente.",
+          "Compartilham 1 aprendizado-chave e entregam o registro final.",
+          "Encerramento e partilha",
+          "Registro final validado."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Mapa conceitual da Aula 40 e roteiro dos 50 minutos",
+      "texto": "Fonte: Elaboração própria, com base no Currículo de Introdução à IA (v2.0)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Mapa conceitual da Aula 40 e roteiro dos 50 minutos",
+      "texto": "O tempo central da aula (23 minutos) é dedicado à escrita reflexiva porque avaliar a própria aprendizagem com provas reais exige mais do que marcar 'sim' ou 'não': exige localizar entregas concretas e planejar o que ainda precisa ser fortalecido."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Desenvolvimento conceitual: do letramento inicial à etapa aplicada"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "4.1. A jornada das 20 semanas: dos mitos iniciais à validação humana"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Desenvolvimento conceitual: do letramento inicial à etapa aplicada",
+      "texto": "O objetivo geral de Introdução à Inteligência Artificial foi construir uma base científica, histórica, tecnológica e ética sólida antes do uso operacional em rotinas de Tecnologia da Informação (TI). Em vez de reduzir o curso ao uso superficial de ferramentas generativas, cada módulo desenvolveu uma camada de compreensão indispensável:"
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. Desenvolvimento conceitual: do letramento inicial à etapa aplicada",
+      "titulo": "[INFOGRÁFICO — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA] Infográfico 1 — Linha Evolutiva da Aprendizagem nas 20 Semanas (Módulos 1 a 4)",
+      "detalhes": [
+        "Visão Geral: Faixa horizontal dividida em quatro blocos progressivos da esquerda para a direita, conectados por setas contínuas que desembocam no marco 'Aula 40 — Balanço e Transição'.",
+        "Bloco 1 — Módulo 1 (Semanas 1–2 | Aulas 1–4): Fundamentos e Letramento Inicial. Ícone de filtro conceitual. O estudante passa a separar automação por regras fixas (se X, então Y) de sistemas adaptativos baseados em dados, identifica funções de recomendação, reconhecimento e predição no cotidiano e refuta mitos sobre consciência ou sentimentos na IA.",
+        "Bloco 2 — Módulo 2 (Semanas 3–6 | Aulas 5–12): História e Funcionamento Intuitivo. Ícone de engrenagem com dados. Situa a IA desde 1950 (Turing e Dartmouth), distingue IA Fraca (real e especializada) de IA Forte (hipotética) e explica o ciclo dados → padrão → modelo → avaliação no Aprendizado de Máquina (AM) supervisionado (com rótulos) e não supervisionado (agrupamento sem rótulos).",
+        "Bloco 3 — Módulo 3 (Semanas 7–10 | Aulas 13–20): Ética, Sociedade, Privacidade e Trabalho. Ícone de balança e escudo de dados. Audita casos de viés algorítmico em bases históricas, aplica princípios da LGPD contra coleta excessiva, atribui responsabilidade a criadores, instituições e usuários, diferencia tarefa automatizada de ocupação e planeja seu Projeto de Vida.",
+        "Bloco 4 — Módulo 4 (Semanas 11–20 | Aulas 21–40): Experimentação Crítica e Projeto Integrador Social. Ícone de protótipo testado. Compara ferramentas gratuitas, reescreve textos com autoria, refina descrições visuais, treina e testa modelos simples com 6 casos inéditos e constrói, revisa (v1 → v2) e defende em banca um Projeto Integrador Social voltado à escola ou comunidade.",
+        "Síntese Visual do Rodapé: A seta final indica que o letramento inicial concluído não se encerra na prova: ele funciona como pré-requisito crítico para a disciplina Inteligência Artificial Aplicada."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "4.2. A fronteira curricular: o que muda em Inteligência Artificial Aplicada"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Desenvolvimento conceitual: do letramento inicial à etapa aplicada",
+      "texto": "Um dos maiores equívocos no encerramento de uma disciplina introdutória é desconectar o que foi aprendido da continuidade da trilha formativa. No Técnico em Informática, Introdução à Inteligência Artificial ocupa a Etapa 1 exatamente para preparar a Etapa 2 (Inteligência Artificial Aplicada), sem sobreposição de conteúdos."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "4. Desenvolvimento conceitual: do letramento inicial à etapa aplicada",
+      "legenda": "Quadro 3 — Fronteira curricular e continuidade na trilha de IA do Técnico em Informática",
+      "cabecalho": [
+        "Dimensão",
+        "Etapa 1: Introdução à IA (Concluída)",
+        "Etapa 2: IA Aplicada (Próxima Etapa)"
+      ],
+      "linhas": [
+        [
+          "Pergunta central",
+          "O que é IA, como aprende com dados e que impactos gera na escola, na cidadania e nas carreiras?",
+          "Como aplicar ferramentas e fluxos de IA com segurança operacional em rotinas reais de TI?"
+        ],
+        [
+          "Foco pedagógico",
+          "Letramento conceitual, experimentação visual acessível, revisão crítica e Projeto Integrador Social.",
+          "Rotinas técnicas de TI: suporte técnico, limpeza de planilhas, documentação de sistemas, logs e segurança operacional."
+        ],
+        [
+          "Critérios levados adiante",
+          "Não inserir dados pessoais/sensíveis em ferramentas externas; checar fontes; auditar viés e erro.",
+          "Aplicar os mesmos critérios éticos e de LGPD sobre bases, planilhas, registros de sistema e ambientes de trabalho."
+        ],
+        [
+          "Papel do estudante",
+          "Cidadão e técnico iniciante capaz de explicar limites da IA e validar saídas manualmente.",
+          "Técnico em formação que integra IA ao trabalho sem abrir mão da supervisão humana e da precisão."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Desenvolvimento conceitual: do letramento inicial à etapa aplicada",
+      "texto": "Fonte: Elaboração própria, com base no Currículo de Introdução à IA (v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "atencao",
+      "rotulo": "ATENÇÃO",
+      "secao": "4. Desenvolvimento conceitual: do letramento inicial à etapa aplicada",
+      "conteudo": "[ATENÇÃO] Equívoco conceitual a evitar no encerramento O que NÃO fazer: Encerrar o componente achando que 'Introdução à IA acabou e agora vou só apertar botões em ferramentas novas'. Por que evitar: Sem os fundamentos aprendidos aqui (saber que IA Fraca erra, que dados ruins distorcem saídas e que a LGPD exige finalidade clara), o uso técnico em planilhas, logs ou suporte pode gerar vazamento de dados, decisões injustas e erros operacionais graves."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "4.3. Postura cidadã, ética e proteção de dados como bagagem permanente"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Desenvolvimento conceitual: do letramento inicial à etapa aplicada",
+      "texto": "Consolidar uma postura cidadã diante de tecnologias inteligentes significa manter três compromissos práticos em qualquer uso futuro de IA — seja nos estudos, no estágio ou no trabalho técnico:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Desenvolvimento conceitual: do letramento inicial à etapa aplicada",
+      "texto": "1. Supervisão e responsabilidade humana: Nenhum sistema atual possui consciência ou responsabilidade jurídica; quem projeta, adota e usa continua responsável pelo resultado."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Desenvolvimento conceitual: do letramento inicial à etapa aplicada",
+      "texto": "2. Privacidade e proteção de dados: Nunca inserir dados pessoais, sensíveis ou confidenciais em ferramentas externas gratuitas sem autorização, finalidade clara e proteção adequada (LGPD)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Desenvolvimento conceitual: do letramento inicial à etapa aplicada",
+      "texto": "3. Verificação crítica e justiça social: Desconfiar de respostas genéricas, verificar fatos em fontes confiáveis e perguntar sempre quem pode ser prejudicado se o sistema falhar ou reproduzir viés histórico."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Exemplos comentados e estudo de caso"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Exemplos comentados e estudo de caso",
+      "texto": "Antes de preencher a sua própria ficha de autoavaliação guiada, observe como transformar lembranças vagas em uma comparação verificável entre a Aula 1 e a Aula 39."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.1. Exemplo comentado: comparando a Aula 1 com a Aula 39"
+    },
+    {
+      "tipo": "box",
+      "variante": "estudo-caso",
+      "rotulo": "ESTUDO DE CASO / EXEMPLO",
+      "secao": "5. Exemplos comentados e estudo de caso",
+      "conteudo": "[EXEMPLO COMENTADO] De afirmação vaga na Aula 1 para evidência concreta na Aula 39 Situação (Registro da Aula 1): Na ficha diagnóstica da Semana 1, uma estudante escreveu: 'Acho que a IA entende tudo o que a gente pergunta e só erra quando a internet cai.' Análise do avanço conceitual: Essa resposta inicial misturava capacidade linguística com compreensão humana e ignorava o papel dos dados de treino e das limitações estatísticas (assuntos estudados nas Aulas 4, 7, 9, 10 e 27). Procedimento de comparação com a Aula 39: A estudante consultou seu Log de Ajustes (Aula 32) e sua tabela de 6 testes inéditos (Aula 27). Verificou que o modelo visual de reciclagem errou 2 de 6 objetos quando o fundo da mesa mudou, e que o rascunho de texto da cartilha precisou de 4 correções factuais. Resultado registrado na Autoavaliação: 'Na Aula 1, eu achava que a IA entendia o mundo. Hoje sei que sistemas atuais são IA Fraca baseados em padrões estatísticos dos dados. Comprovei isso na Aula 27 (66,7% de acerto com 2 erros por variação de fundo) e na Aula 39, quando defendi por que nossa cartilha exigiu revisão humana e cópia impressa acessível.' Discussão: Note que o exemplo não usa adjetivos vazios ('aprendi muito'); ele cita aula, percentual calculado, causa provável do erro e decisão ética."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.2. Ilustração comparativa: balanço superficial versus balanço com evidências"
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "5. Exemplos comentados e estudo de caso",
+      "titulo": "[ILUSTRAÇÃO COMPARATIVA — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA] Ilustração 1 — Autoavaliação Genérica versus Autoavaliação Fundamentada em Evidências",
+      "detalhes": [
+        "Painel Esquerdo — Balanço Superficial (Insuficiente): Um estudante preenche a ficha final às pressas escrevendo apenas: 'Gostei da disciplina. Aprendi tudo sobre IA. Não tenho dúvidas.' Não há menção a nenhuma aula, atividade, erro de modelo ou critério ético.",
+        "Painel Direito — Balanço Formativo com Evidências (Esperado): Sobre a mesa estão abertas a ficha diagnóstica da Aula 1, a tabela de testes da Aula 27 e a rubrica da Aula 39. O estudante registra: (1) Avanço: diferencio automação por regra fixa de AM supervisionado; (2) Evidência: na Aula 22 fiz 3 marcas de revisão corrigindo generalizações; (3) Lacuna/Meta: revisar representatividade amostral antes de trabalhar com planilhas em IA Aplicada.",
+        "Conclusão Visual: A autoavaliação só orienta a próxima etapa quando aponta o que já está consolidado com provas e o que ainda precisa de reforço dirigido."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.3. Estudo de caso: identificando lacunas para consolidação"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Exemplos comentados e estudo de caso",
+      "texto": "Leia o caso simulado abaixo para praticar como transformar uma dificuldade identificada durante o curso em um plano realista de consolidação antes de IA Aplicada."
+    },
+    {
+      "tipo": "box",
+      "variante": "estudo-caso",
+      "rotulo": "ESTUDO DE CASO / EXEMPLO",
+      "secao": "5. Exemplos comentados e estudo de caso",
+      "conteudo": "[ESTUDO DE CASO (CENÁRIO SIMULADO)] O caso de Lucas: bom desempenho na equipe, mas dúvida persistente sobre dados e viés Contexto: Lucas participou ativamente do Projeto Integrador Social na equipe que criou um guia sobre privacidade em aplicativos escolares. Na banca (Aula 39), cumpriu bem sua arguição de 1 minuto explicando as permissões excessivas à luz da LGPD. Problema: Ao rever suas entregas das 20 semanas para a Aula 40, Lucas percebeu que ainda confunde dois pontos: (a) na Aula 10, teve dificuldade para explicar como dados incompletos distorcem a saída de um modelo; e (b) na Aula 27, não soube calcular a taxa percentual de acerto da tabela de 6 testes sem ajuda do colega. Dados disponíveis: Rubrica da Aula 39 com conceito 'Atendido' em Ética e Comunicação, mas anotação formativa sugerindo revisar análise de dados e cálculo percentual (%). Perguntas orientadoras: 1) Qual estratégia de recuperação seria ineficaz para Lucas segundo as Diretrizes EPT (Seções 13.3 e 25)? 2) Que plano de consolidação prático Lucas deve registrar na ficha da Aula 40 antes de iniciar IA Aplicada? Solução comentada: 1) Seria ineficaz e proibido pelas Diretrizes EPT obrigar Lucas a apenas repetir exatamente a mesma folha da Aula 10 sem nova mediação. 2) A estratégia dirigida adequada é: revisar um novo exemplo comentado de miniplanilha com 3 inconsistências guiadas (como previsto no Plano de Recuperação do currículo) e refazer o cálculo percentual com uma tabela curta de 4 a 6 casos comentados, levando essa revisão pronta para IA Aplicada."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Atividade prática guiada: Ficha Final de Autoavaliação e Encaminhamento"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Atividade prática guiada: Ficha Final de Autoavaliação e Encaminhamento",
+      "texto": "Durante os 23 minutos centrais da Aula 40, preencha individualmente o registro final abaixo. Ele é o instrumento oficial de avaliação desta aula e sua ponte pessoal para a próxima disciplina."
+    },
+    {
+      "tipo": "box",
+      "variante": "desafio",
+      "rotulo": "ATIVIDADE PRÁTICA",
+      "secao": "6. Atividade prática guiada: Ficha Final de Autoavaliação e Encaminhamento",
+      "conteudo": "[ATIVIDADE PRÁTICA] Procedimentos e critérios da Autoavaliação Guiada Final (23 minutos) Objetivo: Avaliar sua trajetória nas 20 semanas, justificar avanços com evidências reais e definir encaminhamentos para IA Aplicada. Recursos: Registros da Aula 1, entregas/fichas do portfólio (ou caderno) e ficha impressa/local abaixo. Passo 1 — Comparar Aula 1 × Aula 39: Releia o que você pensava sobre IA na Semana 1 e compare com o que demonstrou no Projeto Integrador Social (Semana 19–20). Passo 2 — Citar evidências reais: Indique pelo menos duas atividades concretas (ex.: tabela da Aula 2, auditoria de viés da Aula 14, reescrita da Aula 22, testes da Aula 27 ou Log v2 da Aula 32) que comprovam seu aprendizado. Passo 3 — Registrar critérios éticos e metas: Anote os cuidados éticos/LGPD que você levará adiante e pelo menos 1 ponto a revisar antes de IA Aplicada. Critérios de avaliação: Autoavaliação coerente com entregas reais, identificação honesta de avanços e lacunas e explicitação da postura ética. Alternativa Offline / DUA: Esta ficha pode ser respondida em folha impressa (fonte legível, alto contraste), em formato de esquema visual em tópicos curtos ou por meio de registro oral assistido junto ao docente."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "6. Atividade prática guiada: Ficha Final de Autoavaliação e Encaminhamento",
+      "legenda": "Quadro 4 — Ficha de Autoavaliação Guiada Final do Estudante (Registro Final — Aula 40)",
+      "cabecalho": [
+        "Bloco Reflexivo",
+        "Orientação de Preenchimento",
+        "Seu Registro Individual (com Evidências)"
+      ],
+      "linhas": [
+        [
+          "1. Comparação Aula 1 × Aula 39",
+          "O que você pensava sobre IA na Aula 1 e o que mudou até a defesa do Projeto Integrador?",
+          "Na Aula 1 eu pensava: _______________________ Hoje compreendo que: _______________________"
+        ],
+        [
+          "2. Evidências de Aprendizagem",
+          "Cite 2 entregas reais suas (aula + produto) e explique o que elas comprovam.",
+          "Evidência 1 (Aula ___): ____________________ Evidência 2 (Aula ___): ____________________"
+        ],
+        [
+          "3. Postura Ética e LGPD",
+          "Quais 2 critérios éticos você assume como regra fixa ao usar ou construir sistemas de IA?",
+          "Critério 1: _________________________________ Critério 2: _________________________________"
+        ],
+        [
+          "4. Lacunas e Plano de Consolidação",
+          "Qual conceito ainda gera dúvida e como você vai revisá-lo antes de IA Aplicada?",
+          "Ponto a revisar: ____________________________ Ação prática de revisão: ____________________"
+        ],
+        [
+          "5. Aprendizado-Chave (Partilha)",
+          "Em 1 frase objetiva, qual é a principal lição que você leva destas 20 semanas?",
+          "Minha síntese final: ________________________ ___________________________________________"
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Atividade prática guiada: Ficha Final de Autoavaliação e Encaminhamento",
+      "texto": "Fonte: Elaboração própria, com base no Currículo de Introdução à IA (v2.0)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Atividade prática guiada: Ficha Final de Autoavaliação e Encaminhamento",
+      "texto": "Caso você identifique alguma lacuna importante no Bloco 4, converse com o professor ainda na Aula 40 para receber uma atividade dirigida de consolidação (como análise de novo par de casos comentados ou revisão guiada de miniplanilha), sem repetição mecânica de tarefas."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "8. Síntese visual: o ciclo completo até a próxima etapa"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Síntese visual: o ciclo completo até a próxima etapa",
+      "texto": "O fluxograma abaixo resume como os quatro módulos concluídos na Aula 40 formam a base de sustentação para o seu percurso em Inteligência Artificial Aplicada."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "8. Síntese visual: o ciclo completo até a próxima etapa",
+      "titulo": "[FLUXOGRAMA — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA] Síntese Visual 1 — Fluxo de Consolidação e Transição para IA Aplicada",
+      "detalhes": [
+        "Etapa 1 — Diagnóstico Inicial (Aula 1): Mapeamento de concepções prévias e dúvidas sobre onde a IA está presente.",
+        "Etapa 2 — Construção Conceitual e Ética (Módulos 1, 2 e 3): Seta descendente para aquisição dos fundamentos: Automação × IA, IA Fraca × Forte, ciclo de AM, viés algorítmico, LGPD, responsabilidade humana e impacto nas profissões.",
+        "Etapa 3 — Prática Crítica e Projeto Integrador (Módulo 4 — Aulas 21 a 39): Seta para experimentação de ferramentas gratuitas, testes de AM com casos inéditos e defesa do Projeto Integrador Social diante da banca.",
+        "Etapa 4 — Balanço Formativo (Aula 40): Caixa de decisão central: 'Quais avanços estão comprovados? Quais lacunas exigem consolidação dirigida?'",
+        "Etapa 5 — Encaminhamento para IA Aplicada (Etapa 2): Duas setas convergentes: estudantes com fundamentos consolidados e plano de revisão executado avançam levando postura ética, proteção de dados e validação humana como critérios permanentes para rotinas técnicas de TI."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Tipo A — Fixação) Qual é a diferença essencial entre automação por regra fixa e Inteligência Artificial baseada em Aprendizado de Máquina?"
+    },
+    {
+      "numero": 2,
+      "texto": "(Tipo B — Compreensão) Por que toda IA em uso cotidiano hoje é classificada como IA Fraca (estreita), mesmo quando conversa sobre vários assuntos?"
+    },
+    {
+      "numero": 3,
+      "texto": "(Tipo C — Aplicação) Um modelo visual treinado por uma turma acertou 4 de 6 casos inéditos na Aula 27. Calcule a taxa de acerto (%) e explique por que não se deve usar apenas exemplos do mesmo ângulo e fundo no treino."
+    },
+    {
+      "numero": 4,
+      "texto": "(Tipo D — Análise) Um colega afirma: 'Como o currículo termina na Aula 40, não preciso mais me preocupar com viés algorítmico quando for limpar planilhas e analisar logs em IA Aplicada.' Analise essa afirmação apontando dois riscos técnicos ou éticos."
+    },
+    {
+      "numero": 5,
+      "texto": "(Tipo E — Projeto / Planejamento) Elabore um microplano de 3 passos para revisar um conceito no qual você teve dificuldade neste semestre, garantindo que não seja apenas 'reler a mesma folha sem mediação'."
+    },
+    {
+      "numero": 6,
+      "texto": "(Tipo F — Integração Interdisciplinar) Conectando Introdução à IA com Projeto de Vida e Língua Portuguesa, escreva um parágrafo curto (3 a 4 linhas) explicando como a capacidade de revisar criticamente saídas automáticas fortalece sua atuação como futuro Técnico em Informática."
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "(Tipo A) Automação por regra fixa executa instruções determinísticas pré-programadas (se X, então Y) sem aprender com novos dados; IA baseada em AM identifica padrões em exemplos e ajusta seu modelo para responder a novas entradas."
+    },
+    {
+      "numero": 2,
+      "texto": "(Tipo B) Porque resolve tarefas específicas dentro de limites estatísticos e probabilísticos, sem possuir consciência, emoções, intencionalidade ou inteligência geral humana (IA Forte continua hipotética)."
+    },
+    {
+      "numero": 3,
+      "texto": "(Tipo C) Taxa de acerto: (4 / 6) × 100 = 66,7%. Se todos os exemplos de treino tiverem o mesmo fundo e ângulo, o modelo aprende características do ambiente (fundo da mesa) em vez do objeto, falhando quando testa casos inéditos."
+    },
+    {
+      "numero": 4,
+      "texto": "(Tipo D) A afirmação é incorreta. Risco 1: dados de planilhas ou logs podem conter registros incompletos ou enviesados que distorcem decisões futuras. Risco 2: logs e planilhas podem conter dados pessoais ou sensíveis protegidos pela LGPD, exigindo anonimização e finalidade clara."
+    },
+    {
+      "numero": 5,
+      "texto": "(Tipo E) Exemplo de resposta esperada: (1) Identificar a lacuna específica a partir do feedback da banca ou ficha; (2) Estudar um novo exemplo comentado diferente do original ou corrigir uma miniplanilha com inconsistências guiadas; (3) Testar o entendimento explicando o conceito com as próprias palavras para um colega ou docente."
+    },
+    {
+      "numero": 6,
+      "texto": "(Tipo F) Resposta autoral que articula comunicação clara (Língua Portuguesa) e metas profissionais (Projeto de Vida): demonstra que o Técnico em Informática não aceita saídas automáticas sem checagem, assumindo autoria, precisão técnica e responsabilidade ética no mundo do trabalho."
+    }
+  ],
+  "autoavaliacao": [],
+  "glossario": [
+    {
+      "termo": "Aprendizado de Máquina (AM)",
+      "definicao": "Subárea da IA em que sistemas aprendem padrões a partir de exemplos e dados, ajustando-se por erro e acerto."
+    },
+    {
+      "termo": "AM Supervisionado",
+      "definicao": "Paradigma de treino que utiliza exemplos previamente rotulados (com gabarito) para aprender a classificar novos casos."
+    },
+    {
+      "termo": "AM Não Supervisionado",
+      "definicao": "Paradigma em que o sistema agrupa dados por semelhança sem receber rótulos prévios."
+    },
+    {
+      "termo": "Automação por regra fixa",
+      "definicao": "Execução determinística de instruções pré-programadas (se-então), sem aprendizado com novos dados."
+    },
+    {
+      "termo": "IA Fraca (Estreita)",
+      "definicao": "Sistemas reais de IA especializados em tarefas específicas, sem consciência ou inteligência geral."
+    },
+    {
+      "termo": "IA Forte (Geral)",
+      "definicao": "Hipótese teórica de máquina com inteligência humana geral e consciência; inexistente na prática atual."
+    },
+    {
+      "termo": "LGPD",
+      "definicao": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018), que protege dados pessoais e exige finalidade clara."
+    },
+    {
+      "termo": "Viés algorítmico",
+      "definicao": "Distorção sistemática nas decisões de um sistema, frequentemente originada em dados históricos desiguais."
+    }
+  ],
+  "referencias": [
+    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo da Disciplina — Introdução à Inteligência Artificial (Ensino Médio Integrado — Técnico em Informática). Versão 2.0. Ceará, 09 dez. 2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Ceará, 2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
+    "RUSSELL, Stuart; NORVIG, Peter. Inteligência Artificial. 4. ed. Rio de Janeiro: LTC/Elsevier, 2022.",
+    "SANTAELLA, Lucia. A inteligência artificial e o humano. São Paulo: Paulus, 2018.",
+    "TEIXEIRA, Adriano; MEDEIROS, Luciano. Inteligência Artificial: conceitos, fundamentos e aplicações. São Paulo: Érica, 2021."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 6,
+    "qtd_respostas": 6,
+    "alertas": []
+  }
+}

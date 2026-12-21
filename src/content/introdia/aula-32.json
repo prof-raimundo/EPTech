@@ -1,0 +1,623 @@
+{
+  "arquivo_origem": "32-guia-estudo-aula.docx",
+  "ordem": 32,
+  "slug": "aula-32",
+  "titulo": "Aula 32: Testes e Ajustes: Validando o Protótipo v1 com Leitores Reais e Entradas Inéditas",
+  "modulo": 4,
+  "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Módulo / Semana / Aula": "Módulo 4 — Experimentação Crítica e Projeto Integrador Social | Semana 16 | Aula 32 de 40",
+    "Duração / Carga Horária": "50 minutos (distribuídos em 3 etapas: 8 min + 27 min + 15 min)",
+    "Tema Central e Conteúdo": "Aplicação de roteiro de testes para corrigir falhas conceituais, de viés ou acessibilidade",
+    "Conhecimentos Prévios": "Protótipo v1 produzido na Aula 31; noções de testes e taxa de erro (Aula 27)",
+    "Competência / Habilidade": "H4-PPC (validar código específico no PPC vigente): experimentação crítica, testes e projeto integrador",
+    "Produto / Evidência": "Protótipo v2 + log de ajustes (instrumento de avaliação: Log de ajustes)",
+    "Integração Curricular": "Matemática (registro de taxa de erro em %) e Língua Portuguesa (clareza revisional)",
+    "Versão / Fechamento": "v1.0 — 09/12/2026 (alinhado ao Currículo v2.0 e às Diretrizes EPT v1.0)"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Abertura: Por que Nenhum Protótipo Está Pronto Antes do Teste Externo"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura: Por que Nenhum Protótipo Está Pronto Antes do Teste Externo",
+      "texto": "Testar o Protótipo v1 com colegas de fora da equipe ou com entradas inéditas revela lacunas de compreensão, acessibilidade e viés que os autores não conseguem enxergar sozinhos. Na Aula 31, sua equipe tirou a ideia do Canvas e construiu a primeira versão verificável do projeto integrador (Protótipo v1). Nesta Aula 32, o foco muda da construção para a auditoria: vocês aplicarão um roteiro estruturado de testes, registrarão cada falha encontrada e implementarão correções rastreáveis para gerar o Protótipo v2."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura: Por que Nenhum Protótipo Está Pronto Antes do Teste Externo",
+      "texto": "Este guia apoia sua jornada em três momentos complementares: antes da aula, para revisar os critérios de teste; durante a aula, como roteiro prático e ficha de registro; e após a aula, para organizar as evidências que entrarão no roteiro de apresentação da Aula 33."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "1. Abertura: Por que Nenhum Protótipo Está Pronto Antes do Teste Externo",
+      "legenda": "Tabela 1 — Roteiro cronológico da Aula 32 (Total: 50 minutos)",
+      "cabecalho": [
+        "Tempo",
+        "Etapa / Ação do Professor",
+        "Ação dos Estudantes",
+        "Estratégia",
+        "Recurso e Resultado"
+      ],
+      "linhas": [
+        [
+          "8 min",
+          "Entrega o roteiro de revisão e testes e orienta os critérios.",
+          "Preparam os casos de teste e organizam o Protótipo v1.",
+          "Orientação",
+          "Roteiro de revisão."
+        ],
+        [
+          "27 min",
+          "Acompanha a execução dos testes e orienta correções.",
+          "Testam a v1 com colegas ou entradas variadas, registram falhas e geram a v2.",
+          "Testes iterativos",
+          "Protótipo v1 em evolução."
+        ],
+        [
+          "15 min",
+          "Valida os logs de ajustes de cada equipe.",
+          "Apresentam o que mudou entre a v1 e a v2 com base nas evidências.",
+          "Verificação",
+          "Protótipo v2 + log de ajustes."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura: Por que Nenhum Protótipo Está Pronto Antes do Teste Externo",
+      "texto": "Fonte: Currículo da Disciplina — Introdução à Inteligência Artificial (Planejamento Detalhado, Aula 32)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura: Por que Nenhum Protótipo Está Pronto Antes do Teste Externo",
+      "texto": "Observe na Tabela 1 que mais da metade do tempo da aula (27 minutos) é dedicada à execução dos testes e à correção imediata, garantindo que o diagnóstico se transforme em melhoria real antes da etapa de apresentação."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Situação-Problema, Objetivos e Conhecimentos Prévios"
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "2. Situação-Problema, Objetivos e Conhecimentos Prévios",
+      "conteudo": "SITUAÇÃO-PROBLEMA (CENÁRIO SIMULADO) O desafio: Uma equipe do 2º ano construiu o Protótipo v1 de um guia impresso para ajudar estudantes a checar informações suspeitas nas redes sociais. Para os autores, o texto parece claro e completo. No entanto, quando um estudante de outra turma lê o material sem explicação prévia, ele não entende dois termos técnicos, não consegue ler uma tabela em fonte muito pequena e percebe que os exemplos citam apenas um perfil de usuário. Questão orientadora: Como estruturar um teste imparcial que exponha essas falhas conceituais, de viés e de acessibilidade na versão v1 e comprove, em um log de ajustes, que a versão v2 realmente resolveu os problemas?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Situação-Problema, Objetivos e Conhecimentos Prévios",
+      "texto": "Objetivos de aprendizagem: Ao concluir esta aula, você deverá ser capaz de:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Situação-Problema, Objetivos e Conhecimentos Prévios",
+      "texto": "1. Aplicar um roteiro de testes no Protótipo v1 utilizando exemplos variados ou leitores reais de fora da equipe."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Situação-Problema, Objetivos e Conhecimentos Prévios",
+      "texto": "2. Registrar erros conceituais, vieses ou barreiras de acessibilidade encontrados durante a execução dos testes."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Situação-Problema, Objetivos e Conhecimentos Prévios",
+      "texto": "3. Implementar correções objetivas, gerando o Protótipo v2 acompanhado de um log de ajustes."
+    },
+    {
+      "tipo": "box",
+      "variante": "conceito-chave",
+      "rotulo": "CONCEITO-CHAVE",
+      "secao": "2. Situação-Problema, Objetivos e Conhecimentos Prévios",
+      "conteudo": "CONHECIMENTOS PRÉVIOS — O QUE VOCÊ PRECISA RETOMAR • Protótipo v1 (Aula 31): Primeira versão tangível do guia, cartilha, fluxo ou classificador visual da equipe, alinhada ao Canvas (Aula 30). • Testes e taxa de acerto (Aula 27): Medição de acertos e falhas com entradas inéditas (fora do treino) e cálculo percentual de desempenho. • Acessibilidade e Ética (Aulas 14, 15 e 30): Ausência de dados pessoais ou sensíveis, alto contraste, fonte legível e não dependência exclusiva de cor."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Mapa Conceitual: Como o Teste Transforma v1 em v2"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Mapa Conceitual: Como o Teste Transforma v1 em v2",
+      "texto": "Antes de iniciar a auditoria do protótipo, o mapa conceitual abaixo organiza a relação entre o artefato inicial, as três dimensões de verificação e os produtos entregues ao final da aula."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Mapa Conceitual: Como o Teste Transforma v1 em v2",
+      "titulo": "Figura 1 — Mapa Conceitual: Ciclo de Testes, Diagnóstico e Evolução (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Estrutura conceitual em rede hierárquica lida de cima para baixo e da esquerda para a direita:",
+        "Nó Central (Topo): [Protótipo v1 — Aula 31] representa a primeira versão verificável do Projeto Integrador Social. Dele partem três setas descendentes rotuladas como 'é submetido a' em direção ao bloco de auditoria.",
+        "Bloco de Auditoria (Centro): [Roteiro de Testes com Leitor Externo ou Entradas Inéditas] divide-se em três ramos paralelos identificados por rótulos textuais e ícones geométricos distintos (sem depender de cor): (1) Ramo Esquerdo [Triângulo — Falha Conceitual / Clareza]: verifica se há erros técnicos, termos sem explicação ou instruções ambíguas; (2) Ramo Central [Losango — Viés e Privacidade]: verifica se há estereótipos, exclusão de grupos ou exposição de dados pessoais; (3) Ramo Direito [Quadrado — Acessibilidade]: verifica tamanho de fonte, contraste entre texto e fundo e se a informação funciona em escala de cinza.",
+        "Convergência (Base): Os três ramos convergem por setas rotuladas como 'gera evidência em' para o nó [Log de Ajustes (Registro de Falha → Causa → Correção)], que por sua vez aponta para o produto final [Protótipo v2 Auditado e Pronto para a Aula 33].",
+        "Fonte: Elaboração própria (Descrição Textual Detalhada e Contextualizada conforme Anexo K.10 e K.11)."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Desenvolvimento Conceitual: As Três Lentes de Auditoria do Protótipo"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Desenvolvimento Conceitual: As Três Lentes de Auditoria do Protótipo",
+      "texto": "Quem cria um texto, cartaz ou modelo de Aprendizado de Máquina (AM) conhece de cor o que quis dizer e em que condições o material foi produzido. Esse conhecimento prévio cria um ponto cego: o autor preenche mentalmente lacunas que um leitor comum ou um usuário externo não consegue preencher. Por isso, testar um protótipo exige submetê-lo a quem não participou da criação ou a cenários diferentes daqueles usados na construção."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "4. Desenvolvimento Conceitual: As Três Lentes de Auditoria do Protótipo",
+      "conteudo": "ERROS FREQUENTES — O QUE EVITAR NESTA AULA Equívoco comum: Declarar o projeto pronto sem testar com ninguém de fora da equipe ou testar apenas os exemplos fáceis que funcionam na mesa do grupo. Como evitar: Convide uma dupla de outra equipe para ler e usar seu Protótipo v1 sem que você dê explicações orais durante o teste; se o projeto for um classificador visual, teste objetos inéditos em fundos e iluminações diferentes."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. Desenvolvimento Conceitual: As Três Lentes de Auditoria do Protótipo",
+      "titulo": "Figura 2 — Infográfico: As Três Lentes de Auditoria do Protótipo v1 (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Infográfico em três colunas verticais paralelas, projetado para leitura sequencial da esquerda para a direita:",
+        "Coluna 1 — Lente Conceitual e de Clareza (Língua Portuguesa e Fundamentos de IA): Pergunta-chave: 'Um colega de fora entende e confia nas informações sem ajuda?' Indicadores observáveis: ausência de erros técnicos sobre IA/AM; siglas explicadas na primeira ocorrência; instruções passo a passo sem ambiguidade; fontes verificáveis indicadas.",
+        "Coluna 2 — Lente Ética, de Viés e Privacidade (Ética e LGPD): Pergunta-chave: 'O protótipo exclui alguém, reproduz estereótipos ou expõe dados pessoais?' Indicadores observáveis: exemplos diversos e respeitosos; ausência de nomes reais, rostos não autorizados ou dados sensíveis; explicação honesta dos limites do sistema.",
+        "Coluna 3 — Lente de Acessibilidade e Contingência (DUA e Anexo K.11): Pergunta-chave: 'Todos conseguem ler, navegar e usar mesmo sem internet?' Indicadores observáveis: fonte legível e alto contraste entre texto e fundo; categorias diferenciadas por texto ou símbolo (nunca só por cor); existência de versão impressa ou offline funcional.",
+        "Fonte: Elaboração própria (Descrição Textual Detalhada e Contextualizada conforme Anexo K.10 e K.11)."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "4.1. Testando Guias Educativos × Testando Modelos Visuais de AM"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Desenvolvimento Conceitual: As Três Lentes de Auditoria do Protótipo",
+      "texto": "Dependendo da natureza do Projeto Integrador da sua equipe, a execução do teste assume formas específicas, mas o princípio é idêntico: sair da zona de conforto da equipe criadora."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Desenvolvimento Conceitual: As Três Lentes de Auditoria do Protótipo",
+      "texto": "Para guias, cartilhas e fluxos educativos: Entregue o guia, cartilha ou cartaz para um colega de outro grupo ler e executar uma tarefa sem que você interfira. Anote onde ele hesitou, perguntou o significado de uma palavra ou seguiu um passo errado."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Desenvolvimento Conceitual: As Três Lentes de Auditoria do Protótipo",
+      "texto": "Para classificadores visuais (Teachable Machine ou cartões): Submeta pelo menos 6 entradas inéditas (objetos, cartões ou imagens não usadas no treino) variando fundo, ângulo e iluminação. Calcule a taxa de acerto e a taxa de erro em porcentagem (%) e identifique o padrão das falhas."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. Desenvolvimento Conceitual: As Três Lentes de Auditoria do Protótipo",
+      "titulo": "Figura 3 — Ilustração Comparativa: Teste Interno vs. Teste Externo (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Cena dividida em dois quadros lado a lado para ilustrar o efeito do ponto cego da autoria:",
+        "Quadro Esquerdo — Teste Interno (Ilusão de Perfeição): Mostra a equipe criadora ao redor da própria mesa. Um estudante aponta um classificador de resíduos sobre fundo branco e iluminação fixa, obtendo 100% de acerto aparente, ou lê o próprio guia sabendo de cor o significado de cada sigla. O balão de registro exibe 'Tudo certo, nenhum erro encontrado', mas o protótipo é frágil fora daquele ambiente.",
+        "Quadro Direito — Teste Externo com Entradas Variadas (Descoberta de Lacunas): Mostra um colega de outra equipe testando o mesmo material. No classificador, ao colocar uma garrafa sobre carteira de madeira com sombra lateral, o modelo erra a classe; no guia impresso, o leitor marca com lápis um termo técnico sem explicação e uma tabela com pouco contraste. O bloco de notas ao lado registra 3 falhas concretas que alimentam imediatamente a correção para a versão v2.",
+        "Fonte: Elaboração própria (Descrição Textual Detalhada e Contextualizada conforme Anexo K.10 e K.11)."
+      ]
+    },
+    {
+      "tipo": "tabela",
+      "secao": "4. Desenvolvimento Conceitual: As Três Lentes de Auditoria do Protótipo",
+      "legenda": "Tabela 2 — Matriz de diagnóstico de falhas e ações corretivas (v1 → v2)",
+      "cabecalho": [
+        "Tipo de Falha Detectada",
+        "Sinal Observado no Teste da v1",
+        "Ação Corretiva Aplicada na v2"
+      ],
+      "linhas": [
+        [
+          "Falha Conceitual / Clareza",
+          "Leitor não entende termo técnico ou confunde IA com automação fixa.",
+          "Reescrever definição com exemplo concreto e explicar sigla por extenso."
+        ],
+        [
+          "Falha de Generalização (AM)",
+          "Modelo erra classificação quando muda o fundo, a cor ou a iluminação.",
+          "Ampliar exemplos variados no treino ou documentar o limite de uso no guia."
+        ],
+        [
+          "Viés ou Estereótipo",
+          "Exemplos ou imagens representam apenas um grupo social ou gênero.",
+          "Substituir ou diversificar exemplos e incluir revisão humana explícita."
+        ],
+        [
+          "Risco à Privacidade (LGPD)",
+          "Formulário ou exemplo pede dado pessoal real ou exibe foto sem autorização.",
+          "Remover dado pessoal e usar apenas dados fictícios, públicos ou anonimizados."
+        ],
+        [
+          "Barreira de Acessibilidade",
+          "Fonte pequena, baixo contraste ou tabela que usa apenas cor para indicar erro.",
+          "Aumentar fonte, reforçar contraste e adicionar rótulos textuais/símbolos."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Desenvolvimento Conceitual: As Três Lentes de Auditoria do Protótipo",
+      "texto": "Fonte: Elaboração própria, com base nas Aulas 27, 31 e 32 do Currículo de Introdução à IA."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Desenvolvimento Conceitual: As Três Lentes de Auditoria do Protótipo",
+      "texto": "O ponto central da Tabela 2 é que nenhuma falha observada deve ser escondida ou ignorada: cada problema detectado na v1 gera uma ação corretiva objetiva que fortalece a confiabilidade e a inclusão da v2."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Exemplos Comentados Passo a Passo"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Exemplos Comentados Passo a Passo",
+      "texto": "Analise os dois exemplos abaixo para observar como o raciocínio de teste se converte em registro no log de ajustes."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Exemplos Comentados Passo a Passo",
+      "texto": "Exemplo Comentado 1 — Guia impresso 'Checagem Rápida contra Desinformação na Escola' (Protótipo v1)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Exemplos Comentados Passo a Passo",
+      "texto": "1. Execução do teste: Uma dupla de outra turma leu o guia por 5 minutos sem ajuda dos autores."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Exemplos Comentados Passo a Passo",
+      "texto": "2. Falhas registradas: Os leitores apontaram que a sigla 'LLM' aparecia sem explicação e que o passo 3 usava apenas fundo verde e vermelho para indicar 'confiável' e 'suspeito'."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Exemplos Comentados Passo a Passo",
+      "texto": "3. Ajuste e log: Na v2, a equipe escreveu 'Modelos de Linguagem de Grande Escala (LLMs)' na primeira ocorrência e adicionou os rótulos textuais '[VERIFICADO]' e '[ATENÇÃO]' junto às cores."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Exemplos Comentados Passo a Passo",
+      "texto": "Exemplo Comentado 2 — Classificador visual de resíduos recicláveis (papel × plástico) no Teachable Machine ou cartões (Protótipo v1)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Exemplos Comentados Passo a Passo",
+      "texto": "1. Execução do teste: A equipe aplicou 6 entradas inéditas fora do conjunto de treino."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Exemplos Comentados Passo a Passo",
+      "texto": "2. Falhas registradas: O modelo acertou 4 de 6 testes (taxa de acerto = 66,7%; taxa de erro = 33,3%). Os 2 erros ocorreram com copos plásticos amassados sobre carteira escura."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Exemplos Comentados Passo a Passo",
+      "texto": "3. Ajuste e log: Na v2, a equipe incluiu 8 novos exemplos de plástico amassado em fundos escuros e registrou no guia que o sistema exige boa iluminação para reduzir erros."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Aplicações Profissionais e Conexão Interdisciplinar"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Aplicações Profissionais e Conexão Interdisciplinar",
+      "texto": "No mundo do trabalho em Tecnologia da Informação e Comunicação, nenhum sistema, manual técnico ou produto digital é entregue ao público sem passar por testes de aceitação com usuários reais e controle de versão. Documentar o que falhou na versão 1 e o que foi corrigido na versão 2 (log de ajustes) garante rastreabilidade, transparência ética e responsabilidade profissional."
+    },
+    {
+      "tipo": "box",
+      "variante": "conexao-interdisciplinar",
+      "rotulo": "CONEXÃO INTERDISCIPLINAR",
+      "secao": "6. Aplicações Profissionais e Conexão Interdisciplinar",
+      "conteudo": "CONEXÃO INTERDISCIPLINAR — MATEMÁTICA E LÍNGUA PORTUGUESA • Matemática: Cálculo objetivo da taxa de acerto e da taxa de erro em porcentagem (%) antes e depois dos ajustes, evitando conclusões vagas como 'funcionou quase tudo'. • Língua Portuguesa: Revisão textual focada no leitor real: eliminação de jargões não explicados, melhoria da coesão nas instruções e clareza na redação do log de ajustes."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Atividade Prática Guiada: Roteiro de Testes e Log de Ajustes (v1 → v2)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Roteiro de Testes e Log de Ajustes (v1 → v2)",
+      "texto": "Objetivo da prática: Aplicar o roteiro de testes no Protótipo v1, documentar falhas reais e produzir o Protótipo v2 com log de ajustes."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Roteiro de Testes e Log de Ajustes (v1 → v2)",
+      "texto": "Competências mobilizadas: H4-PPC (experimentação crítica, validação com evidências e comunicação técnica)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Roteiro de Testes e Log de Ajustes (v1 → v2)",
+      "texto": "Materiais necessários: Protótipo v1 (da Aula 31), roteiro impresso de testes (Tabela 3 abaixo), caneta/lápis ou editor local; caso use modelo visual, Teachable Machine ou cartões inéditos."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Roteiro de Testes e Log de Ajustes (v1 → v2)",
+      "texto": "Tempo previsto: 27 minutos para testes e correções + 15 minutos para validação e apresentação das mudanças."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Roteiro de Testes e Log de Ajustes (v1 → v2)",
+      "texto": "Procedimentos numerados:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Roteiro de Testes e Log de Ajustes (v1 → v2)",
+      "texto": "1. Prepare o Protótipo v1 e escolha quem fará o teste externo (uma dupla de outra equipe para guias/cartilhas, ou 6 entradas inéditas variadas para classificadores)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Roteiro de Testes e Log de Ajustes (v1 → v2)",
+      "texto": "2. Execute o teste sem interferir ou ajudar o leitor/usuário durante a tentativa. Anote todas as dúvidas, hesitações, erros de classificação ou barreiras visuais na Tabela 3."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Roteiro de Testes e Log de Ajustes (v1 → v2)",
+      "texto": "3. Verifique obrigatoriamente os três eixos: (a) clareza conceitual, (b) ausência de viés e dados pessoais, (c) acessibilidade (contraste, fonte legível e independência de cor)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Roteiro de Testes e Log de Ajustes (v1 → v2)",
+      "texto": "4. Implemente as correções necessárias diretamente no material, salvando a nova versão como Protótipo v2."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Roteiro de Testes e Log de Ajustes (v1 → v2)",
+      "texto": "5. Preencha a coluna 'O que mudou na v2' no log de ajustes e apresente a comparação v1 × v2 na etapa final de verificação (15 min)."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "7. Atividade Prática Guiada: Roteiro de Testes e Log de Ajustes (v1 → v2)",
+      "legenda": "Tabela 3 — Ficha de Roteiro de Testes e Log de Ajustes (Modelo para Preenchimento)",
+      "cabecalho": [
+        "Caso / Eixo Testado",
+        "O que foi testado (Entrada ou Leitor)",
+        "Resultado Observado (Acerto / Falha)",
+        "Tipo de Falha (Conceito / Viés / Acess.)",
+        "O que mudou no Protótipo v2"
+      ],
+      "linhas": [
+        [
+          "Teste 1",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Teste 2",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Teste 3",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Teste 4",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Acessibilidade",
+          "Fonte, contraste e leitura sem cor",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Ética / LGPD",
+          "Dados pessoais e diversidade de exemplos",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Roteiro de Testes e Log de Ajustes (v1 → v2)",
+      "texto": "Fonte: Elaboração própria (alinhada ao Anexo D das Diretrizes EPT e Aula 32)."
+    },
+    {
+      "tipo": "box",
+      "variante": "acessibilidade-dua",
+      "rotulo": "ACESSIBILIDADE E ALTERNATIVA OFFLINE (DUA)",
+      "secao": "7. Atividade Prática Guiada: Roteiro de Testes e Log de Ajustes (v1 → v2)",
+      "conteudo": "ALTERNATIVA OFFLINE E DESENHO UNIVERSAL PARA A APRENDIZAGEM (DUA) • Contingência sem internet ou computadores: Realize o teste de leitura/uso em papel com outra dupla da sala, utilizando marcações à mão no próprio rascunho impresso do Protótipo v1 e preenchendo a Tabela 3 no caderno. • Acessibilidade na execução e resposta: Garanta fonte legível e alto contraste nos materiais testados; a justificativa do log de ajustes pode ser registrada em tópicos curtos ou apresentada oralmente na validação de 15 minutos."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "8. Estudo de Caso: O Guia de Acessibilidade Digital que Só Funcionava na Tela"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Estudo de Caso: O Guia de Acessibilidade Digital que Só Funcionava na Tela",
+      "texto": "A equipe 'Conecta Escola' desenvolveu na Aula 31 o Protótipo v1 de um cartaz orientador sobre uso seguro de ferramentas gratuitas de IA. Na tela do computador, o cartaz parecia organizado. Na Aula 32, ao imprimir uma cópia em preto e branco e entregá-la a dois colegas de outra equipe, surgiram três problemas: (1) um quadro comparativo que usava apenas texto amarelo sobre fundo branco ficou ilegível no papel; (2) os ícones de 'permitido' e 'proibido' dependiam exclusivamente de verde e vermelho, confundindo um colega com daltonismo; (3) a instrução 'não insira dados pessoais' não dava nenhum exemplo concreto do que é dado pessoal."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Estudo de Caso: O Guia de Acessibilidade Digital que Só Funcionava na Tela",
+      "texto": "Perguntas orientadoras para análise em dupla:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Estudo de Caso: O Guia de Acessibilidade Digital que Só Funcionava na Tela",
+      "texto": "Qual das três falhas comprometeu a acessibilidade universal e por quê?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Estudo de Caso: O Guia de Acessibilidade Digital que Só Funcionava na Tela",
+      "texto": "Como a equipe deve corrigir cada um dos três pontos para gerar o Protótipo v2?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Estudo de Caso: O Guia de Acessibilidade Digital que Só Funcionava na Tela",
+      "texto": "Por que testar apenas na tela colorida da equipe não teria revelado esses problemas?"
+    },
+    {
+      "tipo": "box",
+      "variante": "estudo-caso",
+      "rotulo": "ESTUDO DE CASO / EXEMPLO",
+      "secao": "8. Estudo de Caso: O Guia de Acessibilidade Digital que Só Funcionava na Tela",
+      "conteudo": "SOLUÇÃO COMENTADA (PARA CONFERÊNCIA DO ESTUDANTE) 1. Acessibilidade: Tanto o texto amarelo sobre fundo claro (baixo contraste) quanto a dependência exclusiva de verde/vermelho criaram barreiras críticas, violando o DUA e o Anexo K.11. 2. Correções para a v2: Substituir o texto amarelo por fonte escura em fundo de alto contraste; acrescentar rótulos textuais ('[PERMITIDO]' / '[PROIBIDO]') e símbolos distintos (✓ e ✕) junto às cores; incluir exemplos concretos de dados pessoais (nome completo, CPF, telefone, endereço). 3. Lição do teste externo: Imprimir em escala de cinza e ouvir leitores reais fora da equipe expõe condições reais de uso que o ambiente controlado dos autores mascara."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "10. Conexão com o Projeto Integrador Social e Autoavaliação"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Conexão com o Projeto Integrador Social e Autoavaliação",
+      "texto": "Os registros produzidos hoje respondem diretamente aos critérios 'Validação e testes' e 'Ética e privacidade' da Rubrica Analítica do Projeto Integrador (Quadro 13 do Currículo). Para alcançar o nível 'Supera o Esperado', sua equipe precisa não apenas mostrar o Protótipo v2 funcionando, mas explicar a causa provável de cada erro encontrado na v1 e as medidas concretas de mitigação aplicadas."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Conexão com o Projeto Integrador Social e Autoavaliação",
+      "texto": "Preparação para a Aula 33: Como atividade de consolidação para a Aula 33 (Roteiro de apresentação), organize os registros do log de ajustes em ordem cronológica para que toda a equipe saiba explicar o problema, o uso da IA, os testes realizados e os limites identificados."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Conexão com o Projeto Integrador Social e Autoavaliação",
+      "texto": "Fonte: Elaboração própria (alinhada à Seção 21.1 das Diretrizes EPT)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "11. Síntese Visual: Fluxo de Validação v1 → v2"
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "11. Síntese Visual: Fluxo de Validação v1 → v2",
+      "titulo": "Figura 4 — Fluxograma de Síntese: Do Protótipo v1 ao Protótipo v2 Auditado (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Fluxograma sequencial linear da esquerda para a direita com laço de retorno em caso de falha crítica:",
+        "Etapa 1 [Retângulo — Entrada]: Protótipo v1 (Aula 31) entra na sessão de testes.",
+        "Etapa 2 [Processo — Ação]: Aplicação do Roteiro de Testes com leitor externo (guias) ou 6+ entradas inéditas (modelos de AM).",
+        "Etapa 3 [Losango — Decisão]: 'Passou nas 3 lentes (Clareza, Ética/LGPD e Acessibilidade)?' Se NÃO → segue para Etapa 4; se SIM (com evidência documentada) → segue para Etapa 5.",
+        "Etapa 4 [Processo — Correção]: Registrar falha e causa no Log de Ajustes → implementar correção no material → gerar Protótipo v2 e retestar o ponto corrigido.",
+        "Etapa 5 [Retângulo Duplo — Saída]: Protótipo v2 + Log de Ajustes validados pelo professor → base pronta para estruturar o Roteiro de Apresentação na Aula 33.",
+        "Fonte: Elaboração própria (Descrição Textual Detalhada e Contextualizada conforme Anexo K.10 e K.11)."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Tipo A — Fixação) Qual é o produto esperado ao final da Aula 32 e qual é a sua função no Projeto Integrador?"
+    },
+    {
+      "numero": 2,
+      "texto": "(Tipo B — Compreensão) Explique por que testar um guia educativo com colegas de fora da equipe revela falhas que os próprios autores não percebem."
+    },
+    {
+      "numero": 3,
+      "texto": "(Tipo C — Aplicação / Matemática) Uma equipe testou seu classificador visual v1 com 8 entradas inéditas e obteve 5 acertos e 3 erros. Calcule a taxa de acerto (%) e a taxa de erro (%) e indique o que deve constar no log de ajustes."
+    },
+    {
+      "numero": 4,
+      "texto": "(Tipo D — Análise) Durante o teste da v1, um colega percebeu que todas as imagens de 'profissional de tecnologia' geradas no guia retratavam o mesmo perfil de gênero e idade. Classifique essa falha (conceitual, viés ou acessibilidade) e proponha uma correção para a v2."
+    },
+    {
+      "numero": 5,
+      "texto": "(Tipo E — Projeto) Escreva 2 itens obrigatórios que você verificaria no Protótipo v1 da sua própria equipe antes de aprová-lo como Protótipo v2."
+    },
+    {
+      "numero": 6,
+      "texto": "(Tipo F — Integração Interdisciplinar) Relacione o trabalho de revisar um Protótipo v1 após testes externos com uma habilidade de Língua Portuguesa e uma habilidade de Matemática."
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "O produto esperado é o Protótipo v2 acompanhado do log de ajustes. Sua função é comprovar que o projeto passou por testes reais e evoluiu a partir de evidências."
+    },
+    {
+      "numero": 2,
+      "texto": "Os autores têm familiaridade prévia com o tema e preenchem mentalmente lacunas ou siglas; leitores externos encaram o material sem explicação prévia, expondo trechos confusos."
+    },
+    {
+      "numero": 3,
+      "texto": "Taxa de acerto: 5 ÷ 8 = 0,625 = 62,5%. Taxa de erro: 3 ÷ 8 = 0,375 = 37,5%. O log deve registrar quais foram as 3 entradas que falharam, a causa provável (ex.: fundo ou ângulo) e o ajuste aplicado na v2."
+    },
+    {
+      "numero": 4,
+      "texto": "Trata-se de falha de viés/estereótipo visual. Correção para v2: refinar a descrição (prompt) para incluir diversidade de perfis ou substituir por imagens/ilustrações diversas e representativas."
+    },
+    {
+      "numero": 5,
+      "texto": "Exemplos válidos: (1) verificar se há fonte legível, alto contraste e independência de cor; (2) confirmar que não há dados pessoais ou informações sem fonte verificável."
+    },
+    {
+      "numero": 6,
+      "texto": "Em Língua Portuguesa, aplica-se a revisão crítica para garantir clareza e coesão ao leitor real; em Matemática, calcula-se a taxa percentual de acertos e erros para medir a evolução da v1 para a v2."
+    }
+  ],
+  "autoavaliacao": [
+    "Testei o Protótipo v1 com leitor externo ou entradas inéditas sem interferir?",
+    "Registrei no log de ajustes tanto os acertos quanto os erros encontrados?",
+    "Verifiquei acessibilidade (contraste, fonte legível, não depender só de cor)?",
+    "Garanti ausência de dados pessoais ou sensíveis e corrigi possíveis vieses?",
+    "Consigo explicar o que mudou da v1 para a v2 com base em evidências?"
+  ],
+  "glossario": [
+    {
+      "termo": "Protótipo v1 / v2",
+      "definicao": "Versão inicial verificável (v1) e versão corrigida após testes e registro de falhas (v2) do Projeto Integrador."
+    },
+    {
+      "termo": "Log de ajustes",
+      "definicao": "Registro estruturado que documenta cada falha encontrada no teste, sua causa provável e a correção aplicada."
+    },
+    {
+      "termo": "Entrada inédita",
+      "definicao": "Exemplo, imagem, texto ou caso de teste que não foi utilizado durante o treinamento ou construção do protótipo."
+    },
+    {
+      "termo": "Taxa de erro (%)",
+      "definicao": "Percentual de falhas em relação ao total de testes aplicados, calculado pela razão (erros ÷ total) × 100."
+    },
+    {
+      "termo": "Barreira de acessibilidade",
+      "definicao": "Qualquer obstáculo (fonte pequena, baixo contraste, uso exclusivo de cor) que impeça o acesso ao conteúdo."
+    },
+    {
+      "termo": "Viés algorítmico",
+      "definicao": "Distorção sistemática nas decisões ou saídas de um sistema, frequentemente originada em dados históricos desiguais."
+    }
+  ],
+  "referencias": [
+    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo da Disciplina — Introdução à Inteligência Artificial (v2.0). Ceará, 2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado (v1.0). Ceará, 2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
+    "RUSSELL, Stuart; NORVIG, Peter. Inteligência Artificial. 4. ed. Rio de Janeiro: LTC/Elsevier, 2022."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 6,
+    "qtd_respostas": 6,
+    "alertas": []
+  }
+}

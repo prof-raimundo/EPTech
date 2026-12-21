@@ -1,0 +1,519 @@
+{
+  "arquivo_origem": "37-guia-estudo-aula.docx",
+  "ordem": 37,
+  "slug": "aula-37",
+  "titulo": "Aula 37: Organização da Mostra",
+  "modulo": 4,
+  "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Componente / Eixo": "Introdução à Inteligência Artificial (Eixo: Informação e Comunicação)",
+    "Módulo / Semana / Aula": "Módulo 4 (Experimentação Crítica e Projeto Integrador Social) • Semana 19 • Aula 37",
+    "Duração / Competência": "50 minutos • H4-PPC (experimentação crítica, comunicação autoral, testes de AM e projeto integrador)",
+    "Tema central": "Garantia de legibilidade, acessibilidade e plano offline nas estações da mostra",
+    "Integração curricular": "Língua Portuguesa: clareza visual e sinalização de exposição",
+    "Produto esperado": "Checklist da mostra preenchido e validado (estação acessível e plano offline testado)"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. A estação da mostra só funciona quando qualquer pessoa consegue lê-la e testá-la sem depender da internet"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. A estação da mostra só funciona quando qualquer pessoa consegue lê-la e testá-la sem depender da internet",
+      "texto": "Na Aula 36, sua equipe apresentou uma versão quase final do Projeto Integrador Social e registrou pelo menos duas melhorias acionáveis após a crítica formativa dos colegas e do docente. Agora, na Aula 37, o foco deixa de ser apenas o conteúdo do protótipo e passa a ser a preparação física, visual e tecnológica da estação onde o trabalho será defendido nas bancas finais (Aulas 38 e 39)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. A estação da mostra só funciona quando qualquer pessoa consegue lê-la e testá-la sem depender da internet",
+      "texto": "Este guia apoia você nos três momentos previstos pelas Diretrizes Institucionais da EPT: antes da aula, para conferir os arquivos locais e materiais impressos trazidos após os ajustes da Aula 36; durante os 50 minutos, para testar legibilidade, contraste e plano offline na estação; e após a aula, para revisar sua fala individual de 1 minuto antes das apresentações finais."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. A estação da mostra só funciona quando qualquer pessoa consegue lê-la e testá-la sem depender da internet",
+      "conteudo": "[SITUAÇÃO-PROBLEMA] Um protótipo bem pesquisado pode falhar na hora da mostra por causa de detalhes de exposição? Uma equipe preparou slides com texto em fonte pequena (10 pt), cor cinza clara sobre fundo branco e um link exclusivo para uma ferramenta online de Inteligência Artificial. No dia da mostra, a internet da sala oscilou e o público no fundo da bancada não conseguiu ler os slides nem testar a solução. Desafio da Aula 37: Como organizar a estação da sua equipe garantindo legibilidade a distância, acessibilidade para diferentes leitores e funcionamento integral em modo offline antes das bancas finais?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Objetivos de aprendizagem e ponto de partida"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de aprendizagem e ponto de partida",
+      "texto": "Ao concluir esta aula de 50 minutos, você e sua equipe deverão demonstrar três desempenhos observáveis:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de aprendizagem e ponto de partida",
+      "texto": "Objetivo 1 — Estação legível e inclusiva: Organizar estações da mostra garantindo legibilidade e acessibilidade."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de aprendizagem e ponto de partida",
+      "texto": "Objetivo 2 — Autonomia offline: Testar arquivos locais e materiais impressos de contingência."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de aprendizagem e ponto de partida",
+      "texto": "Objetivo 3 — Validação sistemática: Conferir checklist completo da mostra."
+    },
+    {
+      "tipo": "box",
+      "variante": "conceito-chave",
+      "rotulo": "CONCEITO-CHAVE",
+      "secao": "2. Objetivos de aprendizagem e ponto de partida",
+      "conteudo": "[CONCEITO-CHAVE] O que você já precisa trazer pronto da Aula 36 Conhecimentos prévios: Melhorias da Aula 36 — ou seja, o Registro de Melhorias preenchido após a apresentação parcial, com os ajustes de clareza, testes ou ética já incorporados ao Protótipo v2 e ao roteiro do grupo. Conexão com a trilha: Na Aula 35 você testou o tempo e a contingência no ensaio; na Aula 36 recebeu críticas formativas. A Aula 37 transforma a sala em estações reais prontas para as Aulas 38 e 39."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Mapa conceitual: os pilares de uma estação preparada"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Mapa conceitual: os pilares de uma estação preparada",
+      "texto": "A organização da mostra articula acessibilidade visual, autonomia tecnológica e confirmação de papéis da equipe. O mapa conceitual a seguir descreve essa rede de relações para consulta rápida."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Mapa conceitual: os pilares de uma estação preparada",
+      "titulo": "[MAPA CONCEITUAL — DESCRIÇÃO TEXTUAL DETALHADA] Figura 1 — Mapa Conceitual: Da Versão Ajustada (Aula 36) à Estação Validada (Aula 37)",
+      "detalhes": [
+        "Nó Central: ESTAÇÃO DA MOSTRA DO PROJETO INTEGRADOR SOCIAL (Aula 37).",
+        "Ramo 1 — Legibilidade Visual (Língua Portuguesa e DUA): Conecta-se a 'Fonte grande (leitura à distância)', 'Alto contraste (texto escuro em fundo claro ou vice-versa)' e 'Não depender apenas da cor (uso de rótulos textuais, ícones ou padrões)'.",
+        "Ramo 2 — Acessibilidade e Inclusão (DUA): Garante que colegas, professores e visitantes com baixa visão, daltonismo ou diferentes ritmos de leitura compreendam o problema, os testes e os limites éticos do projeto.",
+        "Ramo 3 — Plano Offline e Contingência: Conecta-se a 'Arquivos salvos localmente (sem exigir internet ao vivo)' e 'Cópias impressas legíveis / cartazes físicos', evitando travamentos durante a banca.",
+        "Ramo 4 — Organização das Bancas (Aulas 38 e 39): Conecta-se a 'Checklist da Mostra assinado', 'Ordem confirmada (Parte 1 na Aula 38; Parte 2 na Aula 39)' e 'Fala individual de 1 minuto revisada'.",
+        "Função pedagógica: Sintetizar visualmente que a qualidade de um projeto de IA também se mede pela clareza com que é comunicado e pela independência de infraestrutura."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Roteiro cronológico da aula (50 minutos)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Roteiro cronológico da aula (50 minutos)",
+      "texto": "Os 50 minutos da Aula 37 são distribuídos entre orientação do checklist, preparação prática das estações e confirmação da ordem das bancas finais."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "4. Roteiro cronológico da aula (50 minutos)",
+      "legenda": "Tabela 1 — Roteiro cronológico da Aula 37 (Total: 50 minutos)",
+      "cabecalho": [
+        "Tempo",
+        "Etapa / Ação do Professor",
+        "Ação dos Estudantes",
+        "Estratégia e Recurso",
+        "Resultado Esperado"
+      ],
+      "linhas": [
+        [
+          "10 min",
+          "Orientação: distribui checklist de acessibilidade e logística da mostra.",
+          "Conferem materiais trazidos após os ajustes da Aula 36.",
+          "Orientação • Checklist da mostra",
+          "Equipe ciente de todos os itens a verificar na estação."
+        ],
+        [
+          "25 min",
+          "Preparação: acompanha testes de estações e legibilidade, apoiando ajustes.",
+          "Testam abertura local de arquivos, legibilidade de cartazes e cópias impressas.",
+          "Preparação prática • Materiais da mostra",
+          "Estação montada com fonte legível, alto contraste e plano offline testado."
+        ],
+        [
+          "15 min",
+          "Fechamento: confirma ordem das bancas das Aulas 38 e 39.",
+          "Confirmam papéis individuais e assinam o checklist.",
+          "Fechamento • Checklist da mostra",
+          "Checklist validado e ordem das apresentações definida."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Roteiro cronológico da aula (50 minutos)",
+      "texto": "Fonte: Planejamento Detalhado das 40 Aulas — Currículo de Introdução à IA."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Desenvolvimento conceitual: legibilidade, acessibilidade e plano offline"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.1. Por que legibilidade e acessibilidade fazem parte do rigor técnico"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento conceitual: legibilidade, acessibilidade e plano offline",
+      "texto": "Cuidar da legibilidade — usando fonte grande, alto contraste e recursos que não dependem apenas da cor — torna a mostra acessível a todos. Na Educação Profissional e Tecnológica (EPT) e no Desenho Universal para a Aprendizagem (DUA), acessibilidade não é um enfeite adicionado no último minuto: é um requisito que garante o direito de qualquer pessoa ler, navegar e compreender o projeto."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento conceitual: legibilidade, acessibilidade e plano offline",
+      "texto": "Ao preparar cartazes, slides ou protótipos em tela, a integração com Língua Portuguesa aparece na clareza visual e na sinalização da exposição: títulos informativos, frases curtas, ordem lógica de leitura e identificação explícita das seções ajudam o visitante a localizar rapidamente qual problema foi investigado, como a IA foi usada e quais limites éticos foram respeitados."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "5. Desenvolvimento conceitual: legibilidade, acessibilidade e plano offline",
+      "titulo": "[INFOGRÁFICO — DESCRIÇÃO TEXTUAL DETALHADA] Figura 2 — Infográfico: Os 4 Critérios da Estação Acessível (Referência EPT / WCAG 2.2 AA)",
+      "detalhes": [
+        "Bloco 1 — Tamanho de Fonte para Leitura à Distância: Em cartazes e slides, evite textos pequenos. Títulos devem ser visíveis a alguns passos de distância e o texto de apoio deve permitir leitura confortável sem precisar aproximar o rosto da folha ou da tela.",
+        "Bloco 2 — Alto Contraste (Referência 4,5:1 e 3:1): As Diretrizes Institucionais adotam como referência o contraste mínimo de 4,5:1 para texto comum e 3:1 para texto grande. Na prática: use texto escuro sobre fundo claro (ou texto branco sobre fundo escuro sólido) e evite letras amarelas ou cinza-claras sobre fundo branco.",
+        "Bloco 3 — Nunca Depender Só da Cor: Não use apenas verde/vermelho para indicar 'acerto/erro' ou categorias. Combine sempre a cor com rótulos escritos ('Acerto', 'Erro'), símbolos ([OK], [!]) ou padrões de preenchimento, garantindo leitura em escala de cinza e por pessoas com daltonismo.",
+        "Bloco 4 — Autonomia Offline e Cópia Impressa: Salve apresentações, imagens e registros de teste localmente (no computador ou pendrive) e leve cópia impressa legível. Se a internet cair ou o projetor falhar, a exposição continua sem interrupção."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.2. O equívoco mais comum na véspera da mostra"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento conceitual: legibilidade, acessibilidade e plano offline",
+      "texto": "Mesmo equipes que construíram bons protótipos podem comprometer a demonstração se deixarem texto pequeno demais ou dependerem exclusivamente de internet. Para visualizar essa diferença na prática, observe a ilustração comparativa a seguir."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "5. Desenvolvimento conceitual: legibilidade, acessibilidade e plano offline",
+      "titulo": "[ILUSTRAÇÃO COMPARATIVA — DESCRIÇÃO TEXTUAL DETALHADA] Figura 3 — Comparação de Duas Estações da Mostra: Frágil (Esquerda) vs. Validada (Direita)",
+      "detalhes": [
+        "Cenário A — Estação Frágil (à esquerda): Sobre a mesa há apenas um notebook aberto em uma página web que exige conexão ativa. Os gráficos usam apenas verde e vermelho sem legenda escrita. O cartaz ao lado tem parágrafos longos em fonte miúda e cor cinza clara. Quando a rede cai, a tela exibe 'Sem conexão' e a equipe não tem material impresso para continuar.",
+        "Cenário B — Estação Validada (à direita): O notebook exibe arquivos salvos localmente (slides em PDF/apresentação offline e capturas de tela dos testes do Teachable Machine). Ao lado, há um cartaz físico com título grande, alto contraste, esquema em passos numerados e tabela de acertos/erros com rótulos textuais ('Acerto' / 'Erro') além da cor. Uma pasta impressa de contingência permite que visitantes folheiem o protótipo mesmo sem energia elétrica.",
+        "Conclusão visual: A Estação Validada cumpre integralmente a Aula 37 porque funciona em qualquer cenário de infraestrutura e acolhe diferentes perfis de leitores."
+      ]
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "5. Desenvolvimento conceitual: legibilidade, acessibilidade e plano offline",
+      "conteudo": "[ERROS FREQUENTES] Três armadilhas para evitar durante os 25 minutos de preparação 1. Testar o link apenas no celular próprio: O arquivo precisa abrir localmente no equipamento da estação, sem exigir login pessoal ou rede externa. 2. Encher o cartaz com o texto inteiro do relatório: Cartaz de mostra é sinalização visual (título, problema, fluxo e resultado), não parede de texto. 3. Esquecer de checar a ordem das bancas: Confirme no fechamento se sua equipe apresenta na Parte 1 (Aula 38) ou na Parte 2 (Aula 39) e qual é o papel de cada integrante."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Exemplos comentados: transformando itens da estação"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Exemplos comentados: transformando itens da estação",
+      "texto": "Veja como aplicar os critérios de legibilidade, acessibilidade e contingência offline em três elementos reais que costumam compor as estações do Projeto Integrador."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "6. Exemplos comentados: transformando itens da estação",
+      "legenda": "Tabela 2 — Exemplos comentados de adequação de materiais da mostra",
+      "cabecalho": [
+        "Elemento da Estação",
+        "Versão Inadequada (Antes)",
+        "Versão Adequada (Depois)",
+        "Por que melhora a acessibilidade e segurança?"
+      ],
+      "linhas": [
+        [
+          "Tabela de testes do classificador (AM)",
+          "Células pintadas apenas de verde ou vermelho sem texto explicativo.",
+          "Coluna 'Resultado' com texto explícito ('Acerto' / 'Erro') + símbolo ([OK] / [!]) além da cor suave.",
+          "Permite leitura correta em impressão preto e branco e por pessoas com daltonismo."
+        ],
+        [
+          "Demonstração do protótipo ou guia",
+          "Link na nuvem que exige Wi-Fi e login para abrir o guia ou o modelo.",
+          "Arquivo exportado localmente (PDF/slides offline) + 1 cópia impressa legível na bancada.",
+          "Elimina risco de falha por queda de internet durante os minutos cronometrados da banca."
+        ],
+        [
+          "Cartaz de sinalização da bancada",
+          "Fonte 11 pt, fundo amarelo-claro com letra branca, sem indicação de seções.",
+          "Título em fonte grande, texto escuro sobre fundo branco/claro, 3 blocos numerados (Problema, Uso da IA, Testes/Ética).",
+          "Garante leitura à distância e orienta o olhar do visitante (clareza visual)."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Exemplos comentados: transformando itens da estação",
+      "texto": "Fonte: Elaboração própria, alinhada às Diretrizes Institucionais EPT (Anexo K.10–K.11) e Aula 37."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Aplicação profissional: documentação e entrega técnica confiável"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Aplicação profissional: documentação e entrega técnica confiável",
+      "texto": "No mundo do trabalho em Tecnologia da Informação, um Técnico em Informática frequentemente apresenta soluções, relatórios de testes ou treinamentos para clientes, gestores e usuários finais. Preparar um ambiente de demonstração com cópia local, verificar contraste em projetores e prever um plano de contingência demonstra responsabilidade profissional e respeito ao público."
+    },
+    {
+      "tipo": "box",
+      "variante": "dica-profissional",
+      "rotulo": "DICA PROFISSIONAL",
+      "secao": "7. Aplicação profissional: documentação e entrega técnica confiável",
+      "conteudo": "[DICA PROFISSIONAL] Regra da redundância em apresentações técnicas Prática recomendada: Profissionais experientes nunca dependem de uma única via de exibição. Sempre tenha: (1) arquivo local testado no equipamento; (2) versão em PDF para evitar desconfiguração de fontes; e (3) apoio impresso para consulta rápida caso falte energia ou conexão."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "8. Atividade prática guiada: conferência e assinatura do Checklist da Mostra"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Atividade prática guiada: conferência e assinatura do Checklist da Mostra",
+      "texto": "Durante os 25 minutos centrais da aula, sua equipe deve percorrer os três procedimentos oficiais na própria estação e preencher o Checklist da Mostra abaixo."
+    },
+    {
+      "tipo": "box",
+      "variante": "desafio",
+      "rotulo": "ATIVIDADE PRÁTICA",
+      "secao": "8. Atividade prática guiada: conferência e assinatura do Checklist da Mostra",
+      "conteudo": "[ATIVIDADE PRÁTICA] Procedimentos obrigatórios na estação (25 minutos) Passo 1 — Testar abertura local: Desconecte ou simule ausência de internet e abra os arquivos da equipe (slides, PDF, imagens ou telas exportadas do projeto). Confirme que tudo abre sem erro e sem pedir senha. Passo 2 — Checar contraste, fonte e cópia impressa: Afaste-se cerca de 2 metros da estação (cartaz e tela). Verifique se os títulos e dados principais são legíveis à distância, se há alto contraste e se nenhuma informação depende apenas da cor. Confira a cópia impressa de contingência. Passo 3 — Assinar o checklist e confirmar banca: Preencha a tabela de verificação abaixo, corrija na hora qualquer item marcado como 'Pendente' e confirme com o docente se sua equipe apresentará na Aula 38 (Parte 1) ou na Aula 39 (Parte 2). Alternativa offline / DUA: Em escolas sem computadores ou projetor na mostra, realize a montagem física integral com cartazes legíveis em papel/cartolina, alto contraste, letra de imprensa grande e pasta impressa de testes e fontes."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "8. Atividade prática guiada: conferência e assinatura do Checklist da Mostra",
+      "legenda": "Tabela 3 — Ficha Prática: Checklist Oficial da Mostra (Produto Esperado da Aula 37)",
+      "cabecalho": [
+        "Item de Verificação da Estação",
+        "Critério Observável",
+        "Status (Marcar)",
+        "Ajuste Aplicado (se pendente)"
+      ],
+      "linhas": [
+        [
+          "1. Abertura local dos arquivos",
+          "Arquivos abrem sem internet e sem exigir login pessoal.",
+          "[ ] OK [ ] Pendente",
+          ""
+        ],
+        [
+          "2. Legibilidade à distância",
+          "Títulos e tópicos principais do cartaz/slide legíveis a ~2 m.",
+          "[ ] OK [ ] Pendente",
+          ""
+        ],
+        [
+          "3. Alto contraste e tipografia",
+          "Texto escuro em fundo claro (ou inverso) com fonte limpa e espaçada.",
+          "[ ] OK [ ] Pendente",
+          ""
+        ],
+        [
+          "4. Independência de cor",
+          "Tabelas e gráficos usam rótulos escritos/símbolos além da cor.",
+          "[ ] OK [ ] Pendente",
+          ""
+        ],
+        [
+          "5. Cópia impressa (Plano Offline)",
+          "Existe versão impressa legível do protótipo, testes e roteiro.",
+          "[ ] OK [ ] Pendente",
+          ""
+        ],
+        [
+          "6. Ética e privacidade (LGPD)",
+          "Nenhum dado pessoal sensível ou rosto sem autorização visível.",
+          "[ ] OK [ ] Pendente",
+          ""
+        ],
+        [
+          "7. Ordem da banca e papéis",
+          "Equipe sabe se apresenta na Aula 38 ou 39; cada membro tem sua fala de 1 min.",
+          "[ ] OK [ ] Pendente",
+          ""
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Atividade prática guiada: conferência e assinatura do Checklist da Mostra",
+      "texto": "Fonte: Elaboração própria, baseada no Planejamento da Aula 37 e Anexo G/K.14 das Diretrizes EPT."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Atividade prática guiada: conferência e assinatura do Checklist da Mostra",
+      "texto": "Identificação da equipe: ______________________________________ Banca confirmada: [ ] Aula 38 (Parte 1) [ ] Aula 39 (Parte 2) Visto do docente: ____________"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "9. Estudo de caso: salvando uma estação 20 minutos antes da mostra"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Estudo de caso: salvando uma estação 20 minutos antes da mostra",
+      "texto": "Analise o caso simulado abaixo para treinar a identificação rápida de falhas de legibilidade, acessibilidade e dependência de conexão."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "9. Estudo de caso: salvando uma estação 20 minutos antes da mostra",
+      "legenda": "Tabela 4 — Estudo de caso: Estação 'Recicla Certo' na véspera da banca",
+      "cabecalho": [
+        "Componente do Caso",
+        "Descrição da Situação"
+      ],
+      "linhas": [
+        [
+          "Contexto:",
+          "A Equipe Alfa desenvolveu um classificador visual de resíduos recicláveis (papel, plástico e metal) no Teachable Machine e preparou um cartaz com os resultados dos 6 testes inéditos."
+        ],
+        [
+          "Problema identificado na Aula 37:",
+          "Ao testar a estação, a equipe percebeu três falhas: (a) o modelo só abria pela internet da escola, que estava instável; (b) a tabela do cartaz mostrava os acertos apenas pintando quadradinhos de verde e vermelho, sem escrever 'Acerto' ou 'Erro'; (c) o título do cartaz estava em amarelo-claro sobre papel branco."
+        ],
+        [
+          "Perguntas orientadoras:",
+          "1) Qual barreira de acessibilidade o título amarelo e os quadradinhos coloridos criam? 2) Como a equipe garante a demonstração sem depender do Wi-Fi? 3) Que ajustes resolvem tudo dentro dos 25 minutos da Aula 37?"
+        ],
+        [
+          "Solução comentada:",
+          "1) O título amarelo sobre branco tem baixo contraste, dificultando a leitura à distância e para pessoas com baixa visão; quadradinhos só com cor prejudicam pessoas com daltonismo ou leitura em P&B. 2) A equipe deve imprimir capturas de tela comentadas do classificador e a matriz de testes como plano offline, além de salvar o arquivo localmente. 3) Refazer o título com caneta escura/preta em papel claro e escrever 'Acerto' / 'Erro' dentro de cada célula da tabela."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Estudo de caso: salvando uma estação 20 minutos antes da mostra",
+      "texto": "Fonte: Caso simulado elaborado para a Aula 37 (conforme Seção 15.3 e 18.2 das Diretrizes EPT)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "11. Autoavaliação e preparação para a fala individual (Aulas 38 e 39)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "11. Autoavaliação e preparação para a fala individual (Aulas 38 e 39)",
+      "texto": "Como atividade de consolidação após a Aula 37, o currículo orienta: revisar a fala individual de 1 minuto para as bancas finais. Use o quadro abaixo para verificar se você está pronto para a arguição."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "11. Autoavaliação e preparação para a fala individual (Aulas 38 e 39)",
+      "texto": "Fonte: Elaboração própria, alinhada ao Quadro 13 (Rubrica Analítica) e Aula 37."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "12. Síntese visual: da organização da mostra às bancas finais"
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "12. Síntese visual: da organização da mostra às bancas finais",
+      "titulo": "[FLUXOGRAMA — DESCRIÇÃO TEXTUAL DETALHADA] Figura 4 — Fluxo Final do Projeto Integrador (Aulas 36 a 40)",
+      "detalhes": [
+        "Etapa 1 — Aula 36 (Apresentação Parcial): Exposição da versão quase final e registro de pelo menos 2 melhorias acionáveis.",
+        "Seta para Etapa 2 — Aula 37 (Organização da Mostra — HOJE): Aplicação do Checklist da Mostra: teste de abertura local, verificação de legibilidade/acessibilidade, validação da cópia impressa offline e confirmação da ordem das bancas.",
+        "Seta para Etapa 3 — Aulas 38 e 39 (Apresentação Final I e II): Defesa do Projeto Integrador Social perante a banca (Rubrica Analítica de 5 critérios — Quadro 13) + arguição individual obrigatória de 1 minuto por estudante.",
+        "Seta para Etapa 4 — Aula 40 (Encerramento): Autoavaliação guiada final comparando o diagnóstico da Aula 1 com os avanços demonstrados até a Aula 39, preparando a transição para Inteligência Artificial Aplicada."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "[Tipo A — Fixação:] Cite os três elementos principais que devem ser conferidos na estação durante a Aula 37 para garantir que a mostra funcione para todos."
+    },
+    {
+      "numero": 2,
+      "texto": "[Tipo B — Compreensão:] Explique por que um gráfico ou tabela de testes que usa apenas cores (verde e vermelho) para indicar acertos e erros viola os princípios de acessibilidade do DUA."
+    },
+    {
+      "numero": 3,
+      "texto": "[Tipo C — Aplicação:] Sua equipe preparou slides com fundo azul-escuro e texto azul-médio. Como você aplicaria a regra de alto contraste para corrigir esse slide antes da mostra?"
+    },
+    {
+      "numero": 4,
+      "texto": "[Tipo D — Análise:] Compare duas estações: a Estação X depende de um link ao vivo e não tem material impresso; a Estação Y possui PDF local, cartaz de alto contraste e pasta impressa. Qual risco a Estação X corre e por que a Y atende aos critérios da Aula 37?"
+    },
+    {
+      "numero": 5,
+      "texto": "[Tipo E — Projeto:] Liste exatamente quais arquivos locais e materiais impressos compõem o plano offline da estação da sua própria equipe para as Aulas 38 e 39."
+    },
+    {
+      "numero": 6,
+      "texto": "[Tipo F — Integração (Língua Portuguesa):] Reescreva o seguinte título confuso de cartaz para torná-lo claro e informativo para visitantes da mostra: 'Trabalho de IA sobre coisas da escola que fizemos no módulo 4'."
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "(Tipo A) Legibilidade (fonte grande e alto contraste), acessibilidade (não depender apenas da cor) e plano offline (arquivos locais e cópias impressas de contingência)."
+    },
+    {
+      "numero": 2,
+      "texto": "(Tipo B) Porque pessoas com daltonismo, baixa visão ou que consultem uma cópia impressa em preto e branco não conseguirão distinguir as categorias. É necessário combinar cor com texto explícito ou símbolos."
+    },
+    {
+      "numero": 3,
+      "texto": "(Tipo C) Substituindo o texto azul-médio por texto branco (alto contraste sobre fundo azul-escuro) ou alterando o fundo para branco/claro com texto escuro, garantindo leitura confortável à distância."
+    },
+    {
+      "numero": 4,
+      "texto": "(Tipo D) A Estação X corre o risco de travar caso falte internet ou energia no momento cronometrado da banca. A Estação Y atende à Aula 37 porque tem redundância local, cópia física e legibilidade garantida."
+    },
+    {
+      "numero": 5,
+      "texto": "(Tipo E) Resposta pessoal da equipe: deve indicar ao menos 1 arquivo local (slides/PDF/imagens) e 1 material impresso (cartaz legível, tabela de testes, cópia do guia ou roteiro com falas)."
+    },
+    {
+      "numero": 6,
+      "texto": "(Tipo F) Exemplo de reescrita clara: 'Guia Acessível de Checagem de Notícias na Escola: uso crítico de IA e testes com estudantes'. O título informa tema, solução e público."
+    }
+  ],
+  "autoavaliacao": [
+    "Consigo abrir os arquivos da estação sem internet?",
+    "Nosso cartaz/slide pode ser lido à distância e sem depender só de cor?",
+    "Sei exatamente em qual dia nossa equipe apresenta (Aula 38 ou 39)?",
+    "Sei explicar em 1 minuto minha contribuição, um teste e um limite ético do projeto?"
+  ],
+  "glossario": [
+    {
+      "termo": "Acessibilidade (DUA):",
+      "definicao": "Conjunto de escolhas de projeto que eliminam barreiras visuais, digitais ou comunicacionais, garantindo participação de todos."
+    },
+    {
+      "termo": "Alto contraste:",
+      "definicao": "Diferença acentuada de luminosidade entre o texto e o fundo (ex.: referência WCAG 2.2 AA de 4,5:1 para texto comum e 3:1 para texto grande)."
+    },
+    {
+      "termo": "Contingência offline:",
+      "definicao": "Plano de reserva com arquivos locais e materiais impressos que assegura a apresentação mesmo sem conexão à internet."
+    },
+    {
+      "termo": "Legibilidade:",
+      "definicao": "Facilidade com que letras, tabelas e esquemas visuais são lidos à distância, dependendo de tamanho de fonte, espaçamento e contraste."
+    }
+  ],
+  "referencias": [
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo da Disciplina — Introdução à Inteligência Artificial (v2.0). Ceará, 09 dez. 2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado (v1.0). Ceará, 2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 6,
+    "qtd_respostas": 6,
+    "alertas": []
+  }
+}

@@ -1,0 +1,511 @@
+{
+  "arquivo_origem": "06-guia-estudo-aula.docx",
+  "ordem": 6,
+  "slug": "aula-06",
+  "titulo": "Aula 06: Evolução Tecnológica",
+  "modulo": 2,
+  "modulo_titulo": "História e Funcionamento Intuitivo da IA",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da trilha de IA — 33h20min / 40 aulas).",
+    "Localização no Plano": "Módulo 2 (História e Funcionamento Intuitivo da IA) • Semana 03 • Aula 06 • Duração: 50 minutos.",
+    "Tema Central": "Relação entre aumento do volume de dados, poder computacional e avanço recente da IA.",
+    "Conhecimentos Prévios": "Marcos históricos da IA e períodos de \"invernos da IA\" (Aula 05).",
+    "Integração Curricular": "História e Matemática (crescimento exponencial de dados e capacidade de processamento)."
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Por Que Algoritmos Antigos Passaram a Funcionar Melhor Hoje?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Por Que Algoritmos Antigos Passaram a Funcionar Melhor Hoje?",
+      "texto": "Na Aula 05, você descobriu que a Inteligência Artificial (IA) não surgiu repentinamente em 2022: ela é um campo científico cumulativo iniciado na década de 1950, que enfrentou períodos de grande expectativa seguidos por desacelerações conhecidas como \"invernos da IA\", causadas principalmente por limitações de hardware e de dados. Na Aula 06, você responderá à pergunta que conecta o passado ao presente: o que mudou nas últimas décadas para que ideias e algoritmos antigos passassem a entregar resultados tão superiores hoje?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Por Que Algoritmos Antigos Passaram a Funcionar Melhor Hoje?",
+      "texto": "Conforme as Diretrizes Institucionais da Educação Profissional e Tecnológica (EPT), este guia acompanha três momentos da sua aprendizagem: antes da aula (para ativar o que você já observou sobre computadores antigos e atuais), durante a aula (como roteiro da análise comparativa de 4 serviços digitais) e após a aula (para revisão, resolução do quiz e preparação para a Aula 07)."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Por Que Algoritmos Antigos Passaram a Funcionar Melhor Hoje?",
+      "conteudo": "SITUAÇÃO-PROBLEMA DO MÓDULO 2 Como um computador aprende padrões a partir de dados e por que dados incompletos distorcem decisões? Na Aula 06, damos o primeiro passo técnico para responder a essa questão, investigando como a explosão no volume de dados digitais e o avanço do poder computacional transformaram serviços cotidianos."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Objetivos e Roteiro dos 50 Minutos da Aula 06"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 06",
+      "texto": "Esta aula está vinculada à competência H2-PPC (compreensão conceitual de dados, modelos e aprendizado de máquina — código a ser validado pela Coordenação do Curso Técnico no PPC vigente). Ao final dos 50 minutos, você deverá alcançar três objetivos observáveis:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 06",
+      "texto": "1. Relacionar o aumento de dados digitais e do poder de processamento ao avanço recente da Inteligência Artificial."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 06",
+      "texto": "2. Comparar o desempenho \"antes e depois\" em 4 serviços digitais presentes no cotidiano."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 06",
+      "texto": "3. Explicar por que algoritmos antigos passaram a funcionar melhor hoje sem depender de explicações fantasiosas."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 06",
+      "texto": "A Tabela 1 detalha a organização cronológica dos 50 minutos da Aula 06, reservando a metade do tempo (25 minutos) para a análise comparativa em grupos."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 06",
+      "legenda": "Tabela 1 — Roteiro cronológico da Aula 06 (Total: 50 minutos)",
+      "cabecalho": [
+        "Etapa e Tempo",
+        "Ação do Professor",
+        "Ação dos Estudantes",
+        "Estratégia e Produto"
+      ],
+      "linhas": [
+        [
+          "Etapa 1 (10 min)",
+          "Mostra a evolução de tradutores automáticos e sistemas de reconhecimento de voz.",
+          "Observam o salto de qualidade entre as versões antigas e atuais.",
+          "Problematização com exemplos comparativos."
+        ],
+        [
+          "Etapa 2 (25 min)",
+          "Orienta a comparação \"antes e depois\" em 4 serviços digitais.",
+          "Preenchem a ficha comparativa identificando o papel de dados e hardware.",
+          "Análise comparativa em fichas comparativas."
+        ],
+        [
+          "Etapa 3 (15 min)",
+          "Sistematiza o tripé da evolução: algoritmos + dados + capacidade computacional.",
+          "Validam e ajustam as justificativas registradas nas fichas.",
+          "Sistematização e consolidação da ficha comparativa."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 06",
+      "texto": "Fonte: Elaboração própria, com base no Planejamento Detalhado da Aula 06 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 06",
+      "conteudo": "Descrição Textual Detalhada e Contextualizada da Tabela 1 A Tabela 1 apresenta quatro colunas (Etapa e Tempo, Ação do Professor, Ação dos Estudantes e Estratégia e Produto) e três linhas de dados sem células mescladas. Sua leitura linear evidencia uma progressão pedagógica clara: inicia-se com 10 minutos de problematização a partir de exemplos concretos (tradutores e voz), avança-se para 25 minutos de investigação ativa dos estudantes comparando 4 serviços digitais e conclui-se com 15 minutos de sistematização conceitual do tripé algoritmos + dados + capacidade computacional."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "2. Objetivos e Roteiro dos 50 Minutos da Aula 06",
+      "titulo": "Infográfico 1 — Fluxo dos 50 Minutos da Aula 06 (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "INFOGRÁFICO 1 — ANATOMIA DA AULA 06 EM 50 MINUTOS",
+        "Título: Da Problematização ao Tripé da IA: Roteiro Cronológico da Aula 06 (50 minutos).",
+        "Função Pedagógica: Localizar o estudante na distribuição proporcional do tempo da aula e explicitar o produto esperado em cada etapa.",
+        "Fonte: Elaboração própria, com base no Currículo da Disciplina — Introdução à Inteligência Artificial (v2.0).",
+        "Estrutura Visual Geral: Barra de tempo horizontal contínua dividida em três blocos proporcionais (20%, 50% e 30%), com rótulos numéricos explícitos, setas de transição da esquerda para a direita e paleta de alto contraste (azul-acinzentado, verde institucional e verde-água) para não depender apenas de cor.",
+        "Bloco 1 — Etapa 1 (10 min | 20% da aula): Bloco inicial em azul-acinzentado intitulado \"Salto de Qualidade\". Exibe ícones de texto traduzido e onda sonora, representando tradutores automáticos e reconhecimento de voz. Ação do estudante: observar e comparar.",
+        "Bloco 2 — Etapa 2 (25 min | 50% da aula — maior bloco): Bloco central em verde institucional intitulado \"Análise Comparativa de 4 Serviços\". Mostra quatro pares de cartões marcados como \"Antes × Depois\" convergindo para uma ficha de registro. Ação do estudante: identificar mudanças e explicar o papel de dados e hardware.",
+        "Bloco 3 — Etapa 3 (15 min | 30% da aula): Bloco final em verde-água intitulado \"Sistematização do Tripé\". Exibe um triângulo de sustentação com três vértices rotulados (\"Algoritmos\", \"Dados\" e \"Capacidade Computacional\") ligado ao selo \"Ficha Comparativa Validada\"."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. O Tripé da Evolução: Algoritmos, Dados e Poder Computacional"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. O Tripé da Evolução: Algoritmos, Dados e Poder Computacional",
+      "texto": "Muitas pessoas acreditam que a IA avançou nos últimos anos apenas porque alguém inventou um algoritmo completamente inédito ou um \"código mágico\". Na realidade, conforme a fundamentação conceitual da Aula 06, o avanço recente da Inteligência Artificial deve-se principalmente à combinação de grandes volumes de dados (Big Data) e hardware paralelo (como as Unidades de Processamento Gráfico — GPUs), somados a novos modelos."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. O Tripé da Evolução: Algoritmos, Dados e Poder Computacional",
+      "texto": "Vários princípios matemáticos de redes neurais e aprendizado estatístico já existiam décadas atrás, mas esbarravam nos limites físicos da época: havia poucos dados digitalizados disponíveis para treino e os processadores demoravam semanas ou meses para testar modelos simples. Quando a internet, os celulares e os serviços digitais passaram a gerar volumes massivos de texto, áudio e imagem, e o hardware paralelo permitiu processar milhões de cálculos simultaneamente, esses algoritmos passaram a alcançar um desempenho prático muito superior."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "3. O Tripé da Evolução: Algoritmos, Dados e Poder Computacional",
+      "conteudo": "ERROS FREQUENTES — O Mito do \"Código Mágico\" Equívoco conceitual a evitar: Achar que apenas um \"código mágico\" novo explica toda a evolução da IA, ignorando o papel decisivo dos dados, do hardware paralelo (GPUs) e da energia necessária para treinar e operar os modelos. Como evitar: Sempre que analisar o salto de qualidade de uma ferramenta digital, pergunte quais dados novos passaram a alimentá-la e qual capacidade de processamento tornou o treino viável."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. O Tripé da Evolução: Algoritmos, Dados e Poder Computacional",
+      "titulo": "Infográfico 2 — O Tripé da Evolução Tecnológica da IA (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "INFOGRÁFICO 2 — POR QUE A IA AVANÇOU AGORA? O TRIPÉ DE SUSTENTAÇÃO",
+        "Título: O Tripé da Evolução Tecnológica: Algoritmos + Dados (Big Data) + Poder Computacional (GPUs).",
+        "Função Pedagógica: Sintetizar os três fatores interdependentes que explicam a superação dos \"invernos da IA\" e o salto de desempenho dos sistemas atuais.",
+        "Fonte: Elaboração própria, fundamentada na Aula 06 (Currículo da Disciplina, v2.0).",
+        "Composição Visual: Um diagrama estrutural em formato de plataforma sustentada por três colunas verticais paralelas, indicando que a ausência de qualquer coluna compromete o funcionamento do conjunto.",
+        "Coluna 1 — Algoritmos e Modelos: Representada por um fluxograma simples. Legenda: \"Ideias matemáticas e modelos (alguns já existentes há décadas, outros aperfeiçoados) que definem como o sistema busca padrões\".",
+        "Coluna 2 — Grandes Volumes de Dados (Big Data): Representada por ícones de documentos, áudios e imagens em grande escala. Legenda: \"Milhões de exemplos reais digitalizados que alimentam o aprendizado estatístico em vez de depender apenas de regras manuais\".",
+        "Coluna 3 — Hardware Paralelo (GPUs e Energia): Representada por um chip com múltiplos núcleos trabalhando ao mesmo tempo. Legenda: \"Capacidade computacional capaz de executar bilhões de operações em paralelo em tempo viável\".",
+        "Topo da Plataforma — Resultado: Faixa superior intitulada \"Avanço Recente da IA\", conectada por setas às três colunas, reforçando que a evolução resulta da combinação dos três fatores, e não de um código isolado."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "Exemplo Comentado: Do Tradutor por Regras Rígidas ao Tradutor Contextual"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. O Tripé da Evolução: Algoritmos, Dados e Poder Computacional",
+      "texto": "Um dos exemplos mais claros dessa transformação aparece nos tradutores automáticos e nos sistemas de reconhecimento de voz. Nos anos 2000, tradutores digitais funcionavam principalmente com base em regras gramaticais fixas e dicionários programados manualmente. Quando uma palavra tinha mais de um sentido ou dependia do contexto da frase, a tradução costumava sair literal e desconexa."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. O Tripé da Evolução: Algoritmos, Dados e Poder Computacional",
+      "texto": "Nos sistemas atuais, alimentados por bilhões de frases reais traduzidas e processados em hardware paralelo, o modelo aprende padrões estatísticos de contexto. Ele observa as palavras ao redor para escolher o significado mais provável, produzindo traduções muito mais naturais — embora ainda sujeitas a erros quando faltam dados representativos ou contexto cultural."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. O Tripé da Evolução: Algoritmos, Dados e Poder Computacional",
+      "titulo": "Ilustração 1 — Tradutores dos Anos 2000 × Tradutores Contextuais Atuais (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "ILUSTRAÇÃO 1 — ANTES E DEPOIS NA TRADUÇÃO AUTOMÁTICA",
+        "Título: Evolução na Prática: Tradução Baseada em Regras Rígidas (Anos 2000) versus Tradução Contextual Baseada em Dados (Atual).",
+        "Função Pedagógica: Demonstrar visualmente a mudança de abordagem técnica entre sistemas antigos e atuais, conectando a comparação ao papel dos dados e do poder computacional.",
+        "Fonte: Elaboração própria, com base nos exemplos da Aula 06 (Currículo da Disciplina, v2.0).",
+        "Cenário Esquerdo (Selo \"Antes — Anos 2000: Regras Rígidas\"): Exibe um computador antigo de mesa recebendo uma frase de entrada. Dentro da tela, engrenagens mecânicas e um pequeno livro de regras \"Se-Então\" traduzem palavra por palavra isoladamente, gerando uma saída literal e quebrada com um ícone de alerta de erro de sentido.",
+        "Cenário Direito (Selo \"Depois — Atualidade: Modelo Contextual\"): Exibe um dispositivo atual conectado a uma nuvem de servidores com GPUs e uma grande base de textos bilíngues. Linhas tracejadas ligam todas as palavras da frase entre si para representar a análise de contexto antes de gerar a tradução fluente.",
+        "Acessibilidade (DUA): Quadros separados por linha vertical nítida, com rótulos textuais \"Antes\" e \"Depois\" em destaque e explicação completa em texto, garantindo leitura acessível em impressão preto e branco e por leitores de tela."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Atividade Guiada: Comparação \"Antes e Depois\" em 4 Serviços"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Atividade Guiada: Comparação \"Antes e Depois\" em 4 Serviços",
+      "texto": "Na Etapa 2 da aula (25 minutos), você e seu grupo preencherão uma Ficha Comparativa analisando 4 serviços digitais antes e depois do ganho de dados e de capacidade computacional. A atividade pode ser feita integralmente em folha impressa ou caderno, sem exigir acesso à internet."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Atividade Guiada: Comparação \"Antes e Depois\" em 4 Serviços",
+      "texto": "Procedimentos em grupo: Siga os três passos do procedimento previsto no planejamento curricular:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Atividade Guiada: Comparação \"Antes e Depois\" em 4 Serviços",
+      "texto": "1. Ler pares de exemplos: examinar as descrições do funcionamento antigo (\"antes\") e do funcionamento atual (\"depois\") de cada um dos 4 serviços digitais."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Atividade Guiada: Comparação \"Antes e Depois\" em 4 Serviços",
+      "texto": "2. Identificar a mudança: descrever o que melhorou na qualidade, velocidade ou adaptação da resposta do serviço."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Atividade Guiada: Comparação \"Antes e Depois\" em 4 Serviços",
+      "texto": "3. Explicar o fator: justificar como o aumento de dados digitais, o poder de processamento (hardware paralelo) e os modelos trabalharam juntos para produzir essa evolução."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "4. Atividade Guiada: Comparação \"Antes e Depois\" em 4 Serviços",
+      "legenda": "Tabela 2 — Modelo de Ficha Comparativa: Antes e Depois em 4 Serviços Digitais",
+      "cabecalho": [
+        "Serviço Digital",
+        "Antes (Dados e Hardware Limitados)",
+        "Depois (Big Data e GPUs)",
+        "Fatores que Explicam o Salto"
+      ],
+      "linhas": [
+        [
+          "1. Tradutor automático",
+          "Regras fixas e dicionário literal; erros frequentes em expressões e contextos.",
+          "Tradução contextual baseada em grandes bases de textos bilíngues.",
+          "(Explicar papel de dados, modelos e processamento)"
+        ],
+        [
+          "2. Reconhecimento de voz",
+          "Exigia fala lenta, vocabulário restrito e treinamento individual.",
+          "Reconhece fala natural e sotaques variados em tempo quase real.",
+          "(Explicar papel de dados, modelos e processamento)"
+        ],
+        [
+          "3. Recomendação de vídeos/músicas",
+          "Listas genéricas de mais acessados ou categorias manuais fixas.",
+          "Sugestões personalizadas a partir de padrões de histórico em larga escala.",
+          "(Explicar papel de dados, modelos e processamento)"
+        ],
+        [
+          "4. Filtro de spam / busca digital",
+          "Bloqueio simples por palavras exatas ou correspondência literal de termos.",
+          "Identifica padrões suspeitos e intenção da busca com maior precisão.",
+          "(Explicar papel de dados, modelos e processamento)"
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Atividade Guiada: Comparação \"Antes e Depois\" em 4 Serviços",
+      "texto": "Fonte: Elaboração própria, alinhada à Atividade de Aprendizagem da Aula 06 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "4. Atividade Guiada: Comparação \"Antes e Depois\" em 4 Serviços",
+      "conteudo": "Descrição Textual Detalhada e Contextualizada da Tabela 2 A Tabela 2 possui quatro colunas (Serviço Digital, Antes, Depois e Fatores que Explicam o Salto) e quatro linhas correspondentes aos 4 serviços exigidos na atividade da Aula 06. A estrutura permite comparar horizontalmente cada serviço entre o cenário de escassez de dados/hardware e o cenário atual de Big Data e GPUs, reservando a última coluna para a justificativa técnica elaborada pelo grupo."
+    },
+    {
+      "tipo": "box",
+      "variante": "conexao-interdisciplinar",
+      "rotulo": "CONEXÃO INTERDISCIPLINAR",
+      "secao": "4. Atividade Guiada: Comparação \"Antes e Depois\" em 4 Serviços",
+      "conteudo": "CONEXÃO INTERDISCIPLINAR — História e Matemática História: O avanço dos serviços digitais não ocorreu em um vácuo; ele acompanhou a digitalização massiva da sociedade e a ampliação da infraestrutura computacional desde o final do século XX até hoje. Matemática: O crescimento do volume de dados e da capacidade de processamento ocorre em escala exponencial, multiplicando rapidamente a quantidade de exemplos que um modelo consegue analisar em comparação com os computadores dos anos 1950 a 1990."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "Critérios de Avaliação e Alternativas de Acessibilidade (DUA)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Atividade Guiada: Comparação \"Antes e Depois\" em 4 Serviços",
+      "texto": "Instrumento e evidência: Ficha Analítica / Ficha Comparativa preenchida pelo grupo e validada na Etapa 3."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Atividade Guiada: Comparação \"Antes e Depois\" em 4 Serviços",
+      "texto": "Critério de desempenho: Relacionar a evolução observada à escala de dados e ao poder de processamento, identificando os 3 fatores da evolução tecnológica (algoritmos, dados e capacidade computacional)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Atividade Guiada: Comparação \"Antes e Depois\" em 4 Serviços",
+      "texto": "Intervenção pedagógica: Caso haja dúvida sobre a ordem de grandeza dos dados, o professor apresentará exemplos numéricos simples de escala em linguagem acessível (por exemplo, comparar centenas de frases manuais com bilhões de textos digitais)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Atividade Guiada: Comparação \"Antes e Depois\" em 4 Serviços",
+      "texto": "Alternativa offline e DUA: Leitura e preenchimento manual integral em folha impressa com fonte legível e alto contraste, podendo ser complementado por resposta oral ou esquema no caderno."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Missão Pós-Aula e Preparação para a Aula 07"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Missão Pós-Aula e Preparação para a Aula 07",
+      "texto": "Para conectar a evolução tecnológica estudada hoje ao próximo tema do Módulo 2, o planejamento prevê uma tarefa curta de preparação para a Aula 07 (Semana 04 • Módulo 2) — IA Fraca × IA Forte."
+    },
+    {
+      "tipo": "box",
+      "variante": "missao-pos-aula",
+      "rotulo": "ATIVIDADE DE CONSOLIDAÇÃO",
+      "secao": "5. Missão Pós-Aula e Preparação para a Aula 07",
+      "conteudo": "ATIVIDADE DE CONSOLIDAÇÃO (PRÉ-AULA 07) Sua missão antes da Aula 07: Relembre 1 robô ou inteligência artificial de filme ou série de ficção científica e anote o que ele consegue fazer em comparação com as ferramentas reais de IA que usamos hoje (como tradutores ou reconhecedores de voz). Por que isso importa: Na Aula 07, você aprenderá a distinção rigorosa entre IA Fraca (especializada e real, presente nos serviços atuais) e IA Forte (geral e consciente, ainda hipotética e restrita à ficção)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Autoavaliação e Síntese da Aula 06"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Autoavaliação e Síntese da Aula 06",
+      "texto": "Antes de responder aos exercícios de fixação, verifique se você já domina os pontos essenciais desta aula:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Autoavaliação e Síntese da Aula 06",
+      "texto": "Síntese da Aula 06: O avanço recente da Inteligência Artificial não nasceu de um único código isolado, mas do encontro entre modelos matemáticos, grandes volumes de dados digitais (Big Data) e hardware paralelo (GPUs). Essa combinação permitiu superar os antigos \"invernos da IA\" e transformar tradutores, reconhecedores de voz e sistemas de recomendação em ferramentas contextuais presentes no cotidiano."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "9. Questões de Discussão e Reflexão"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Reflexão",
+      "texto": "Use as cinco questões abertas abaixo para debater com seus colegas e aprofundar sua visão crítica sobre a evolução tecnológica da IA:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Reflexão",
+      "texto": "1. Por que apenas melhorar o código de um algoritmo, sem ter dados representativos e hardware adequado, não basta para resolver problemas complexos do mundo real?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Reflexão",
+      "texto": "2. Entre os quatro serviços comparados na aula (tradutor, reconhecimento de voz, recomendação e filtro/busca), em qual você percebeu o maior salto de qualidade nos últimos anos? Justifique com exemplos."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Reflexão",
+      "texto": "3. Se o aumento do volume de dados digitais impulsiona a IA, quais cuidados éticos e de privacidade passam a ser necessários quando aplicativos coletam cada vez mais informações dos usuários?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Reflexão",
+      "texto": "4. De que forma o consumo de energia e a necessidade de hardware paralelo (GPUs) ajudam a desmistificar a ideia de que a IA funciona \"na nuvem\" sem impacto material?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Reflexão",
+      "texto": "5. Comparando computadores antigos e atuais, o que um estudante do curso Técnico em Informática precisa observar ao avaliar se um projeto realmente exige grande capacidade computacional?"
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Recordação) Quais são os três fatores que compõem o tripé da evolução tecnológica da Inteligência Artificial apresentado na Etapa 3 da Aula 06?"
+    },
+    {
+      "numero": 2,
+      "texto": "(Recordação) O que significa a sigla GPU no contexto da evolução da IA e qual é o seu papel técnico mencionado na fundamentação da aula?"
+    },
+    {
+      "numero": 3,
+      "texto": "(Compreensão) Por que o planejamento da Aula 06 afirma que algoritmos antigos passaram a funcionar melhor hoje?"
+    },
+    {
+      "numero": 4,
+      "texto": "(Análise de equívoco) Qual é o principal equívoco conceitual a evitar na Aula 06 ao explicar o avanço recente da IA?"
+    },
+    {
+      "numero": 5,
+      "texto": "(Comparação) Compare o funcionamento dos tradutores automáticos nos anos 2000 com os tradutores contextuais atuais."
+    },
+    {
+      "numero": 6,
+      "texto": "(Compreensão de roteiro) No roteiro de 50 minutos da Aula 06, qual é a etapa de maior duração e o que os estudantes produzem nela?"
+    },
+    {
+      "numero": 7,
+      "texto": "(Aplicação a cenário) Um aplicativo de transcrição de áudio que antes exigia que o usuário falasse devagar e em silêncio absoluto hoje reconhece fala rápida em ambientes variados. Como o tripé da Aula 06 explica essa mudança?"
+    },
+    {
+      "numero": 8,
+      "texto": "(Integração interdisciplinar) De que maneira a Aula 06 se integra concretamente às disciplinas de História e Matemática?"
+    },
+    {
+      "numero": 9,
+      "texto": "(Acessibilidade / DUA) Como a atividade prática da Aula 06 garante a participação de estudantes em escolas sem acesso à internet ou computadores individuais?"
+    },
+    {
+      "numero": 10,
+      "texto": "(Conexão curricular) Como a Aula 06 se conecta à Aula 05 (Origem da IA) e prepara o terreno para a Aula 07 (IA Fraca × IA Forte)?"
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "Tripé da evolução: O tripé é formado por algoritmos (modelos), dados (grandes volumes digitais / Big Data) e capacidade computacional (hardware paralelo)."
+    },
+    {
+      "numero": 2,
+      "texto": "Papel das GPUs: GPUs são Unidades de Processamento Gráfico que oferecem hardware paralelo capaz de executar muitos cálculos simultaneamente, acelerando o treinamento e o uso de modelos de IA."
+    },
+    {
+      "numero": 3,
+      "texto": "Algoritmos antigos hoje: Muitos conceitos e modelos já existiam há décadas, mas não alcançavam bom desempenho antes porque faltavam grandes volumes de dados digitalizados e capacidade computacional suficiente para treiná-los."
+    },
+    {
+      "numero": 4,
+      "texto": "Equívoco a evitar: Achar que apenas um \"código mágico\" novo explica tudo, ignorando o papel essencial dos dados, do hardware paralelo e da energia necessária para o processamento."
+    },
+    {
+      "numero": 5,
+      "texto": "Tradutores antes × depois: Nos anos 2000, tradutores baseavam-se em regras gramaticais rígidas e dicionários literais; hoje, utilizam modelos contextuais treinados com grandes volumes de dados para escolher o sentido adequado à frase."
+    },
+    {
+      "numero": 6,
+      "texto": "Etapa de maior duração: É a Etapa 2 (25 minutos — Análise comparativa), na qual os estudantes preenchem a Ficha Comparativa analisando o antes e o depois de 4 serviços digitais."
+    },
+    {
+      "numero": 7,
+      "texto": "Reconhecimento de voz: O avanço decorre da combinação de grandes bases de áudios variados (Big Data), processamento paralelo (GPUs) e modelos capazes de aprender padrões de fala em diferentes contextos."
+    },
+    {
+      "numero": 8,
+      "texto": "História e Matemática: Integra-se por meio da análise do crescimento exponencial do volume de dados e da capacidade de processamento ao longo do tempo histórico da computação."
+    },
+    {
+      "numero": 9,
+      "texto": "Contingência offline e DUA: Por meio da leitura e preenchimento manual integral em fichas impressas com fonte legível e alto contraste, sem depender de internet ou computadores individuais."
+    },
+    {
+      "numero": 10,
+      "texto": "Conexão Aulas 05–07: Retoma os \"invernos da IA\" da Aula 05 (explicando como limites de dados e hardware foram superados) e prepara a Aula 07 ao pedir a comparação entre um robô de ficção e as ferramentas reais atuais."
+    }
+  ],
+  "autoavaliacao": [
+    "Tripé da evolução: Consigo citar e explicar os três fatores que impulsionaram a IA recente (algoritmos/modelos, grandes volumes de dados e capacidade computacional com hardware paralelo)?",
+    "Algoritmos antigos hoje: Consigo explicar por que ideias antigas passaram a funcionar melhor hoje sem recorrer ao mito do \"código mágico\"?",
+    "Comparação antes e depois: Consigo comparar o funcionamento antigo e atual de 4 serviços digitais, apontando o papel dos dados e do processamento?",
+    "Preparação para a Aula 07: Já escolhi 1 robô ou IA de filme de ficção para comparar com ferramentas reais na próxima aula?"
+  ],
+  "glossario": [
+    {
+      "termo": "Algoritmo",
+      "definicao": "Sequência finita e organizada de instruções ou passos computacionais para resolver um problema ou identificar padrões."
+    },
+    {
+      "termo": "Big Data",
+      "definicao": "Grandes volumes de dados digitais gerados em alta velocidade e variedade, utilizados para treinar modelos modernos de Inteligência Artificial."
+    },
+    {
+      "termo": "Capacidade computacional (Hardware paralelo / GPUs)",
+      "definicao": "Poder de processamento de computadores e Unidades de Processamento Gráfico (GPUs) capazes de realizar milhões de cálculos simultâneos necessários ao treino de modelos de IA."
+    },
+    {
+      "termo": "Inverno da IA",
+      "definicao": "Período histórico em que o interesse e os investimentos em Inteligência Artificial diminuíram devido a limitações de hardware, escassez de dados e resultados abaixo das expectativas."
+    },
+    {
+      "termo": "Modelo contextual",
+      "definicao": "Sistema treinado com grandes volumes de dados que analisa o contexto ao redor (como palavras vizinhas em uma frase) em vez de aplicar apenas regras fixas isoladas."
+    },
+    {
+      "termo": "Tradutor baseado em regras rígidas",
+      "definicao": "Sistema antigo que traduz textos seguindo apenas instruções gramaticais pré-programadas e dicionários literais, com dificuldade para lidar com ambiguidades."
+    }
+  ],
+  "referencias": [
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Ensino Médio Integrado: Introdução à Inteligência Artificial. Versão 2.0. Coordenação do Curso Técnico, 09/12/2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Coordenação do Curso Técnico, 02/01/2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
+    "PROMPT INSTITUCIONAL — ELABORAÇÃO DO CURRÍCULO DA DISCIPLINA (Introdução à Inteligência Artificial). Documento orientador institucional."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 10,
+    "qtd_respostas": 10,
+    "alertas": []
+  }
+}

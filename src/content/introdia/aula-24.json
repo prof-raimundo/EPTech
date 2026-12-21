@@ -1,0 +1,500 @@
+{
+  "arquivo_origem": "24-guia-estudo-aula.docx",
+  "ordem": 24,
+  "slug": "aula-24",
+  "titulo": "Aula 24: Humano × IA — Contexto, Precisão e Autoria",
+  "modulo": 4,
+  "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Curso / Eixo Tecnológico": "Técnico em Informática — Eixo Informação e Comunicação",
+    "Componente Curricular": "Introdução à Inteligência Artificial (33h 20min • 40 aulas de 50 min)",
+    "Unidade / Aula": "Módulo 4 • Semana 12 • Aula 24 — Humano × IA",
+    "Tema Central": "Comparação entre produção manual e produção assistida por IA quanto a contexto, precisão e autoria",
+    "Conhecimentos Prévios": "Texto com revisão crítica (Aula 22) e Imagem e comando (Aula 23)",
+    "Integração Curricular": "Língua Portuguesa (análise estilística e argumentação comparativa)",
+    "Acessibilidade / DUA": "Alternativa offline integral com rascunho impresso genérico e registro em folha pautada",
+    "Versão / Fechamento Técnico": "v1.0 — 09/12/2026 • Produção: Gemini Notebook (conforme Diretrizes EPT)"
+  },
+  "blocos": [
+    {
+      "tipo": "box",
+      "variante": "conceito-chave",
+      "rotulo": "CONCEITO-CHAVE",
+      "secao": "Introdução",
+      "conteudo": "ORIENTAÇÃO DE ESTUDO: COMO USAR ESTE GUIA ANTES, DURANTE E APÓS A AULA Antes da aula (preparação): Leia a Abertura, a Situação-Problema e os Objetivos para entender por que comparar textos feitos por humanos e textos gerados por IA. Durante a aula (mediação e experimento): Acompanhe o roteiro de 50 minutos, execute a produção manual e a análise da versão assistida por IA em dupla, e preencha a Ficha de Relato Comparativo. Após a aula (revisão e consolidação): Resolva os exercícios graduados, confira o gabarito comentado, faça a autoavaliação e prepare-se para a Aula 25 (Aprendizado de Máquina na prática)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. A produção assistida por IA não supera automaticamente o trabalho humano"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. A produção assistida por IA não supera automaticamente o trabalho humano",
+      "texto": "Em tarefas escolares e profissionais, é comum supor que um texto produzido com apoio de Inteligência Artificial (IA) seja sempre mais completo, rápido ou preciso do que um texto escrito manualmente. Na prática, sistemas generativos trabalham com padrões estatísticos amplos e não conhecem a realidade específica da sua escola, do seu bairro ou da sua turma."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. A produção assistida por IA não supera automaticamente o trabalho humano",
+      "texto": "Nesta aula, você colocará essa suposição à prova por meio de um experimento comparativo direto. A partir de um mesmo tema local, sua dupla produzirá uma versão manual e analisará uma versão gerada por IA, medindo o esforço real de revisão, a precisão dos fatos e o grau de autoria de cada resultado."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. A produção assistida por IA não supera automaticamente o trabalho humano",
+      "conteudo": "SITUAÇÃO-PROBLEMA: O COMUNICADO SOBRE A HORTA E A FEIRA DA ESCOLA Imagine que o grêmio estudantil da EEEP precisa redigir um texto curto explicando um problema específico da escola — por exemplo, o desperdício de água no bebedouro do pátio ou a organização da coleta seletiva na feira técnica da semana que vem. O dilema: Um estudante escreve o texto do zero, citando o nome do bloco, o horário do intervalo e o combinado feito com a coordenação. Outro estudante pede a uma ferramenta de IA generativa um 'texto sobre coleta seletiva na escola'. Qual dos dois textos informa melhor a comunidade escolar e exige menos trabalho de correção antes de ser publicado?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Objetivos de aprendizagem e ponto de partida"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de aprendizagem e ponto de partida",
+      "texto": "Ao concluir a Aula 24, você deverá demonstrar três desempenhos observáveis que conectam técnica, escrita crítica e autonomia intelectual:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de aprendizagem e ponto de partida",
+      "texto": "1. Comparar produção manual e produção assistida por IA em tarefa escolar, observando estrutura, linguagem e aderência ao tema."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de aprendizagem e ponto de partida",
+      "texto": "2. Avaliar precisão, adequação ao contexto local e autoria em ambas as versões produzidas."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de aprendizagem e ponto de partida",
+      "texto": "3. Formular critérios pessoais objetivos para decidir quando usar ou dispensar o apoio de ferramentas de IA."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de aprendizagem e ponto de partida",
+      "texto": "Para aproveitar bem o experimento, retome dois aprendizados das aulas anteriores: na Aula 22 (Texto com revisão crítica), você viu que rascunhos automáticos costumam conter clichês e generalizações que exigem reescrita autoral; na Aula 23 (Imagem e comando), você percebeu como descrições vagas geram saídas imprecisas ou estereotipadas."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Mapa conceitual inicial: relações entre produção humana e IA"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Mapa conceitual inicial: relações entre produção humana e IA",
+      "texto": "Antes de iniciar a comparação prática, observe no quadro abaixo a representação textual do mapa conceitual da aula, que organiza os conceitos centrais e suas conexões lógicas."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Mapa conceitual inicial: relações entre produção humana e IA",
+      "titulo": "MAPA CONCEITUAL 1 (DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA) — EIXOS DE COMPARAÇÃO HUMANO × IA",
+      "detalhes": [
+        "Nó central: TAREFA ESCOLAR OU COMUNITÁRIA COM TEMA LOCAL (ex.: problema concreto da escola ou do bairro).",
+        "Ramo esquerdo — Produção Manual Direta: Parte da vivência real do estudante → incorpora dados locais verificados (nomes, horários, rotina escolar) → apresenta autoria direta e voz própria → exige esforço concentrado na escrita inicial, mas baixa necessidade de correção factual.",
+        "Ramo direito — Produção Assistida por IA: Parte de um comando (prompt) enviado a modelo probabilístico → gera rascunho rápido com base em padrões gerais da língua → desconhece o contexto específico da escola e pode inventar detalhes plausíveis → exige leitura crítica, verificação de fatos e reescrita autoral.",
+        "Nó de convergência — Três Critérios de Decisão: Ambas as vias convergem para a avaliação em três eixos: (1) Contexto Local (o texto reflete a realidade concreta?); (2) Precisão Factual (há erros, invenções ou frases vagas?); (3) Autoria e Esforço de Revisão (corrigir a IA deu menos ou mais trabalho do que escrever do zero?).",
+        "Síntese decisória: Se o tema é altamente local ou autoral e a IA exige longa correção, dispensar a IA e escrever manualmente é a escolha mais eficiente e rigorosa."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Por que o contexto local muda a comparação entre Humano e IA"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "4.1. O limite estrutural da IA diante do contexto real"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Por que o contexto local muda a comparação entre Humano e IA",
+      "texto": "Modelos de linguagem de IA generativa não possuem vivência, presença física nem acesso automático à rotina da sua escola. Quando recebem um pedido sobre um tema local, eles preenchem as lacunas com expressões genéricas que parecem convincentes na forma, mas não correspondem aos fatos reais da comunidade."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Por que o contexto local muda a comparação entre Humano e IA",
+      "texto": "Em temas locais ou autorais, a produção humana direta frequentemente supera saídas genéricas que exigem longa correção. Quanto mais específico for o cenário — como regras internas da EEEP, hábitos da turma ou demandas do bairro —, maior é a vantagem do olhar humano."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "4. Por que o contexto local muda a comparação entre Humano e IA",
+      "conteudo": "ERROS FREQUENTES: A ILUSÃO DA SUPERIORIDADE AUTOMÁTICA Supor que a versão gerada por IA é automaticamente superior à produção manual apenas porque o texto sai rápido, bem pontuado e sem erros ortográficos aparentes. Correção gramatical superficial não garante precisão factual nem adequação ao contexto."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "4.2. Os três eixos da avaliação comparativa"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Por que o contexto local muda a comparação entre Humano e IA",
+      "texto": "Para comparar de maneira objetiva uma produção manual e uma produção assistida por IA, o currículo propõe analisar três dimensões complementares, sintetizadas na tabela a seguir."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "4. Por que o contexto local muda a comparação entre Humano e IA",
+      "legenda": "Tabela 1 — Critérios comparativos entre produção manual e produção assistida por IA",
+      "cabecalho": [
+        "Critério de Análise",
+        "O que observar na Produção Manual",
+        "O que observar na Produção Assistida por IA",
+        "Pergunta-chave para decisão"
+      ],
+      "linhas": [
+        [
+          "1. Contexto local",
+          "Presença de detalhes reais da escola/comunidade vivenciados pelo autor.",
+          "Tendência a generalizações amplas ou invenção de detalhes inexistentes.",
+          "O texto descreve a nossa realidade ou serve para qualquer lugar?"
+        ],
+        [
+          "2. Precisão",
+          "Dados conferidos diretamente pelo estudante em sua observação ou fonte.",
+          "Risco de erros factuais sutis, clichês e afirmações sem comprovação.",
+          "Todas as informações podem ser verificadas na prática?"
+        ],
+        [
+          "3. Autoria e esforço de revisão",
+          "Voz própria desde a primeira linha; revisão focada em clareza e estilo.",
+          "Exige checagem completa e reescrita para não soar artificial ou genérico.",
+          "Quanto tempo foi gasto revisando e corrigindo o rascunho?"
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Por que o contexto local muda a comparação entre Humano e IA",
+      "texto": "Fonte: Elaboração própria, com base no Currículo da Disciplina — Aula 24 (2026)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Por que o contexto local muda a comparação entre Humano e IA",
+      "texto": "O ponto central dessa comparação é perceber que o tempo economizado na geração inicial pode ser perdido — ou até superado — pelo esforço de revisão necessário para corrigir imprecisões da IA."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. Por que o contexto local muda a comparação entre Humano e IA",
+      "titulo": "INFOGRÁFICO 1 (DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA) — BALANÇA DA EFICIÊNCIA: ESCRITA MANUAL × REVISÃO DE IA",
+      "detalhes": [
+        "Título visual do infográfico: Quando vale a pena usar apoio de IA? Comparando tempo de escrita e esforço de revisão.",
+        "Cenário A — Tarefa de Contexto Local ou Autoral (ex.: relato sobre problema da própria escola): Barra de Produção Manual mostra tempo moderado de escrita inicial + revisão rápida (baixo esforço de correção). Barra de Produção com IA mostra geração instantânea em segundos, seguida de uma barra longa de checagem de fatos, remoção de clichês e reescrita quase total do conteúdo.",
+        "Cenário B — Tarefa de Estruturação Geral (ex.: organizar tópicos de estudo de um conceito amplo): Barra de Produção com IA mostra geração rápida de esquema inicial + revisão humana moderada para conferir precisão conceitual e adaptar exemplos.",
+        "Conclusão visual destacada: Em temas locais e autorais, escrever manualmente costuma ser mais direto, fiel à realidade e autoral do que tentar consertar um texto genérico de IA."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "4.3. Classificação dos conhecimentos e conexão interdisciplinar"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Por que o contexto local muda a comparação entre Humano e IA",
+      "texto": "De acordo com as Diretrizes Institucionais da EPT (Seção 8.4), os saberes desta aula organizam-se em níveis de prioridade: o conhecimento essencial é comparar produção manual e assistida quanto a contexto, precisão e autoria; o complementar é compreender por que a IA inventa detalhes locais; e o avançado é formular critérios próprios de governança pessoal sobre quando dispensar ferramentas automáticas."
+    },
+    {
+      "tipo": "box",
+      "variante": "conexao-interdisciplinar",
+      "rotulo": "CONEXÃO INTERDISCIPLINAR",
+      "secao": "4. Por que o contexto local muda a comparação entre Humano e IA",
+      "conteudo": "CONEXÃO INTERDISCIPLINAR — LÍNGUA PORTUGUESA Análise estilística e argumentação comparativa: Ao comparar sua escrita com a saída de uma IA, você analisa escolhas lexicais, clareza, coesão, adequação ao interlocutor (comunidade escolar) e presença de lugares-comuns. Em Língua Portuguesa, argumentar com base em dois textos concretos desenvolve rigor crítico e consciência autoral."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Exemplo comentado: explicando um problema específico da escola"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Exemplo comentado: explicando um problema específico da escola",
+      "texto": "Observe na ilustração descrita abaixo como a diferença entre vivência humana e geração estatística aparece claramente quando o assunto é um problema real do cotidiano escolar."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "5. Exemplo comentado: explicando um problema específico da escola",
+      "titulo": "ILUSTRAÇÃO 1 (DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA) — COMPARAÇÃO LADO A LADO SOBRE UM PROBLEMA DA ESCOLA",
+      "detalhes": [
+        "Cena ilustrada: Duas folhas de caderno posicionadas lado a lado sobre uma bancada escolar, analisadas por dois estudantes com canetas de marcação.",
+        "Folha da esquerda (Produção Manual): Traz o título 'Filas no bebedouro do pátio central'. O texto cita o horário exato do intervalo (9h30 às 9h50), explica que apenas uma das duas torneiras está com pressão adequada e propõe uma escala simples de revezamento por turma durante a semana.",
+        "Folha da direita (Saída Genérica de IA): Traz o título 'A importância da hidratação no ambiente escolar'. O texto elogia a água potável como recurso vital, usa expressões vagas como 'nos dias atuais, as instituições modernas enfrentam desafios hídricos' e sugere 'instalar sensores inteligentes com aplicativos móveis' — sem mencionar o pátio, as torneiras ou o horário do intervalo.",
+        "Destaque visual da ilustração: Setas apontam na folha da IA os trechos marcados como 'vago/genérico' e 'fora da realidade local', enquanto na folha manual apontam 'dado real observado' e 'solução viável'."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Exemplo comentado: explicando um problema específico da escola",
+      "texto": "Analisando o exemplo: na versão manual, o estudante resolveu o pedido em poucas linhas objetivas porque conhece o espaço físico da escola. Na versão da IA, além de o texto não informar nada específico sobre o problema real, seria necessário apagar quase todos os parágrafos e reescrevê-los do zero para torná-lo útil."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Aplicação profissional: quando usar e quando dispensar a IA"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Aplicação profissional: quando usar e quando dispensar a IA",
+      "texto": "Na atuação do Técnico em Informática, saber dispensar uma ferramenta inadequada é tão importante quanto saber operá-la. Documentar um incidente de rede na escola, redigir um aviso para usuários reais ou descrever um fluxo específico de atendimento exige precisão contextual que modelos externos não possuem."
+    },
+    {
+      "tipo": "box",
+      "variante": "dica-profissional",
+      "rotulo": "DICA PROFISSIONAL",
+      "secao": "6. Aplicação profissional: quando usar e quando dispensar a IA",
+      "conteudo": "DICA PROFISSIONAL: CHECKLIST RÁPIDO ANTES DE ABRIR UMA FERRAMENTA DE IA 1. O tema depende de dados locais, internos ou confidenciais? Se sim, produza manualmente (e lembre-se da LGPD: nunca insira dados pessoais de colegas ou da escola em ferramentas externas). 2. Corrigir o rascunho levará mais tempo do que escrever do zero? Se sim, dispense a IA e escreva diretamente. 3. A tarefa exige sua voz própria e avaliação pessoal? Mantenha a autoria integral para não perder clareza e autenticidade."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Roteiro da aula (50 minutos) e atividade prática guiada"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Roteiro da aula (50 minutos) e atividade prática guiada",
+      "texto": "A Aula 24 segue um roteiro cronológico de 50 minutos dividido em três etapas articuladas, priorizando o experimento comparativo em duplas e o debate sobre o papel insubstituível do olhar humano."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "7. Roteiro da aula (50 minutos) e atividade prática guiada",
+      "legenda": "Tabela 2 — Roteiro cronológico da Aula 24 (Total: 50 minutos)",
+      "cabecalho": [
+        "Tempo",
+        "Etapa / Ação do Professor",
+        "Ação dos Estudantes",
+        "Estratégia e Recurso",
+        "Resultado Esperado"
+      ],
+      "linhas": [
+        [
+          "8 min",
+          "Apresenta tarefa curta sobre contexto local da escola/comunidade.",
+          "Organizam duplas e compreendem o tema local.",
+          "Orientação • Tema local definido.",
+          "Duplas organizadas e focadas no problema local."
+        ],
+        [
+          "27 min",
+          "Orienta produção manual e versão assistida (com revisão).",
+          "Executam ambas as versões e comparam resultados.",
+          "Experimento • Folhas de comparação.",
+          "Duas versões produzidas e comparadas."
+        ],
+        [
+          "15 min",
+          "Conduz debate sobre onde o olhar humano foi insubstituível.",
+          "Redigem o relato comparativo individual ou em dupla.",
+          "Sistematização • Ficha de relato.",
+          "Relato comparativo argumentado."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Roteiro da aula (50 minutos) e atividade prática guiada",
+      "texto": "Fonte: Currículo da Disciplina — Introdução à Inteligência Artificial (2026), Planejamento Detalhado da Aula 24."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "7.1. Procedimentos da atividade prática em dupla"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Roteiro da aula (50 minutos) e atividade prática guiada",
+      "texto": "Objetivo da atividade: criar dois textos curtos sobre um mesmo tema local da escola ou comunidade e comparar precisão, adequação ao contexto e esforço de revisão."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Roteiro da aula (50 minutos) e atividade prática guiada",
+      "texto": "Passo 1 — Escolha com sua dupla um tema concreto da escola ou do bairro (ex.: organização da fila do lanche, descarte de lixo eletrônico no laboratório ou conservação das carteiras) e produza manualmente um texto curto de 6 a 10 linhas."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Roteiro da aula (50 minutos) e atividade prática guiada",
+      "texto": "Passo 2 — Analise e revise uma versão gerada por IA sobre o mesmo tema (sem inserir dados pessoais na ferramenta) ou utilize o rascunho impresso genérico fornecido pelo professor."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Roteiro da aula (50 minutos) e atividade prática guiada",
+      "texto": "Passo 3 — Compare as duas versões na ficha abaixo, avaliando contexto local, precisão factual, presença de clichês e tempo/esforço necessários para deixar o texto publicável."
+    },
+    {
+      "tipo": "box",
+      "variante": "acessibilidade-dua",
+      "rotulo": "ACESSIBILIDADE E ALTERNATIVA OFFLINE (DUA)",
+      "secao": "7. Roteiro da aula (50 minutos) e atividade prática guiada",
+      "conteudo": "ALTERNATIVA OFFLINE E DESENHO UNIVERSAL PARA A APRENDIZAGEM (DUA) Sem internet ou computadores: Realize a comparação entre o seu texto próprio (manuscrito no caderno) e um rascunho impresso genérico distribuído em sala, marcando diferenças com sublinhado ou símbolos (+ para dado real, ? para trecho vago), sem depender exclusivamente de cores. Acessibilidade na entrega: O relato comparativo pode ser entregue em texto corrido curto, em tabela comparativa preenchida ou por síntese oral orientada junto ao professor."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "7. Roteiro da aula (50 minutos) e atividade prática guiada",
+      "legenda": "Quadro 2 — Ficha para o Relato Comparativo (Evidência de Aprendizagem)",
+      "cabecalho": [
+        "Dimensão Avaliada",
+        "Versão Manual da Dupla",
+        "Versão Assistida por IA (após análise/revisão)"
+      ],
+      "linhas": [
+        [
+          "1. Contexto local",
+          "Quais detalhes reais da escola/comunidade aparecem? ________________________________________",
+          "O texto citou detalhes reais ou ficou genérico? ________________________________________"
+        ],
+        [
+          "2. Precisão factual",
+          "Há algum dado que precisou ser conferido? ________________________________________",
+          "Houve erros, invenções ou clichês? ________________________________________"
+        ],
+        [
+          "3. Esforço de revisão e autoria",
+          "Quanto tempo levou para escrever e revisar? ________________________________________",
+          "Quanto trabalho deu para corrigir e reescrever? ________________________________________"
+        ],
+        [
+          "4. Critério pessoal de decisão",
+          "Para este tipo de tarefa, vale mais a pena escrever manualmente ou usar apoio de IA? Justifique com base nas duas versões: ____________________________________________________________________________________",
+          "(Preencher na coluna ao lado / síntese única abaixo)"
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Roteiro da aula (50 minutos) e atividade prática guiada",
+      "texto": "Fonte: Elaboração própria, alinhada aos critérios de avaliação da Aula 24."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "9. Autoavaliação, síntese visual e próximo passo"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Autoavaliação, síntese visual e próximo passo",
+      "texto": "Fonte: Elaboração própria, alinhada à Seção 21.1 das Diretrizes Institucionais EPT."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "9. Autoavaliação, síntese visual e próximo passo",
+      "titulo": "SÍNTESE VISUAL (DESCRIÇÃO TEXTUAL DETALHADA) — O QUE LEVAR DA AULA 24",
+      "detalhes": [
+        "Bloco 1 — Fato central: Rapidez na geração não equivale à qualidade nem à verdade.",
+        "Bloco 2 — Vantagem humana: Vivência real, contexto local, responsabilidade ética e autoria pertencem exclusivamente ao estudante.",
+        "Bloco 3 — Regra de ouro: Se a IA não conhece seu contexto e exige longa correção, a escrita manual direta é mais precisa, autoral e eficiente."
+      ]
+    },
+    {
+      "tipo": "box",
+      "variante": "missao-pos-aula",
+      "rotulo": "ATIVIDADE DE CONSOLIDAÇÃO",
+      "secao": "9. Autoavaliação, síntese visual e próximo passo",
+      "conteudo": "PÓS-AULA E PREPARAÇÃO PARA A AULA 25 — AM NA PRÁTICA Para a próxima aula (Aula 25 — Semana 13 • Módulo 4), relembre o ciclo de Aprendizado de Máquina (AM) estudado no Módulo 2 (dados → padrão → modelo → avaliação) e o papel dos rótulos no aprendizado supervisionado (Aula 11), pois você observará um classificador visual simples em funcionamento."
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Tipo A — Fixação) Cite os três critérios principais utilizados nesta aula para comparar uma produção textual manual e uma produção assistida por IA."
+    },
+    {
+      "numero": 2,
+      "texto": "(Tipo B — Compreensão) Explique com suas palavras por que ferramentas de IA generativa costumam falhar ou inventar detalhes quando solicitadas a escrever sobre um problema específico da sua escola."
+    },
+    {
+      "numero": 3,
+      "texto": "(Tipo C — Aplicação) Leia o trecho fictício gerado por uma IA para um aviso escolar: 'Prezada comunidade, convidamos todos a refletir sobre a sustentabilidade global em nosso campus moderno'. Reescreva-o em 2 linhas adequando-o ao contexto real de uma EEEP."
+    },
+    {
+      "numero": 4,
+      "texto": "(Tipo D — Análise) Um estudante gastou 1 minuto para gerar um texto na IA e 25 minutos corrigindo erros factuais e reescrevendo frases vagas, enquanto seu colega gastou 12 minutos escrevendo o mesmo aviso manualmente. O que esse caso revela sobre produtividade e esforço de revisão?"
+    },
+    {
+      "numero": 5,
+      "texto": "(Tipo E — Projeto) Pensando no Projeto Integrador Social do Módulo 4, defina duas regras práticas para sua equipe decidir quando usar apoio de IA e quando dispensá-lo na produção do protótipo ou guia educativo."
+    },
+    {
+      "numero": 6,
+      "texto": "(Tipo F — Integração Interdisciplinar) Sob a perspectiva da Língua Portuguesa, por que a escolha de palavras concretas e a adequação ao interlocutor tornam um texto humano mais eficaz do que um rascunho automático cheio de clichês?"
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "Os três critérios são: adequação ao contexto local, precisão (ausência de erros ou invenções) e autoria/esforço de revisão."
+    },
+    {
+      "numero": 2,
+      "texto": "Porque a IA opera por padrões estatísticos de textos gerais e não conhece a realidade física, as regras, os horários nem os acontecimentos específicos da escola, tendendo a preencher lacunas com frases vagas ou informações inventadas."
+    },
+    {
+      "numero": 3,
+      "texto": "Exemplo esperado: 'Estudantes do Técnico em Informática: nesta sexta-feira, no intervalo das 9h30, faremos a triagem dos materiais recicláveis no pátio central. Traga garrafas limpas para o ponto de coleta.'"
+    },
+    {
+      "numero": 4,
+      "texto": "Revela que gerar rápido não significa trabalhar melhor: quando o tema exige contexto local, o esforço de revisão e correção pode superar o tempo da escrita manual direta."
+    },
+    {
+      "numero": 5,
+      "texto": "Exemplos de regras: (a) dispensar IA para descrever o problema real da escola ou comunidade; (b) nunca inserir dados pessoais de estudantes ou moradores; (c) revisar e reescrever 100% de qualquer rascunho usado como apoio."
+    },
+    {
+      "numero": 6,
+      "texto": "Porque a eficácia comunicativa depende de clareza, pertinência ao público-alvo e sentido concreto — elementos que exigem leitura crítica da situação comunicativa, algo ausente em modelos estatísticos."
+    }
+  ],
+  "autoavaliacao": [
+    "Comparar um texto manual e um texto de IA analisando contexto, precisão e autoria.",
+    "Identificar quando a IA desconhece o contexto local e inventa detalhes vagos.",
+    "Avaliar se o esforço de revisão compensa ou se é melhor escrever manualmente.",
+    "Formular critérios pessoais éticos e práticos para usar ou dispensar a IA."
+  ],
+  "glossario": [
+    {
+      "termo": "Autoria",
+      "definicao": "Responsabilidade intelectual e criativa de quem concebe, verifica, escreve e assina um texto ou projeto."
+    },
+    {
+      "termo": "Contexto local",
+      "definicao": "Conjunto de condições reais, espaços, pessoas, regras e rotinas específicas de uma escola ou comunidade."
+    },
+    {
+      "termo": "Esforço de revisão",
+      "definicao": "Tempo e trabalho necessários para checar fatos, corrigir imprecisões, remover clichês e adaptar um rascunho ao público."
+    },
+    {
+      "termo": "IA Generativa",
+      "definicao": "Sistema de IA capaz de gerar rascunhos de texto ou imagem a partir de padrões estatísticos aprendidos em grandes bases de dados."
+    },
+    {
+      "termo": "Precisão factual",
+      "definicao": "Correspondência exata entre as afirmações de um texto e os fatos verificáveis na realidade ou em fontes confiáveis."
+    }
+  ],
+  "referencias": [
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Ensino Médio Integrado: Introdução à Inteligência Artificial (v2.0). Ceará, 2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado (v1.0). Ceará, 2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
+    "RUSSELL, Stuart; NORVIG, Peter. Inteligência Artificial. 4. ed. Rio de Janeiro: LTC/Elsevier, 2022.",
+    "SANTAELLA, Lucia. A inteligência artificial e o humano. São Paulo: Paulus, 2018."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 6,
+    "qtd_respostas": 6,
+    "alertas": []
+  }
+}

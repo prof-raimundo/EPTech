@@ -1,0 +1,567 @@
+{
+  "arquivo_origem": "21-guia-estudo-aula.docx",
+  "ordem": 21,
+  "slug": "aula-21",
+  "titulo": "Aula 21: Ferramentas Gratuitas",
+  "modulo": 4,
+  "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Curso / Eixo Tecnológico": "Técnico em Informática (Ensino Médio Integrado à EPT — 2ª Série/Ano) • Informação e Comunicação",
+    "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da trilha de IA)",
+    "Localização no Plano": "Módulo 4 (Experimentação Crítica e Projeto Integrador Social) • Semana 11 • Aula 21 de 40",
+    "Duração e Competência": "50 minutos • H4-PPC (experimentação crítica, comunicação autoral, testes de AM e projeto integrador — validar código no PPC vigente)",
+    "Conhecimentos Prévios": "Fundamentos de IA, funcionamento intuitivo de AM e ética/privacidade/LGPD (Módulos 1 a 3)",
+    "Fechamento Técnico": "09/12/2026 (ferramentas gratuitas e alternativas offline verificadas na versão v2.0 do Currículo)"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Abertura e Boas-Vindas: Iniciando o Módulo 4 com Autonomia e Critério"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura e Boas-Vindas: Iniciando o Módulo 4 com Autonomia e Critério",
+      "texto": "Com a Aula 21 — Ferramentas gratuitas, você inaugura o Módulo 4: Experimentação Crítica e Projeto Integrador Social (Semanas 11 a 20, Aulas 21 a 40). Depois de construir bases conceituais (Módulo 1), entender como modelos aprendem a partir de dados (Módulo 2) e analisar ética, viés, LGPD e mundo do trabalho (Módulo 3), chegou o momento de colocar a mão na massa com rigor."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura e Boas-Vindas: Iniciando o Módulo 4 com Autonomia e Critério",
+      "texto": "Este guia apoia sua aprendizagem em três momentos complementares previstos nas Diretrizes Institucionais EPT: antes da aula (preparando os critérios que você observará nas plataformas), durante a aula (na exploração comparativa e no preenchimento da lista comentada) e após a aula (na escolha do tema escolar para a Aula 22 e na revisão pelo quiz)."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Abertura e Boas-Vindas: Iniciando o Módulo 4 com Autonomia e Critério",
+      "conteudo": "SITUAÇÃO-PROBLEMA DO MÓDULO 4 Como utilizar ferramentas acessíveis de Inteligência Artificial (IA) com revisão humana e rigor ético para propor uma solução útil à escola ou à comunidade? Na Aula 21, o primeiro passo para responder a essa pergunta é aprender a avaliar o que uma ferramenta gratuita faz, que tipo de dado ela recebe, quais são seus limites e que cuidados de privacidade ela exige antes de qualquer teste."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "Objetivos de Aprendizagem da Aula 21"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura e Boas-Vindas: Iniciando o Módulo 4 com Autonomia e Critério",
+      "texto": "1. Comparar finalidade, tipo de entrada e limites de três ferramentas gratuitas de Inteligência Artificial."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura e Boas-Vindas: Iniciando o Módulo 4 com Autonomia e Critério",
+      "texto": "2. Verificar requisitos de conta, privacidade e alternativas acessíveis (incluindo opções sem internet para escolas e estudantes com acesso limitado)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura e Boas-Vindas: Iniciando o Módulo 4 com Autonomia e Critério",
+      "texto": "3. Registrar recomendações de uso responsável em uma lista comentada fundamentada nos princípios da Lei Geral de Proteção de Dados Pessoais (LGPD)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Roteiro dos 50 Minutos e Lugar da Aula 21 no Módulo 4"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Roteiro dos 50 Minutos e Lugar da Aula 21 no Módulo 4",
+      "texto": "A Aula 21 reserva metade exata do tempo (25 minutos) para a experimentação ou análise técnica das três ferramentas gratuitas, equilibrando orientação inicial e sistematização coletiva dos riscos. A Tabela 1 detalha a sequência das três etapas."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "2. Roteiro dos 50 Minutos e Lugar da Aula 21 no Módulo 4",
+      "legenda": "Tabela 1 — Roteiro cronológico da Aula 21 (Total: 50 minutos)",
+      "cabecalho": [
+        "Etapa e Tempo",
+        "O que o Professor Faz",
+        "O que Você e os Colegas Fazem",
+        "Estratégia e Produto Esperado"
+      ],
+      "linhas": [
+        [
+          "Etapa 1 (10 min)",
+          "Apresenta os critérios de avaliação de ferramentas gratuitas (finalidade, entrada, limite e privacidade).",
+          "Anotam os critérios no caderno ou na ficha comparativa.",
+          "Orientação inicial • Tabela de critérios."
+        ],
+        [
+          "Etapa 2 (25 min)",
+          "Orienta a exploração ou análise de 3 ferramentas gratuitas (no navegador ou por fichas impressas).",
+          "Testam com dados fictícios/públicos ou analisam fichas técnicas em grupo.",
+          "Experimentação comparativa • Registros das 3 ferramentas."
+        ],
+        [
+          "Etapa 3 (15 min)",
+          "Sistematiza riscos de uso sem conta institucional e destaca alternativas acessíveis e offline.",
+          "Finalizam e validam a lista comentada com recomendações de uso responsável.",
+          "Sistematização • Lista comentada."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Roteiro dos 50 Minutos e Lugar da Aula 21 no Módulo 4",
+      "texto": "Fonte: Elaboração própria, com base no Planejamento Detalhado da Aula 21 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "2. Roteiro dos 50 Minutos e Lugar da Aula 21 no Módulo 4",
+      "conteudo": "Descrição Textual Detalhada e Contextualizada da Tabela 1 A Tabela 1 organiza-se em quatro colunas (Etapa e Tempo, Ação do Professor, Ação dos Estudantes e Estratégia/Produto Esperado) e três linhas que somam exatamente 50 minutos. A distribuição temporal evidencia o foco prático da aula: 10 minutos para estabelecer os critérios de análise, 25 minutos (50% da aula) para a experimentação comparativa e 15 minutos para consolidar os cuidados de privacidade e alternativas offline na Lista Comentada."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "2. Roteiro dos 50 Minutos e Lugar da Aula 21 no Módulo 4",
+      "titulo": "Infográfico 1 — Fluxo dos 50 Minutos e Caminho do Módulo 4 (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: Da Análise de Ferramentas Gratuitas ao Projeto Integrador Social Função Pedagógica: Situar a Aula 21 como porta de entrada do Módulo 4 e visualizar a proporção de tempo dedicada à experimentação segura. Fonte: Elaboração própria, com base no Currículo da Disciplina (v2.0) e no Anexo K.10 das Diretrizes Institucionais EPT (v1.0)."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Roteiro dos 50 Minutos e Lugar da Aula 21 no Módulo 4",
+      "texto": "Barra superior (Anatomia dos 50 minutos): Três blocos horizontais proporcionais em azul-acinzentado (10 min — 20%: Critérios de avaliação), verde institucional (25 min — 50%: Exploração/Fichas de 3 ferramentas) e verde-água (15 min — 30%: Riscos, conta institucional e Lista Comentada)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Roteiro dos 50 Minutos e Lugar da Aula 21 no Módulo 4",
+      "texto": "Trilha inferior (Posição no Módulo 4 — 20 aulas): Um marcador laranja \"Você está aqui\" destaca a Aula 21 no início da Fase 1 — Experimentação Crítica (Semanas 11 a 14, Aulas 21 a 28: ferramentas gratuitas, revisão de texto, imagem e treino/teste de Aprendizado de Máquina), que antecede a Fase 2 — Projeto Integrador Social (Semanas 15 a 20, Aulas 29 a 40)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Roteiro dos 50 Minutos e Lugar da Aula 21 no Módulo 4",
+      "texto": "Acessibilidade (DUA): Cada bloco exibe rótulos numéricos (minutos e percentuais) e ícones descritos por texto (lupa para critérios, engrenagem para análise, escudo para privacidade), garantindo leitura clara sem depender exclusivamente de cores."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Gratuito Não Significa Sem Limites nem Sem Cuidados"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Gratuito Não Significa Sem Limites nem Sem Cuidados",
+      "texto": "Na educação pública profissional e tecnológica, não se deve condicionar a aprendizagem à assinatura de serviços pagos nem à criação obrigatória de contas pessoais por estudantes menores de idade em plataformas comerciais. Por isso, o currículo prioriza ferramentas gratuitas, acessíveis e sempre acompanhadas de alternativas offline equivalentes."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Gratuito Não Significa Sem Limites nem Sem Cuidados",
+      "texto": "Ao mesmo tempo, \"gratuito\" não significa neutro ou livre de riscos. Toda ferramenta gratuita de IA possui limites técnicos (como quantidade de mensagens, resolução de imagem, dependência de conexão ou erros factuais) e regras de tratamento de dados — o que você digita ou envia pode ser armazenado, usado para treinar modelos ou exposto se não houver conta institucional protegida."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "Os 4 Critérios de Avaliação na Prática"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Gratuito Não Significa Sem Limites nem Sem Cuidados",
+      "texto": "1. Finalidade: Para que tarefa específica o sistema foi projetado? (Ex.: gerar e revisar rascunhos de texto, criar ou editar imagens educativas, classificar imagens/sons em categorias)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Gratuito Não Significa Sem Limites nem Sem Cuidados",
+      "texto": "2. Tipo de entrada (input): O que você precisa fornecer para que a ferramenta funcione? (Texto/prompt, imagem de referência, exemplos rotulados por câmera ou arquivo)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Gratuito Não Significa Sem Limites nem Sem Cuidados",
+      "texto": "3. Limites técnicos e de acesso: Qual é o teto da versão gratuita, se exige cadastro/conta, se precisa de internet contínua e quais erros costuma cometer (generalizações, alucinações, estereótipos visuais ou baixa confiança em fundos novos)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Gratuito Não Significa Sem Limites nem Sem Cuidados",
+      "texto": "4. Privacidade e cuidado ético: Quais dados nunca devem ser inseridos? Conforme a Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018), dados pessoais e sensíveis (nome completo, CPF, endereço, notas escolares reais, fotos de colegas sem autorização) são proibidos nos testes."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "3. Gratuito Não Significa Sem Limites nem Sem Cuidados",
+      "legenda": "Tabela 2 — Comparação das 3 categorias de ferramentas gratuitas previstas no Currículo (Fechamento técnico: 09/12/2026)",
+      "cabecalho": [
+        "Categoria",
+        "Exemplos Gratuitos no Currículo",
+        "Entrada Principal e Finalidade",
+        "Limites e Cuidados Éticos",
+        "Alternativa Offline (DUA)"
+      ],
+      "linhas": [
+        [
+          "Assistente de texto e apoio",
+          "ChatGPT, Gemini, Copilot",
+          "Entrada: comando em texto (prompt). Finalidade: rascunhos, revisão crítica e comparação autoral.",
+          "Pode gerar clichês e erros factuais (alucinações); exige revisão humana. Nunca inserir dados pessoais ou documentos restritos.",
+          "Roteiro impresso de comparação e revisão de rascunhos."
+        ],
+        [
+          "Ferramenta de imagem e diagramação",
+          "Canva IA, Firefly, Leonardo.ai",
+          "Entrada: descrição textual detalhada. Finalidade: ilustrações educativas e refinamento visual.",
+          "Limites diários de geração na versão gratuita; risco de estereótipos visuais e erros de detalhe. Verificar direitos e créditos.",
+          "Esboço em papel quadriculado ou editor local."
+        ],
+        [
+          "Classificador visual de Aprendizado de Máquina (AM)",
+          "Teachable Machine",
+          "Entrada: exemplos rotulados (imagens/webcam). Finalidade: treinar e testar classes simples com entradas inéditas.",
+          "Exige exemplos variados e balanceados; confiança alta não garante acerto se o fundo ou ângulo mudar.",
+          "Cartões rotulados e matriz manual de acertos no caderno."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Gratuito Não Significa Sem Limites nem Sem Cuidados",
+      "texto": "Fonte: Elaboração própria, com base no Quadro 10 e na Aula 21 do Currículo da Disciplina (v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "3. Gratuito Não Significa Sem Limites nem Sem Cuidados",
+      "conteudo": "Descrição Textual Detalhada e Contextualizada da Tabela 2 A Tabela 2 organiza-se em cinco colunas (Categoria, Exemplos Gratuitos no Currículo, Entrada Principal e Finalidade, Limites e Cuidados Éticos, e Alternativa Offline) e três linhas correspondentes às três famílias de ferramentas comparadas na Aula 21. O elemento central que a tabela evidencia é que nenhuma ferramenta depende de pagamento e todas possuem uma contrapartida desplugada equivalente, garantindo que a aprendizagem dos conceitos de revisão autoral, aderência visual e treino/teste de AM ocorra mesmo sem internet ou conta pessoal."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "3. Gratuito Não Significa Sem Limites nem Sem Cuidados",
+      "conteudo": "ERROS FREQUENTES — Inserir Dados Pessoais Reais para Testar Ferramentas Um equívoco comum ao testar assistentes gratuitos é colar informações reais — como nome completo de colegas, CPF, telefone, diagnósticos médicos ou listas de notas da turma — apenas para \"ver o sistema funcionando\". Isso viola a privacidade e os princípios da LGPD. Em sala e no Projeto Integrador, use exclusivamente dados fictícios, públicos ou anonimizados."
+    },
+    {
+      "tipo": "box",
+      "variante": "dica-profissional",
+      "rotulo": "DICA PROFISSIONAL",
+      "secao": "3. Gratuito Não Significa Sem Limites nem Sem Cuidados",
+      "conteudo": "DICA PROFISSIONAL — Como Testar Quando Não Há Conta Institucional Como futuro Técnico em Informática, antes de usar uma ferramenta gratuita em ambiente escolar ou profissional, verifique se existe acesso sem login ou conta institucional autorizada pela escola. Caso uma plataforma exija cadastro pessoal de menor de idade ou coleta excessiva de permissões, recorra imediatamente às fichas técnicas impressas ou às alternativas offline previstas no plano da aula."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Gratuito Não Significa Sem Limites nem Sem Cuidados",
+      "titulo": "Ilustração 1 — Uso Responsável × Uso Descuidado de Ferramentas Gratuitas (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: Checklist de Segurança Antes do Primeiro Clique Função Pedagógica: Contrastar visualmente práticas inseguras de teste em ferramentas gratuitas com o procedimento técnico responsável previsto no Módulo 4. Fonte: Elaboração própria, alinhada à Aula 21 (Currículo, v2.0) e à Seção 31.6 das Diretrizes EPT (v1.0).",
+        "Composição em cena dupla (lado a lado): Quadro dividido verticalmente ao centro com os rótulos explícitos \"Prática Insegura (Evitar)\" à esquerda e \"Prática Responsável (Adotar)\" à direita."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Gratuito Não Significa Sem Limites nem Sem Cuidados",
+      "texto": "Metade esquerda (Prática Insegura — selo de alerta): Mostra uma tela de navegador aberta em um assistente gratuito onde um usuário digita uma lista com nomes reais, telefones e notas escolares, sem ler os limites da conta gratuita e aceitando o resultado sem revisão."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Gratuito Não Significa Sem Limites nem Sem Cuidados",
+      "texto": "Metade direita (Prática Responsável — selo de verificação): Mostra dois estudantes em bancada de laboratório com um navegador usando dados fictícios (ex.: \"Estudante A, Projeto Reciclagem\") ao lado de uma folha impressa com a Tabela Comparativa preenchida (Finalidade, Entrada, Limites, Privacidade) e um marcador indicando \"Alternativa offline pronta\"."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Gratuito Não Significa Sem Limites nem Sem Cuidados",
+      "texto": "Acessibilidade (DUA): Contornos nítidos, alto contraste e rótulos textuais dentro de cada quadro permitem compreensão total em impressão em preto e branco ou por leitores de tela."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Mão na Massa: Análise Comparativa e Lista Comentada"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Análise Comparativa e Lista Comentada",
+      "texto": "Na Etapa 2 (25 minutos) e na Etapa 3 (15 minutos), você e seu grupo analisarão 3 ferramentas gratuitas de IA — uma de texto, uma de imagem e um classificador visual — para produzir uma Lista Comentada comparando finalidade, tipo de entrada, limites e cuidados éticos."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "Procedimentos da Atividade"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Análise Comparativa e Lista Comentada",
+      "texto": "1. Testar ou ler a ficha técnica: Em grupos, acessem as ferramentas indicadas pelo professor usando dados fictícios (ou analisem as fichas técnicas impressas equivalentes). Identifiquem a finalidade principal e o tipo de entrada exigido."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Análise Comparativa e Lista Comentada",
+      "texto": "2. Anotar limites e requisitos de conta: Registrem pelo menos um limite técnico ou de acesso por ferramenta (ex.: limite de uso diário, necessidade de conta, dependência de internet, risco de erro factual ou estereótipo)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Análise Comparativa e Lista Comentada",
+      "texto": "3. Redigir comentário responsável: Escrevam recomendações claras de uso seguro e ético para cada ferramenta, indicando o que nunca deve ser inserido e qual é a alternativa offline correspondente."
+    },
+    {
+      "tipo": "box",
+      "variante": "conexao-interdisciplinar",
+      "rotulo": "CONEXÃO INTERDISCIPLINAR",
+      "secao": "4. Mão na Massa: Análise Comparativa e Lista Comentada",
+      "conteudo": "CONEXÃO INTERDISCIPLINAR — Língua Portuguesa Esta atividade integra-se diretamente à Língua Portuguesa por meio da síntese comparativa de funcionalidades: você precisa ler especificações técnicas, selecionar informações essenciais e redigir comentários curtos, objetivos e precisos para orientar outros estudantes."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "4. Mão na Massa: Análise Comparativa e Lista Comentada",
+      "legenda": "Tabela 3 — Modelo de Ficha Comparativa para a Lista Comentada (Aula 21)",
+      "cabecalho": [
+        "Ferramenta Analisada",
+        "Finalidade Principal",
+        "Tipo de Entrada",
+        "Limite Identificado (Mín. 1)",
+        "Cuidado Ético / Privacidade e Comentário"
+      ],
+      "linhas": [
+        [
+          "1. Assistente de texto (Ex.: Gemini / ChatGPT / Copilot)",
+          "(Para que serve no apoio escolar?)",
+          "(Texto, pergunta, rascunho...)",
+          "(Ex.: pode inventar fatos; limite de mensagens)",
+          "(Não inserir dados pessoais; revisar tudo antes de usar)"
+        ],
+        [
+          "2. Ferramenta de imagem (Ex.: Canva IA / Firefly / Leonardo.ai)",
+          "(Para que serve em materiais educativos?)",
+          "(Descrição textual / prompt...)",
+          "(Ex.: créditos gratuitos limitados; estereótipos)",
+          "(Evitar retratar pessoas reais; checar adequação visual)"
+        ],
+        [
+          "3. Classificador visual (Ex.: Teachable Machine)",
+          "(Para que serve em experimentos de AM?)",
+          "(Fotos/exemplos rotulados...)",
+          "(Ex.: erra se o fundo ou ângulo mudar)",
+          "(Variar exemplos; não gravar rostos sem consentimento)"
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Análise Comparativa e Lista Comentada",
+      "texto": "Fonte: Elaboração própria, alinhada à Atividade de Aprendizagem da Aula 21 (Currículo, v2.0)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "Avaliação e Alternativas de Acessibilidade (DUA)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Análise Comparativa e Lista Comentada",
+      "texto": "A avaliação desta aula tem caráter formativo. O instrumento utilizado é a Ficha Comparativa, e a evidência esperada é a Lista Comentada concluída pelo grupo. Você atinge o critério de desempenho esperado ao comparar finalidade, entrada, limites e privacidade com precisão e identificar ao menos 1 limite claro por ferramenta."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mão na Massa: Análise Comparativa e Lista Comentada",
+      "texto": "Alternativa offline e Desenho Universal para a Aprendizagem (DUA): Em escolas sem conexão com a internet ou sem computadores individuais, a atividade é integralmente realizada com fichas técnicas impressas das três ferramentas, contendo exemplos de tela e especificações. O registro pode ser feito em texto curto, tópicos estruturados no caderno ou exposição oral, sem depender exclusivamente de cores."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Missão Pós-Aula e Preparação para a Aula 22"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Missão Pós-Aula e Preparação para a Aula 22",
+      "texto": "Sua tarefa de consolidação antes da próxima aula é simples e prática: escolha e traga 1 tema escolar (por exemplo, um assunto de Informática, Biologia, História ou cidadania digital que você esteja estudando neste bimestre) para testar a produção e a revisão crítica de texto na Aula 22."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Missão Pós-Aula e Preparação para a Aula 22",
+      "texto": "Na Aula 22 (Semana 11 • Módulo 4) — Texto com revisão crítica, você usará esse tema para identificar generalizações, clichês e erros factuais em um rascunho automático e reescrever o texto com autoria e precisão."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Autoavaliação e Síntese da Aula 21"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Autoavaliação e Síntese da Aula 21",
+      "texto": "Conforme a Seção 21.1 das Diretrizes Institucionais EPT, verifique se você já consegue responder \"sim\" a cada ponto abaixo antes de resolver o quiz:"
+    },
+    {
+      "tipo": "box",
+      "variante": "sintese",
+      "rotulo": "SÍNTESE DA AULA",
+      "secao": "6. Autoavaliação e Síntese da Aula 21",
+      "conteudo": "SÍNTESE DA AULA 21 A Aula 21 abre o Módulo 4 mostrando que experimentar ferramentas gratuitas de IA com responsabilidade exige comparar quatro critérios antes do uso: finalidade, entrada, limites e privacidade. Como a aprendizagem nunca deve depender de assinaturas pagas ou contas pessoais de menores de idade, conhecer alternativas gratuitas e offline protege os estudantes e prepara o terreno para a revisão crítica de textos (Aula 22) e imagens (Aula 23)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "9. Questões de Discussão e Síntese"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "As cinco questões a seguir são abertas e foram planejadas para estimular o debate em sala e a reflexão crítica sobre o uso de ferramentas gratuitas:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "1. Quando uma ferramenta de IA é oferecida gratuitamente na internet, quais custos ou contrapartidas podem existir em relação aos dados que os usuários inserem?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "2. Em que situações escolares ou comunitárias você acha mais vantajoso usar a alternativa offline (papel, cartões, roteiro impresso) em vez de depender de uma plataforma online?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "3. Se você precisasse explicar para um colega de outra turma por que não se deve colar um documento real da escola em um chat gratuito sem conta institucional, qual argumento da LGPD você usaria?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "4. Dos três tipos de ferramentas comparados hoje (texto, imagem e classificador visual), qual parece mais promissor para o futuro Projeto Integrador Social da sua equipe? Por quê?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "5. Como o hábito de registrar limites e cuidados éticos antes de usar uma ferramenta muda a postura de um futuro Técnico em Informática?"
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Recordação) Quais são os quatro critérios principais comparados nas ferramentas gratuitas durante a Aula 21?"
+    },
+    {
+      "numero": 2,
+      "texto": "(Recordação) Cite as três categorias de ferramentas gratuitas analisadas na Aula 21 e dê pelo menos um exemplo gratuito previsto no currículo para cada uma."
+    },
+    {
+      "numero": 3,
+      "texto": "(Compreensão) Por que o currículo afirma que a aprendizagem de IA não deve ser condicionada à assinatura de serviços pagos nem à criação obrigatória de contas pessoais por menores de idade?"
+    },
+    {
+      "numero": 4,
+      "texto": "(Compreensão) Qual é o principal equívoco conceitual a evitar ao testar ferramentas gratuitas de IA em sala de aula?"
+    },
+    {
+      "numero": 5,
+      "texto": "(Aplicação a cenário) Um estudante quer testar um assistente gratuito de texto pedindo ajuda para organizar um trabalho sobre a rotina da escola, mas pretende colar a lista com os nomes completos, telefones e notas dos colegas. O que ele deve fazer segundo a Aula 21 e a LGPD?"
+    },
+    {
+      "numero": 6,
+      "texto": "(Análise) No roteiro de 50 minutos da Aula 21, qual etapa ocupa a maior parte do tempo (25 minutos) e qual é o produto final construído na Etapa 3 (15 minutos)?"
+    },
+    {
+      "numero": 7,
+      "texto": "(Análise) Compare os limites típicos de um assistente de texto gratuito e de um classificador visual gratuito como o Teachable Machine."
+    },
+    {
+      "numero": 8,
+      "texto": "(Aplicação / DUA) Em um dia em que o laboratório da escola está sem acesso à internet, como a Aula 21 garante que todos os estudantes realizem a mesma aprendizagem comparativa?"
+    },
+    {
+      "numero": 9,
+      "texto": "(Integração interdisciplinar) Como a Aula 21 articula o conteúdo técnico de IA com o componente curricular de Língua Portuguesa?"
+    },
+    {
+      "numero": 10,
+      "texto": "(Aplicação pós-aula) Qual é a atividade de consolidação prevista ao final da Aula 21 e como ela prepara a Aula 22?"
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "Os quatro critérios: Finalidade, tipo de entrada (input), limites (técnicos e de acesso/conta) e privacidade/cuidado ético."
+    },
+    {
+      "numero": 2,
+      "texto": "As três categorias e exemplos: Assistente de texto e apoio (ex.: ChatGPT, Gemini, Copilot); ferramenta de imagem e diagramação (ex.: Canva IA, Firefly, Leonardo.ai); e classificador visual de Aprendizado de Máquina (ex.: Teachable Machine)."
+    },
+    {
+      "numero": 3,
+      "texto": "Gratuidade e proteção a menores: Para garantir inclusão e equidade educacional em qualquer infraestrutura escolar e proteger dados pessoais de estudantes menores de idade em plataformas comerciais, mantendo sempre alternativas gratuitas e offline."
+    },
+    {
+      "numero": 4,
+      "texto": "Equívoco conceitual a evitar: Inserir dados pessoais reais para testar ferramentas gratuitas."
+    },
+    {
+      "numero": 5,
+      "texto": "Conduta adequada e LGPD: Ele não deve inserir nomes reais, telefones ou notas da turma. Deve substituir tudo por dados fictícios, públicos ou anonimizados antes de testar a ferramenta."
+    },
+    {
+      "numero": 6,
+      "texto": "Roteiro e produto final: A Etapa 2 ocupa 25 minutos (exploração ou análise técnica de 3 ferramentas gratuitas), e o produto final consolidado na Etapa 3 (15 minutos) é a Lista Comentada (registrada na Ficha Comparativa)."
+    },
+    {
+      "numero": 7,
+      "texto": "Comparação de limites: Um assistente de texto gratuito pode produzir clichês, generalizações e erros factuais (alucinações), além de ter limites de uso/privacidade. Já o classificador visual como o Teachable Machine depende de exemplos variados e balanceados e pode errar quando o fundo, a iluminação ou o ângulo mudam."
+    },
+    {
+      "numero": 8,
+      "texto": "Contingência offline e DUA: Por meio de fichas técnicas impressas com as características das três ferramentas, além de roteiros impressos de comparação, esboços em papel e cartões rotulados com matriz manual de acertos."
+    },
+    {
+      "numero": 9,
+      "texto": "Integração com Língua Portuguesa: Por meio da síntese comparativa de funcionalidades — lendo informações técnicas e redigindo comentários objetivos e claros para orientar o uso responsável."
+    },
+    {
+      "numero": 10,
+      "texto": "Missão pós-aula e ponte para a Aula 22: O estudante deve trazer 1 tema escolar para testar a produção e a revisão crítica de texto na Aula 22 (Texto com revisão crítica)."
+    }
+  ],
+  "autoavaliacao": [
+    "Consigo comparar a finalidade e o tipo de entrada de três categorias gratuitas de ferramentas de IA (texto, imagem e classificador visual)?",
+    "Sei identificar pelo menos um limite técnico ou de acesso em cada ferramenta gratuita analisada?",
+    "Entendo por que é proibido inserir dados pessoais reais em testes de ferramentas gratuitas e como aplicar alternativas offline/sem conta?",
+    "Já escolhi 1 tema escolar para levar à oficina de revisão crítica da Aula 22?"
+  ],
+  "glossario": [
+    {
+      "termo": "Alternativa offline / desplugada",
+      "definicao": "Estratégia prática em papel, cartões ou editor local que preserva integralmente os objetivos de aprendizagem quando não há internet ou computadores individuais."
+    },
+    {
+      "termo": "Classificador visual",
+      "definicao": "Ferramenta de Aprendizado de Máquina supervisionado que recebe exemplos rotulados (imagens) e aprende a estimar a probabilidade de novas entradas pertencerem a cada classe."
+    },
+    {
+      "termo": "Conta institucional",
+      "definicao": "Cadastro vinculado à escola ou rede de ensino com regras de privacidade e governança adequadas ao ambiente educacional, distinto de contas pessoais comerciais."
+    },
+    {
+      "termo": "Dados pessoais e dados sensíveis",
+      "definicao": "Informações que identificam ou permitem identificar uma pessoa natural (protegidas pela LGPD — Lei nº 13.709/2018), cujo uso em testes abertos de IA é proibido."
+    },
+    {
+      "termo": "Desenho Universal para a Aprendizagem (DUA)",
+      "definicao": "Abordagem pedagógica que prevê múltiplas formas de representação, participação e expressão, assegurando acessibilidade a todos os estudantes."
+    },
+    {
+      "termo": "Entrada (input)",
+      "definicao": "Informação fornecida pelo usuário ao sistema de IA para que ele gere uma resposta (como texto/prompt, imagem ou conjunto de exemplos rotulados)."
+    },
+    {
+      "termo": "Lista comentada",
+      "definicao": "Produto avaliativo da Aula 21 que reúne a comparação de 3 ferramentas gratuitas quanto a finalidade, entrada, limites e recomendações de uso responsável."
+    },
+    {
+      "termo": "Síntese comparativa",
+      "definicao": "Procedimento de Língua Portuguesa aplicado à tecnologia que organiza semelhanças, diferenças e limites de diferentes ferramentas de modo objetivo."
+    }
+  ],
+  "referencias": [
+    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Ensino Médio Integrado: Introdução à Inteligência Artificial. Versão 2.0. Coordenação do Curso Técnico, 09/12/2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Coordenação do Curso Técnico, 02/01/2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 10,
+    "qtd_respostas": 10,
+    "alertas": []
+  }
+}

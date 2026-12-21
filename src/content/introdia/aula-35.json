@@ -1,0 +1,547 @@
+{
+  "arquivo_origem": "35-guia-estudo-aula.docx",
+  "ordem": 35,
+  "slug": "aula-35",
+  "titulo": "Aula 35: Ensaio Cronometrado",
+  "modulo": 4,
+  "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Curso / Eixo Tecnológico": "Técnico em Informática (Ensino Médio Integrado) — Informação e Comunicação",
+    "Componente Curricular": "Introdução à Inteligência Artificial (Carga horária total: 33h 20min / 40 aulas)",
+    "Módulo / Semana / Aula": "Módulo 4 • Semana 18 • Aula 35 de 40 (50 minutos)",
+    "Tema Central": "Ajuste de tempo de exposição, clareza da fala individual e teste de plano offline",
+    "Conhecimentos Prévios": "Pacote final revisado e roteiro do grupo com falas individuais (Aulas 33 e 34)",
+    "Integração Curricular": "Língua Portuguesa: oralidade, postura e objetividade comunicativa",
+    "Fechamento Técnico": "09/12/2026 — Alinhado ao Currículo v2.0 e às Diretrizes Institucionais EPT v1.0"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Por Que o Ensaio Cronometrado Define a Qualidade da Sua Defesa"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Por Que o Ensaio Cronometrado Define a Qualidade da Sua Defesa",
+      "texto": "Na Aula 34, sua equipe conferiu fontes, garantiu a ausência de dados sensíveis e assinou o registro individual de autoria para fechar o pacote final do Projeto Integrador Social. Agora, na Aula 35, o foco muda do papel para a voz e para o controle do tempo: é o momento de simular a apresentação completa com cronômetro ligado, testar na prática se o plano offline funciona sem internet ou projetor e incorporar a devolutiva dos colegas sobre clareza e ritmo antes da apresentação parcial (Aula 36) e das bancas finais (Aulas 38 e 39)."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Por Que o Ensaio Cronometrado Define a Qualidade da Sua Defesa",
+      "conteudo": "[SITUAÇÃO-PROBLEMA] Como defender o projeto no tempo certo, com fala individual segura e sem depender da internet? Imagine que faltam poucos minutos para a banca começar: o projetor não reconhece o cabo ou a rede da escola oscila, e um integrante da equipe ainda está lendo um parágrafo longo direto do papel. Como organizar o ensaio de hoje para que todos os membros cumpram sua fala individual de 1 minuto com clareza e o protótipo seja demonstrado sem travamentos, mesmo em modo offline?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "1.1 Objetivos de Aprendizagem da Aula 35"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Por Que o Ensaio Cronometrado Define a Qualidade da Sua Defesa",
+      "texto": "Ao concluir esta aula de 50 minutos, você deverá ser capaz de demonstrar os três desempenhos observáveis previstos no currículo:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Por Que o Ensaio Cronometrado Define a Qualidade da Sua Defesa",
+      "texto": "1. Controle temporal: Simular a apresentação completa da equipe dentro do limite de tempo definido."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Por Que o Ensaio Cronometrado Define a Qualidade da Sua Defesa",
+      "texto": "2. Contingência prática: Testar a demonstração do protótipo incluindo a alternativa offline (versão impressa ou local)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Por Que o Ensaio Cronometrado Define a Qualidade da Sua Defesa",
+      "texto": "3. Melhoria comunicativa: Incorporar a devolutiva de colegas e do professor sobre clareza e ritmo no roteiro ajustado."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Mapa Conceitual e Roteiro dos 50 Minutos"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Mapa Conceitual e Roteiro dos 50 Minutos",
+      "texto": "Para que o ensaio não vire uma leitura apressada de última hora, a aula articula três frentes simultâneas: medição do tempo, teste da alternativa offline e escuta qualificada entre pares. A Figura 1 sintetiza essa rede de relações."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "2. Mapa Conceitual e Roteiro dos 50 Minutos",
+      "titulo": "Figura 1 — Mapa Conceitual da Aula 35 — Ensaio Cronometrado e Validação Comunicativa [Mapa Conceitual — Descrição Textual Detalhada e Contextualizada]",
+      "detalhes": [
+        "Objetivo pedagógico: Visualizar como o pacote final (Aula 34) se transforma em apresentação segura para a prévia (Aula 36) e bancas finais (Aulas 38–39).",
+        "Nó central: No centro do mapa está o bloco 'ENSAIO CRONOMETRADO (Aula 35)', ligado em entrada aos conhecimentos prévios 'Roteiro do Grupo (Aula 33)' e 'Pacote Final Auditado (Aula 34)'.",
+        "Ramificações principais: Do nó central partem três eixos paralelos: (1) 'Gestão do Tempo' → controle do relógio por bloco e cumprimento da 'Fala Individual de 1 Minuto'; (2) 'Teste do Plano Offline' → verificação da abertura local de arquivos e uso fluido de 'Material Impresso de Contingência'; (3) 'Oralidade e Postura (Língua Portuguesa)' → contato visual, ritmo adequado e explicação de decisões sem leitura mecânica.",
+        "Convergência e saída: Os três eixos convergem para o bloco 'Devolutiva entre Pares e Docente', que alimenta o produto final da aula: 'Roteiro Ajustado', preparando diretamente a 'Apresentação Parcial (Aula 36)'.",
+        "Fonte: Elaboração própria, com base no Currículo da Disciplina (2026)."
+      ]
+    },
+    {
+      "tipo": "tabela",
+      "secao": "2. Mapa Conceitual e Roteiro dos 50 Minutos",
+      "legenda": "Tabela 1 — Roteiro Cronológico da Aula 35 (Total: 50 minutos)",
+      "cabecalho": [
+        "Tempo",
+        "Etapa / Ação do Professor",
+        "Ação dos Estudantes",
+        "Estratégia",
+        "Recurso e Resultado"
+      ],
+      "linhas": [
+        [
+          "8 min",
+          "Define regras de cronometragem, turnos de fala e escuta respeitosa.",
+          "Preparam o cronômetro, o roteiro do grupo e o material de apoio.",
+          "Organização",
+          "Cronômetro. Equipes prontas para simular."
+        ],
+        [
+          "28 min",
+          "Coordena os ensaios cronometrados e media a devolutiva entre pares.",
+          "Simulam a exposição completa, testam o plano offline e anotam ajustes.",
+          "Ensaio cronometrado",
+          "Roteiro e protótipo (digital + impresso)."
+        ],
+        [
+          "14 min",
+          "Sintetiza recomendações gerais de clareza, ritmo e fala de 1 minuto.",
+          "Revisam tempos, cortam excessos e consolidam o roteiro ajustado.",
+          "Devolutiva",
+          "Roteiro ajustado e validado pela equipe."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Mapa Conceitual e Roteiro dos 50 Minutos",
+      "texto": "Fonte: Currículo da Disciplina — Introdução à Inteligência Artificial, Planejamento Detalhado (Aula 35)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Fundamentos do Ensaio Cronometrado e da Comunicação Técnica"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Fundamentos do Ensaio Cronometrado e da Comunicação Técnica",
+      "texto": "Ensaiar não é decorar um texto palavra por palavra; é testar na prática se a sequência de ideias cabe no tempo previsto, se todos os integrantes dominam sua parte e se a demonstração sobrevive a falhas técnicas reais."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "3.1 Segurança na Fala Individual de 1 Minuto"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Fundamentos do Ensaio Cronometrado e da Comunicação Técnica",
+      "texto": "Na banca avaliativa do Projeto Integrador Social (Aulas 38 e 39), cada estudante realiza uma arguição individual de 1 minuto para explicar sua entrega e uma decisão em que revisou ou limitou a saída da IA. Em 60 segundos, uma pessoa fala em ritmo claro cerca de 110 a 130 palavras — o equivalente a 3 frases objetivas: (1) o que você construiu ou auditou no projeto, (2) qual erro, viés ou limite você identificou nos testes e (3) qual ajuste concreto aplicou para resolver o problema."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "3.2 Teste Real do Plano Offline (Contingência de Infraestrutura)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Fundamentos do Ensaio Cronometrado e da Comunicação Técnica",
+      "texto": "Depender exclusivamente de conexão Wi-Fi, navegador logado ou projetor é um risco recorrente em mostras escolares. Testar o plano offline durante o ensaio significa desconectar propositalmente da rede ou fechar a aba online e verificar se a equipe consegue demonstrar o protótipo em até 15 segundos usando cópia local salva no equipamento ou fichas e cartazes impressos, mantendo exatamente a mesma clareza argumentativa."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "3.3 Oralidade, Postura e Clareza (Conexão com Língua Portuguesa)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Fundamentos do Ensaio Cronometrado e da Comunicação Técnica",
+      "texto": "A comunicação técnica no Ensino Médio Integrado exige objetividade, postura voltada para os ouvintes e domínio do vocabulário do componente (como viés algorítmico, dados de treino, revisão humana e LGPD). O roteiro funciona como mapa de apoio em tópicos curtos — nunca como roteiro de leitura corrida."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "3. Fundamentos do Ensaio Cronometrado e da Comunicação Técnica",
+      "conteudo": "[ERROS FREQUENTES] Ler texto longo mecanicamente sem olhar para a turma ou explicar decisões O que evitar: Segurar uma folha cheia de parágrafos corridos, baixar a cabeça e ler rápido para 'caber no tempo', sem mostrar o protótipo nem explicar por que a equipe tomou cada decisão. Como corrigir no ensaio: Substitua parágrafos inteiros por 3 palavras-chave em fonte grande no seu cartão de apoio, olhe para a dupla avaliadora e aponte diretamente para a evidência de teste (v1 → v2) enquanto fala."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Fundamentos do Ensaio Cronometrado e da Comunicação Técnica",
+      "titulo": "Figura 2 — Os 4 Pilares do Ensaio Cronometrado de Sucesso [Infográfico — Descrição Textual Detalhada e Contextualizada]",
+      "detalhes": [
+        "Estrutura visual: Infográfico vertical dividido em quatro faixas horizontais numeradas de 1 a 4, com ícones geométricos simples e rótulos textuais de alto contraste (sem depender apenas de cor).",
+        "Faixa 1 — Controle de Tempo: Representa um cronômetro marcando os blocos do roteiro (Problema → Papel da IA → Testes e Ajustes → Ética e Limites) e destacando o marcador de 60 segundos para cada fala individual.",
+        "Faixa 2 — Fala Clara sem Leitura Mecânica: Mostra um cartão de apoio com 3 tópicos curtos em fonte grande, setas indicando contato visual com os ouvintes e ritmo pausado (sem parágrafos corridos).",
+        "Faixa 3 — Plano Offline Testado na Prática: Ilustra uma bifurcação: diante do ícone 'Sem Internet / Sem Projetor', a seta redireciona imediatamente para 'Pasta Local + Material Impresso Legível', garantindo continuidade da demonstração.",
+        "Faixa 4 — Devolutiva Acionável: Apresenta um ciclo curto entre duas duplas: Dupla A apresenta → Dupla B registra 1 ponto forte e 1 ajuste concreto → Dupla A atualiza o 'Roteiro Ajustado'.",
+        "Fonte: Elaboração própria, com base no Currículo da Disciplina (2026)."
+      ]
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Fundamentos do Ensaio Cronometrado e da Comunicação Técnica",
+      "titulo": "Figura 3 — Comparação de Postura: Leitura Mecânica × Exposição Segura com Plano Offline [Ilustração Comparativa — Descrição Textual Detalhada e Contextualizada]",
+      "detalhes": [
+        "Composição lado a lado: Quadro dividido em duas cenas contrastantes de uma mesma equipe escolar apresentando seu Projeto Integrador Social.",
+        "Cena Esquerda (Prática Inadequada): Estudante segura folha densa de texto na frente do rosto, sem contato visual com a turma; tela ao fundo exibe erro de carregamento sem alternativa impressa; cronômetro ultrapassa o tempo no primeiro bloco.",
+        "Cena Direita (Prática Adequada — Meta da Aula 35): Estudante mantém postura aberta voltada aos colegas, utiliza ficha com 3 tópicos em fonte grande e segura a versão impressa do Protótipo v2 (log de testes e ajustes visível) enquanto explica uma decisão revisada dentro de 1 minuto.",
+        "Mensagem-chave: A segurança vem da preparação em tópicos e da contingência testada, não da memorização ou leitura literal.",
+        "Fonte: Elaboração própria, com base no Currículo da Disciplina (2026)."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Exemplos Comentados Passo a Passo"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplos Comentados Passo a Passo",
+      "texto": "Analise os dois exemplos abaixo para perceber como pequenos ajustes durante o ensaio de 28 minutos transformam uma exposição confusa em uma defesa técnica clara."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "Exemplo Comentado 1 — Enxugando a Fala Individual de 1 Minuto"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplos Comentados Passo a Passo",
+      "texto": "Uma estudante da equipe 'Triagem Escolar de Resíduos' escreveu um texto de 210 palavras para ler na sua fala de 1 minuto. No primeiro ensaio cronometrado, ela leu rápido demais e levou 1 min 35 s, sem olhar para os colegas."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplos Comentados Passo a Passo",
+      "texto": "Versão inicial (problema): Redigiu um parágrafo longo explicando toda a história da reciclagem no bairro antes de citar o protótipo."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplos Comentados Passo a Passo",
+      "texto": "Versão ajustada (solução): Cortou a introdução genérica e estruturou 3 tópicos: (1) 'Eu montei os 6 casos inéditos de teste do classificador'; (2) 'Nos testes, o modelo confundiu garrafa transparente sobre mesa clara (4 acertos em 6)'; (3) 'Registrei o erro no log e adicionei exemplos com fundos variados na v2, elevando a clareza dos limites do projeto'."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplos Comentados Passo a Passo",
+      "texto": "Resultado do ajuste: Tempo caiu para 52 segundos, sobrou margem de 8 segundos para respiração e a fala comprovou domínio individual da rubrica (critérios de Validação/Testes e Comunicação/Autoria)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "Exemplo Comentado 2 — Acionando o Plano Offline no Meio do Ensaio"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplos Comentados Passo a Passo",
+      "texto": "Durante o ensaio, a equipe simulou a queda do Wi-Fi na escola para testar se conseguiria demonstrar seu guia educativo sobre checagem de notícias."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplos Comentados Passo a Passo",
+      "texto": "Falha observada: O grupo tentou abrir o link do rascunho na nuvem e perdeu 1 minuto e 20 segundos tentando reconectar o celular."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplos Comentados Passo a Passo",
+      "texto": "Ajuste aplicado: A equipe deixou a versão em PDF exportada localmente e as 2 pranchas impressas do Protótipo v2 abertas sobre a bancada antes de ligar o cronômetro. Ao simular a falta de rede, seguiu imediatamente com o material impresso sem interromper o raciocínio."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Aplicações no Mundo do Trabalho do Técnico em Informática"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Aplicações no Mundo do Trabalho do Técnico em Informática",
+      "texto": "No cotidiano profissional da área de Informação e Comunicação, saber construir uma solução técnica é apenas metade do trabalho: o técnico frequentemente apresenta sistemas, relatórios de testes e manuais a gestores, usuários ou clientes com tempo limitado e em ambientes com infraestrutura imprevisível."
+    },
+    {
+      "tipo": "box",
+      "variante": "dica-profissional",
+      "rotulo": "DICA PROFISSIONAL",
+      "secao": "5. Aplicações no Mundo do Trabalho do Técnico em Informática",
+      "conteudo": "[DICA PROFISSIONAL] Demonstrações técnicas confiáveis sempre têm plano B local Em apresentações profissionais de software ou modelos de dados, profissionais experientes nunca dependem de rede externa ao vivo sem ter capturas de tela legíveis, dados de teste locais ou cópia offline preparada. Testar a contingência no ensaio evita improviso e transmite credibilidade técnica."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Atividade Prática Guiada: Ensaio Cronometrado em Pares"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Atividade Prática Guiada: Ensaio Cronometrado em Pares",
+      "texto": "Na etapa principal de 28 minutos, sua equipe realizará o ensaio completo cronometrado diante de outra equipe (ou em bancada), preenchendo a ficha de controle e ajustando o roteiro nos 14 minutos finais."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Atividade Prática Guiada: Ensaio Cronometrado em Pares",
+      "texto": "Recursos necessários: Cronômetro (relógio, celular em modo avião ou marcação do professor), pacote final da Aula 34, roteiro da Aula 33 e cópia impressa/local de contingência."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Atividade Prática Guiada: Ensaio Cronometrado em Pares",
+      "texto": "Produto esperado: Roteiro ajustado com tempos reais validados e registro das melhorias incorporadas."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Atividade Prática Guiada: Ensaio Cronometrado em Pares",
+      "texto": "Critérios de avaliação: Cumprimento do tempo total e das falas individuais de 1 minuto, demonstração funcional do plano offline e fala clara sem leitura mecânica."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "6.1 Procedimentos Numerados"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Atividade Prática Guiada: Ensaio Cronometrado em Pares",
+      "texto": "1. Cronometrar: Prepare o cronômetro e apresente os 4 blocos do roteiro (Problema local → Papel da IA → Testes e Ajustes → Ética e Limites), garantindo a fala individual de 1 minuto para cada integrante."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Atividade Prática Guiada: Ensaio Cronometrado em Pares",
+      "texto": "2. Testar plano offline: Em algum momento da demonstração, execute a troca para a versão impressa ou arquivo local sem internet, verificando se a explicação continua fluida e legível."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Atividade Prática Guiada: Ensaio Cronometrado em Pares",
+      "texto": "3. Anotar melhorias: Ouça a devolutiva da dupla observadora e do professor, registre exatamente onde o tempo estourou ou onde houve leitura mecânica e produza o Roteiro Ajustado."
+    },
+    {
+      "tipo": "box",
+      "variante": "acessibilidade-dua",
+      "rotulo": "ACESSIBILIDADE E ALTERNATIVA OFFLINE (DUA)",
+      "secao": "6. Atividade Prática Guiada: Ensaio Cronometrado em Pares",
+      "conteudo": "[ACESSIBILIDADE E DUA] Alternativa Offline e Apoio para Diferentes Perfis de Expressão Contingência offline: Realize o ensaio em bancada utilizando exclusivamente o material impresso (cartazes, fichas e log de testes em papel), sem necessidade de computador ou projetor. Apoio DUA (Desenho Universal para a Aprendizagem): Estudantes mais tímidos ou com barreiras de leitura podem usar cartões-guia com 3 tópicos em fonte grande e alto contraste, ou iniciar a fala de 1 minuto em formato de pergunta-resposta com um colega da equipe antes de consolidar a exposição solo."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "6. Atividade Prática Guiada: Ensaio Cronometrado em Pares",
+      "legenda": "Tabela 2 — Ficha Prática de Registro do Ensaio Cronometrado e Devolutiva",
+      "cabecalho": [
+        "Item Verificado no Ensaio",
+        "Tempo / Status Observado",
+        "Ajuste Definido para o Roteiro Ajustado"
+      ],
+      "linhas": [
+        [
+          "Abertura e Problema Local (Bloco 1)",
+          "____ min ____ s | [ ] No tempo [ ] Estourou",
+          ""
+        ],
+        [
+          "Uso Pertinente da IA e Ética (Bloco 2)",
+          "____ min ____ s | [ ] Claro [ ] Genérico",
+          ""
+        ],
+        [
+          "Testes, Erros e Ajustes v2 (Bloco 3)",
+          "____ min ____ s | [ ] Mostrou evidência",
+          ""
+        ],
+        [
+          "Fala Individual de 1 min (Integrante 1)",
+          "____ s | [ ] Sem leitura mecânica",
+          ""
+        ],
+        [
+          "Fala Individual de 1 min (Integrante 2)",
+          "____ s | [ ] Sem leitura mecânica",
+          ""
+        ],
+        [
+          "Fala Individual de 1 min (Integrante 3)",
+          "____ s | [ ] Sem leitura mecânica",
+          ""
+        ],
+        [
+          "Teste do Plano Offline (versão impressa/local)",
+          "[ ] Funcionou em <=15 s [ ] Precisa organizar",
+          ""
+        ],
+        [
+          "Principal devolutiva recebida dos pares",
+          "Ponto forte: ____________ / Melhoria: ____________",
+          ""
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Atividade Prática Guiada: Ensaio Cronometrado em Pares",
+      "texto": "Fonte: Elaboração própria, alinhada à Atividade de Aprendizagem da Aula 35."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Estudo de Caso Simulado: O Ensaio que Salvou a Mostra"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Estudo de Caso Simulado: O Ensaio que Salvou a Mostra",
+      "texto": "Situação simulada (identificada como caso didático para análise em sala): A equipe 'Voz Acessível na Escola', formada por quatro estudantes do 2º ano do Técnico em Informática, preparou uma apresentação em slides online para mostrar seu guia de leitura acessível e um protótipo simples de classificação de avisos escolares."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Estudo de Caso Simulado: O Ensaio que Salvou a Mostra",
+      "texto": "Durante o ensaio cronometrado da Aula 35, o professor pediu que simulassem uma falha de conexão. A equipe percebeu dois problemas graves: (a) os slides estavam apenas na nuvem e não abriam sem internet; (b) dois integrantes tinham escrito falas de 180 palavras e estavam lendo o celular com voz baixa e rápida, ultrapassando 1 minuto e 40 segundos cada."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 4,
+      "texto": "Perguntas Orientadoras para Análise"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Estudo de Caso Simulado: O Ensaio que Salvou a Mostra",
+      "texto": "Quais dois critérios da Aula 35 foram comprometidos na primeira tentativa de ensaio da equipe?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Estudo de Caso Simulado: O Ensaio que Salvou a Mostra",
+      "texto": "Como a equipe pode reorganizar o apoio visual e as falas individuais nos 14 minutos finais para resolver os dois problemas antes da Aula 36?"
+    },
+    {
+      "tipo": "box",
+      "variante": "estudo-caso",
+      "rotulo": "ESTUDO DE CASO / EXEMPLO",
+      "secao": "7. Estudo de Caso Simulado: O Ensaio que Salvou a Mostra",
+      "conteudo": "[SOLUÇÃO COMENTADA] Encaminhamento Técnico e Comunicativo Esperado 1. Falhas identificadas: A equipe falhou na contingência offline (dependência exclusiva da nuvem) e na clareza/tempo da fala individual (leitura mecânica acima de 1 minuto). 2. Correções acionáveis: Exportar a apresentação em PDF para um pendrive e imprimir 1 cópia do guia e da tabela de testes (plano offline); substituir o texto longo no celular por fichas de papel com 3 tópicos objetivos (entrega individual, erro corrigido e cuidado ético), ensaiando em voz alta para manter cada fala entre 45 e 55 segundos."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "9. Síntese Visual, Autoavaliação e Glossário"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Síntese Visual, Autoavaliação e Glossário",
+      "texto": "Antes de encerrar a aula, revise o fluxo de continuidade para a próxima etapa (Figura 4) e registre sua autoavaliação na Tabela 3."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "9. Síntese Visual, Autoavaliação e Glossário",
+      "titulo": "Figura 4 — Fluxograma de Continuidade: Da Finalização (Aula 34) à Apresentação Parcial (Aula 36) [Fluxograma — Descrição Textual Detalhada e Contextualizada]",
+      "detalhes": [
+        "Etapa de origem: Caixa 'Aula 34 — Pacote Final' (fontes verificadas, sem dados sensíveis, autoria assinada).",
+        "Etapa atual: Seta aponta para 'Aula 35 — Ensaio Cronometrado', subdividida em três verificações em paralelo: 'Cronômetro validado?', 'Fala de 1 min sem leitura mecânica?' e 'Plano offline testado?'. Se houver falha em qualquer verificação, uma seta de retorno indica 'Ajustar Roteiro nos 14 min finais'.",
+        "Próximo passo: Com o 'Roteiro Ajustado' validado, a seta final aponta para 'Aula 36 — Apresentação Parcial (Prévia Formativa)', onde a equipe receberá crítica construtiva antes da mostra e das bancas finais (Aulas 37–39).",
+        "Fonte: Elaboração própria, com base no Currículo da Disciplina (2026).",
+        "Fonte: Elaboração própria, com base na Seção 21.1 das Diretrizes Institucionais EPT.",
+        "Fonte: Elaboração própria, com base no Currículo da Disciplina (2026) e Diretrizes Institucionais EPT (2027)."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Tipo A — Fixação) Identifique os três elementos principais que devem ser ajustados ou testados durante o ensaio cronometrado da Aula 35."
+    },
+    {
+      "numero": 2,
+      "texto": "(Tipo B — Compreensão) Explique por que ler um texto longo palavra por palavra prejudica a apresentação do Projeto Integrador Social, mesmo quando o conteúdo escrito está correto."
+    },
+    {
+      "numero": 3,
+      "texto": "(Tipo C — Aplicação) Um colega da sua equipe precisa apresentar sua fala individual de 1 minuto, mas escreveu 10 linhas corridas sobre conceitos gerais de IA. Reescreva em 3 tópicos curtos o que ele realmente deve dizer na arguição individual."
+    },
+    {
+      "numero": 4,
+      "texto": "(Tipo D — Análise) Compare duas situações de demonstração na mostra escolar: Equipe X usa apenas uma plataforma online ao vivo; Equipe Y leva o protótipo em arquivo local e pranchas impressas. Analise o risco de cada escolha em termos de continuidade e acessibilidade."
+    },
+    {
+      "numero": 5,
+      "texto": "(Tipo E — Projeto) Elabore um minirroteiro de contingência em 3 passos para a sua própria equipe acionar caso o projetor da sala não funcione na Apresentação Parcial (Aula 36)."
+    },
+    {
+      "numero": 6,
+      "texto": "(Tipo F — Integração Interdisciplinar) Articule os conhecimentos de Língua Portuguesa (oralidade e objetividade) aos critérios de Introdução à IA (evidências de teste e ética) para justificar como uma fala bem estruturada fortalece a transparência do projeto."
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "(Tipo A) Tempo de exposição (controle cronometrado), clareza da fala individual (de 1 minuto) e funcionamento do plano offline."
+    },
+    {
+      "numero": 2,
+      "texto": "(Tipo B) A leitura mecânica reduz o contato visual com a banca, acelera o ritmo de fala, dificulta a compreensão dos ouvintes e não demonstra domínio autoral das decisões tomadas pela equipe."
+    },
+    {
+      "numero": 3,
+      "texto": "(Tipo C) Tópico 1: Qual parte do protótipo ou guia eu produzi; Tópico 2: Qual erro, viés ou limite foi encontrado nos testes; Tópico 3: Que ajuste foi feito na versão final e qual cuidado ético/LGPD foi garantido."
+    },
+    {
+      "numero": 4,
+      "texto": "(Tipo D) A Equipe X corre risco de interrupção total caso haja queda de internet; a Equipe Y garante continuidade imediata e ainda favorece a acessibilidade (DUA) por oferecer material físico legível."
+    },
+    {
+      "numero": 5,
+      "texto": "(Tipo E) Passo 1: Não perder tempo reiniciando cabos; Passo 2: Distribuir ou erguer as cópias impressas em fonte legível e alto contraste; Passo 3: Apontar os dados de teste e o fluxo diretamente no material impresso seguindo o cronômetro."
+    },
+    {
+      "numero": 6,
+      "texto": "(Tipo F) A objetividade comunicativa da Língua Portuguesa evita jargões vazios e permite explicar com transparência à comunidade escolar o que a IA faz, onde errou nos testes e como a supervisão humana corrigiu o problema."
+    }
+  ],
+  "autoavaliacao": [
+    "Cumpri minha fala individual em até 1 minuto com ritmo claro.",
+    "Expliquei minhas decisões sem ler texto corrido mecanicamente.",
+    "Testei o plano offline da equipe e sei acioná-lo rapidamente.",
+    "Registrei ao menos 1 melhoria recebida na devolutiva dos colegas."
+  ],
+  "glossario": [
+    {
+      "termo": "Arguição individual",
+      "definicao": "Exposição oral de 1 minuto em que cada estudante apresenta sua entrega e uma decisão em que revisou ou limitou a saída da IA."
+    },
+    {
+      "termo": "Contingência offline",
+      "definicao": "Alternativa física ou local (impressos, cartazes, arquivos salvos) preparada para manter a demonstração funcionando sem internet ou projetor."
+    },
+    {
+      "termo": "Devolutiva formativa",
+      "definicao": "Retorno construtivo de colegas e professor apontando acertos, dificuldades de ritmo/clareza e ajustes concretos antes da avaliação final."
+    },
+    {
+      "termo": "DUA",
+      "definicao": "Desenho Universal para a Aprendizagem: princípio de inclusão que prevê múltiplas formas de acesso, participação e expressão."
+    },
+    {
+      "termo": "Ensaio cronometrado",
+      "definicao": "Simulação completa da apresentação com marcação real de tempo por bloco e por integrante."
+    },
+    {
+      "termo": "Roteiro ajustado",
+      "definicao": "Versão atualizada da sequência de apresentação após incorporar as correções de tempo, clareza e plano offline."
+    }
+  ],
+  "referencias": [
+    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Introdução à Inteligência Artificial (v2.0). Ceará, 2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado (v1.0). Ceará, 2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
+    "RUSSELL, Stuart; NORVIG, Peter. Inteligência Artificial. 4. ed. Rio de Janeiro: LTC/Elsevier, 2022.",
+    "SANTAELLA, Lucia. A inteligência artificial e o humano. São Paulo: Paulus, 2018.",
+    "TEIXEIRA, Adriano; MEDEIROS, Luciano. Inteligência Artificial: conceitos, fundamentos e aplicações. São Paulo: Érica, 2021.",
+    "Próximo passo: Atividade de consolidação pós-aula: Revise sua fala individual de 1 minuto com base no Roteiro Ajustado e confira o material impresso de contingência para a Apresentação Parcial da Aula 36."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 6,
+    "qtd_respostas": 6,
+    "alertas": []
+  }
+}

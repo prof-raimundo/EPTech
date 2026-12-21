@@ -1,0 +1,513 @@
+{
+  "arquivo_origem": "19-guia-estudo-aula.docx",
+  "ordem": 19,
+  "slug": "aula-19",
+  "titulo": "Aula 19: IA e Formação Técnica",
+  "modulo": 3,
+  "modulo_titulo": "Ética, Sociedade, Privacidade e Mundo do Trabalho",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da trilha de IA — 33h20min / 40 aulas)",
+    "Localização no Plano": "Módulo 3 (Ética, Sociedade, Privacidade e Mundo do Trabalho) • Semana 10 • Aula 19 de 40",
+    "Tema Central": "Conexão do letramento em IA ao perfil do Técnico em Informática sem sobrepor IA Aplicada",
+    "Conhecimentos Prévios": "Carreiras e fundamentos estudados nas Aulas 17 (IA e profissões) e 18 (Carreiras e dados)",
+    "Integração Curricular": "Projeto de Vida e Língua Portuguesa: articulação entre formação técnica e cidadania"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Por que o Técnico em Informática Precisa de Base Antes das Ferramentas"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Por que o Técnico em Informática Precisa de Base Antes das Ferramentas",
+      "texto": "Ao longo das Aulas 17 e 18, você observou que a Inteligência Artificial (IA) transforma tarefas específicas dentro das profissões e abre espaço para funções ligadas a dados, curadoria e auditoria. Nesta penúltima aula do Módulo 3, o foco volta-se diretamente para a sua própria formação no curso Técnico em Informática (Eixo Informação e Comunicação)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Por que o Técnico em Informática Precisa de Base Antes das Ferramentas",
+      "texto": "Este guia acompanha você em três momentos complementares previstos nas Diretrizes Institucionais da EPT: antes da aula (para ativar o olhar sobre o perfil do técnico), durante a aula (como apoio ao estudo de caso de apoio técnico com dilema ético e à elaboração da síntese de competências) e após a aula (para revisar conceitos e preparar suas metas de Projeto de Vida para a Aula 20)."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Por que o Técnico em Informática Precisa de Base Antes das Ferramentas",
+      "conteudo": "[SITUAÇÃO-PROBLEMA DO MÓDULO 3] Responsabilidade na Atuação Técnica Se sistemas de IA refletem dados humanos e escolhas de projeto, quem responde por vieses, invasão de privacidade e mudanças no trabalho — e como o Técnico em Informática deve agir antes mesmo de operar ferramentas avançadas?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "A Aula 19 está alinhada à competência H3-PPC (cidadania digital, ética aplicada e pensamento crítico sobre o trabalho) e busca três objetivos observáveis: (1) conectar o letramento crítico em IA à formação do Técnico em Informática; (2) identificar como os fundamentos de IA apoiam decisões futuras no curso; e (3) diferenciar o letramento introdutório da aplicação técnica operacional em Tecnologia da Informação (TI)."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "legenda": "Tabela 1 — Roteiro cronológico da Aula 19 (Total: 50 minutos)",
+      "cabecalho": [
+        "Etapa e Duração",
+        "Ação do Professor",
+        "Ação dos Estudantes",
+        "Estratégia e Produto Esperado"
+      ],
+      "linhas": [
+        [
+          "Etapa 1 (10 min)",
+          "Retoma o perfil profissional do Técnico em Informática.",
+          "Relacionam o perfil técnico às competências do curso.",
+          "Exposição dialogada; compreensão do perfil do curso."
+        ],
+        [
+          "Etapa 2 (25 min)",
+          "Orienta estudo de caso de apoio técnico com dilema ético.",
+          "Analisam como os fundamentos aprendidos evitam erros.",
+          "Estudo de caso com caso impresso em grupo/duplas."
+        ],
+        [
+          "Etapa 3 (15 min)",
+          "Sistematiza competências-chave para a etapa seguinte.",
+          "Elaboram a síntese de competências por escrito.",
+          "Sistematização; entrega da Síntese de Competências."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "Fonte: Elaboração própria, com base no Planejamento Detalhado da Aula 19 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "Leitura pedagógica do roteiro: O maior bloco da aula (25 minutos, metade do tempo total) é dedicado ao estudo de caso, garantindo que você não apenas ouça falar do perfil técnico, mas teste na prática como os conceitos de dados, viés, privacidade e responsabilidade humana evitam falhas em situações reais de TI."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "titulo": "Infográfico 1 — Fluxo dos 50 Minutos da Aula 19 (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Função Pedagógica: A barra de tempo horizontal abaixo representa a distribuição proporcional das três etapas da Aula 19, evidenciando a passagem da retomada do perfil profissional para a análise aplicada de um caso de suporte técnico e o fechamento em síntese."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "Segmento 1 — 10 minutos (20% da aula) | Retomada do Perfil Técnico: Bloco inicial em azul-acinzentado com ícone de mapa curricular. O professor conecta o perfil de conclusão do Técnico em Informática ao que foi aprendido desde o Módulo 1."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "Segmento 2 — 25 minutos (50% da aula — bloco central) | Estudo de Caso de Apoio Técnico: Bloco em verde institucional destacando três etapas de análise: ler o caso impresso, apontar riscos (dados, viés, LGPD) e listar competências que evitariam o erro."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "Segmento 3 — 15 minutos (30% da aula) | Síntese para a Etapa Seguinte: Bloco em verde profundo indicando a consolidação das competências duráveis que preparam a transição para o Módulo 4 e para a futura disciplina de IA Aplicada."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "Acessibilidade (DUA): Cada segmento possui rótulo textual explícito com minutos e porcentagem, garantindo leitura clara sem depender apenas de diferenciação cromática."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Fundamentação Conceitual: Da Base Crítica à IA Aplicada"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Fundamentação Conceitual: Da Base Crítica à IA Aplicada",
+      "texto": "O Técnico em Informática precisa de base conceitual sólida antes de operar ferramentas em rotinas de produção. Na trilha de Inteligência Artificial do curso, essa progressão é protegida por uma fronteira curricular clara entre duas etapas complementares:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Fundamentação Conceitual: Da Base Crítica à IA Aplicada",
+      "texto": "Etapa 1 — Introdução à Inteligência Artificial (disciplina atual): Responde às perguntas \"o que é, como aprende e que impactos gera\" na escola, na cidadania e nas carreiras. Desenvolve letramento em dados, distinção entre automação e IA, auditoria de viés, privacidade (LGPD) e responsabilidade humana."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Fundamentação Conceitual: Da Base Crítica à IA Aplicada",
+      "texto": "Etapa 2 — Inteligência Artificial Aplicada (disciplina subsequente): Concentra rotinas operacionais de TI em ambientes de trabalho, tais como suporte técnico, limpeza de planilhas, documentação de sistemas, análise de logs e segurança operacional."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "3. Fundamentação Conceitual: Da Base Crítica à IA Aplicada",
+      "conteudo": "[ERROS FREQUENTES] O Atalho Perigoso de Pular Direto para as Ferramentas Um equívoco comum na formação técnica é querer pular direto para ferramentas avançadas de IA sem compreender seus limites, a qualidade dos dados e os deveres éticos. Como mostra o currículo, entender viés e qualidade de dados antes de manipular planilhas e logs em IA Aplicada evita que o técnico automatize erros ou exponha dados pessoais."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "3. Fundamentação Conceitual: Da Base Crítica à IA Aplicada",
+      "legenda": "Tabela 2 — Fronteira curricular entre Introdução à IA e IA Aplicada no Técnico em Informática",
+      "cabecalho": [
+        "Dimensão de Formação",
+        "Introdução à IA (Etapa 1 — Foco Atual)",
+        "IA Aplicada (Etapa 2 — Etapa Futura)"
+      ],
+      "linhas": [
+        [
+          "Pergunta central",
+          "O que é IA, como aprende e quais impactos éticos e sociais gera?",
+          "Como operar e integrar ferramentas de IA em rotinas reais de TI?"
+        ],
+        [
+          "Objeto de estudo",
+          "Fundamentos, dados → modelo, viés algorítmico, LGPD e responsabilidade.",
+          "Suporte técnico, limpeza de planilhas, documentação, logs e segurança operacional."
+        ],
+        [
+          "Erro que previne",
+          "Uso acrítico, aceitação cega de saídas e violação de privacidade.",
+          "Falhas operacionais sem diagnóstico de causa raiz em dados ou processos."
+        ],
+        [
+          "Relação entre etapas",
+          "Pré-requisito conceitual, ético e crítico recomendado.",
+          "Aprofundamento operacional apoiado na base da Etapa 1."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Fundamentação Conceitual: Da Base Crítica à IA Aplicada",
+      "texto": "Fonte: Elaboração própria, com base no Currículo da Disciplina — Introdução à Inteligência Artificial (v2.0)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Fundamentação Conceitual: Da Base Crítica à IA Aplicada",
+      "texto": "Em síntese (\"so what\"): A Tabela 2 evidencia que não há competição nem repetição entre as duas disciplinas: quem domina a Etapa 1 chega à Etapa 2 sabendo questionar a origem dos dados de uma planilha, verificar se um log contém informações pessoais protegidas pela LGPD e manter supervisão humana sobre qualquer recomendação automática."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Fundamentação Conceitual: Da Base Crítica à IA Aplicada",
+      "titulo": "Ilustração 1 — Ponte entre Letramento Crítico e Rotina Técnica em TI (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Função Pedagógica: Representar visualmente como os fundamentos do Módulo 1 ao Módulo 3 sustentam as decisões futuras do Técnico em Informática sem sobrepor conteúdos de IA Aplicada.",
+        "Composição em dois pilares e uma ponte central: À esquerda, um bloco sólido em azul-acinzentado representa a base de \"Introdução à IA (Etapa 1)\" com quatro tijolos rotulados: \"Automação × IA\", \"Qualidade dos Dados\", \"Viés Algorítmico\" e \"LGPD e Responsabilidade\"."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Fundamentação Conceitual: Da Base Crítica à IA Aplicada",
+      "texto": "À direita, a etapa futura: Um bloco em verde institucional representa \"IA Aplicada (Etapa 2)\" com quatro caixas de atuação técnica: \"Suporte Técnico\", \"Limpeza de Planilhas\", \"Documentação e Logs\" e \"Segurança Operacional\"."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Fundamentação Conceitual: Da Base Crítica à IA Aplicada",
+      "texto": "A ponte de ligação: Unindo os dois lados, uma ponte rotulada \"Decisão Técnica Responsável\" mostra um técnico em informática analisando uma tela com alerta de revisão humana antes de aplicar uma ação automática."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Fundamentação Conceitual: Da Base Crítica à IA Aplicada",
+      "texto": "Acessibilidade (DUA): Contornos nítidos, alto contraste e rótulos textuais dentro de cada bloco dispensam interpretação baseada apenas em cores."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Estudo de Caso Comentado: Apoio Técnico e Dilema Ético"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Estudo de Caso Comentado: Apoio Técnico e Dilema Ético",
+      "texto": "Para tornar concreta a ligação entre teoria introdutória e prática profissional, examine o cenário abaixo, estruturado como exemplo comentado para orientar a atividade da Etapa 2 da aula."
+    },
+    {
+      "tipo": "box",
+      "variante": "estudo-caso",
+      "rotulo": "ESTUDO DE CASO / EXEMPLO",
+      "secao": "4. Estudo de Caso Comentado: Apoio Técnico e Dilema Ético",
+      "conteudo": "[EXEMPLO COMENTADO — CASO DE APOIO TÉCNICO] Triagem Automática de Chamados com Dados Pessoais e Viés de Prioridade Situação: Um setor de suporte técnico escolar deseja adotar um sistema gratuito de IA para classificar chamados de manutenção e resumir relatórios enviados por estudantes e professores. Problema observado: Para agilizar o processo, alguém sugere enviar para a ferramenta externa planilhas contendo nomes completos, turmas, e-mails e histórico de atendimentos médicos de estudantes, sem revisar as saídas. Análise pelos fundamentos de Introdução à IA: (1) Privacidade/LGPD (Aula 15): há coleta excessiva e exposição de dados pessoais e sensíveis em ferramenta externa sem finalidade necessária; (2) Viés e dados (Aulas 10 e 14): chamados escritos de forma informal podem receber prioridade menor por falha de representatividade; (3) Responsabilidade humana (Aula 16): a equipe técnica e a instituição respondem por falhas, nunca o software. Decisão responsável: Anonimizar ou remover dados pessoais antes de qualquer teste, manter revisão humana na priorização e documentar limites do sistema — preparando o terreno para rotinas seguras em IA Aplicada."
+    },
+    {
+      "tipo": "box",
+      "variante": "dica-profissional",
+      "rotulo": "DICA PROFISSIONAL",
+      "secao": "4. Estudo de Caso Comentado: Apoio Técnico e Dilema Ético",
+      "conteudo": "[DICA PROFISSIONAL] Checklist Rápido do Futuro Técnico em Informática Antes de usar qualquer ferramenta automatizada em apoio técnico, pergunte: (1) Isso exige IA ou uma regra fixa simples resolve? (2) Os dados estão completos e livres de informações pessoais sensíveis? (3) Quem revisa a saída antes de ela afetar alguém?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Atividade Prática Guiada: Síntese de Competências (Etapas 2 e 3)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Atividade Prática Guiada: Síntese de Competências (Etapas 2 e 3)",
+      "texto": "Durante os 25 minutos da Etapa 2, você e sua equipe analisarão o caso de uso técnico impresso entregue pelo professor, identificando quais conceitos de IA estudados até aqui evitam falhas técnicas e éticas. Em seguida, nos 15 minutos da Etapa 3, produzirão a Síntese de Competências."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Atividade Prática Guiada: Síntese de Competências (Etapas 2 e 3)",
+      "texto": "1. Ler o caso: Leiam atentamente o caso de apoio técnico com dilema ético, identificando qual ferramenta ou sistema está sendo proposto e quem são os afetados."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Atividade Prática Guiada: Síntese de Competências (Etapas 2 e 3)",
+      "texto": "2. Apontar riscos: Listem os riscos técnicos e éticos presentes (por exemplo: dados incompletos, viés algorítmico, exposição de dados pessoais pela LGPD ou ausência de supervisão humana)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Atividade Prática Guiada: Síntese de Competências (Etapas 2 e 3)",
+      "texto": "3. Listar competências necessárias: Registrem quais conhecimentos de Introdução à IA evitam cada falha e o que ficará reservado para aprofundamento futuro em IA Aplicada."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "5. Atividade Prática Guiada: Síntese de Competências (Etapas 2 e 3)",
+      "legenda": "Tabela 3 — Ficha modelo para a Síntese de Competências da Aula 19",
+      "cabecalho": [
+        "Dimensão Analisada",
+        "Risco Identificado no Caso",
+        "Conceito de Introdução à IA que Evita a Falha",
+        "O que Fica para IA Aplicada"
+      ],
+      "linhas": [
+        [
+          "Qualidade dos dados",
+          "(Ex.: planilha incompleta ou enviesada)",
+          "(Ex.: dados → modelo e representatividade — Aula 10)",
+          "(Ex.: limpeza operacional de planilhas)"
+        ],
+        [
+          "Privacidade e LGPD",
+          "(Ex.: envio de dados pessoais a ferramenta externa)",
+          "(Ex.: finalidade, necessidade e anonimização — Aula 15)",
+          "(Ex.: segurança operacional e controle de logs)"
+        ],
+        [
+          "Supervisão e decisão",
+          "(Ex.: acatar resposta automática sem checar)",
+          "(Ex.: responsabilidade humana e limites da IA Fraca — Aulas 7 e 16)",
+          "(Ex.: documentação de sistemas e suporte técnico)"
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Atividade Prática Guiada: Síntese de Competências (Etapas 2 e 3)",
+      "texto": "Fonte: Elaboração própria, alinhada à Atividade de Aprendizagem e Avaliação da Aula 19 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "conexao-interdisciplinar",
+      "rotulo": "CONEXÃO INTERDISCIPLINAR",
+      "secao": "5. Atividade Prática Guiada: Síntese de Competências (Etapas 2 e 3)",
+      "conteudo": "[CONEXÃO INTERDISCIPLINAR — PROJETO DE VIDA E LÍNGUA PORTUGUESA] Articulação entre Formação Técnica e Cidadania Esta aula integra diretamente a formação técnica a Projeto de Vida (ao refletir sobre que tipo de profissional crítico você quer se tornar) e à Língua Portuguesa (ao exigir síntese escrita clara, precisa e argumentada dos riscos e competências técnicas)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Atividade Prática Guiada: Síntese de Competências (Etapas 2 e 3)",
+      "texto": "Critérios de avaliação e acessibilidade (DUA): A avaliação utiliza a Síntese Escrita (produto: Síntese de Competências), verificando se você articula o letramento crítico em IA ao perfil do Técnico em Informática sem confundir o escopo introdutório com rotinas operacionais de IA Aplicada. Seguindo o Desenho Universal para a Aprendizagem (DUA), a atividade funciona integralmente com folha impressa (discussão guiada em folha impressa), sem depender de computador ou internet."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Missão Pós-Aula e Preparação para a Aula 20"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Missão Pós-Aula e Preparação para a Aula 20",
+      "texto": "Na próxima aula — Aula 20 (Semana 10 • Módulo 3): Projeto de Vida e IA — você encerrará o Módulo 3 elaborando seu roteiro individual de formação e uso responsável de IA. Para chegar preparado:"
+    },
+    {
+      "tipo": "box",
+      "variante": "missao-pos-aula",
+      "rotulo": "ATIVIDADE DE CONSOLIDAÇÃO",
+      "secao": "6. Missão Pós-Aula e Preparação para a Aula 20",
+      "conteudo": "[ATIVIDADE DE CONSOLIDAÇÃO (PÓS-AULA)] Preparação para o Texto de Projeto de Vida (Aula 20) Pense e anote no caderno 2 metas pessoais de estudo realista (por exemplo: fortalecer lógica, leitura crítica, inglês técnico ou entendimento de dados) que conectem sua formação no Técnico em Informática a uma postura cidadã e ética diante das tecnologias inteligentes."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Autoavaliação e Síntese da Aula 19"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Autoavaliação e Síntese da Aula 19",
+      "texto": "Ao concluir a Aula 19, verifique se você consegue responder \"sim\" a cada ponto abaixo:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Autoavaliação e Síntese da Aula 19",
+      "texto": "Síntese da Aula 19: A Aula 19 consolida a ponte entre o letramento crítico em IA e a atuação do Técnico em Informática. Compreender limites técnicos, viés e proteção de dados antes de avançar para rotinas operacionais em IA Aplicada garante que a tecnologia seja usada com segurança, autonomia intelectual e responsabilidade cidadã."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "10. Questões de Discussão e Síntese"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "1. Na sua rotina como estudante do Técnico em Informática, em que situações você já percebeu a tentação de \"pular direto para a ferramenta\" sem entender o fundamento por trás dela?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "2. Como o conhecimento sobre viés algorítmico e qualidade de dados muda a forma como um técnico analisa uma planilha ou um relatório gerado automaticamente?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "3. Por que preservar uma fronteira clara entre Introdução à IA e IA Aplicada beneficia a aprendizagem de quem está na 2ª série/ano do Ensino Médio Integrado?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "4. Em um atendimento de suporte técnico, quais cuidados com a LGPD devem ser adotados antes de compartilhar registros de erro ou logs com terceiros ou ferramentas externas?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "5. Que competência humana e ética você considera mais importante desenvolver desde já para atuar com responsabilidade na área de Informação e Comunicação?"
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Recordação) Qual é o tema central da Aula 19 no Módulo 3 da disciplina Introdução à Inteligência Artificial?"
+    },
+    {
+      "numero": 2,
+      "texto": "(Recordação) Quais aulas anteriores fornecem os conhecimentos prévios diretamente mobilizados na Aula 19?"
+    },
+    {
+      "numero": 3,
+      "texto": "(Compreensão) Por que o Técnico em Informática precisa de base conceitual sólida antes de operar ferramentas em rotinas de produção?"
+    },
+    {
+      "numero": 4,
+      "texto": "(Comparação) Cite três atividades operacionais de TI que ficam reservadas à disciplina Inteligência Artificial Aplicada para evitar sobreposição curricular."
+    },
+    {
+      "numero": 5,
+      "texto": "(Compreensão) Qual é o principal equívoco conceitual a evitar na Aula 19 segundo o planejamento detalhado?"
+    },
+    {
+      "numero": 6,
+      "texto": "(Aplicação) Por que o currículo destaca a importância de entender viés e qualidade de dados antes de trabalhar com planilhas e logs na disciplina seguinte?"
+    },
+    {
+      "numero": 7,
+      "texto": "(Compreensão de roteiro) No roteiro de 50 minutos da Aula 19, quanto tempo dura a Etapa 2 e qual é a estratégia metodológica adotada nela?"
+    },
+    {
+      "numero": 8,
+      "texto": "(Análise) Em um caso de apoio técnico, um colega sugere enviar dados pessoais de usuários para uma ferramenta gratuita de IA sem revisão. Quais conceitos estudados no Módulo 3 demonstram o erro dessa conduta?"
+    },
+    {
+      "numero": 9,
+      "texto": "(Acessibilidade / DUA) Como a atividade principal da Aula 19 garante participação acessível mesmo sem computadores individuais ou conexão à internet?"
+    },
+    {
+      "numero": 10,
+      "texto": "(Integração e pós-aula) Com quais componentes curriculares a Aula 19 se integra concretamente e qual é a tarefa de consolidação para a Aula 20?"
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "Tema central: Conexão do letramento em Inteligência Artificial ao perfil do Técnico em Informática sem sobrepor a disciplina de IA Aplicada."
+    },
+    {
+      "numero": 2,
+      "texto": "Conhecimentos prévios: Carreiras e fundamentos trabalhados nas Aulas 17 (IA e profissões) e 18 (Carreiras e dados)."
+    },
+    {
+      "numero": 3,
+      "texto": "Necessidade da base conceitual: Porque compreender como sistemas aprendem com dados, seus limites e implicações éticas evita o uso mecânico ou inseguro de ferramentas em rotinas de produção."
+    },
+    {
+      "numero": 4,
+      "texto": "Escopo de IA Aplicada: Suporte técnico, limpeza de planilhas, documentação de sistemas, análise de logs e segurança operacional."
+    },
+    {
+      "numero": 5,
+      "texto": "Equívoco conceitual a evitar: Querer pular direto para o uso de ferramentas sem entender seus limites técnicos, qualidade dos dados e princípios éticos."
+    },
+    {
+      "numero": 6,
+      "texto": "Dados antes de planilhas e logs: Porque falhas de representatividade ou viés nos dados distorcem resultados e decisões mesmo quando a ferramenta é operada corretamente do ponto de vista técnico."
+    },
+    {
+      "numero": 7,
+      "texto": "Etapa 2 (25 minutos): Utiliza a estratégia de Estudo de Caso (apoio técnico com dilema ético) com caso impresso para os estudantes identificarem como os fundamentos evitam erros."
+    },
+    {
+      "numero": 8,
+      "texto": "Análise de risco ético e técnico: Mobiliza privacidade/LGPD (coleta excessiva e desvio de finalidade — Aula 15), responsabilidade humana (Aula 16) e supervisão crítica (Aula 13)."
+    },
+    {
+      "numero": 9,
+      "texto": "Alternativa offline / DUA: Por meio de discussão guiada em folha impressa (caso impresso e ficha de síntese), sem exigir internet ou laboratório."
+    },
+    {
+      "numero": 10,
+      "texto": "Integração e pós-aula: Integra-se a Projeto de Vida e Língua Portuguesa (formação técnica e cidadania); a tarefa pós-aula é pensar em metas pessoais de estudo para o texto de Projeto de Vida na Aula 20."
+    }
+  ],
+  "autoavaliacao": [
+    "Perfil técnico: Consigo explicar por que o Técnico em Informática precisa de base conceitual sólida antes de operar ferramentas de IA em rotinas de produção?",
+    "Fronteira curricular: Consigo diferenciar o foco de Introdução à IA (o que é, como aprende e impactos) do foco de IA Aplicada (suporte técnico, limpeza de planilhas, documentação, logs e segurança operacional)?",
+    "Prevenção de falhas: Consigo apontar, em um caso de apoio técnico, como os conceitos de qualidade de dados, viés algorítmico, LGPD e responsabilidade humana evitam erros?"
+  ],
+  "glossario": [
+    {
+      "termo": "Formação humana integral",
+      "definicao": "Princípio da EPT que articula dimensões científica, tecnológica, ética, social, ambiental, cultural e profissional, evitando reduzir a formação técnica a mero treinamento operacional."
+    },
+    {
+      "termo": "Inteligência Artificial Aplicada",
+      "definicao": "Etapa 2 da trilha de IA no Técnico em Informática, dedicada a rotinas operacionais de TI como suporte técnico, limpeza de planilhas, documentação de sistemas, logs e segurança operacional."
+    },
+    {
+      "termo": "Introdução à Inteligência Artificial",
+      "definicao": "Etapa 1 da trilha de IA, focada em fundamentos científicos, funcionamento intuitivo, ética, viés, privacidade (LGPD), mundo do trabalho e projeto integrador social."
+    },
+    {
+      "termo": "Letramento crítico em IA",
+      "definicao": "Capacidade de compreender o que é a IA, como aprende com dados, quais são seus limites técnicos e como avaliar seus impactos éticos e sociais."
+    },
+    {
+      "termo": "LGPD (Lei nº 13.709/2018)",
+      "definicao": "Lei Geral de Proteção de Dados Pessoais, que exige finalidade clara, necessidade mínima e proteção contra exposição indevida de dados pessoais e sensíveis."
+    },
+    {
+      "termo": "Responsabilidade humana",
+      "definicao": "Princípio segundo o qual quem projeta, contrata, implanta e opera sistemas de IA responde ética e legalmente por suas decisões, nunca o software."
+    },
+    {
+      "termo": "Viés algorítmico",
+      "definicao": "Distorção sistemática nas saídas ou decisões de um sistema, frequentemente originada em dados históricos desiguais ou amostras incompletas."
+    }
+  ],
+  "referencias": [
+    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Ensino Médio Integrado: Introdução à Inteligência Artificial. Versão 2.0. Coordenação do Curso Técnico, 09/12/2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Coordenação do Curso Técnico, 02/01/2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
+    "PROMPT INSTITUCIONAL — ELABORAÇÃO DO CURRÍCULO DA DISCIPLINA (Introdução à Inteligência Artificial). Documento orientador institucional."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 10,
+    "qtd_respostas": 10,
+    "alertas": []
+  }
+}

@@ -1,0 +1,541 @@
+{
+  "arquivo_origem": "30-guia-estudo-aula.docx",
+  "ordem": 30,
+  "slug": "aula-30",
+  "titulo": "Aula 30: Planejamento (Canvas)",
+  "modulo": 4,
+  "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Módulo / Semana / Aula": "Módulo 4 (Experimentação Crítica e Projeto Integrador Social) • Semana 15 • Aula 30",
+    "Duração e Carga Horária": "50 minutos (componente de 40 aulas / 33h20min em 20 semanas)",
+    "Tema Central": "Definição de escopo, papel proporcional da IA, ferramenta gratuita e cuidados éticos no Canvas",
+    "Competência / Habilidade": "H4-PPC (validar código no PPC vigente): experimentação crítica, planejamento e projeto integrador",
+    "Produto / Evidência": "Canvas do projeto preenchido e validado (com plano de testes e papéis individuais assinados)",
+    "Integração Curricular": "Língua Portuguesa: síntese textual, objetividade e planejamento estruturado"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Do Problema Escolhido ao Plano Viável: Por que Planejar com Canvas?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Do Problema Escolhido ao Plano Viável: Por que Planejar com Canvas?",
+      "texto": "Na Aula 29, sua equipe investigou a realidade da escola e do bairro para priorizar um problema concreto e relevante. Ter um bom problema é o ponto de partida, mas ainda não garante um projeto realizável em poucas semanas: sem planejamento claro, equipes costumam ampliar demais o escopo, tentar usar Inteligência Artificial (IA) onde uma solução simples resolveria melhor ou esquecer de proteger dados pessoais dos participantes."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Do Problema Escolhido ao Plano Viável: Por que Planejar com Canvas?",
+      "texto": "Nesta Aula 30, você aprenderá a transformar a ideia priorizada em um Canvas enxuto — um quadro visual e estruturado de uma página que organiza o problema, a solução, o papel exato e proporcional da IA, a ferramenta gratuita (ou alternativa offline), os cuidados éticos e de privacidade, os testes de validação e a responsabilidade individual de cada integrante antes de iniciar a construção do protótipo na Aula 31."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Do Problema Escolhido ao Plano Viável: Por que Planejar com Canvas?",
+      "conteudo": "PARE E REFLITA — Situação-Problema Orientadora da Aula 30 Desafio da Equipe: Sua equipe escolheu um problema escolar ou comunitário na Aula 29. Agora surge a pergunta decisiva: “Como definir exatamente o que o nosso protótipo vai fazer, garantindo que a IA entre apenas onde realmente ajuda, sem coletar dados sensíveis, com testes previstos e com uma tarefa clara para cada membro da equipe?” Meta da Aula: Ao final dos 50 minutos, o Canvas da equipe deverá passar pelo Ponto de Controle docente sem lacunas éticas ou de testagem."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Objetivos de Aprendizagem e Retomada de Conhecimentos Prévios"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Retomada de Conhecimentos Prévios",
+      "texto": "Ao concluir esta aula, você deverá ser capaz de demonstrar três desempenhos observáveis previstos no currículo:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Retomada de Conhecimentos Prévios",
+      "texto": "Objetivo 1 — Estruturar o escopo: Preencher um Canvas enxuto definindo problema, solução, papel proporcional da IA e limites claros do projeto."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Retomada de Conhecimentos Prévios",
+      "texto": "Objetivo 2 — Garantir ética e privacidade: Assegurar conformidade ética e proteção de dados pessoais, evitando qualquer coleta de dados sensíveis."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Retomada de Conhecimentos Prévios",
+      "texto": "Objetivo 3 — Assumir autoria individual: Distribuir e assinar responsabilidades individuais verificáveis dentro da equipe, preparando a defesa em banca."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Retomada de Conhecimentos Prévios",
+      "texto": "Conhecimentos prévios mobilizados: Para alcançar esses objetivos, esta aula mobiliza diretamente: (a) o problema escolar ou comunitário priorizado na Aula 29; (b) o critério de adequação aprendido na Aula 28 (quando o Aprendizado de Máquina simples faz sentido frente a regras fixas ou ação humana); (c) os princípios de transparência, justiça, supervisão humana e Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018) do Módulo 3; e (d) o uso crítico e seguro de ferramentas gratuitas visto na Aula 21."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Roteiro Cronológico da Aula (50 Minutos)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Roteiro Cronológico da Aula (50 Minutos)",
+      "texto": "O tempo da Aula 30 foi planejado em três momentos progressivos que equilibram explicação breve, planejamento colaborativo intenso e validação final."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "3. Roteiro Cronológico da Aula (50 Minutos)",
+      "legenda": "Tabela 1 — Distribuição do tempo e ações na Aula 30 (50 minutos)",
+      "cabecalho": [
+        "Tempo",
+        "Etapa e Estratégia",
+        "Ação do Professor",
+        "Ação dos Estudantes",
+        "Resultado Esperado"
+      ],
+      "linhas": [
+        [
+          "10 min",
+          "Exposição breve",
+          "Explica cada bloco do Canvas e a exigência de contribuição individual assinada.",
+          "Consultam o modelo de Canvas e tiram dúvidas de preenchimento.",
+          "Critérios de escopo, ética e autoria compreendidos."
+        ],
+        [
+          "28 min",
+          "Planejamento em equipe",
+          "Acompanha as equipes, questionando proporcionalidade da IA e riscos à LGPD.",
+          "Definem escopo, ferramenta gratuita (ou offline), plano de testes e mitigação ética.",
+          "Rascunho completo do Canvas preenchido."
+        ],
+        [
+          "12 min",
+          "Ponto de controle",
+          "Aprova o Canvas ou solicita ajustes pontuais de escopo, teste ou privacidade.",
+          "Registram ajustes solicitados e assinam os papéis individuais.",
+          "Canvas do projeto validado para a Aula 31."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Roteiro Cronológico da Aula (50 Minutos)",
+      "texto": "Fonte: Planejamento Detalhado das 40 Aulas — Currículo de Introdução à Inteligência Artificial (v2.0)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Mapa Conceitual da Aula (Descrição Textual Detalhada)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Mapa Conceitual da Aula (Descrição Textual Detalhada)",
+      "texto": "O diagrama a seguir organiza as relações entre os conceitos que estruturam o Canvas do Projeto Integrador Social, garantindo acesso integral a todos os estudantes, inclusive em leitura por tecnologias assistivas."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. Mapa Conceitual da Aula (Descrição Textual Detalhada)",
+      "titulo": "FIGURA 1 — MAPA CONCEITUAL DO PLANEJAMENTO ENXUTO (CANVAS) [Descrição Textual Detalhada e Contextualizada]",
+      "detalhes": [
+        "Núcleo Central: Canvas Enxuto do Projeto Integrador Social — funciona como um painel de controle que transforma a ideia da Aula 29 em plano executável.",
+        "Ramo 1 — Problema e Afetados (origem na Aula 29): Conecta-se ao bloco de Escopo Delimitado, definindo qual dor real da escola ou comunidade será atendida e quem se beneficia.",
+        "Ramo 2 — Papel Proporcional da IA (conexão com a Aula 28): Subdivide-se na pergunta-filtro “Um cartaz, lista ou planilha simples já resolveria?”. Só avança para IA quando a ferramenta agrega valor real (revisão de texto, classificação visual ou apoio à triagem).",
+        "Ramo 3 — Ferramenta Gratuita e Plano Offline (conexão com a Aula 21): Vincula a solução a ferramentas gratuitas sem assinatura e exige uma alternativa impressa ou local caso falte internet.",
+        "Ramo 4 — Ética, Viés e LGPD (conexão com o Módulo 3): Impõe barreiras de proteção: proíbe coleta de dados pessoais sensíveis e exige mitigação explícita de erros e exclusões.",
+        "Ramo 5 — Plano de Testes e Papéis Individuais (ponte para Aulas 31–39): Define com antecedência como o Protótipo v1 será testado na Aula 32 e qual entrega específica cada estudante assina e defenderá em 1 minuto na banca final.",
+        "Fonte: Elaboração própria, alinhada às Diretrizes Institucionais EPT (Seção 34 e Anexo K.10)."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Desenvolvimento Conceitual: Escopo, Proporcionalidade e Ética no Canvas"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.1. O princípio do papel proporcional da Inteligência Artificial"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento Conceitual: Escopo, Proporcionalidade e Ética no Canvas",
+      "texto": "Planejar o papel exato da Inteligência Artificial evita o uso gratuito de tecnologia onde um cartaz informativo, uma lista de conferência ou uma planilha simples bastaria. Na engenharia de projetos e no curso Técnico em Informática, a tecnologia é um meio para resolver um problema, nunca um enfeite obrigatório. Quando uma equipe força o uso de IA sem necessidade real, aumenta a complexidade, cria riscos desnecessários de erro ou alucinação e perde tempo que deveria ser dedicado às pessoas afetadas pelo problema."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento Conceitual: Escopo, Proporcionalidade e Ética no Canvas",
+      "texto": "Por isso, antes de escolher qualquer ferramenta, o Canvas exige responder com precisão: o que o protótipo faz exatamente, qual parte depende de IA (por exemplo, apoiar a redação de um guia que passará por revisão humana ou classificar imagens de materiais recicláveis), e qual ferramenta gratuita ou método offline será empregado."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.2. Infográfico: Os 7 Blocos do Canvas Enxuto do Projeto Integrador"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento Conceitual: Escopo, Proporcionalidade e Ética no Canvas",
+      "texto": "O infográfico descrito abaixo detalha a estrutura completa do Canvas utilizado na Aula 30, mostrando o foco de cada bloco e a pergunta de verificação correspondente."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "5. Desenvolvimento Conceitual: Escopo, Proporcionalidade e Ética no Canvas",
+      "titulo": "INFOGRÁFICO 1 — ANATOMIA DO CANVAS ENXUTO DO PROJETO INTEGRADOR [Descrição Textual Detalhada e Contextualizada]",
+      "detalhes": [
+        "Organização Visual: Painel retangular dividido em 7 blocos numerados de leitura sequencial (da esquerda para a direita, de cima para baixo), identificados por título, número e ícone textual.",
+        "Bloco 1 — Problema Local e Pessoas Afetadas: Resume em até 3 linhas qual situação real da escola ou comunidade será enfrentada e quem é diretamente afetado por ela.",
+        "Bloco 2 — Solução Proposta e Produto Final: Descreve o entregável concreto a ser construído (ex.: guia educativo impresso/digital, fluxograma de orientação ou classificador visual simples).",
+        "Bloco 3 — Papel Proporcional da IA e Limites: Explica exatamente o que a IA faz, por que um método manual não bastaria sozinho e o que a IA NÃO pode decidir sem supervisão humana.",
+        "Bloco 4 — Ferramenta Gratuita e Alternativa Offline: Indica a ferramenta gratuita selecionada (sem exigir compra ou conta pessoal de menores) e o plano de contingência em papel ou arquivo local.",
+        "Bloco 5 — Ética, Privacidade (LGPD) e Mitigação de Viés: Declara que nenhum dado pessoal sensível será coletado e registra ao menos uma medida concreta para evitar exclusão ou erro sistemático.",
+        "Bloco 6 — Plano de Testes (Prévia da Aula 32): Define com quem ou com quais exemplos inéditos o Protótipo v1 será testado e qual critério indicará se a solução funcionou.",
+        "Bloco 7 — Responsabilidades Individuais Assinadas: Lista o nome de cada integrante da equipe, sua entrega técnica específica e o ponto que explicará na arguição individual de 1 minuto.",
+        "Fonte: Elaboração própria, com base no Currículo da Disciplina (Aula 30 e Quadro 8)."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.3. Ilustração Comparativa: Uso Proporcional × Uso Gratuito de IA"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Desenvolvimento Conceitual: Escopo, Proporcionalidade e Ética no Canvas",
+      "texto": "Para tornar concreta a diferença entre um planejamento maduro e um planejamento tecnocêntrico, analise a ilustração comparativa a seguir."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "5. Desenvolvimento Conceitual: Escopo, Proporcionalidade e Ética no Canvas",
+      "titulo": "ILUSTRAÇÃO 1 — COMPARAÇÃO ENTRE USO PROPORCIONAL E USO GRATUITO DA IA [Descrição Textual Detalhada e Contextualizada]",
+      "detalhes": [
+        "Cena A (Lado Esquerdo — Uso Gratuito / Inadequado): Uma equipe quer informar os alunos sobre os horários de funcionamento da biblioteca escolar. Em vez de criar um cartaz legível e um quadro fixo, tenta treinar um chatbot complexo com IA generativa que inventa horários errados (alucinação) quando perguntado fora do padrão. Resultado: alto esforço técnico, risco de desinformação e nenhuma vantagem sobre um cartaz.",
+        "Cena B (Lado Direito — Uso Proporcional / Adequado): Outra equipe quer ajudar estudantes a identificar notícias falsas sobre editais de bolsas e estágios. A equipe usa uma ferramenta gratuita de texto apenas para gerar rascunhos de exemplos simulados de mensagens suspeitas, aplica revisão crítica humana com base em fontes oficiais da escola e entrega um guia visual de checagem em 4 passos, com versão impressa de contingência. Resultado: a IA apoia a produção de exemplos sob supervisão humana e o produto resolve uma necessidade real.",
+        "Fonte: Elaboração própria, alinhada à Seção 16.1 e 27.1 das Diretrizes Institucionais EPT."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.4. Equívocos Conceituais a Evitar no Canvas"
+    },
+    {
+      "tipo": "box",
+      "variante": "atencao",
+      "rotulo": "ATENÇÃO",
+      "secao": "5. Desenvolvimento Conceitual: Escopo, Proporcionalidade e Ética no Canvas",
+      "conteudo": "ATENÇÃO — Três Equívocos Frequentes no Planejamento (Aula 30) Equívoco 1 — Preencher o Canvas sem prever testes: O planejamento só está completo quando indica como o protótipo será testado na Aula 32 (com leitores reais ou exemplos inéditos fora do treino). Equívoco 2 — Coletar dados pessoais ou sensíveis: O Projeto Integrador proíbe a coleta de nomes reais, fotos de rostos sem autorização, notas ou dados de saúde de colegas; utilize apenas dados públicos, fictícios ou anonimizados. Equívoco 3 — Divisão vaga de tarefas (“todos fazem tudo”): Na avaliação final (Aulas 38 e 39), cada estudante assina sua contribuição e responde a 1 minuto de arguição individual. Papéis vagos comprometem a nota individual."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Exemplo Comentado: Canvas Preenchido Passo a Passo"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Exemplo Comentado: Canvas Preenchido Passo a Passo",
+      "texto": "Observe como um grupo fictício do Curso Técnico em Informática preencheu o Canvas para o projeto “Guia Verificador de Informações Escolares”, articulando escopo, ferramenta gratuita, LGPD e testes."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "6. Exemplo Comentado: Canvas Preenchido Passo a Passo",
+      "legenda": "Tabela 2 — Modelo comentado de Canvas Enxuto (Projeto Integrador Social)",
+      "cabecalho": [
+        "Bloco do Canvas",
+        "Preenchimento do Grupo Modelo",
+        "Por que este preenchimento atende ao critério?"
+      ],
+      "linhas": [
+        [
+          "1. Problema e Afetados",
+          "Circulação de boatos sobre datas de matrículas e bolsas entre estudantes da 1ª e 2ª série e suas famílias.",
+          "Situação local, concreta e sem exposição de pessoas específicas."
+        ],
+        [
+          "2. Solução Proposta",
+          "Guia prático “4 Passos para Checar Avisos Escolares” em versão digital acessível e cartaz/folheto impresso.",
+          "Produto demonstrável, útil para a escola e compatível com o tempo do módulo."
+        ],
+        [
+          "3. Papel Proporcional da IA",
+          "Apoio de IA de texto para gerar 4 exemplos fictícios de mensagens enganosas para treino; decisão e checagem final são 100% humanas.",
+          "IA tem função delimitada e proporcional; não substitui a secretaria nem a leitura crítica."
+        ],
+        [
+          "4. Ferramenta Gratuita e Offline",
+          "Ferramenta gratuita de texto sem envio de dados pessoais; contingência offline com exemplos pré-impressos em papel.",
+          "Respeita gratuidade, proteção de dados e funciona mesmo sem internet na mostra."
+        ],
+        [
+          "5. Ética, Viés e LGPD",
+          "Uso exclusivo de mensagens fictícias (zero dados reais de alunos); fonte >= 12 pt, alto contraste e texto não dependente só de cor.",
+          "Cumpre integralmente LGPD e critérios de acessibilidade (DUA)."
+        ],
+        [
+          "6. Plano de Testes (Aula 32)",
+          "Aplicar o guia com 4 colegas de outra equipe usando 4 avisos simulados e medir se identificam corretamente os sinais de boato.",
+          "Define evidência observável de funcionamento antes da construção da v1."
+        ],
+        [
+          "7. Papéis Individuais",
+          "Ana: redação dos exemplos e revisão crítica; Bruno: checagem LGPD e fontes oficiais; Carla: diagramação acessível e versão impressa; Diego: roteiro de teste e registro de erros.",
+          "Cada integrante tem entrega clara e tema definido para a arguição de 1 minuto."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Exemplo Comentado: Canvas Preenchido Passo a Passo",
+      "texto": "Fonte: Elaboração própria, com base nos Quadros 8, 10 e 13 do Currículo da Disciplina."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Aplicações no Mundo do Trabalho e Integração Curricular"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Aplicações no Mundo do Trabalho e Integração Curricular",
+      "texto": "No mundo do trabalho em Tecnologia da Informação, equipes de desenvolvimento e análise de dados utilizam quadros de escopo enxuto (como Project Model Canvas ou Lean Canvas) antes de escrever código ou treinar modelos. Esse hábito evita desperdício de recursos, antecipa exigências legais da LGPD — como finalidade clara e minimização de dados — e documenta quem responde por cada etapa técnica."
+    },
+    {
+      "tipo": "box",
+      "variante": "conexao-interdisciplinar",
+      "rotulo": "CONEXÃO INTERDISCIPLINAR",
+      "secao": "7. Aplicações no Mundo do Trabalho e Integração Curricular",
+      "conteudo": "CONEXÃO INTERDISCIPLINAR — Língua Portuguesa: Síntese Textual e Planejamento Estruturado Como ocorre a integração: Preencher um Canvas exige precisão lexical, capacidade de síntese e coerência argumentativa. Em vez de parágrafos longos e vagos, cada bloco demanda frases objetivas com sujeito, ação e critério verificável, conectando diretamente o planejamento técnico às habilidades de produção textual e revisão crítica trabalhadas em Língua Portuguesa."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "8. Atividade Prática Guiada: Construção do Canvas da Sua Equipe"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Atividade Prática Guiada: Construção do Canvas da Sua Equipe",
+      "texto": "Durante os 28 minutos de planejamento da Aula 30, sua equipe preencherá o Canvas abaixo com base no problema priorizado na Aula 29."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Atividade Prática Guiada: Construção do Canvas da Sua Equipe",
+      "texto": "Passo 1 — Definir escopo e papel da IA: Preencham os Blocos 1 a 4 com frases curtas, verificando se a IA é realmente necessária e qual será a alternativa offline."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Atividade Prática Guiada: Construção do Canvas da Sua Equipe",
+      "texto": "Passo 2 — Prever ética e testes: Completem os Blocos 5 e 6 garantindo zero dados pessoais sensíveis e definindo como testarão o Protótipo v1 na Aula 32."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Atividade Prática Guiada: Construção do Canvas da Sua Equipe",
+      "texto": "Passo 3 — Assinar responsabilidades: No Bloco 7, cada integrante registra seu nome, entrega específica e assinatura, submetendo o Canvas ao Ponto de Controle docente."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "8. Atividade Prática Guiada: Construção do Canvas da Sua Equipe",
+      "legenda": "Tabela 3 — Ficha de Trabalho: Canvas Enxuto do Projeto Integrador Social",
+      "cabecalho": [
+        "Bloco do Canvas",
+        "Registro da Equipe (Preencher em sala — papel ou digital)"
+      ],
+      "linhas": [
+        [
+          "Título Provisório e Equipe",
+          "Projeto: ___________________________________ | Integrantes: ___________________________________"
+        ],
+        [
+          "1. Problema Local e Afetados",
+          "Qual problema da escola/bairro? Quem é afetado? _________________________________________________________________"
+        ],
+        [
+          "2. Solução Proposta (Produto)",
+          "O que será construído (guia, cartilha, classificador visual)? ____________________________________________________"
+        ],
+        [
+          "3. Papel Proporcional da IA",
+          "O que a IA faz? O que continua sendo decisão humana? __________________________________________________________"
+        ],
+        [
+          "4. Ferramenta Gratuita / Offline",
+          "Ferramenta gratuita: _______________________ | Plano se faltar internet: ____________________________________"
+        ],
+        [
+          "5. Ética, Viés e LGPD",
+          "Como garantimos zero dados sensíveis e acessibilidade? __________________________________________________________"
+        ],
+        [
+          "6. Plano de Testes (Aula 32)",
+          "Com quem ou com quais exemplos inéditos testaremos a v1? ________________________________________________________"
+        ],
+        [
+          "7. Papéis Individuais Assinados",
+          "Nome 1 / Entrega / Assinatura: ______________________ | Nome 2 / Entrega / Assinatura: ______________________ Nome 3 / Entrega / Assinatura: ______________________ | Nome 4 / Entrega / Assinatura: ______________________"
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Atividade Prática Guiada: Construção do Canvas da Sua Equipe",
+      "texto": "Critérios de avaliação: coerência entre problema, papel proporcional da IA, previsão de testes, cuidados éticos explícitos e papéis assinados."
+    },
+    {
+      "tipo": "box",
+      "variante": "acessibilidade-dua",
+      "rotulo": "ACESSIBILIDADE E ALTERNATIVA OFFLINE (DUA)",
+      "secao": "8. Atividade Prática Guiada: Construção do Canvas da Sua Equipe",
+      "conteudo": "ACESSIBILIDADE E CONTINGÊNCIA OFFLINE (DUA) Alternativa Offline: O Canvas pode ser preenchido integralmente em folha impressa (A4 ou A3) ou desenhado em cartolina/caderno, utilizando ferramentas gratuitas apenas quando houver laboratório ou optando por protótipo físico/impresso. Acessibilidade (DUA): A identificação dos blocos utiliza numeração e títulos claros (nunca apenas cor). Estudantes podem elaborar suas respostas em tópicos curtos, esquema visual ou validação oral registrada com apoio da equipe."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "9. Estudo de Caso para Análise Crítica"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Estudo de Caso para Análise Crítica",
+      "texto": "Leia o resumo de um Canvas simulado e identifique três falhas graves antes que ele chegue ao Ponto de Controle:"
+    },
+    {
+      "tipo": "box",
+      "variante": "estudo-caso",
+      "rotulo": "ESTUDO DE CASO / EXEMPLO",
+      "secao": "9. Estudo de Caso para Análise Crítica",
+      "conteudo": "CASO SIMULADO — “Sistema de Controle de Atrasos por Reconhecimento Facial” Proposta do Grupo X: “Vamos fotografar os rostos de todos os alunos da turma na entrada da escola para treinar um modelo de reconhecimento facial que registre automaticamente quem chegou atrasado. Todos os 4 membros do grupo vão ajudar no computador. Quando ficar pronto, vamos apresentar direto na mostra.” Perguntas Orientadoras: 1. Há violação da LGPD ou de ética? Qual? 2. O uso de IA é proporcional ao problema? 3. O que falta em relação a testes e divisão de papéis?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Estudo de Caso para Análise Crítica",
+      "texto": "Análise comentada (para conferência após discussão): 1. Violação ética e de LGPD: fotografar rostos reais de colegas coleta dado biométrico sensível sem necessidade e expõe menores, além do risco de viés algorítmico em reconhecimento facial. 2. Desproporcionalidade: uma lista de chamada ou planilha simples resolve o controle de frequência com menos risco e custo. 3. Falta de testes e papéis: o grupo não previu testes em exemplos inéditos (Aula 32) nem definiu entregas individuais verificáveis."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "11. Autoavaliação e Preparação para a Aula 31"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "11. Autoavaliação e Preparação para a Aula 31",
+      "texto": "Antes de encerrar seus estudos desta aula, marque seu nível de segurança em cada item do checklist abaixo:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "11. Autoavaliação e Preparação para a Aula 31",
+      "texto": "Atividade de consolidação (pós-aula): Separe os rascunhos, fontes oficiais, imagens autorizadas ou cartões em papel necessários para iniciar a construção da primeira versão verificável (Protótipo v1) na Aula 31."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "12. Síntese Visual: Fluxograma do Ponto de Controle da Aula 30"
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "12. Síntese Visual: Fluxograma do Ponto de Controle da Aula 30",
+      "titulo": "FLUXOGRAMA 1 — DECISÃO DO PONTO DE CONTROLE DO CANVAS [Descrição Textual Detalhada e Contextualizada]",
+      "detalhes": [
+        "Etapa 1 (Início): Equipe traz o problema local priorizado na Aula 29.",
+        "Etapa 2 (Preenchimento): Preenche os 7 blocos do Canvas Enxuto (escopo, papel da IA, ferramenta gratuita/offline, ética/LGPD, plano de testes e papéis assinados).",
+        "Etapa 3 (Decisão 1 — A IA é proporcional?): Se NÃO → simplificar a solução ou delimitar função exata da IA. Se SIM → avançar.",
+        "Etapa 4 (Decisão 2 — Há risco à LGPD ou falta plano de testes?): Se SIM → remover dados pessoais e definir testes concretos para a Aula 32. Se NÃO → avançar.",
+        "Etapa 5 (Saída Aprovada): Canvas validado pelo docente no Ponto de Controle → equipe liberada para construir o Protótipo v1 na Aula 31."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "[A (Fixação)] 1. Cite três blocos obrigatórios do Canvas Enxuto do Projeto Integrador Social. — Identificar corretamente 3 blocos (ex.: Problema, Papel da IA, Ética/LGPD, Testes ou Papéis Individuais)."
+    },
+    {
+      "numero": 2,
+      "texto": "[B (Compreensão)] 2. Explique por que o currículo exige que o papel da IA seja proporcional ao problema. — Explicar que a IA não deve ser usada onde um cartaz ou planilha bastaria, evitando complexidade e erros desnecessários."
+    },
+    {
+      "numero": 3,
+      "texto": "[C (Aplicação)] 3. Uma equipe quer criar um classificador visual de embalagens recicláveis. Como ela deve preencher o bloco de Alternativa Offline? — Propor uso de cartões impressos com fotos/desenhos e matriz manual de classificação caso falte internet."
+    },
+    {
+      "numero": 4,
+      "texto": "[D (Análise)] 4. Por que preencher o Canvas sem definir o Plano de Testes (Bloco 6) é um erro de planejamento? — Porque impede verificar na Aula 32 se o protótipo realmente funciona, quais erros comete e se gera exclusão."
+    },
+    {
+      "numero": 5,
+      "texto": "[E (Projeto)] 5. Redija um exemplo de divisão individual de papéis para uma equipe de 3 estudantes em um guia anti-desinformação. — Atribuir 1 entrega concreta e verificável para cada estudante (ex.: pesquisa de fontes, revisão crítica, diagramação acessível)."
+    },
+    {
+      "numero": 6,
+      "texto": "[F (Integração)] 6. Relacione o preenchimento do Canvas à Língua Portuguesa e à LGPD em um único parágrafo. — Mostrar que a síntese textual clara (Português) ajuda a explicitar a finalidade mínima e a proteção de dados pessoais (LGPD)."
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "(Tipo A) São blocos obrigatórios: Problema local e afetados; Solução proposta; Papel proporcional da IA; Ferramenta gratuita/offline; Ética e LGPD; Plano de testes; e Responsabilidades individuais assinadas."
+    },
+    {
+      "numero": 2,
+      "texto": "(Tipo B) O papel proporcional evita o tecnocentrismo: a tecnologia deve resolver uma necessidade real sem gerar riscos de alucinação ou esforço injustificado onde soluções simples funcionam melhor."
+    },
+    {
+      "numero": 3,
+      "texto": "(Tipo C) A equipe deve prever cartões físicos com imagens/descrições das embalagens e uma tabela impressa para simular a triagem sem depender de conexão ou navegador."
+    },
+    {
+      "numero": 4,
+      "texto": "(Tipo D) Sem plano de testes, o grupo não sabe quais entradas inéditas ou leitores reais usará para validar o Protótipo v1 na Aula 32, comprometendo a geração do Protótipo v2."
+    },
+    {
+      "numero": 5,
+      "texto": "(Tipo E) Exemplo válido: Estudante A redige e revisa os 4 critérios de checagem; Estudante B cria exemplos simulados sem dados reais e checa fontes; Estudante C diagrama a versão digital e impressa acessível."
+    },
+    {
+      "numero": 6,
+      "texto": "(Tipo F) A síntese objetiva de Língua Portuguesa permite descrever com exatidão qual dado é usado e para qual finalidade, atendendo ao princípio da transparência e necessidade da LGPD."
+    }
+  ],
+  "autoavaliacao": [
+    "Sei delimitar o escopo do projeto sem ampliar demais para o tempo disponível.",
+    "Sei justificar o papel proporcional da IA (sem uso gratuito de tecnologia).",
+    "Garanti que o projeto não coleta dados pessoais sensíveis (LGPD).",
+    "Previ como o Protótipo v1 será testado e assinei minha entrega individual."
+  ],
+  "glossario": [
+    {
+      "termo": "Canvas Enxuto",
+      "definicao": "Quadro visual de uma página que organiza escopo, solução, recursos, riscos éticos, testes e responsabilidades de um projeto."
+    },
+    {
+      "termo": "Papel Proporcional da IA",
+      "definicao": "Critério de planejamento que emprega IA apenas onde ela traz benefício real, evitando uso gratuito onde regras simples ou ação humana bastam."
+    },
+    {
+      "termo": "LGPD",
+      "definicao": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018), que protege dados pessoais e exige finalidade clara e mínima necessária."
+    },
+    {
+      "termo": "Protótipo v1",
+      "definicao": "Primeira versão tangível e verificável de um guia, fluxo ou modelo visual, pronta para ser testada na Aula 32."
+    },
+    {
+      "termo": "Contingência Offline / DUA",
+      "definicao": "Alternativa impressa ou local que garante a execução e acessibilidade da atividade mesmo sem internet ou computadores individuais."
+    }
+  ],
+  "referencias": [
+    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo da Disciplina — Introdução à Inteligência Artificial (Ensino Médio Integrado / Técnico em Informática). Versão 2.0. Ceará, 2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Ceará, 2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
+    "RUSSELL, Stuart; NORVIG, Peter. Inteligência Artificial. 4. ed. Rio de Janeiro: LTC/Elsevier, 2022.",
+    "SANTAELLA, Lucia. A inteligência artificial e o humano. São Paulo: Paulus, 2018.",
+    "TEIXEIRA, Adriano; MEDEIROS, Luciano. Inteligência Artificial: conceitos, fundamentos e aplicações. São Paulo: Érica, 2021."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 6,
+    "qtd_respostas": 6,
+    "alertas": []
+  }
+}

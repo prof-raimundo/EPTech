@@ -1,0 +1,578 @@
+{
+  "arquivo_origem": "18-guia-estudo-aula.docx",
+  "ordem": 18,
+  "slug": "aula-18",
+  "titulo": "Aula 18: Carreiras e Dados",
+  "modulo": 3,
+  "modulo_titulo": "Ética, Sociedade, Privacidade e Mundo do Trabalho",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Curso / Eixo Tecnológico": "Técnico em Informática (Ensino Médio Integrado — 2ª Série/Ano) • Informação e Comunicação",
+    "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da trilha de IA • 33h20min / 40 aulas)",
+    "Tema Central": "Reconhecimento de funções emergentes e competências duráveis ligadas a dados e Inteligência Artificial",
+    "Conhecimentos Prévios": "Transformações no trabalho e distinção entre tarefa automatizada e ocupação humana (Aula 17)",
+    "Competência / Habilidade": "H3-PPC (código a validar no PPC vigente): cidadania digital, ética aplicada e pensamento crítico sobre o trabalho",
+    "Integração Curricular": "Projeto de Vida: exploração realista de carreiras e competências técnicas e humanas duráveis"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Abertura: Trabalhar com IA Vai Muito Além de Programar Modelos"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura: Trabalhar com IA Vai Muito Além de Programar Modelos",
+      "texto": "Na Aula 17, você analisou como a Inteligência Artificial (IA) automatiza tarefas repetitivas dentro de diferentes setores sem extinguir integralmente as profissões, exigindo requalificação contínua. Agora, na Aula 18, o foco se volta para o outro lado dessa transformação: quais funções profissionais emergentes estão ligadas ao ecossistema de dados e IA e que competências duráveis você precisa desenvolver desde já no curso Técnico em Informática."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura: Trabalhar com IA Vai Muito Além de Programar Modelos",
+      "texto": "Seguindo as Diretrizes Institucionais da EPT, este guia apoia você antes da aula (preparando seu olhar sobre o mercado sem idealizações), durante os 50 minutos de atividade em grupo (como roteiro para analisar 5 perfis profissionais e construir o painel coletivo de competências) e após a aula (na revisão conceitual, nos exercícios e na preparação para a Aula 19)."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Abertura: Trabalhar com IA Vai Muito Além de Programar Modelos",
+      "conteudo": "SITUAÇÃO-PROBLEMA DO MÓDULO 3 Se sistemas de IA refletem dados humanos e escolhas de projeto, quem responde por vieses, invasão de privacidade e mudanças no trabalho — e quais competências reais preparam o estudante para atuar com responsabilidade nesse cenário?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "Ao concluir a Aula 18, você deverá demonstrar três aprendizagens observáveis, diretamente conectadas ao seu Projeto de Vida e à sua formação técnica:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "1. Reconhecer funções profissionais emergentes ligadas a dados, curadoria e auditoria de sistemas inteligentes."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "2. Identificar competências técnicas e humanas duráveis que permanecem valiosas mesmo quando ferramentas mudam."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "3. Analisar 5 perfis profissionais sem idealização, extraindo atribuições, conhecimentos exigidos e desafios reais."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "A Tabela 1 organiza o roteiro cronológico dos 50 minutos da Aula 18, mostrando como a exposição inicial de 10 minutos abre caminho para 25 minutos de pesquisa guiada em grupos e 15 minutos de sistematização no painel coletivo."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "legenda": "Tabela 1 — Roteiro cronológico da Aula 18 (Total: 50 minutos)",
+      "cabecalho": [
+        "Etapa e Tempo",
+        "Ação do Professor",
+        "Ação dos Estudantes",
+        "Estratégia e Produto Esperado"
+      ],
+      "linhas": [
+        [
+          "Etapa 1 (10 min)",
+          "Apresenta 5 perfis ligados ao ecossistema de dados e IA.",
+          "Comparam os novos perfis com funções tradicionais.",
+          "Exposição dialogada com fichas de perfis profissionais."
+        ],
+        [
+          "Etapa 2 (25 min)",
+          "Orienta a análise dos 5 perfis profissionais em grupos.",
+          "Extraem conhecimentos exigidos, atribuições e desafios reais.",
+          "Pesquisa guiada em grupos usando fichas de perfis."
+        ],
+        [
+          "Etapa 3 (15 min)",
+          "Constrói o painel coletivo de competências com a turma.",
+          "Validam o painel e conectam às disciplinas do curso.",
+          "Sistematização; geração do Painel de Competências."
+        ]
+      ]
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "conteudo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — TABELA 1 Estrutura e leitura: A Tabela 1 possui quatro colunas simples (Etapa e Tempo, Ação do Professor, Ação dos Estudantes, e Estratégia e Produto Esperado) e três linhas de dados, sem células mescladas, garantindo navegação linear por leitores de tela. A distribuição do tempo dedica metade da aula (25 de 50 minutos) à investigação ativa em grupo sobre os 5 perfis profissionais, culminando na validação do Painel de Competências nos 15 minutos finais."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "titulo": "Infográfico 1 — Fluxo dos 50 Minutos da Aula 18: Dos 5 Perfis ao Painel de Competências",
+      "detalhes": [
+        "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA",
+        "Função Pedagógica: Visualizar a distribuição proporcional do tempo da aula e o protagonismo dos estudantes na extração de competências reais.",
+        "Público e Acessibilidade: Representação descrita textualmente com marcadores claros de tempo, ação e produto, sem depender de cor isolada.",
+        "• Estrutura visual geral: Barra horizontal proporcional dividida em três blocos contínuos que somam 50 minutos, conectados por setas da esquerda para a direita.",
+        "• Bloco 1 — 10 minutos (20% da aula): Sinalizado em azul-acinzentado com o título 'Exposição de 5 Perfis'. Ícone de crachás profissionais compara funções tradicionais com funções ligadas a dados e IA.",
+        "• Bloco 2 — 25 minutos (50% da aula — bloco principal): Sinalizado em verde institucional com o título 'Pesquisa Guiada em Grupos'. Mostra três etapas internas: Ler o perfil → Extrair atribuições e requisitos → Identificar desafios reais.",
+        "• Bloco 3 — 15 minutos (30% da aula): Sinalizado em verde-água com o título 'Painel Coletivo de Competências'. Representa as sínteses dos grupos convergindo para um mural único validado pela turma.",
+        "Fonte: Elaboração própria, com base no Planejamento Detalhado da Aula 18 (Currículo da Disciplina, v2.0)."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. O Ecossistema de Dados e IA: Curadoria, Auditoria e Segurança"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. O Ecossistema de Dados e IA: Curadoria, Auditoria e Segurança",
+      "texto": "Quando se pensa em trabalhar com Inteligência Artificial, é comum imaginar apenas quem programa algoritmos complexos do zero ou quem escreve comandos (prompts) em ferramentas prontas. Na prática do mundo do trabalho, porém, o ecossistema de IA depende de um conjunto muito mais amplo de profissionais que garantem a qualidade dos dados, a revisão humana, a segurança e a conformidade ética."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. O Ecossistema de Dados e IA: Curadoria, Auditoria e Segurança",
+      "texto": "Como destaca a fundamentação conceitual da Aula 18, além de programar modelos, o mercado demanda curadoria de dados, auditoria de qualidade, segurança, documentação e integração ética. Cada uma dessas frentes exige tanto conhecimentos técnicos quanto julgamento humano crítico — algo que não pode ser terceirizado para a máquina."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "3. O Ecossistema de Dados e IA: Curadoria, Auditoria e Segurança",
+      "conteudo": "ERROS FREQUENTES — Os Dois Extremos Sobre Trabalhar com IA Equívoco a evitar: Achar que atuar na área de IA exige apenas saber matemática avançada ou apenas saber escrever prompts. Por que isso falha: Quem domina apenas fórmulas matemáticas, mas ignora privacidade (LGPD), viés histórico e contexto social, pode colocar sistemas injustos em produção. Por outro lado, quem apenas digita prompts sem entender como dados são coletados, checados e documentados não consegue auditar falhas nem assumir responsabilidade técnica."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. O Ecossistema de Dados e IA: Curadoria, Auditoria e Segurança",
+      "titulo": "Ilustração 1 — Mitos de Carreira × Realidade do Ecossistema de Dados e IA",
+      "detalhes": [
+        "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA",
+        "Função Pedagógica: Desconstruir visões reducionistas sobre carreiras em IA, evidenciando o papel da curadoria, auditoria, proteção de dados e documentação.",
+        "Conformidade DUA: Cena contrastiva com rótulos escritos e ícones de alto contraste, legível em impressão monocromática.",
+        "• Composição em três painéis horizontais: Os dois painéis da esquerda (marcados com o selo 'Visão Limitada') contrastam com o painel maior à direita (marcado com o selo 'Ecossistema Real').",
+        "• Painel 1 (Esquerda — Extremo 1): Mostra uma pessoa isolada diante de um quadro cheio apenas de equações complexas, com a legenda: 'Mito: só matemáticos puros trabalham com IA'.",
+        "• Painel 2 (Centro — Extremo 2): Mostra alguém apertando um único botão escrito 'Prompt Mágico', com a legenda: 'Mito: basta escrever comandos sem checar dados ou limites'.",
+        "• Painel 3 (Direita — Realidade Integrada): Mostra uma equipe diversa colaborando em torno de quatro pilares conectados: Curadoria de Dados (lupa sobre tabela), Auditoria de Qualidade (checklist de revisão), Proteção e Segurança/LGPD (cadeado) e Documentação e Ética (prancheta de critérios).",
+        "Fonte: Elaboração própria, fundamentada na Aula 18 (Currículo da Disciplina, v2.0)."
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. O Ecossistema de Dados e IA: Curadoria, Auditoria e Segurança",
+      "texto": "Para compreender como essas frentes se traduzem em ocupações concretas, observe os três exemplos centrais previstos na Aula 18 e ampliados na investigação dos cinco perfis profissionais:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. O Ecossistema de Dados e IA: Curadoria, Auditoria e Segurança",
+      "texto": "Analista de dados: organiza, limpa e interpreta conjuntos de dados para identificar padrões, lacunas e tendências que apoiam decisões em empresas, escolas ou órgãos públicos."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. O Ecossistema de Dados e IA: Curadoria, Auditoria e Segurança",
+      "texto": "Revisor de qualidade de conteúdo: avalia saídas geradas por sistemas automatizados (textos, imagens ou respostas), corrigindo erros factuais, generalizações e vieses antes da publicação."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. O Ecossistema de Dados e IA: Curadoria, Auditoria e Segurança",
+      "texto": "Especialista em proteção de dados: verifica se a coleta e o uso de informações respeitam a Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018), garantindo finalidade clara, consentimento e segurança."
+    },
+    {
+      "tipo": "box",
+      "variante": "conceito-chave",
+      "rotulo": "CONCEITO-CHAVE",
+      "secao": "3. O Ecossistema de Dados e IA: Curadoria, Auditoria e Segurança",
+      "conteudo": "CONCEITO-CHAVE — Competências Duráveis vs. Ferramentas Passageiras O que permanece quando o software muda: Plataformas e interfaces de IA atualizam-se todos os anos. Já competências duráveis — como leitura crítica de dados, verificação de fontes, comunicação técnica clara, noções de privacidade (LGPD) e auditoria de erros — acompanham você por toda a vida profissional, independentemente da ferramenta adotada."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Cinco Perfis Profissionais em Dados e IA Analisados Sem Idealização"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Cinco Perfis Profissionais em Dados e IA Analisados Sem Idealização",
+      "texto": "Na Etapa 2 da aula (25 minutos), seu grupo analisará 5 perfis profissionais ligados ao ecossistema de dados e IA. Analisar sem idealização significa olhar tanto para o que a função faz quanto para as exigências de formação e os desafios reais do cotidiano de trabalho — como pressão por prazos, dados incompletos, dilemas éticos e necessidade de atualização constante."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Cinco Perfis Profissionais em Dados e IA Analisados Sem Idealização",
+      "texto": "A Tabela 2 sintetiza os cinco perfis de referência para apoiar sua pesquisa guiada em sala e servir como material de consulta no estudo pós-aula."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "4. Cinco Perfis Profissionais em Dados e IA Analisados Sem Idealização",
+      "legenda": "Tabela 2 — Mapeamento de 5 perfis profissionais emergentes em dados e IA (sem idealização)",
+      "cabecalho": [
+        "Perfil Profissional",
+        "Atribuições Principais",
+        "Competências Técnicas e Humanas Duráveis",
+        "Desafios Reais da Função"
+      ],
+      "linhas": [
+        [
+          "1. Analista de Dados",
+          "Coletar, organizar, verificar e interpretar tabelas e registros para apoiar decisões.",
+          "Interpretação estatística básica, lógica, clareza na apresentação de resultados e atenção a lacunas.",
+          "Lidar com bases desorganizadas, dados ausentes ou pressões para confirmar conclusões apressadas."
+        ],
+        [
+          "2. Curador de Dados de Treino",
+          "Selecionar, rotular e equilibrar exemplos usados para treinar sistemas de Aprendizado de Máquina.",
+          "Critério de classificação, olhar atento à diversidade amostral e rigor na documentação.",
+          "Trabalho minucioso e repetitivo; risco de reproduzir preconceitos históricos se a rotulagem for apressada."
+        ],
+        [
+          "3. Revisor de Qualidade de Conteúdo",
+          "Checar precisão factual, coerência e adequação de textos e imagens produzidos com apoio de IA.",
+          "Leitura crítica, domínio de Língua Portuguesa, checagem de fontes e revisão autoral.",
+          "Detectar alucinações sutis e clichês convincentes; assumir responsabilidade pela versão final."
+        ],
+        [
+          "4. Especialista em Proteção de Dados (LGPD)",
+          "Avaliar permissões, finalidade de coleta, minimização de dados e riscos à privacidade.",
+          "Conhecimento da LGPD, análise de risco, comunicação ética e postura firme de conformidade.",
+          "Equilibrar demanda por mais dados com limites legais; explicar restrições a equipes sem formação jurídica."
+        ],
+        [
+          "5. Auditor de Qualidade e Viés em IA",
+          "Testar sistemas com entradas variadas, medir taxas de erro entre grupos e propor mitigação.",
+          "Pensamento investigativo, elaboração de roteiros de teste, cálculo de acertos (%) e senso de justiça.",
+          "Falta de transparência de sistemas externos; dificuldade em convencer gestores a adiar lançamentos com falha."
+        ]
+      ]
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "4. Cinco Perfis Profissionais em Dados e IA Analisados Sem Idealização",
+      "conteudo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — TABELA 2 Estrutura e síntese: A Tabela 2 apresenta quatro colunas (Perfil Profissional, Atribuições Principais, Competências Técnicas e Humanas Duráveis, e Desafios Reais da Função) e cinco linhas correspondentes aos 5 perfis analisados na Aula 18. A leitura comparativa evidencia que nenhum dos perfis depende exclusivamente de programação avançada: todos combinam domínio técnico proporcional (dados, testes, critérios de qualidade ou LGPD) com competências humanas duráveis (leitura crítica, ética, comunicação e responsabilidade)."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. Cinco Perfis Profissionais em Dados e IA Analisados Sem Idealização",
+      "titulo": "Infográfico 2 — Conexão Entre os 5 Perfis de Dados/IA e o Curso Técnico em Informática",
+      "detalhes": [
+        "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA",
+        "Função Pedagógica: Mostrar como competências da formação técnica e da formação geral no Ensino Médio Integrado convergem para as funções emergentes.",
+        "Integração Curricular: Articula diretamente Introdução à IA com Projeto de Vida, Língua Portuguesa, Matemática e Sociologia.",
+        "• Estrutura radial (do centro para as pontas): No centro, um círculo rotulado 'Estudante Técnico em Informática (Competências Duráveis)' conecta-se por setas duplas a cinco módulos externos.",
+        "• Base inferior (Alicerce comum): Uma faixa contínua indica os pilares compartilhados por todas as carreiras: Leitura Crítica e Escrita (Língua Portuguesa), Lógica e Amostragem (Matemática), Visão Social (Sociologia) e Ética/LGPD (Filosofia e Cidadania Digital).",
+        "• Cinco pontas conectadas: Cada ponta exibe o nome de um perfil da Tabela 2 e destaca a pergunta-chave da função: Analista ('O que os dados mostram?'), Curador ('A amostra representa todos?'), Revisor ('A informação é verdadeira e clara?'), Especialista em LGPD ('A coleta é necessária e legal?') e Auditor ('Quem pode ser prejudicado se o modelo errar?').",
+        "Fonte: Elaboração própria, alinhada às Aulas 17 e 18 e ao Quadro 6 do Currículo da Disciplina (v2.0)."
+      ]
+    },
+    {
+      "tipo": "box",
+      "variante": "dica-profissional",
+      "rotulo": "DICA PROFISSIONAL",
+      "secao": "4. Cinco Perfis Profissionais em Dados e IA Analisados Sem Idealização",
+      "conteudo": "DICA PROFISSIONAL — Como Explorar Carreiras com Realismo Fuja de promessas fáceis: Ao pesquisar sobre profissões ligadas a dados e IA, desconfie de anúncios que prometem altos salários em poucas semanas sem estudo de fundamentos. Pergunte sempre: quais problemas reais essa função resolve, quais entregas ela assina no dia a dia e quais falhas precisam ser evitadas?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Mão na Massa: Análise dos 5 Perfis e Painel de Competências"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise dos 5 Perfis e Painel de Competências",
+      "texto": "Durante os 25 minutos da Etapa 2, você e seu grupo receberão fichas impressas (ou cartões em papel) com os 5 perfis profissionais. A atividade não exige computador nem acesso à internet e integra diretamente os conteúdos de IA ao componente Projeto de Vida."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise dos 5 Perfis e Painel de Competências",
+      "texto": "Passo 1 — Ler o perfil: Leiam atentamente a ficha de cada perfil profissional, observando o que o profissional faz no dia a dia e com que tipo de dado ou sistema ele trabalha."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise dos 5 Perfis e Painel de Competências",
+      "texto": "Passo 2 — Listar competências e desafios: Para cada perfil, identifiquem ao menos uma competência técnica, uma competência humana/ética durável e um desafio real (sem idealização)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise dos 5 Perfis e Painel de Competências",
+      "texto": "Passo 3 — Montar o painel coletivo: Transfiram as sínteses do grupo para o Painel de Competências da turma na lousa ou cartolina, validando semelhanças entre os perfis na Etapa 3."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Análise dos 5 Perfis e Painel de Competências",
+      "texto": "Use a Tabela 3 como modelo de ficha para organizar a análise do seu grupo no caderno ou na folha de registro."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "5. Mão na Massa: Análise dos 5 Perfis e Painel de Competências",
+      "legenda": "Tabela 3 — Modelo de ficha para construção do Painel de Competências (Aula 18)",
+      "cabecalho": [
+        "Perfil Analisado",
+        "Principal Atribuição",
+        "Competência Técnica Durável",
+        "Competência Ética / Humana",
+        "Desafio Real Identificado"
+      ],
+      "linhas": [
+        [
+          "Perfil 1: Analista de Dados",
+          "(Preencher em grupo)",
+          "(Ex.: interpretar tabelas)",
+          "(Ex.: rigor e clareza)",
+          "(Ex.: dados incompletos)"
+        ],
+        [
+          "Perfil 2: Curador de Dados",
+          "(Preencher em grupo)",
+          "(Preencher em grupo)",
+          "(Preencher em grupo)",
+          "(Preencher em grupo)"
+        ],
+        [
+          "Perfil 3: Revisor de Conteúdo",
+          "(Preencher em grupo)",
+          "(Preencher em grupo)",
+          "(Preencher em grupo)",
+          "(Preencher em grupo)"
+        ],
+        [
+          "Perfil 4: Especialista LGPD",
+          "(Preencher em grupo)",
+          "(Preencher em grupo)",
+          "(Preencher em grupo)",
+          "(Preencher em grupo)"
+        ],
+        [
+          "Perfil 5: Auditor de Viés/Qualidade",
+          "(Preencher em grupo)",
+          "(Preencher em grupo)",
+          "(Preencher em grupo)",
+          "(Preencher em grupo)"
+        ]
+      ]
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "5. Mão na Massa: Análise dos 5 Perfis e Painel de Competências",
+      "conteudo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — TABELA 3 Estrutura e uso pedagógico: A Tabela 3 apresenta cinco colunas (Perfil Analisado, Principal Atribuição, Competência Técnica Durável, Competência Ética/Humana, e Desafio Real Identificado) e cinco linhas correspondentes aos perfis da dinâmica. A primeira linha traz exemplos curtos entre parênteses para orientar o preenchimento inicial, funcionando como roteiro para compor o Painel de Competências avaliado pelo professor."
+    },
+    {
+      "tipo": "box",
+      "variante": "atencao",
+      "rotulo": "ATENÇÃO",
+      "secao": "5. Mão na Massa: Análise dos 5 Perfis e Painel de Competências",
+      "conteudo": "ATENÇÃO — Critérios de Avaliação e Acessibilidade (DUA) Evidência e instrumento: Painel de competências construído e validado pela turma. Critério de desempenho: Relacionar perfis reais a competências de formação, identificando competências técnicas e éticas duráveis. Alternativa offline e DUA: A atividade utiliza integralmente cartões de perfis em papel com fonte legível e alto contraste, sem depender de internet ou apenas de cor; caso necessário, o estudante pode registrar sua análise oralmente na plenária ou por tópicos curtos."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Missão Pós-Aula e Preparação para a Aula 19"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Missão Pós-Aula e Preparação para a Aula 19",
+      "texto": "O currículo prevê uma tarefa curta de consolidação para conectar o painel de hoje diretamente à próxima aula do Módulo 3:"
+    },
+    {
+      "tipo": "box",
+      "variante": "missao-pos-aula",
+      "rotulo": "ATIVIDADE DE CONSOLIDAÇÃO",
+      "secao": "6. Missão Pós-Aula e Preparação para a Aula 19",
+      "conteudo": "MISSÃO PÓS-AULA — Conectando ao Seu Curso Técnico O que fazer antes da Aula 19: Escolha 2 competências duráveis do Painel de Competências da turma (uma técnica e uma ética/humana) e anote no caderno em quais disciplinas do seu curso Técnico em Informática você já pratica ou pode desenvolver essas competências."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Missão Pós-Aula e Preparação para a Aula 19",
+      "texto": "Na Aula 19 (Semana 10 • Módulo 3) — IA e formação técnica, você aprofundará exatamente essa ponte: como o letramento crítico em IA se conecta ao perfil profissional do Técnico em Informática, preparando decisões responsáveis antes de avançar para a etapa aplicada em rotinas de TI (Inteligência Artificial Aplicada)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Autoavaliação e Síntese da Aula 18"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Autoavaliação e Síntese da Aula 18",
+      "texto": "Antes de resolver os exercícios de fixação, verifique se você já consegue responder positivamente aos pontos abaixo:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Autoavaliação e Síntese da Aula 18",
+      "texto": "Síntese da Aula 18: O mercado de Inteligência Artificial vai muito além de programar algoritmos ou digitar prompts. Ele depende de profissionais de curadoria de dados, revisão de qualidade, proteção de dados (LGPD), documentação e auditoria de viés — funções que exigem equilíbrio entre base técnica e competências humanas duráveis, construídas desde o Ensino Médio Integrado."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "10. Questões de Discussão e Síntese"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "Reflita e debata com seus colegas sobre as cinco questões abertas abaixo, articulando o tema da aula às suas escolhas de estudo e trabalho:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "1. Dos 5 perfis profissionais analisados na Aula 18 (Analista de Dados, Curador, Revisor de Qualidade, Especialista em LGPD e Auditor de Viés), qual mais combina com os seus interesses atuais — e qual desafio real desse perfil exigiria mais preparo da sua parte?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "2. Por que empresas e instituições públicas que adotam ferramentas de IA sem investir em curadoria de dados e revisão humana acabam gerando mais retrabalho ou prejuízos aos usuários?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "3. Como disciplinas da formação geral — como Língua Portuguesa, Matemática e Sociologia — contribuem diretamente para formar um bom profissional de dados e IA, mesmo quando ele não está escrevendo código?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "4. Você já viu nas redes sociais promessas exageradas de 'ganhar dinheiro fácil só escrevendo prompts'? Que argumentos técnicos aprendidos nesta aula desmontam essa visão simplista?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "5. Pensando no Projeto Integrador Social que será desenvolvido no Módulo 4, quais papéis inspirados nos 5 perfis desta aula precisariam existir dentro da sua futura equipe?"
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Fixação) Além de programar modelos de IA, quais são as cinco frentes de trabalho demandadas pelo mercado citadas na fundamentação da Aula 18?"
+    },
+    {
+      "numero": 2,
+      "texto": "(Fixação) Quais são os três exemplos de funções profissionais ligadas a dados e IA destacados nos exemplos da Aula 18?"
+    },
+    {
+      "numero": 3,
+      "texto": "(Compreensão) Por que é um equívoco achar que trabalhar com Inteligência Artificial exige apenas saber matemática avançada ou apenas escrever prompts?"
+    },
+    {
+      "numero": 4,
+      "texto": "(Compreensão) O que significa analisar um perfil profissional 'sem idealização' na atividade da Aula 18?"
+    },
+    {
+      "numero": 5,
+      "texto": "(Aplicação) Uma escola quer publicar um guia informativo produzido com apoio de um gerador de texto automático, mas percebe afirmações vagas e datas erradas. Qual dos 5 perfis analisados atua diretamente para corrigir esse problema e que competência durável ele utiliza?"
+    },
+    {
+      "numero": 6,
+      "texto": "(Aplicação) Um aplicativo escolar começa a pedir acesso à lista de contatos e à localização contínua dos estudantes sem necessidade para a tarefa. Qual perfil profissional deve barrar esse excesso e com base em qual lei brasileira?"
+    },
+    {
+      "numero": 7,
+      "texto": "(Análise) Compare o trabalho do Curador de Dados de Treino com o trabalho do Auditor de Qualidade e Viés em IA: em que momento do ciclo de um sistema cada um atua e como um depende do cuidado do outro?"
+    },
+    {
+      "numero": 8,
+      "texto": "(Análise) Por que competências como leitura crítica, checagem de fontes e documentação são chamadas de 'competências duráveis' em comparação com o domínio de uma ferramenta específica de IA?"
+    },
+    {
+      "numero": 9,
+      "texto": "(DUA / Metodologia) Como a dinâmica da Aula 18 garante acessibilidade e realização completa mesmo em turmas sem laboratório de informática ou conexão com a internet?"
+    },
+    {
+      "numero": 10,
+      "texto": "(Integração com Projeto de Vida) De que maneira o Painel de Competências construído na Aula 18 ajuda um estudante do 2º ano do Técnico em Informática a planejar sua formação antes da disciplina de Inteligência Artificial Aplicada?"
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "Frentes de trabalho além de programar modelos: Curadoria de dados, auditoria de qualidade, segurança, documentação e integração ética."
+    },
+    {
+      "numero": 2,
+      "texto": "Três exemplos da Aula 18: Analista de dados, revisor de qualidade de conteúdo e especialista em proteção de dados."
+    },
+    {
+      "numero": 3,
+      "texto": "Combate aos dois extremos: Porque a matemática sozinha não evita falhas éticas, vieses ou desrespeito à privacidade, e escrever prompts sem base técnica ou crítica impede auditar erros, verificar fontes e documentar limites do sistema."
+    },
+    {
+      "numero": 4,
+      "texto": "Análise sem idealização: Significa observar não apenas os benefícios e atribuições atrativas da profissão, mas também os requisitos reais de estudo, a rotina minuciosa (como checagem e documentação) e os desafios éticos e práticos enfrentados no dia a dia."
+    },
+    {
+      "numero": 5,
+      "texto": "Revisor de qualidade de conteúdo: Atua aplicando leitura crítica, checagem factual de fontes, domínio da Língua Portuguesa e revisão autoral para transformar rascunhos genéricos ou imprecisos em material confiável."
+    },
+    {
+      "numero": 6,
+      "texto": "Especialista em proteção de dados (LGPD): Deve questionar a coleta excessiva e o desvio de finalidade aplicando os princípios da Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018), como necessidade, finalidade e consentimento."
+    },
+    {
+      "numero": 7,
+      "texto": "Curador vs. Auditor: O Curador atua na preparação dos dados de treino (seleção, rotulagem e equilíbrio amostral); o Auditor atua testando o sistema com entradas variadas para medir erros e vieses. Se a curadoria for descuidada, o auditor detectará distorções nas saídas do modelo."
+    },
+    {
+      "numero": 8,
+      "texto": "Competências duráveis: Porque ferramentas e interfaces mudam rapidamente, enquanto a capacidade de interpretar dados, verificar evidências, comunicar com clareza e aplicar princípios éticos permanece útil ao longo de toda a carreira."
+    },
+    {
+      "numero": 9,
+      "texto": "Contingência offline e DUA: A atividade usa cartões de perfis impressos em papel com leitura legível, alto contraste e sem depender exclusivamente de cor, permitindo registro em painel físico e expressão oral ou em tópicos curtos."
+    },
+    {
+      "numero": 10,
+      "texto": "Conexão com Projeto de Vida e curso técnico: Permite identificar quais competências já estão sendo construídas nas disciplinas do Ensino Médio Integrado (como Língua Portuguesa, Matemática, Sociologia e informática básica) e planejar estudos contínuos realistas antes da etapa aplicada."
+    }
+  ],
+  "autoavaliacao": [
+    "Funções emergentes: Consigo citar e explicar pelo menos três funções ligadas ao ecossistema de dados e IA além de programar modelos (como analista de dados, curador, revisor de qualidade, especialista em LGPD ou auditor de viés)?",
+    "Combate a mitos de carreira: Consigo explicar por que trabalhar com IA não se resume a matemática avançada nem a escrever prompts sem revisão?",
+    "Competências duráveis: Identifico competências técnicas e éticas duráveis nos 5 perfis analisados sem idealização, reconhecendo também os desafios reais de cada função?",
+    "Conexão com Projeto de Vida: Relacionei essas competências à minha formação no curso Técnico em Informática?"
+  ],
+  "glossario": [
+    {
+      "termo": "Auditoria de qualidade e viés",
+      "definicao": "Processo sistemático de testar sistemas inteligentes com entradas variadas para identificar erros, distorções entre grupos e riscos antes ou durante o uso."
+    },
+    {
+      "termo": "Competência durável",
+      "definicao": "Capacidade técnica, analítica ou ética que mantém seu valor mesmo com a substituição rápida de softwares e ferramentas específicas."
+    },
+    {
+      "termo": "Curadoria de dados",
+      "definicao": "Atividade de selecionar, organizar, verificar e rotular conjuntos de dados com critérios de representatividade e qualidade antes do treinamento de modelos."
+    },
+    {
+      "termo": "LGPD (Lei Geral de Proteção de Dados)",
+      "definicao": "Lei nº 13.709/2018, que regula o tratamento de dados pessoais no Brasil e exige finalidade clara, necessidade mínima e segurança."
+    },
+    {
+      "termo": "Painel de competências",
+      "definicao": "Quadro coletivo construído pela turma para sintetizar atribuições, conhecimentos técnicos, atitudes éticas e desafios de diferentes perfis profissionais."
+    },
+    {
+      "termo": "Revisor de qualidade de conteúdo",
+      "definicao": "Profissional responsável por verificar precisão factual, coerência, autoria e adequação ética de textos e mídias produzidos com apoio de IA."
+    }
+  ],
+  "referencias": [
+    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Ensino Médio Integrado: Introdução à Inteligência Artificial. Versão 2.0. Coordenação do Curso Técnico, 09/12/2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Coordenação do Curso Técnico, 02/01/2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
+    "PROMPT INSTITUCIONAL — ELABORAÇÃO DO CURRÍCULO DA DISCIPLINA (Introdução à Inteligência Artificial). Documento orientador institucional."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 10,
+    "qtd_respostas": 10,
+    "alertas": []
+  }
+}

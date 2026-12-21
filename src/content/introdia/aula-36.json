@@ -1,0 +1,474 @@
+{
+  "arquivo_origem": "36-guia-estudo-aula.docx",
+  "ordem": 36,
+  "slug": "aula-36",
+  "titulo": "Aula 36: Apresentação Parcial",
+  "modulo": 4,
+  "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Componente / Curso": "Introdução à Inteligência Artificial — Técnico em Informática (Ensino Médio Integrado)",
+    "Módulo / Semana / Aula": "Módulo 4 — Experimentação Crítica e Projeto Integrador Social | Semana 18 | Aula 36",
+    "Duração e Carga Horária": "50 minutos (integrante da carga horária efetiva de 33h 20min / 40 aulas)",
+    "Tema Central": "Exposição de versão quase final para receber crítica formativa antes das bancas finais",
+    "Conhecimentos Prévios": "Roteiro ajustado e fala individual de 1 minuto treinada no ensaio cronometrado (Aula 35)",
+    "Produto / Evidência": "Registro de melhorias (mínimo de 2 melhorias acionáveis anotadas na ficha formativa)",
+    "Integração Curricular": "Língua Portuguesa: argumentação e escuta qualificada",
+    "Versão e Fechamento": "v1.0 — 09/12/2026 (alinhado ao Currículo v2.0 e às Diretrizes Institucionais EPT v1.0)"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. A prévia formativa protege o projeto antes da banca final"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. A prévia formativa protege o projeto antes da banca final",
+      "texto": "Na Aula 35, sua equipe cronometrou a exposição e testou o plano de contingência offline. Agora, na Aula 36, o grupo apresenta uma versão quase final do Projeto Integrador Social para colegas e docente com um propósito específico: receber crítica formativa antes que a nota somativa seja atribuída nas bancas finais (Aulas 38 e 39)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. A prévia formativa protege o projeto antes da banca final",
+      "texto": "Este guia apoia os três momentos previstos nas Diretrizes Institucionais da EPT: prepara você antes da aula para organizar o protótipo e a postura de escuta; orienta a apresentação e o registro das objeções durante os 50 minutos em sala; e guia a execução dos ajustes finais após a aula, rumo à organização da mostra (Aula 37)."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. A prévia formativa protege o projeto antes da banca final",
+      "conteudo": "[SITUAÇÃO-PROBLEMA] Por que uma versão quase final ainda precisa passar pelo olhar de quem está de fora? Uma equipe produziu um guia escolar de checagem de desinformação com apoio de ferramenta gratuita de IA. Tudo parecia claro para os autores, até que, durante a prévia, um colega perguntou: 'Como vocês garantem que esse protótipo não prejudique quem não tem acesso à internet?' Sem ter previsto uma resposta objetiva nem uma cópia impressa acessível, o grupo percebeu que a falha não estava no assunto, mas na falta de validação externa. Desafio da Aula 36: Como expor a versão quase final do seu Projeto Integrador, escutar críticas técnicas e éticas sem postura defensiva e transformar cada objeção em pelo menos duas melhorias acionáveis antes da mostra?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Objetivos de aprendizagem e ponto de partida"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de aprendizagem e ponto de partida",
+      "texto": "Ao concluir a Aula 36, você deverá demonstrar três desempenhos observáveis previstos no Planejamento Detalhado:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de aprendizagem e ponto de partida",
+      "texto": "Apresentar versão quase final: expor o Projeto Integrador Social de forma clara, dentro do tempo ensaiado, explicitando problema, uso da IA, testes e limites."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de aprendizagem e ponto de partida",
+      "texto": "Receber e registrar críticas formativas: ouvir perguntas e sugestões de colegas e docente com escuta qualificada e anotar objeções reais na ficha formativa."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de aprendizagem e ponto de partida",
+      "texto": "Planejar ajustes finais para a mostra: transformar o retorno recebido em ações corretivas concretas e priorizadas antes da Aula 37."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de aprendizagem e ponto de partida",
+      "texto": "Para aproveitar esta etapa, retome três entregas anteriores do Módulo 4: o Protótipo v2 e o log de ajustes (Aula 32), o roteiro com a fala individual de 1 minuto (Aula 33) e os ajustes de ritmo e plano offline validados no ensaio cronometrado (Aula 35)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Roteiro cronológico dos 50 minutos e mapa conceitual"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Roteiro cronológico dos 50 minutos e mapa conceitual",
+      "texto": "A Aula 36 concentra 32 minutos na execução das prévias e perguntas formativas, reservando 5 minutos iniciais para combinar as regras de respeito e 13 minutos finais para consolidar o registro de melhorias."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "3. Roteiro cronológico dos 50 minutos e mapa conceitual",
+      "legenda": "Quadro 2 — Roteiro cronológico da Aula 36 (Total: 50 minutos)",
+      "cabecalho": [
+        "Tempo",
+        "Etapa",
+        "O que o Professor Faz",
+        "O que Você Faz",
+        "Recurso e Resultado"
+      ],
+      "linhas": [
+        [
+          "5 min",
+          "Abertura",
+          "Orienta postura construtiva e respeitosa na crítica entre pares.",
+          "Prepara a ficha de feedback e organiza o protótipo.",
+          "Fichas de feedback prontas."
+        ],
+        [
+          "32 min",
+          "Avaliação formativa",
+          "Media as prévias e formula perguntas éticas e técnicas.",
+          "Apresenta a versão quase final e responde às perguntas com evidências.",
+          "Protótipos e escuta ativa."
+        ],
+        [
+          "13 min",
+          "Devolutiva",
+          "Consolida o registro de melhorias por equipe e ajuda a priorizar urgências.",
+          "Anota pelo menos 2 melhorias acionáveis e define responsáveis.",
+          "Registro de melhorias concluído."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Roteiro cronológico dos 50 minutos e mapa conceitual",
+      "texto": "Fonte: Currículo da Disciplina — Introdução à Inteligência Artificial (Aula 36)."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Roteiro cronológico dos 50 minutos e mapa conceitual",
+      "titulo": "Figura 1 — Mapa Conceitual: Da Prévia Formativa à Banca Final",
+      "detalhes": [
+        "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — MAPA CONCEITUAL",
+        "Nó central: APRESENTAÇÃO PARCIAL (PRÉVIA FORMATIVA) — situada na Semana 18 como ponte entre o Ensaio Cronometrado (Aula 35) e a Organização da Mostra (Aula 37).",
+        "Ramo superior (Entrada): VERSÃO QUASE FINAL DO PROJETO: reúne Protótipo v2 (Aula 32), Pacote de Fontes Verificadas (Aula 34) e Roteiro Ajustado com Plano Offline (Aula 35).",
+        "Ramo esquerdo (Interação): CRÍTICA FORMATIVA ENTRE PARES E DOCENTE: baseia-se em duas ações — (1) Perguntas Técnicas e Éticas (foco em dados, limites da IA e acessibilidade) e (2) Escuta Qualificada (receber objeções sem postura defensiva).",
+        "Ramo direito (Registro): FICHA FORMATIVA E REGISTRO DE MELHORIAS: exige converter cada objeção ou sugestão em pelo menos 2 ações corretivas verificáveis, com responsável e prazo.",
+        "Ramo inferior (Saída): AJUSTES FINAIS PARA A MOSTRA: alimenta a preparação das estações (Aula 37) e fortalece a defesa na avaliação somativa das Bancas Finais (Aulas 38 e 39).",
+        "Leitura pedagógica (o que observar): O mapa mostra que a prévia não serve para atribuir nota definitiva, mas para revelar pontos cegos de argumentação, clareza ou acessibilidade enquanto ainda há tempo de corrigir.",
+        "Fonte: Elaboração própria, com base no Currículo de Introdução à IA (Aula 36) e nas Diretrizes Institucionais EPT (v1.0)."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Por que a crítica formativa melhora a argumentação e a ética"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Por que a crítica formativa melhora a argumentação e a ética",
+      "texto": "A avaliação formativa tem como finalidade gerar informações úteis durante o percurso de aprendizagem, oferecendo devolutivas que indicam avanços, dificuldades e próximos passos. Diferentemente da avaliação somativa das Aulas 38 e 39 — que verifica o resultado final por meio da rubrica analítica —, a prévia da Aula 36 existe para testar se quem não participou da construção entende o projeto."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "4.1. Exposição quase final não é rascunho improvisado"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Por que a crítica formativa melhora a argumentação e a ética",
+      "texto": "Apresentar uma versão quase final significa levar à turma um artefato funcional, com fontes conferidas e papéis divididos. Quando a equipe já resolveu o básico no ensaio, os 32 minutos de prévia podem ser aproveitados para discutir o que realmente importa: a pertinência do uso da Inteligência Artificial (IA), os resultados dos testes com exemplos inéditos e os cuidados com privacidade e inclusão."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "4.2. Escuta qualificada e resposta baseada em evidências"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Por que a crítica formativa melhora a argumentação e a ética",
+      "texto": "Em diálogo com Língua Portuguesa, a escuta qualificada exige compreender a pergunta do outro antes de rebater. Quando um colega ou o professor questiona um limite do protótipo, o objetivo não é atacar o grupo, mas antecipar objeções que surgiriam na banca final. Ignorar sugestões por falta de registro desperdiça a principal vantagem da Semana 18."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "4. Por que a crítica formativa melhora a argumentação e a ética",
+      "conteudo": "[ERROS FREQUENTES] Três armadilhas comuns durante a apresentação parcial 1. Postura defensiva: justificar toda falha dizendo 'não deu tempo' ou 'a IA gerou assim', em vez de anotar o problema para corrigir. 2. Não registrar o retorno: confiar apenas na memória durante a plenária e esquecer o que foi sugerido ao final da aula. 3. Crítica vaga entre pares: dizer apenas 'ficou legal' ou 'está confuso', sem apontar qual trecho, tela ou critério ético precisa de ajuste."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. Por que a crítica formativa melhora a argumentação e a ética",
+      "titulo": "Figura 2 — Infográfico: Os 4 Passos da Crítica Formativa Construtiva",
+      "detalhes": [
+        "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — INFOGRÁFICO SEQUENCIAL",
+        "Painel 1 — OBSERVAR COM CRITÉRIO (Quem assiste): Acompanha a prévia verificando os 5 eixos da rubrica do Projeto Integrador: clareza do problema local, pertinência da IA, evidência de testes, ética/acessibilidade e domínio individual.",
+        "Painel 2 — PERGUNTAR COM OBJETIVIDADE (Quem questiona): Formula perguntas específicas e respeitosas sobre pontos concretos. Exemplo de pergunta-modelo: 'Como vocês garantem que esse protótipo não prejudique quem não tem acesso à internet?'",
+        "Painel 3 — OUVIR E ANOTAR SEM DEFESA (Quem apresenta): Escuta a objeção até o fim, responde com base nos testes já feitos e registra imediatamente a observação na Ficha Formativa, mesmo que discorde parcialmente.",
+        "Painel 4 — CONVERTER EM AÇÃO CORRETIVA (Equipe): Transforma cada crítica válida em tarefa acionável: o que mudar (texto, contraste, regra de teste ou fala), quem executa e como conferir antes da Aula 37.",
+        "Leitura pedagógica (o que observar): O infográfico evidencia que crítica construtiva exige método tanto de quem pergunta quanto de quem apresenta: sem registro escrito, o feedback não vira melhoria.",
+        "Fonte: Elaboração própria, com base no Currículo de Introdução à IA (Aula 36) e nas Diretrizes Institucionais EPT (v1.0)."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Exemplos comentados e conexão com o mundo do trabalho"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Exemplos comentados e conexão com o mundo do trabalho",
+      "texto": "Veja como transformar uma pergunta crítica recebida na prévia em duas melhorias acionáveis, comparando uma reação inadequada com uma resposta técnica madura."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "5. Exemplos comentados e conexão com o mundo do trabalho",
+      "legenda": "Quadro 3 — Exemplos comentados de conversão de objeções em melhorias acionáveis",
+      "cabecalho": [
+        "Situação na Prévia",
+        "Reação Inadequada (Evitar)",
+        "Resposta e Ação Corretiva (Recomendada)"
+      ],
+      "linhas": [
+        [
+          "Pergunta: 'Como vocês garantem que esse protótipo não prejudique quem não tem acesso à internet?'",
+          "'Nosso projeto é digital, então quem não tem internet não consegue usar mesmo.' (Não anota nada.)",
+          "1) Reconhece a barreira de acesso; 2) Ação 1: imprime versão em folheto com fonte grande e alto contraste; 3) Ação 2: inclui essa explicação no bloco de ética do roteiro."
+        ],
+        [
+          "Colega aponta: 'No cartaz, o verde claro sobre branco está difícil de ler de longe.'",
+          "'No computador estava bonito, depois a gente vê se muda.' (Sem registro nem responsável.)",
+          "1) Anota falha de acessibilidade visual (contraste WCAG); 2) Ação 1: escurece o texto para azul-acinzentado (#465564); 3) Ação 2: testa leitura a 2 metros na Aula 37."
+        ],
+        [
+          "Professor pergunta: 'Qual erro apareceu quando vocês testaram casos inéditos?'",
+          "'Nosso modelo acertou tudo, não teve erro.' (Contraria a evidência do log.)",
+          "1) Consulta o log da Aula 32; 2) Ação 1: insere tabela com 1 erro real e sua causa provável; 3) Ação 2: ajusta a fala individual para explicar a correção aplicada."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Exemplos comentados e conexão com o mundo do trabalho",
+      "texto": "Fonte: Elaboração própria, alinhada ao Currículo (Aula 36) e às Diretrizes EPT (Seção 17)."
+    },
+    {
+      "tipo": "box",
+      "variante": "dica-profissional",
+      "rotulo": "DICA PROFISSIONAL",
+      "secao": "5. Exemplos comentados e conexão com o mundo do trabalho",
+      "conteudo": "[APLICAÇÃO PROFISSIONAL] Revisões por pares no curso Técnico em Informática No desenvolvimento de sistemas e na gestão de projetos de TI, nenhuma solução vai para o usuário final sem passar por revisões de pares (peer review) e testes de aceitação. Saber ouvir críticas sobre acessibilidade, clareza da interface ou falhas lógicas — e registrar correções em um plano de ação — é uma competência profissional central do Técnico em Informática."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Atividade prática guiada: prévia e registro de melhorias"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Atividade prática guiada: prévia e registro de melhorias",
+      "texto": "Durante os 32 minutos de avaliação formativa e os 13 minutos de devolutiva, sua equipe realizará a prévia e preencherá o Registro de Melhorias abaixo."
+    },
+    {
+      "tipo": "box",
+      "variante": "desafio",
+      "rotulo": "ATIVIDADE PRÁTICA",
+      "secao": "6. Atividade prática guiada: prévia e registro de melhorias",
+      "conteudo": "[ATIVIDADE PRÁTICA] Roteiro de execução em 3 passos (Alternativa Offline / DUA incluída) Passo 1 — Expor a prévia: apresente o problema local, o papel proporcional da IA, os testes realizados e os cuidados éticos dentro do tempo combinado, garantindo a fala individual de 1 minuto. Passo 2 — Ouvir e registrar feedback: enquanto colegas e docente fazem perguntas, um integrante designado anota cada objeção ou dúvida no Quadro 4, sem interromper nem justificar antes de ouvir. Passo 3 — Definir melhorias acionáveis: nos 13 minutos finais, a equipe seleciona pelo menos 2 melhorias prioritárias, indicando o que será alterado, quem fará o ajuste e como será verificado antes da Aula 37. Alternativa Offline / DUA: em salas sem projetor ou internet, realize a exposição com cartazes legíveis e protótipo físico impresso (folhetos, cartões ou caderno). O registro pode ser feito em tópicos curtos na ficha impressa ou ditado a um colega relator."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "6. Atividade prática guiada: prévia e registro de melhorias",
+      "legenda": "Quadro 4 — Ficha Formativa: Registro de Melhorias da Equipe (Mínimo de 2 ações)",
+      "cabecalho": [
+        "Nº",
+        "Objeção / Sugestão Recebida (Quem apontou)",
+        "Critério da Rubrica Afetado",
+        "Melhoria Acionável Definida (O que mudar)",
+        "Responsável e Prazo"
+      ],
+      "linhas": [
+        [
+          "1",
+          "Espaço para registro da equipe...",
+          "Ex.: Ética / Acessibilidade",
+          "Ex.: Criar cópia impressa em fonte ampliada...",
+          "Nome / Até Aula 37"
+        ],
+        [
+          "2",
+          "Espaço para registro da equipe...",
+          "Ex.: Validação e testes",
+          "Ex.: Incluir exemplo de erro no roteiro...",
+          "Nome / Até Aula 37"
+        ],
+        [
+          "3",
+          "Espaço para registro adicional...",
+          "Ex.: Comunicação / Autoria",
+          "Ex.: Ajustar transição entre falas...",
+          "Nome / Até Aula 37"
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Atividade prática guiada: prévia e registro de melhorias",
+      "texto": "Critério de desempenho: anota objeções reais e define ações corretivas verificáveis antes da Aula 37."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Estudo de caso: o classificador de resíduos na prévia parcial"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Estudo de caso: o classificador de resíduos na prévia parcial",
+      "texto": "Analise o caso simulado abaixo para treinar o olhar de avaliador antes de assistir às prévias dos colegas."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "7. Estudo de caso: o classificador de resíduos na prévia parcial",
+      "legenda": "Quadro 5 — Estudo de caso comentado (Anexo E das Diretrizes EPT)",
+      "cabecalho": [
+        "Elemento do Caso",
+        "Descrição da Situação (Caso Simulado)"
+      ],
+      "linhas": [
+        [
+          "Contexto",
+          "Uma equipe do 2º ano do Técnico em Informática desenvolveu um protótipo no Teachable Machine para ajudar na triagem de resíduos recicláveis da escola (papel, plástico e metal), acompanhado de um cartaz explicativo."
+        ],
+        [
+          "Ocorrência na Prévia",
+          "Durante a Aula 36, o grupo mostrou 90% de acerto no teste com fotos limpas. Porém, um colega perguntou: 'E se a garrafa estiver amassada ou se faltar energia elétrica na escola no dia da mostra?'"
+        ],
+        [
+          "Reação Inicial",
+          "O grupo ficou surpreso: não havia testado garrafas amassadas nem levado cartões impressos de contingência offline para a bancada."
+        ],
+        [
+          "Perguntas Orientadoras",
+          "1) Qual critério da Rubrica (Quadro 13) foi impactado pela falta de teste com garrafa amassada? 2) Que duas melhorias acionáveis a equipe deve registrar para a Aula 37?"
+        ],
+        [
+          "Solução Comentada",
+          "1) Critério 'Validação e testes' (só testou exemplos fáceis) e 'Ética e privacidade / acessibilidade' (dependência de energia/internet). 2) Melhoria 1: incluir 3 casos inéditos difíceis (objetos amassados/sujos) na tabela de testes; Melhoria 2: imprimir cartões físicos e fluxograma manual para demonstrar o funcionamento sem computador."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Estudo de caso: o classificador de resíduos na prévia parcial",
+      "texto": "Fonte: Elaboração própria, com base nos exemplos do Currículo (Aulas 28, 31 e 36)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "9. Autoavaliação e síntese visual de encerramento"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Autoavaliação e síntese visual de encerramento",
+      "texto": "Marque sinceramente o seu nível de preparo ao final da Aula 36 para planejar o trabalho de consolidação antes da Aula 37."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Autoavaliação e síntese visual de encerramento",
+      "texto": "Fonte: Elaboração própria, conforme Seção 21.1 das Diretrizes Institucionais EPT."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "9. Autoavaliação e síntese visual de encerramento",
+      "titulo": "Figura 3 — Fluxograma de Síntese: Conexão da Aula 36 com as Aulas 37 a 39",
+      "detalhes": [
+        "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — FLUXOGRAMA DE CONTINUIDADE",
+        "Bloco 1 (Aula 35 — Concluída): ENSAIO CRONOMETRADO: ajustou tempo de fala e validou plano offline.",
+        "Bloco 2 (Aula 36 — Hoje): APRESENTAÇÃO PARCIAL: expôs versão quase final → recebeu crítica formativa → gerou Registro de Melhorias (mínimo 2 ações).",
+        "Bloco 3 (Pós-aula — Consolidação): EXECUÇÃO DOS AJUSTES: equipe corrige textos, contrastes, tabelas de teste e materiais impressos antes da próxima aula.",
+        "Bloco 4 (Aula 37 — Próxima): ORGANIZAÇÃO DA MOSTRA: monta estações garantindo legibilidade, acessibilidade e plano offline validado.",
+        "Bloco 5 (Aulas 38 e 39 — Meta final): BANCAS FINAIS: defesa do Projeto Integrador Social com rubrica analítica (5 critérios) e arguição individual de 1 minuto.",
+        "Leitura pedagógica (o que observar): O fluxograma demonstra que o intervalo entre a Aula 36 e a Aula 37 é a última janela prática de correção antes da montagem das estações da mostra.",
+        "Fonte: Elaboração própria, com base no Currículo de Introdução à IA (Aula 36) e nas Diretrizes Institucionais EPT (v1.0)."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "[A — Fixação] Qual é o produto esperado ao final da Aula 36 e qual é a quantidade mínima de melhorias acionáveis que a equipe deve registrar?"
+    },
+    {
+      "numero": 2,
+      "texto": "[B — Compreensão] Explique a diferença entre a avaliação formativa realizada na Aula 36 e a avaliação somativa das bancas finais (Aulas 38 e 39)."
+    },
+    {
+      "numero": 3,
+      "texto": "[C — Aplicação] Durante a prévia, o professor faz a pergunta: 'Como vocês garantem que esse protótipo não prejudique quem não tem acesso à internet?' Redija uma resposta objetiva de até 3 linhas para uma equipe que criou um guia digital."
+    },
+    {
+      "numero": 4,
+      "texto": "[D — Análise] Leia a anotação feita por um grupo: 'Os colegas gostaram bastante, só acharam um pouco confuso.' Por que esse registro é insuficiente para orientar os ajustes antes da Aula 37?"
+    },
+    {
+      "numero": 5,
+      "texto": "[E — Projeto] Escolha um ponto fraco do protótipo atual da sua equipe e preencha mentalmente os 3 campos de uma ação corretiva: (a) falha identificada, (b) ajuste exato e (c) forma de conferência antes da mostra."
+    },
+    {
+      "numero": 6,
+      "texto": "[F — Integração] (Língua Portuguesa + IA) Explique por que a 'escuta qualificada' na exposição oral é também uma prática de responsabilidade técnica e ética em projetos que envolvem IA."
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "(Tipo A) O produto esperado é o Registro de melhorias (na ficha formativa), contendo pelo menos 2 melhorias acionáveis definidas a partir das objeções e sugestões recebidas."
+    },
+    {
+      "numero": 2,
+      "texto": "(Tipo B) A avaliação formativa (Aula 36) ocorre durante o processo para diagnosticar falhas de argumentação, clareza ou ética e orientar correções antes da entrega; a avaliação somativa (Aulas 38–39) verifica o desempenho final por meio da rubrica analítica e da arguição individual."
+    },
+    {
+      "numero": 3,
+      "texto": "(Tipo C) Resposta esperada: informar que o grupo produziu versão impressa equivalente (folheto ou cartaz com fonte legível e alto contraste) e que o conteúdo principal pode ser consultado e utilizado sem conexão à internet."
+    },
+    {
+      "numero": 4,
+      "texto": "(Tipo D) Porque é um registro vago: não identifica qual parte ficou confusa (problema, papel da IA, testes ou fala), não define o que deve ser alterado e não atribui responsável nem prazo."
+    },
+    {
+      "numero": 5,
+      "texto": "(Tipo E) Critério de correção: a resposta deve ligar uma falha observável (ex.: contraste baixo ou falta de fonte) a uma ação específica (ex.: alterar cor e inserir referência) e a um teste concreto de verificação."
+    },
+    {
+      "numero": 6,
+      "texto": "(Tipo F) Porque ouvir objeções da comunidade ou dos pares permite identificar barreiras de inclusão, riscos éticos ou erros de informação que os autores não perceberam sozinhos, garantindo responsabilidade sobre o impacto do projeto."
+    }
+  ],
+  "autoavaliacao": [
+    "Apresentei minha fala individual dentro do tempo sem leitura mecânica.",
+    "Ouvi as perguntas de colegas e docente sem postura defensiva.",
+    "Registrei pelo menos 2 melhorias acionáveis com responsável definido.",
+    "Sei explicar os limites, riscos éticos e plano offline do nosso projeto."
+  ],
+  "glossario": [
+    {
+      "termo": "Avaliação formativa",
+      "definicao": "Acompanhamento realizado durante o processo de aprendizagem para identificar avanços e dificuldades e orientar correções antes da nota final."
+    },
+    {
+      "termo": "Crítica entre pares",
+      "definicao": "Análise respeitosa e fundamentada feita por colegas sobre um protótipo ou apresentação, apontando pontos fortes e falhas a corrigir."
+    },
+    {
+      "termo": "Escuta qualificada",
+      "definicao": "Atenção ativa às perguntas e objeções do público ou da banca, buscando compreender a dúvida antes de responder com evidências."
+    },
+    {
+      "termo": "Melhoria acionável",
+      "definicao": "Ajuste específico e verificável definido após uma crítica, contendo o que mudar, quem executa e como conferir."
+    },
+    {
+      "termo": "Plano offline (DUA)",
+      "definicao": "Alternativa impressa ou física (cartazes, folhetos, cartões) que garante a demonstração e o acesso ao projeto mesmo sem internet ou energia."
+    }
+  ],
+  "referencias": [
+    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Introdução à Inteligência Artificial (v2.0). Coordenação do Curso Técnico, 2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado (v1.0). Ceará, 2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
+    "Material complementar (Pós-aula): Revisar o Quadro 4 (Registro de Melhorias) com sua equipe e executar todos os ajustes priorizados para a organização da mostra na Aula 37."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 6,
+    "qtd_respostas": 6,
+    "alertas": []
+  }
+}

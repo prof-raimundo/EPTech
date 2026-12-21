@@ -1,0 +1,513 @@
+{
+  "arquivo_origem": "38-guia-estudo-aula.docx",
+  "ordem": 38,
+  "slug": "aula-38",
+  "titulo": "Aula 38: Apresentação Final I (Banca Avaliativa — Parte 1)",
+  "modulo": 4,
+  "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Componente / Curso": "Introdução à Inteligência Artificial — Técnico em Informática (Ensino Médio Integrado)",
+    "Módulo / Semana / Aula": "Módulo 4 • Semana 19 • Aula 38 de 40 (Duração: 50 minutos)",
+    "Tema Central": "Defesa do Projeto Integrador Social e resposta a perguntas — Equipes da Parte 1",
+    "Conhecimentos Prévios": "Todo o percurso do Módulo 4 (Aulas 21 a 37: ferramentas gratuitas, revisão crítica, AM, Canvas, Protótipo v1/v2, roteiro, ensaio e organização da mostra)",
+    "Estratégia e Produto": "Banca avaliativa (Parte 1) com arguição individual de 1 minuto • Evidência: Rubrica preenchida (Quadro 13)",
+    "Integração Curricular": "Língua Portuguesa: exposição oral formal e defesa baseada em evidências"
+  },
+  "blocos": [
+    {
+      "tipo": "box",
+      "variante": "conceito-chave",
+      "rotulo": "CONCEITO-CHAVE",
+      "secao": "Introdução",
+      "conteudo": "[IMPORTANTE] Como usar este Guia nos três momentos da aprendizagem (Diretrizes EPT, Seção 1.2) Antes da aula (Preparação): Revise os 5 critérios da Rubrica Analítica (Quadro 13), prepare sua fala individual de 1 minuto sobre a sua contribuição e uma decisão em que você corrigiu ou limitou a IA, e confira o material impresso da estação. Durante a aula (Mediação e Banca): Se sua equipe integra a Parte 1, apresente o projeto com evidências reais de teste e responda à arguição. Se integra a Parte 2, atue como audiência crítica e anote estratégias úteis para a Aula 39. Após a aula (Consolidação): Equipes da Parte 1 registram as devolutivas da banca para o balanço da Aula 40; equipes da Parte 2 realizam a revisão final para a defesa na Aula 39."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. A defesa em banca comprova autoria, testes reais e responsabilidade ética"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. A defesa em banca comprova autoria, testes reais e responsabilidade ética",
+      "texto": "Na Aula 37, sua equipe organizou a estação da mostra garantindo legibilidade, acessibilidade e plano de contingência offline. Agora, na Aula 38, inicia-se a etapa somativa das bancas finais com as equipes da Parte 1. Diferente de um seminário comum em que apenas se lê slides, a banca do Projeto Integrador Social verifica se cada estudante domina o problema local escolhido, justifica o uso proporcional da Inteligência Artificial (IA), apresenta evidências concretas de testes (Protótipo v1 para v2) e assume responsabilidade ética."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. A defesa em banca comprova autoria, testes reais e responsabilidade ética",
+      "conteudo": "[SITUAÇÃO-PROBLEMA] Por que uma apresentação bonita pode receber conceito baixo na banca final? Imagine uma equipe que apresenta um guia escolar sobre proteção de dados com slides bem coloridos, mas todos os integrantes leem o texto na tela palavra por palavra. Quando a banca pergunta qual erro apareceu durante os testes da Aula 32 e qual decisão da IA foi corrigida por um integrante, ninguém sabe responder com dados reais. Desafio da Aula 38: Como conduzir uma defesa objetiva em equipe e cumprir a arguição individual de 1 minuto demonstrando domínio técnico, evidências verificáveis de erro e ajuste, e postura ética sem leitura mecânica?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Objetivos de aprendizagem e preparação prévia"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de aprendizagem e preparação prévia",
+      "texto": "Ao concluir a Aula 38, você deverá ser capaz de demonstrar os seguintes desempenhos observáveis previstos no Planejamento Detalhado:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de aprendizagem e preparação prévia",
+      "texto": "Defender o Projeto Integrador Social demonstrando uso pertinente e ético da Inteligência Artificial (IA)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de aprendizagem e preparação prévia",
+      "texto": "Apresentar evidências concretas de testes, erros identificados e ajustes realizados entre o Protótipo v1 e o Protótipo v2."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de aprendizagem e preparação prévia",
+      "texto": "Cumprir a arguição individual de 1 minuto explicando sua contribuição específica e uma decisão em que corrigiu ou limitou a saída da IA."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de aprendizagem e preparação prévia",
+      "texto": "Checklist de prontidão: Antes de entrar em sala, verifique se você domina os pré-requisitos acumulados no Módulo 4:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de aprendizagem e preparação prévia",
+      "texto": "Registro de contribuição individual assinado na Aula 34 e fala de 1 minuto ensaiada na Aula 35."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de aprendizagem e preparação prévia",
+      "texto": "Protótipo v2 e Log de Ajustes (Aula 32) acessíveis em meio digital local e em versão impressa de contingência."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de aprendizagem e preparação prévia",
+      "texto": "Conhecimento dos 5 critérios da Rubrica Analítica do Projeto Integrador (Quadro 13 do Currículo)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Mapa conceitual da defesa em banca"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Mapa conceitual da defesa em banca",
+      "texto": "O esquema abaixo organiza como a apresentação da equipe e a arguição individual se conectam aos critérios de avaliação da banca."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Mapa conceitual da defesa em banca",
+      "titulo": "[MAPA CONCEITUAL — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA] Figura 1 — Arquitetura da Defesa Somativa e Arguição Individual na Aula 38",
+      "detalhes": [
+        "Nó Central: Defesa do Projeto Integrador Social (Aula 38 — Equipes da Parte 1), sustentada por dois pilares complementares: Exposição Coletiva da Equipe + Arguição Individual de 1 Minuto.",
+        "Ramo 1 — Problema e Escopo: Conecta o projeto a uma dor real da escola ou comunidade (definida na Aula 29), delimitando quem é afetado, quais dados públicos/anonimizados foram usados e qual é o critério de sucesso.",
+        "Ramo 2 — Uso Pertinente da IA: Responde se a IA era realmente necessária (Aula 30), mostra o papel proporcional da ferramenta gratuita escolhida (Aula 21) e compara ganhos e limites frente ao trabalho manual (Aula 24).",
+        "Ramo 3 — Validação e Testes: Apresenta o Protótipo v1, o roteiro de testes e o Log de Ajustes que gerou o Protótipo v2 (Aulas 27 e 32), explicando a causa provável de cada erro encontrado.",
+        "Ramo 4 — Ética e Privacidade: Comprova ausência de dados pessoais ou sensíveis (LGPD, Aula 15), medidas contra viés algorítmico (Aula 14) e cuidados de acessibilidade na estação (Aula 37).",
+        "Ramo 5 — Comunicação e Autoria: Une exposição sem leitura mecânica, divisão equilibrada de falas, resposta a objeções com evidências e a arguição individual de 1 minuto (contribuição própria + decisão humana que corrigiu ou limitou a IA).",
+        "Saída Avaliativa: Preenchimento da Rubrica Analítica (Quadro 13) pela banca e registro das devolutivas para consolidação ou recuperação dirigida."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Dinâmica dos 50 minutos e critérios da banca"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Dinâmica dos 50 minutos e critérios da banca",
+      "texto": "A Aula 38 distribui seus 50 minutos entre abertura de critérios, defesas somativas com arguição e síntese avaliativa, garantindo tempo igual e transparente para as equipes da Parte 1."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "4. Dinâmica dos 50 minutos e critérios da banca",
+      "legenda": "Tabela 1 — Roteiro Cronológico da Aula 38 (Total: 50 minutos)",
+      "cabecalho": [
+        "Etapa / Tempo",
+        "Ação do Professor",
+        "Ação dos Estudantes",
+        "Estratégia",
+        "Recurso e Resultado"
+      ],
+      "linhas": [
+        [
+          "Etapa 1 5 min",
+          "Apresenta os 5 critérios da rubrica à turma e à banca.",
+          "Organizam-se nas estações e conferem materiais.",
+          "Abertura",
+          "Rubrica (Quadro 13) e checklist da Aula 37."
+        ],
+        [
+          "Etapa 2 35 min",
+          "Avalia as equipes da Parte 1 e conduz arguição individual de 1 min por estudante.",
+          "Defendem o projeto com evidências de testes e respondem à banca.",
+          "Apresentação somativa",
+          "Protótipos v2, impresso de contingência e rubrica."
+        ],
+        [
+          "Etapa 3 10 min",
+          "Realiza a síntese avaliativa do primeiro bloco com pontos fortes e ajustes.",
+          "Registram os feedbacks recebidos no caderno/guia.",
+          "Devolutiva",
+          "Rubrica preenchida e encaminhamentos."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Dinâmica dos 50 minutos e critérios da banca",
+      "texto": "Fonte: Elaboração própria, com base no Currículo da Disciplina (v2.0) e Diretrizes EPT (v1.0)."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. Dinâmica dos 50 minutos e critérios da banca",
+      "titulo": "[INFOGRÁFICO — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA] Infográfico 1 — Anatomia dos 5 Critérios da Rubrica Analítica (Quadro 13) e Níveis de Desempenho",
+      "detalhes": [
+        "Objetivo do Infográfico: Visualizar em quatro degraus progressivos o que diferencia uma entrega insuficiente de uma entrega que supera o esperado em cada critério da banca.",
+        "Bloco Superior — Os 4 Níveis Progressivos (da esquerda para a direita): Nível 1: Insuficiente (ausência de evidência ou erro crítico) → Nível 2: Parcialmente Atendido (execução incompleta ou genérica) → Nível 3: Atendido (claro, situado, ético e com evidências) → Nível 4: Supera o Esperado (aprofundamento crítico, causa dos erros explicada e resposta fundamentada a objeções).",
+        "Critério 1 — Problema e Escopo: Vai de 'vago ou sem ligação escolar/local' (Insuficiente) até 'delimita afetados, dados permitidos e critério de sucesso' (Supera).",
+        "Critério 2 — Uso Pertinente da IA: Vai de 'IA usada sem necessidade' (Insuficiente) até 'compara ganho e limite frente ao modo manual' (Supera).",
+        "Critério 3 — Validação e Testes: Vai de 'sem teste documentado' (Insuficiente) até 'explica a causa provável de cada erro observado' (Supera).",
+        "Critério 4 — Ética e Privacidade: Vai de 'ignora riscos' (Insuficiente) até 'define medida concreta de mitigação sem dados sensíveis' (Supera).",
+        "Critério 5 — Comunicação e Autoria: Vai de 'leitura mecânica sem domínio' (Insuficiente) até 'responde objeções com evidências e papel individual claro' (Supera)."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. O que a banca avalia: domínio individual, testes e postura ética"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.1. Avaliação somativa baseada em evidências, não em aparência"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. O que a banca avalia: domínio individual, testes e postura ética",
+      "texto": "A avaliação somativa da Aula 38 encerra o ciclo de construção iniciado na Aula 29. Conforme o Plano de Avaliação do componente, a nota nunca é atribuída por mera presença ou pela estética isolada de slides. A banca verifica três dimensões integradas: (1) domínio individual de cada integrante; (2) coerência ética e respeito à Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018); e (3) evidências reais de testes realizados no Protótipo v1 e corrigidos no Protótipo v2."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.2. Estrutura da arguição individual de 1 minuto"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. O que a banca avalia: domínio individual, testes e postura ética",
+      "texto": "Cada estudante da equipe responde a uma arguição oral de 1 minuto. Esse momento existe para assegurar que o trabalho em grupo não oculte a participação individual (Diretrizes EPT, Seção 23.3). Para aproveitar bem seus 60 segundos, organize sua fala em três passos objetivos:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. O que a banca avalia: domínio individual, testes e postura ética",
+      "texto": "1. Contribuição específica (15 s): O que exatamente você produziu no projeto (ex.: coleta de exemplos, revisão textual, roteiro de testes, adaptação acessível)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. O que a banca avalia: domínio individual, testes e postura ética",
+      "texto": "2. Decisão revisada sobre a IA (30 s): Um caso concreto em que você corrigiu um erro factual, removeu um viés ou limitou o uso da IA porque o modo manual era mais seguro ou preciso."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. O que a banca avalia: domínio individual, testes e postura ética",
+      "texto": "3. Evidência verificável (15 s): Qual evidência (linha do Log de Ajustes, tabela de 6 testes ou retorno de leitor real) comprova que a correção melhorou o protótipo."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "5.3. Equívocos frequentes na banca e como evitá-los"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. O que a banca avalia: domínio individual, testes e postura ética",
+      "texto": "O Planejamento Detalhado alerta para o equívoco central da Aula 38: fazer leitura mecânica de texto ou slides sem domínio do que foi testado. Além dele, evite esconder erros encontrados durante os testes — na cultura científica e técnica, mostrar um erro identificado e explicar como ele foi corrigido eleva sua nota nos critérios 'Validação e testes' e 'Comunicação e autoria'."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "5. O que a banca avalia: domínio individual, testes e postura ética",
+      "titulo": "[ILUSTRAÇÃO COMPARATIVA — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA] Ilustração 1 — Leitura Mecânica versus Defesa Baseada em Evidências",
+      "detalhes": [
+        "Painel Esquerdo — Postura Inadequada (Leitura Mecânica): Quatro estudantes alinhados diante da tela; apenas um segura o papel e lê parágrafos longos de costas para a banca. A tela exibe texto pequeno sem fonte citada. Quando questionados sobre um erro do protótipo, os colegas ficam em silêncio ou respondem 'a IA gerou assim'.",
+        "Painel Direito — Postura Esperada (Defesa com Evidências): Estação organizada com cartaz legível e cópia impressa na mesa. Cada integrante mantém contato visual com a turma e apresenta sua parte sem ler texto corrido. Um estudante aponta para a tabela do Log de Ajustes (v1 → v2), explicando por que limitou a ferramenta gratuita e como corrigiu uma informação incorreta.",
+        "Conclusão Visual: A diferença entre os dois painéis não está no uso de equipamentos caros, mas na preparação autoral, no domínio dos testes realizados e na clareza da responsabilidade humana."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Exemplos comentados de defesa e arguição"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Exemplos comentados de defesa e arguição",
+      "texto": "Analise os dois modelos a seguir para calibrar a precisão e a objetividade da sua fala na Aula 38."
+    },
+    {
+      "tipo": "box",
+      "variante": "estudo-caso",
+      "rotulo": "ESTUDO DE CASO / EXEMPLO",
+      "secao": "6. Exemplos comentados de defesa e arguição",
+      "conteudo": "[EXEMPLO COMENTADO 1] Arguição individual de 1 minuto — Projeto de Guia Escolar Anti-Desinformação Fala do Estudante (simulada, ~125 palavras / ~50 segundos): \"Minha contribuição principal foi estruturar os três exemplos práticos de notícias falsas sobre saúde na adolescência e aplicar o teste de leitura com cinco colegas do 1º ano. Na primeira versão, pedimos a um assistente gratuito de texto um resumo das dicas de checagem, mas a saída trouxe uma expressão vaga dizendo que 'basta olhar o visual do site'. Eu decidi cortar essa frase e limitar o uso da IA apenas à organização em tópicos, reescrevendo manualmente os critérios reais de verificação de fonte e data. No nosso Log de Ajustes da Aula 32, os cinco leitores passaram a acertar a checagem após incluirmos o passo a passo impresso em fonte maior.\" Análise Técnica: A fala cumpre os três requisitos em menos de 1 minuto: identifica a entrega individual (exemplos + teste de leitura), demonstra julgamento crítico ao limitar a saída vaga da IA (conectando às Aulas 22 e 24) e aponta uma evidência concreta no Log de Ajustes (Aula 32)."
+    },
+    {
+      "tipo": "box",
+      "variante": "estudo-caso",
+      "rotulo": "ESTUDO DE CASO / EXEMPLO",
+      "secao": "6. Exemplos comentados de defesa e arguição",
+      "conteudo": "[EXEMPLO COMENTADO 2] Resposta a pergunta da banca sobre erro de modelo visual e ética Pergunta da Banca: \"Nos testes de vocês, o classificador de resíduos errou duas garrafas em fundo escuro. Por que isso aconteceu e como vocês mitigaram o problema?\" Resposta Comentada: \"Na Aula 27, testamos seis exemplos inéditos e nossa taxa de acerto inicial foi de 4 em 6 (66,7%). O erro ocorreu porque na Aula 26 gravamos a maioria das amostras de treino sobre a mesa clara da sala, então o modelo associou o fundo claro à classe correta. Como mitigação, adicionamos fotos variadas em fundos diferentes na v2 e, por critério ético e prático, deixamos claro no cartaz da estação que o sistema é apenas apoio educativo e não substitui a conferência humana.\""
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Atividade prática: banca da Parte 1, escuta ativa e registro"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade prática: banca da Parte 1, escuta ativa e registro",
+      "texto": "Durante os 35 minutos da Etapa 2, a turma opera em dois papéis complementares conforme a escala definida na Aula 37:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade prática: banca da Parte 1, escuta ativa e registro",
+      "texto": "Equipes da Parte 1 (Apresentação): 1. Expor o problema local e a solução proporcional; 2. Mostrar evidências reais de testes (Protótipo v1 → v2); 3. Cumprir a arguição individual de 1 minuto respondendo às perguntas da banca."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade prática: banca da Parte 1, escuta ativa e registro",
+      "texto": "Equipes da Parte 2 (Audiência Crítica): Acompanhar as defesas usando a Rubrica Analítica abaixo, observar como os colegas lidam com perguntas sobre limites e ética, e ajustar a própria apresentação para a Aula 39."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "7. Atividade prática: banca da Parte 1, escuta ativa e registro",
+      "legenda": "Tabela 2 — Rubrica Analítica Oficial do Projeto Integrador (Quadro 13 do Currículo)",
+      "cabecalho": [
+        "Critério",
+        "Insuficiente",
+        "Parcialmente Atendido",
+        "Atendido",
+        "Supera o Esperado"
+      ],
+      "linhas": [
+        [
+          "Problema e escopo",
+          "Vago ou sem ligação escolar/local.",
+          "Descrito, mas amplo demais.",
+          "Claro, situado e viável no componente.",
+          "Delimita afetados, dados e critério de sucesso."
+        ],
+        [
+          "Uso pertinente da IA",
+          "IA usada sem necessidade.",
+          "Função pouco explicada.",
+          "Papel da IA claro e proporcional.",
+          "Compara ganho e limite frente ao modo manual."
+        ],
+        [
+          "Validação e testes",
+          "Sem teste documentado.",
+          "Testa só exemplos fáceis.",
+          "Registra acertos, erros e ajustes.",
+          "Explica causa provável de cada erro."
+        ],
+        [
+          "Ética e privacidade",
+          "Ignora riscos.",
+          "Cita ética de modo genérico.",
+          "Evita dados sensíveis e aponta limites.",
+          "Define medida concreta de mitigação."
+        ],
+        [
+          "Comunicação e autoria",
+          "Leitura mecânica sem domínio.",
+          "Parte do grupo não explica.",
+          "Fala clara com papel individual.",
+          "Responde objeções com evidências."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade prática: banca da Parte 1, escuta ativa e registro",
+      "texto": "Fonte: Elaboração própria, com base no Currículo da Disciplina (v2.0) e Diretrizes EPT (v1.0)."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "7. Atividade prática: banca da Parte 1, escuta ativa e registro",
+      "legenda": "Tabela 3 — Ficha de Registro de Devolutivas da Banca (Etapa 3)",
+      "cabecalho": [
+        "Equipe / Integrante",
+        "Critério Destacado (Ponto Forte)",
+        "Ponto de Melhoria / Encaminhamento"
+      ],
+      "linhas": [
+        [
+          "Equipe apresentada:",
+          "",
+          ""
+        ],
+        [
+          "Minha arguição (1 min):",
+          "",
+          ""
+        ],
+        [
+          "Síntese da banca (10 min):",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade prática: banca da Parte 1, escuta ativa e registro",
+      "texto": "Fonte: Elaboração própria, com base no Currículo da Disciplina (v2.0) e Diretrizes EPT (v1.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "acessibilidade-dua",
+      "rotulo": "ACESSIBILIDADE E ALTERNATIVA OFFLINE (DUA)",
+      "secao": "7. Atividade prática: banca da Parte 1, escuta ativa e registro",
+      "conteudo": "[ACESSIBILIDADE E CONTINGÊNCIA OFFLINE (DUA)] Garantia de participação plena sem internet ou com apoio oral assistido Alternativa Offline: Caso não haja projetor ou internet na estação, a equipe apresenta utilizando o cartaz legível, o fichário/caderno com o Log de Ajustes impresso e as fichas de teste preparadas na Aula 37. Desenho Universal para a Aprendizagem (DUA): Estudantes com timidez acentuada ou barreiras na fala contínua podem utilizar cartões-guia em fonte ampliada (tópicos curtos, sem texto corrido) e contar com mediação docente por perguntas diretas na arguição oral assistida."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "8. Estudo de caso comentado: análise de uma defesa na Parte 1"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Estudo de caso comentado: análise de uma defesa na Parte 1",
+      "texto": "A situação simulada a seguir ajuda você a identificar como a banca interpreta evidências e atribui conceitos nos cinco critérios da rubrica."
+    },
+    {
+      "tipo": "box",
+      "variante": "estudo-caso",
+      "rotulo": "ESTUDO DE CASO / EXEMPLO",
+      "secao": "8. Estudo de caso comentado: análise de uma defesa na Parte 1",
+      "conteudo": "[ESTUDO DE CASO SIMULADO] Caso: Equipe 'Guia Acessível da Biblioteca' na Banca da Parte 1 Contexto e Problema: A equipe identificou que estudantes novatos tinham dificuldade para localizar livros técnicos na biblioteca escolar. Produziram um guia visual impresso e digital com ícones descritivos e um fluxo simples de consulta por assunto. Dados e Uso da IA: Usaram uma ferramenta gratuita de texto apenas para sugerir títulos de categorias e revisaram todas as descrições manualmente após perceberem termos em inglês que confundiam os colegas. Não coletaram nenhum dado pessoal de alunos. Testes Realizados: Testaram o Protótipo v1 com 4 colegas de outras turmas. Dois colegas não entenderam um diagrama que usava apenas cores verde e vermelha. Na v2, adicionaram rótulos textuais e alto contraste. Desempenho na Arguição: Três integrantes explicaram claramente suas entregas e decisões revisadas. O quarto integrante apenas leu o resumo do Canvas em voz baixa e não soube dizer qual ajuste foi feito após o teste. Perguntas Orientadoras: 1) Em quais critérios a equipe atende ou supera o esperado? 2) Qual critério fica comprometido pela fala do quarto integrante? 3) Que intervenção pedagógica cabe após a banca? Solução Comentada: Nos critérios 'Problema e escopo', 'Uso pertinente da IA', 'Validação e testes' e 'Ética e privacidade', a equipe atinge 'Atendido' ou 'Supera o Esperado' (delimitou afetados, explicou limite da ferramenta, corrigiu barreira de cor na v2 e evitou dados pessoais). Porém, em 'Comunicação e autoria', o desempenho cai para 'Parcialmente Atendido' porque parte do grupo não explicou o processo. Conforme as Diretrizes EPT (Seções 13.2 e 25), o estudante com dificuldade não repetirá a mesma apresentação mecânica: receberá recuperação dirigida com roteiro de 3 tópicos para explicar uma evidência real do Log de Ajustes."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "10. Autoavaliação, síntese de continuidade, glossário e referências"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Autoavaliação, síntese de continuidade, glossário e referências",
+      "texto": "Fonte: Elaboração própria, com base no Currículo da Disciplina (v2.0) e Diretrizes EPT (v1.0)."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "10. Autoavaliação, síntese de continuidade, glossário e referências",
+      "titulo": "[SÍNTESE VISUAL — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA] Fluxograma 1 — Da Organização da Mostra (Aula 37) à Consolidação Final (Aula 40)",
+      "detalhes": [
+        "Etapa Anterior — Aula 37 (Organização da Mostra): Estações testadas, legibilidade e acessibilidade conferidas, plano offline validado.",
+        "Etapa Atual — Aula 38 (Apresentação Final I): Abertura com critérios do Quadro 13 (5 min) → Defesa das Equipes da Parte 1 + arguição individual de 1 min (35 min) → Síntese avaliativa e registro de feedbacks (10 min).",
+        "Próxima Etapa — Aula 39 (Apresentação Final II): Equipes da Parte 2 realizam suas defesas e arguições individuais, concluindo a avaliação somativa da turma.",
+        "Fechamento — Aula 40 (Encerramento): Retrospectiva comparando o diagnóstico da Aula 1 com os projetos finais, autoavaliação guiada e transição para Inteligência Artificial Aplicada."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Tipo A — Fixação) Cite os cinco critérios avaliativos da Rubrica Analítica do Projeto Integrador Social (Quadro 13)."
+    },
+    {
+      "numero": 2,
+      "texto": "(Tipo B — Compreensão) Explique por que a leitura mecânica de slides durante a apresentação reduz o conceito no critério 'Comunicação e autoria'."
+    },
+    {
+      "numero": 3,
+      "texto": "(Tipo C — Aplicação) Escreva, em até 5 linhas, o roteiro da sua fala individual de 1 minuto contendo: (a) sua contribuição específica; (b) uma decisão em que você corrigiu ou limitou a IA; e (c) a evidência de teste."
+    },
+    {
+      "numero": 4,
+      "texto": "(Tipo D — Análise) Uma equipe obteve 50% de acerto (3 de 6 casos) nos testes do modelo visual, mas omitiu os 3 erros nos slides para 'parecer perfeito'. Analise o impacto dessa escolha na rubrica."
+    },
+    {
+      "numero": 5,
+      "texto": "(Tipo E — Projeto) Se um critério da equipe for avaliado como 'Insuficiente' na Aula 38, planeje uma ação de recuperação dirigida coerente com as Diretrizes EPT (evitando repetição idêntica)."
+    },
+    {
+      "numero": 6,
+      "texto": "(Tipo F — Integração Interdisciplinar) Mostre como a competência de Língua Portuguesa (exposição oral baseada em evidências) se integra à ética em IA durante a resposta a uma pergunta da banca sobre privacidade."
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "(Tipo A) Problema e escopo; Uso pertinente da IA; Validação e testes; Ética e privacidade; Comunicação e autoria."
+    },
+    {
+      "numero": 2,
+      "texto": "(Tipo B) Porque a leitura mecânica não demonstra compreensão do processo, dos testes realizados nem da contribuição individual, correspondendo ao nível 'Insuficiente' da rubrica."
+    },
+    {
+      "numero": 3,
+      "texto": "(Tipo C) Resposta pessoal validada se contiver os 3 elementos (entrega própria + correção/limite imposto à IA + evidência concreta do Log de Ajustes ou tabela de testes)."
+    },
+    {
+      "numero": 4,
+      "texto": "(Tipo D) Omitir erros prejudica o critério 'Validação e testes' (exige registro de acertos, erros e ajustes) e fere a transparência ética. Mostrar os erros e explicar suas causas eleva a avaliação."
+    },
+    {
+      "numero": 5,
+      "texto": "(Tipo E) A recuperação deve atacar a lacuna específica (ex.: se faltou explicar erro de teste, construir um quadro de 2 falhas e suas causas com mediação docente, em vez de apenas repetir a mesma leitura)."
+    },
+    {
+      "numero": 6,
+      "texto": "(Tipo F) Ao responder à banca citando fatos verificáveis (ex.: ausência de dados sensíveis conforme a LGPD e anonimização das amostras), o estudante une argumentação oral formal e responsabilidade ética."
+    }
+  ],
+  "autoavaliacao": [
+    "Consigo explicar o problema local e por que a IA foi usada de forma proporcional?",
+    "Sei apresentar ao menos 1 erro encontrado nos testes e o ajuste feito na v2?",
+    "Minha fala individual de 1 minuto está clara, cronometrada e sem leitura mecânica?",
+    "Sei responder como o projeto protege a privacidade (LGPD) e garante acessibilidade?"
+  ],
+  "glossario": [
+    {
+      "termo": "Arguição individual",
+      "definicao": "Momento de 1 minuto em que cada integrante comprova sua contribuição específica e explica uma decisão em que corrigiu ou limitou a IA."
+    },
+    {
+      "termo": "Avaliação somativa",
+      "definicao": "Avaliação realizada ao final do processo para verificar o atendimento aos critérios da rubrica por meio de evidências concretas."
+    },
+    {
+      "termo": "Evidência de aprendizagem",
+      "definicao": "Produção, registro de teste, log de ajustes ou resposta fundamentada que comprova o desempenho do estudante."
+    },
+    {
+      "termo": "LGPD",
+      "definicao": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018), que proíbe coleta excessiva e exige proteção de dados pessoais."
+    },
+    {
+      "termo": "Rubrica analítica",
+      "definicao": "Instrumento com critérios explícitos e níveis de desempenho observáveis (Insuficiente a Supera o Esperado) conhecido antes da defesa."
+    }
+  ],
+  "referencias": [
+    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Introdução à Inteligência Artificial (Ensino Médio Integrado / Técnico em Informática). Versão 2.0. Ceará, 2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Ceará, 2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 6,
+    "qtd_respostas": 6,
+    "alertas": []
+  }
+}

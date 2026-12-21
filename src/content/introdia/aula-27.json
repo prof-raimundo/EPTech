@@ -1,0 +1,572 @@
+{
+  "arquivo_origem": "27-guia-estudo-aula.docx",
+  "ordem": 27,
+  "slug": "aula-27",
+  "titulo": "Aula 27: Testes, Acertos e Erros: Medindo o Desempenho de Modelos com Entradas Inéditas",
+  "modulo": 4,
+  "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Componente / Curso": "Introdução à Inteligência Artificial • Técnico em Informática (Ensino Médio Integrado)",
+    "Localização na Trilha": "Módulo 4 (Experimentação Crítica e Projeto Integrador Social) • Semana 14 • Aula 27",
+    "Duração e Tema Central": "50 minutos • Medição de acertos e falhas do modelo treinado utilizando entradas inéditas",
+    "Conhecimentos Prévios": "Modelo treinado com 2 ou 3 classes equilibradas e 6 exemplos inéditos reservados (Aula 26)",
+    "Competência / Integração": "H4-PPC (validar código no PPC) • Integração concreta com Matemática (taxa de acerto % e tabelas)"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Abertura, Situação-Problema e Objetivos de Aprendizagem"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura, Situação-Problema e Objetivos de Aprendizagem",
+      "texto": "Um modelo de Aprendizado de Máquina (AM) que acerta apenas os exemplos usados durante o treino não provou que aprendeu a generalizar. Nesta aula, você vai submeter o classificador construído na Aula 26 a seis exemplos inéditos — nunca vistos na etapa de treinamento — para medir a taxa real de acerto, registrar falhas sem ocultá-las e investigar o que os erros revelam sobre a qualidade dos dados."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Abertura, Situação-Problema e Objetivos de Aprendizagem",
+      "conteudo": "SITUAÇÃO-PROBLEMA ORIENTADORA Na Aula 26, sua equipe treinou um classificador visual simples (ou conjunto de cartões rotulados) com 2 ou 3 classes equilibradas. Ao testar uma caneta azul sobre um caderno azul, o modelo confunde os dois objetos e erra a previsão. Como medir de forma honesta o quanto o modelo acerta fora do treino e como descobrir a causa técnica de cada erro?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura, Situação-Problema e Objetivos de Aprendizagem",
+      "texto": "Objetivos de aprendizagem: Ao concluir os estudos e a prática desta aula, você será capaz de:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura, Situação-Problema e Objetivos de Aprendizagem",
+      "texto": "Testar o modelo treinado na Aula 26 com 6 exemplos inéditos fora do conjunto de treino."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura, Situação-Problema e Objetivos de Aprendizagem",
+      "texto": "Registrar previsões, acertos e erros em uma tabela de testes organizada, calculando a taxa de acerto em porcentagem (%)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura, Situação-Problema e Objetivos de Aprendizagem",
+      "texto": "Formular uma hipótese fundamentada sobre a causa provável de cada erro observado e propor melhorias nos dados."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Roteiro Cronológico da Aula (50 Minutos)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Roteiro Cronológico da Aula (50 Minutos)",
+      "texto": "O tempo de 50 minutos está distribuído em três etapas para priorizar a execução experimental dos 6 testes inéditos e a análise coletiva das causas de falha."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "2. Roteiro Cronológico da Aula (50 Minutos)",
+      "legenda": "Tabela 1 — Planejamento cronológico das etapas da Aula 27 (Total: 50 minutos)",
+      "cabecalho": [
+        "Tempo",
+        "Etapa / Ação do Professor",
+        "Ação dos Estudantes",
+        "Estratégia",
+        "Recurso e Resultado"
+      ],
+      "linhas": [
+        [
+          "8 min",
+          "Explica a estrutura da tabela de testes e o cálculo da taxa de acerto (%).",
+          "Preparam os 6 casos inéditos reservados na Aula 26.",
+          "Orientação inicial",
+          "Tabela de testes estruturada."
+        ],
+        [
+          "25 min",
+          "Orienta a aplicação dos 6 testes e o preenchimento rigoroso da tabela.",
+          "Testam os casos inéditos e anotam classe real, prevista e confiança.",
+          "Teste experimental",
+          "Teachable Machine ou cartões manuais."
+        ],
+        [
+          "17 min",
+          "Conduz discussão sobre causas de erro e melhoria dos dados de treino.",
+          "Calculam a taxa de acerto (%) e formulam hipóteses para as falhas.",
+          "Análise coletiva",
+          "Tabela de testes com análise concluída."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Roteiro Cronológico da Aula (50 Minutos)",
+      "texto": "Fonte: Currículo da Disciplina — Introdução à Inteligência Artificial (Aula 27)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Mapa Conceitual Inicial: Do Treino à Análise de Erros"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Mapa Conceitual Inicial: Do Treino à Análise de Erros",
+      "texto": "O mapa conceitual a seguir organiza o fluxo lógico que conecta o modelo produzido na Aula 26 à avaliação crítica realizada nesta aula."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Mapa Conceitual Inicial: Do Treino à Análise de Erros",
+      "titulo": "MAPA CONCEITUAL 1 — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA: CICLO DE AVALIAÇÃO COM ENTRADAS INÉDITAS",
+      "detalhes": [
+        "Objetivo pedagógico: Visualizar como o teste com dados inéditos transforma erros aparentes em diagnóstico objetivo para melhorar o conjunto de treino.",
+        "Bloco Superior (Ponto de Partida — Aula 26): Caixa azul-acinzentada intitulada 'Modelo Treinado (2 ou 3 classes equilibradas)' conectada por uma seta descendente à caixa '6 Entradas Inéditas (fora do treino)'.",
+        "Bloco Central (Execução do Teste): A seta entra na etapa 'Classificação do Modelo', que gera duas saídas simultâneas: 'Classe Prevista' e 'Nível de Confiança (%)'. Ao lado, registra-se a 'Classe Real' (definida pelo estudante).",
+        "Bloco de Comparação (Tabela de Testes): Uma bifurcação compara 'Classe Real = Classe Prevista?'. Se sim, marca-se o rótulo textual '[ACERTO]'; se não, marca-se '[ERRO]' (garantindo acessibilidade DUA sem depender apenas de cor).",
+        "Bloco Inferior (Síntese Matemática e Melhoria): Os 6 registros alimentam duas caixas finais: à esquerda, 'Taxa de Acerto (%) = (Acertos / 6) × 100'; à direita, 'Diagnóstico do Erro → Hipótese sobre Dados Insuficientes ou Pouco Variados → Novo Ajuste no Treino'."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Desenvolvimento Conceitual: Como Avaliar um Modelo sem Enganar a Si Mesmo"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "4.1. Por que testar com entradas inéditas?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Desenvolvimento Conceitual: Como Avaliar um Modelo sem Enganar a Si Mesmo",
+      "texto": "Testar um classificador com as mesmas imagens ou cartões usados no treinamento mede apenas memorização, não aprendizado. Quando um modelo recebe entradas inéditas — exemplos capturados em novos ângulos, iluminações ou combinações de objetos que não estavam no conjunto de treino — é possível verificar se ele captou as características essenciais de cada classe ou se apenas decorou detalhes irrelevantes do cenário."
+    },
+    {
+      "tipo": "box",
+      "variante": "conceito-chave",
+      "rotulo": "CONCEITO-CHAVE",
+      "secao": "4. Desenvolvimento Conceitual: Como Avaliar um Modelo sem Enganar a Si Mesmo",
+      "conteudo": "CONCEITO-CHAVE: ENTRADAS INÉDITAS E GENERALIZAÇÃO Entradas inéditas: São exemplos de teste mantidos separados desde a etapa de coleta (Aula 26) e nunca exibidos ao algoritmo durante o treinamento. O que o erro revela: Erros em casos inéditos mostram exatamente onde os dados de treino foram insuficientes, repetitivos ou pouco variados."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "4.2. O caso da caneta azul sobre o caderno azul"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Desenvolvimento Conceitual: Como Avaliar um Modelo sem Enganar a Si Mesmo",
+      "texto": "Conforme destacado na Aula 25, classificadores visuais atribuem probabilidades a partir de padrões de pixels, e não porque 'enxergam' o nome do objeto. Se durante o treino todas as fotos da classe 'caneta' foram tiradas sobre uma mesa branca e todas as fotos da classe 'caderno' tinham capa colorida, o modelo pode associar 'fundo branco + objeto fino' à caneta. Ao receber um teste inédito de caneta azul apoiada sobre um caderno azul, a falta de contraste e de exemplos variados faz o modelo confundir as classes."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. Desenvolvimento Conceitual: Como Avaliar um Modelo sem Enganar a Si Mesmo",
+      "titulo": "ILUSTRAÇÃO 1 — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA: O ERRO DA CANETA AZUL SOBRE O CADERNO AZUL",
+      "detalhes": [
+        "Cena A — Treino Pouco Variado (Lado Esquerdo): Mostra uma mesa clara e uniforme onde o estudante fotografou 15 vezes uma caneta azul sempre na mesma posição horizontal, com iluminação forte e fundo branco. Abaixo da imagem, um selo textual indica: 'Dados de treino: baixo contraste de cenários'.",
+        "Cena B — Teste Inédito (Lado Direito): Mostra o momento do teste na Aula 27: o estudante segura a mesma caneta azul sobre a capa de um caderno azul-escuro, com sombra lateral. A barra de saída do classificador exibe 'Classe Prevista: Caderno (78% de confiança) — [ERRO]', enquanto a etiqueta da Classe Real é 'Caneta'.",
+        "Legenda Analítica Integrada: Uma seta liga a Cena A à Cena B com o texto: 'O modelo não falhou por defeito mágico; ele nunca viu caneta sobre fundo azul durante o treino. Confiança alta (78%) não garante acerto em cenário inédito.'"
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "4.3. Rigor científico: por que não esconder erros do teste?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Desenvolvimento Conceitual: Como Avaliar um Modelo sem Enganar a Si Mesmo",
+      "texto": "Um equívoco frequente em experimentos escolares é descartar os casos em que o modelo falhou para exibir uma taxa artificial de 100% de acerto. Na prática profissional e científica, ocultar falhas impede corrigir o sistema e gera riscos reais quando o modelo é usado fora da sala de aula. Documentar erros com transparência é a base da auditoria técnica e da responsabilidade humana."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "4. Desenvolvimento Conceitual: Como Avaliar um Modelo sem Enganar a Si Mesmo",
+      "conteudo": "ERROS FREQUENTES: MAQUIAR TESTES E CONFUNDIR CONFIANÇA COM ACERTO Equívoco 1 — Esconder erros: Repetir o teste até acertar ou apagar casos difíceis da tabela mascara fragilidades do conjunto de treino. Equívoco 2 — Confiar só na porcentagem de saída: Um modelo pode errar exibindo 85% ou 90% de confiança na classe errada. A única forma de saber se acertou é comparar a Classe Prevista com a Classe Real."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. Desenvolvimento Conceitual: Como Avaliar um Modelo sem Enganar a Si Mesmo",
+      "titulo": "INFOGRÁFICO 1 — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA: ANATOMIA DE UM TESTE DE MODELO EM 4 ETAPAS",
+      "detalhes": [
+        "Painel 1 — Preparar (6 Entradas Inéditas): Ícone de caixa fechada com o rótulo 'Conjunto de Teste'. Texto: 'Separe 6 exemplos novos que não entraram no treino, variando fundo, ângulo e iluminação.'",
+        "Painel 2 — Executar e Registrar: Ícone de tabela com duas colunas destacadas: 'Classe Real' (o que o objeto realmente é) e 'Classe Prevista' (o palpite do modelo + % de confiança). Regra DUA: registre '[ACERTO]' ou '[ERRO]' por escrito.",
+        "Painel 3 — Calcular a Taxa de Acerto (%): Destaque matemático com fórmula: 'Taxa de Acerto (%) = (Quantidade de Acertos ÷ 6) × 100'. Exemplo visual: 4 acertos em 6 testes = 66,7%.",
+        "Painel 4 — Diagnosticar e Melhorar: Ícone de lupa sobre os casos marcados como '[ERRO]'. Pergunta-guia: 'O que faltou no treino da Aula 26 para o modelo errar este caso?'. Conclusão: cada erro orienta a próxima coleta de dados."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Exemplos Comentados Passo a Passo"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Exemplos Comentados Passo a Passo",
+      "texto": "Analise o exemplo completo abaixo antes de iniciar os seus próprios testes. Ele demonstra como preencher a tabela, calcular a taxa de acerto e redigir uma hipótese técnica para cada falha."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "5. Exemplos Comentados Passo a Passo",
+      "legenda": "Tabela 2 — Exemplo comentado de registro de 6 testes inéditos (Classes: Caneta × Caderno)",
+      "cabecalho": [
+        "Caso",
+        "Descrição da Entrada Inédita",
+        "Classe Real",
+        "Classe Prevista (Confiança)",
+        "Resultado",
+        "Causa Provável do Erro / Observação"
+      ],
+      "linhas": [
+        [
+          "1",
+          "Caneta preta sobre folha branca",
+          "Caneta",
+          "Caneta (92%)",
+          "[ACERTO]",
+          "Cenário semelhante ao treino."
+        ],
+        [
+          "2",
+          "Caderno espiral aberto na mesa",
+          "Caderno",
+          "Caderno (88%)",
+          "[ACERTO]",
+          "Padrão de linhas e espiral bem representado."
+        ],
+        [
+          "3",
+          "Caneta azul sobre caderno azul",
+          "Caneta",
+          "Caderno (78%)",
+          "[ERRO]",
+          "Falta de contraste; treino só teve caneta em fundo branco."
+        ],
+        [
+          "4",
+          "Caderno fechado em pé (ângulo lateral)",
+          "Caderno",
+          "Caderno (71%)",
+          "[ACERTO]",
+          "Variação de ângulo funcionou."
+        ],
+        [
+          "5",
+          "Caneta vermelha com sombra forte",
+          "Caneta",
+          "Caderno (61%)",
+          "[ERRO]",
+          "Sombra alterou cor percebida; poucas fotos com sombra no treino."
+        ],
+        [
+          "6",
+          "Caderno pequeno de bolso",
+          "Caderno",
+          "Caderno (84%)",
+          "[ACERTO]",
+          "Formato retangular reconhecido."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Exemplos Comentados Passo a Passo",
+      "texto": "Fonte: Elaboração própria, com base no exemplo curricular da Aula 27."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Exemplos Comentados Passo a Passo",
+      "texto": "Discussão do exemplo: Cálculo da Taxa de Acerto (%) = (4 acertos ÷ 6 testes) × 100 = 66,7%."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Exemplos Comentados Passo a Passo",
+      "texto": "Embora 66,7% indique que o modelo acertou a maioria dos casos, os dois erros (Casos 3 e 5) mostram um padrão claro: o modelo falha quando há baixo contraste entre objeto e fundo ou mudança brusca de iluminação. A melhoria correta não é apagar os casos 3 e 5, mas adicionar novas fotos de canetas sobre fundos coloridos e com sombras variadas no conjunto de treino."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Aplicação Profissional e Integração com Matemática"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Aplicação Profissional e Integração com Matemática",
+      "texto": "No mundo do trabalho, técnicos em informática e analistas de qualidade de sistemas inteligentes avaliam modelos antes de colocá-los em operação por meio de conjuntos de validação e matrizes de acerto e erro. Se um sistema de triagem escolar ou comercial for aprovado sem testes com casos inéditos, ele falhará justamente diante da diversidade do público real."
+    },
+    {
+      "tipo": "box",
+      "variante": "conexao-interdisciplinar",
+      "rotulo": "CONEXÃO INTERDISCIPLINAR",
+      "secao": "6. Aplicação Profissional e Integração com Matemática",
+      "conteudo": "CONEXÃO INTERDISCIPLINAR: MATEMÁTICA NA PRÁTICA Razão e porcentagem: A taxa de acerto traduz o desempenho bruto (ex.: 4 de 6) em uma escala padronizada de 0% a 100%, permitindo comparar versões do mesmo modelo. Organização tabular: Cruzar 'Classe Real' com 'Classe Prevista' em tabela permite enxergar em qual classe os erros se concentram, evitando médias enganosas."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Atividade Prática Guiada: Testando 6 Entradas Inéditas"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Testando 6 Entradas Inéditas",
+      "texto": "Objetivo da atividade: Aplicar 6 entradas inéditas ao modelo da Aula 26, preencher a tabela de testes, calcular a taxa de acerto (%) e explicar as causas dos erros observados."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Testando 6 Entradas Inéditas",
+      "texto": "Tempo previsto: 25 minutos para execução e registro + 17 minutos para cálculo e análise coletiva."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Testando 6 Entradas Inéditas",
+      "texto": "Materiais necessários: Computador/celular com Teachable Machine (modelo salvo da Aula 26) e 6 objetos/imagens inéditas; OU cartões rotulados físicos e caderno/folha impressa (contingência offline/DUA)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Testando 6 Entradas Inéditas",
+      "texto": "Procedimentos numerados:Siga rigorosamente os passos abaixo:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Testando 6 Entradas Inéditas",
+      "texto": "1. Reúna os 6 exemplos inéditos reservados na Aula 26 (garanta que nenhum deles foi usado no treino)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Testando 6 Entradas Inéditas",
+      "texto": "2. Teste um exemplo por vez no modelo. Anote na Tabela 3 a Classe Real, a Classe Prevista pelo modelo e a porcentagem de confiança exibida."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Testando 6 Entradas Inéditas",
+      "texto": "3. Compare Classe Real e Classe Prevista e escreva '[ACERTO]' ou '[ERRO]' na coluna Resultado."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Testando 6 Entradas Inéditas",
+      "texto": "4. Para cada '[ERRO]', observe o cenário (fundo, luz, ângulo, semelhança entre classes) e registre uma hipótese de causa."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Testando 6 Entradas Inéditas",
+      "texto": "5. Calcule a Taxa de Acerto (%) usando a fórmula: (Total de [ACERTO] ÷ 6) × 100."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "7. Atividade Prática Guiada: Testando 6 Entradas Inéditas",
+      "legenda": "Tabela 3 — Ficha de registro de testes do estudante (6 entradas inéditas)",
+      "cabecalho": [
+        "Caso",
+        "Descrição da Entrada Inédita",
+        "Classe Real",
+        "Classe Prevista (%)",
+        "Resultado [ACERTO/ERRO]",
+        "Hipótese sobre a Causa (se erro)"
+      ],
+      "linhas": [
+        [
+          "01",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "02",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "03",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "04",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "05",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "06",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Testando 6 Entradas Inéditas",
+      "texto": "Fonte: Elaboração própria — Ficha de trabalho do estudante (Aula 27)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Testando 6 Entradas Inéditas",
+      "texto": "Síntese numérica: Total de acertos: _____ / 6 | Taxa de Acerto (%): _________ % | Principal padrão de erro identificado: ________________________________________________"
+    },
+    {
+      "tipo": "box",
+      "variante": "acessibilidade-dua",
+      "rotulo": "ACESSIBILIDADE E ALTERNATIVA OFFLINE (DUA)",
+      "secao": "7. Atividade Prática Guiada: Testando 6 Entradas Inéditas",
+      "conteudo": "ALTERNATIVA OFFLINE E ACESSIBILIDADE (DUA): MATRIZ MANUAL NO CADERNO Como executar sem internet ou laboratório: Em duplas, o estudante A atua como 'modelo treinado' consultando apenas os cartões rotulados da Aula 26 (sem ver os 6 cartões novos antes). O estudante B apresenta 6 cartões inéditos desenhados ou descritos em texto/forma. Registro acessível (sem depender só de cor): Desenhe no caderno uma tabela com linhas (Classe Real) e colunas (Classe Prevista). Use os marcadores '[✓] ACERTO' e '[✗] ERRO' para indicar o resultado com clareza visual e textual."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Atividade Prática Guiada: Testando 6 Entradas Inéditas",
+      "texto": "Critérios de avaliação: A atividade será avaliada pela documentação completa dos 6 testes, cálculo correto da taxa de acerto (%) e explicação coerente de ao menos uma falha observada."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "8. Estudo de Caso: O Classificador de Recicláveis da Escola"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Estudo de Caso: O Classificador de Recicláveis da Escola",
+      "texto": "Contexto (caso simulado): Uma equipe do Técnico em Informática criou um modelo visual para separar 'Papel' e 'Plástico' na coleta seletiva da escola. No treino, fotografaram apenas folhas de caderno limpas e garrafas PET transparentes sob a luz da sala de aula. Ao testar 6 itens inéditos no pátio, o modelo acertou 3 e errou 3: classificou um copo plástico branco como 'Papel' (82% de confiança) e um papelão molhado pela chuva como 'Plástico' (74% de confiança)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Estudo de Caso: O Classificador de Recicláveis da Escola",
+      "texto": "Perguntas orientadoras: 1. Qual foi a taxa de acerto percentual desse teste? 2. Por que o copo plástico branco foi confundido com papel? 3. Que orientação prática você daria à equipe antes de usar esse modelo no pátio?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Estudo de Caso: O Classificador de Recicláveis da Escola",
+      "texto": "Solução comentada para o estudante: Taxa de acerto: (3 ÷ 6) × 100 = 50%. O modelo confundiu o copo branco com papel porque associou 'cor branca' à classe Papel e 'transparência' à classe Plástico, devido à falta de variedade nos exemplos de treino. Antes de implantar, a equipe deve coletar fotos de plásticos opacos/coloridos e papéis em diferentes condições e refazer os testes inéditos."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "10. Autoavaliação, Síntese e Conexão com a Aula 28"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Autoavaliação, Síntese e Conexão com a Aula 28",
+      "texto": "Fonte: Elaboração própria."
+    },
+    {
+      "tipo": "box",
+      "variante": "missao-pos-aula",
+      "rotulo": "ATIVIDADE DE CONSOLIDAÇÃO",
+      "secao": "10. Autoavaliação, Síntese e Conexão com a Aula 28",
+      "conteudo": "ATIVIDADE DE CONSOLIDAÇÃO (PÓS-AULA — PREPARAÇÃO PARA A AULA 28) Com base nos acertos e erros observados hoje, reflita e anote no caderno: em quais problemas reais da escola ou do bairro um classificador simples como esse seria útil, e em quais situações seria inadequado ou arriscado utilizá-lo? Traga sua resposta para a Aula 28 (AM no cotidiano)."
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Tipo A — Fixação) O que são 'entradas inéditas' na avaliação de um modelo de Aprendizado de Máquina e por que elas não devem fazer parte do conjunto de treino?"
+    },
+    {
+      "numero": 2,
+      "texto": "(Tipo B — Compreensão) Um colega decidiu apagar dois testes que deram errado para apresentar um modelo com '100% de acerto'. Explique por que essa atitude é um equívoco conceitual e técnico."
+    },
+    {
+      "numero": 3,
+      "texto": "(Tipo C — Aplicação / Matemática) Em uma bateria de 6 testes inéditos com um classificador de gestos, o modelo acertou os casos 1, 2, 4, 5 e 6, errando apenas o caso 3. Calcule a taxa de acerto (%) desse modelo."
+    },
+    {
+      "numero": 4,
+      "texto": "(Tipo D — Análise) Um classificador de moedas acertou 5 de 6 testes em cima de uma mesa escura, mas errou a única moeda testada sobre uma folha de papel alumínio brilhante (prevendo com 89% de confiança que era outro objeto). Analise a causa mais provável desse erro."
+    },
+    {
+      "numero": 5,
+      "texto": "(Tipo E — Projeto) Com base no erro da Questão 4, proponha uma ação concreta de ajuste no conjunto de treino (Aula 26) para tornar o modelo mais confiável."
+    },
+    {
+      "numero": 6,
+      "texto": "(Tipo F — Integração Interdisciplinar) Relacione o cálculo da taxa de acerto (Matemática) com os princípios de transparência e responsabilidade humana (Ética em IA) ao apresentar resultados de um Projeto Integrador à comunidade escolar."
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "(Fixação) São exemplos novos mantidos fora do treino para verificar se o modelo generaliza padrões em vez de apenas memorizar as imagens/cartões já vistos."
+    },
+    {
+      "numero": 2,
+      "texto": "(Compreensão) Esconder erros impede identificar lacunas nos dados de treino e cria falsa segurança sobre um modelo que falhará em situações reais."
+    },
+    {
+      "numero": 3,
+      "texto": "(Aplicação) 5 acertos em 6 testes: (5 ÷ 6) × 100 = 83,3% de taxa de acerto."
+    },
+    {
+      "numero": 4,
+      "texto": "(Análise) O fundo reflexivo (papel alumínio) alterou brilho e contraste dos pixels, criando um padrão ausente no treino (que só tinha mesa escura). O valor de 89% mostra que confiança alta não garante acerto."
+    },
+    {
+      "numero": 5,
+      "texto": "(Projeto) Incluir exemplos variados de treino das mesmas moedas sobre diferentes superfícies (claras, escuras e com reflexos moderados), mantendo o equilíbrio entre as classes."
+    },
+    {
+      "numero": 6,
+      "texto": "(Integração) Apresentar a taxa percentual exata obtida em testes inéditos — junto com os erros encontrados — materializa a transparência ética e permite que humanos decidam os limites seguros de uso do protótipo."
+    }
+  ],
+  "autoavaliacao": [
+    "Consigo testar um modelo com 6 entradas inéditas e registrar Classe Real × Classe Prevista.",
+    "Sei calcular a taxa de acerto em porcentagem (%) a partir da tabela de testes.",
+    "Consigo formular uma hipótese técnica para um erro sem esconder falhas do modelo."
+  ],
+  "glossario": [
+    {
+      "termo": "Entrada inédita (Conjunto de teste)",
+      "definicao": "Exemplo novo não utilizado durante o treinamento, usado para medir a capacidade real de generalização do modelo."
+    },
+    {
+      "termo": "Classe Real × Classe Prevista",
+      "definicao": "Comparação entre a categoria verdadeira do objeto testado e a resposta atribuída pelo algoritmo."
+    },
+    {
+      "termo": "Nível de confiança (%)",
+      "definicao": "Probabilidade estimada pelo classificador para cada classe; confiança alta não garante que a previsão esteja correta."
+    },
+    {
+      "termo": "Taxa de acerto (%)",
+      "definicao": "Razão entre o total de acertos e o total de casos testados, multiplicada por 100."
+    }
+  ],
+  "referencias": [
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo da Disciplina — Introdução à Inteligência Artificial (v2.0). Ceará, 2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado (v1.0). Ceará, 2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
+    "RUSSELL, Stuart; NORVIG, Peter. Inteligência Artificial. 4. ed. Rio de Janeiro: LTC/Elsevier, 2022.",
+    "TEIXEIRA, Adriano; MEDEIROS, Luciano. Inteligência Artificial: conceitos, fundamentos e aplicações. São Paulo: Érica, 2021."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 6,
+    "qtd_respostas": 6,
+    "alertas": []
+  }
+}

@@ -1,0 +1,583 @@
+{
+  "arquivo_origem": "03-guia-estudo-aula.docx",
+  "ordem": 3,
+  "slug": "aula-03",
+  "titulo": "Aula 03: IA no cotidiano",
+  "modulo": 1,
+  "modulo_titulo": "Fundamentos e Letramento Inicial em IA",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Curso / Eixo Tecnológico": "Técnico em Informática (Ensino Médio Integrado à EPT — 2ª Série/Ano) • Eixo Informação e Comunicação",
+    "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da trilha de IA • 40 aulas / 33h 20min)",
+    "Localização no Plano": "Módulo 1 (Fundamentos e Letramento Inicial em IA) • Semana 02 • Aula 03 de 40 (50 minutos)",
+    "Tema Central e Conteúdo": "Identificação de funções de recomendação, reconhecimento e predição em serviços digitais",
+    "Conhecimentos Prévios": "Distinção entre automação por regra fixa e sistemas baseados em Inteligência Artificial (Aula 02)",
+    "Competência / Habilidade": "H1-PPC: pensamento crítico e letramento digital inicial (código sujeito à validação no PPC vigente)",
+    "Integração Curricular": "Língua Portuguesa: categorização semântica e síntese informativa aplicada aos serviços digitais"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Abertura: O Que a Inteligência Artificial Faz Quando Você Abre um Aplicativo?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura: O Que a Inteligência Artificial Faz Quando Você Abre um Aplicativo?",
+      "texto": "Na Aula 02, você aprendeu a separar uma automação comum — que apenas executa instruções fixas do tipo \"se X, então Y\", como um portão eletrônico ou um micro-ondas — de um sistema baseado em Inteligência Artificial (IA), que ajusta seu comportamento identificando padrões em dados. Agora que você já sabe reconhecer quando existe IA em um sistema, a Aula 03 dá o passo seguinte: descobrir exatamente o que esses sistemas fazem nos serviços digitais que usamos todos os dias."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura: O Que a Inteligência Artificial Faz Quando Você Abre um Aplicativo?",
+      "texto": "Ao abrir um mapa no celular para evitar um congestionamento, escolher um filme sugerido em uma plataforma de vídeo ou aceitar a palavra que o teclado do celular sugere no meio de uma frase, você interage com três grandes funções da IA no cotidiano: recomendação, reconhecimento e predição. Entender essas funções e identificar quais dados as alimentam transforma você de usuário passivo em estudante crítico da área de Informática."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Abertura: O Que a Inteligência Artificial Faz Quando Você Abre um Aplicativo?",
+      "conteudo": "SITUAÇÃO-PROBLEMA E FIO CONDUTOR DA AULA 03 Pergunta do Módulo 1: O que realmente é Inteligência Artificial nos aplicativos que usamos todos os dias e como diferenciá-la de uma automação comum? Foco específico da Aula 03: Quando um aplicativo recomenda um vídeo, reconhece uma voz ou prevê o tempo de viagem no trânsito, qual função de IA está operando e qual dado de entrada você forneceu para que ela funcionasse?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "Para acompanhar a Aula 03, o pré-requisito direto é a distinção entre IA e automação trabalhada na Aula 02 (além do exemplo de recurso de recomendação observado no celular como tarefa de consolidação). Ao final dos 50 minutos, você deverá demonstrar três desempenhos observáveis:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "1. Identificar funções de recomendação, reconhecimento e predição em serviços digitais usados no dia a dia."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "2. Explicar que dado de entrada alimenta cada função observada (como histórico de cliques, áudio, imagem, texto digitado ou localização)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "3. Construir um painel coletivo de serviços e funções junto aos colegas, analisando comodidades e riscos de dependência algorítmica."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "O tempo da aula está organizado em três blocos complementares, reservando metade da aula (25 minutos) para a investigação em grupo sobre serviços reais utilizados pela turma, conforme detalha a Tabela 1."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "legenda": "Tabela 1 — Roteiro cronológico da Aula 03 (Total: 50 minutos)",
+      "cabecalho": [
+        "Etapa e Duração",
+        "Ação do Professor",
+        "Ação dos Estudantes",
+        "Estratégia e Produto"
+      ],
+      "linhas": [
+        [
+          "Etapa 1 (10 min)",
+          "Apresenta as 3 categorias de uso da IA: recomendar, reconhecer e prever.",
+          "Relacionam as três categorias com aplicativos conhecidos no dia a dia.",
+          "Exposição dialogada; Quadro de categorias."
+        ],
+        [
+          "Etapa 2 (25 min)",
+          "Orienta o mapeamento de 3 serviços digitais usados pela turma.",
+          "Associam cada serviço à função da IA e ao tipo de dado que o alimenta.",
+          "Investigação em grupo; Painel impresso ou na lousa."
+        ],
+        [
+          "Etapa 3 (15 min)",
+          "Discute benefícios e comodidades versus dependência algorítmica.",
+          "Apresentam o painel do grupo e validam os registros em plenária.",
+          "Plenária de socialização; Painel de serviços e funções."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "Fonte: Elaboração própria, com base no Planejamento Detalhado da Aula 03 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "conteudo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — TABELA 1 A Tabela 1 apresenta quatro colunas (Etapa e Duração, Ação do Professor, Ação dos Estudantes e Estratégia e Produto) e três linhas de dados, sem células mescladas, permitindo leitura linear por tecnologias assistivas. A leitura sequencial mostra a transição de uma breve exposição dialogada inicial (10 minutos) para a investigação ativa em grupo (25 minutos, ocupando 50% do tempo da aula) e culminando em uma plenária crítica (15 minutos) que equilibra comodidade prática e dependência algorítmica."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "titulo": "Infográfico 1 — Anatomia dos 50 Minutos da Aula 03 (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "INFOGRÁFICO 1 — FLUXO CRONOLÓGICO E PROPORCIONAL DA AULA 03",
+        "Título: Da Teoria à Investigação Coletiva: Como os 50 Minutos da Aula 03 se Organizam",
+        "Função Pedagógica: Orientar o estudante sobre a proporção de tempo dedicada à escuta, à pesquisa em grupo e ao debate crítico em plenária.",
+        "Fonte: Elaboração própria, alinhada ao roteiro cronológico da Aula 03 (Currículo da Disciplina, v2.0).",
+        "Estrutura visual geral: Barra horizontal proporcional dividida em três segmentos contínuos que somam 50 minutos, com setas direcionais da esquerda para a direita e rótulos textuais explícitos (sem depender apenas de cor).",
+        "Segmento 1 — 10 minutos (20% da aula): Bloco em azul-acinzentado intitulado \"Categorias Iniciais\". Exibe três ícones rotulados: estrela (Recomendar), olho/microfone (Reconhecer) e seta de previsão (Prever), formando o Quadro de Categorias.",
+        "Segmento 2 — 25 minutos (50% da aula — maior bloco): Bloco central em verde institucional intitulado \"Investigação em Grupo\". Representa o fluxo em 3 passos: Escolher 3 serviços → Identificar função → Indicar dado de entrada, gerando o Painel de Serviços e Funções.",
+        "Segmento 3 — 15 minutos (30% da aula): Bloco final em verde-água intitulado \"Plenária Crítica\". Mostra dois pratos de uma balança: Benefícios e Comodidades de um lado, Dependência Algorítmica do outro, consolidando a visão crítica antes da missão para a Aula 04."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. As Três Funções da IA no Cotidiano: Recomendar, Reconhecer e Prever"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. As Três Funções da IA no Cotidiano: Recomendar, Reconhecer e Prever",
+      "texto": "Sistemas de Inteligência Artificial presentes no cotidiano operam principalmente realizando três tarefas: recomendando conteúdos, reconhecendo padrões (como voz e imagem) ou prevendo texto e rotas. Embora pareçam recursos distintos na tela do celular, todos eles seguem a mesma lógica aprendida na Aula 02: recebem dados de entrada, identificam padrões e devolvem uma resposta útil para o usuário."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "3.1. Recomendar conteúdos"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. As Três Funções da IA no Cotidiano: Recomendar, Reconhecer e Prever",
+      "texto": "Um sistema de recomendação analisa o que você já assistiu, ouviu, curtiu ou pesquisou para sugerir novos itens com maior probabilidade de interesse. Exemplo direto previsto na Aula 03: uma plataforma de streaming ou vídeos sugerindo filmes e séries para você assistir em seguida. O dado de entrada inclui seu histórico de visualizações, tempo gasto em cada título e interações anteriores."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "3.2. Reconhecer padrões (voz, imagem e texto)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. As Três Funções da IA no Cotidiano: Recomendar, Reconhecer e Prever",
+      "texto": "Um sistema de reconhecimento identifica elementos específicos em dados complexos, como transformar áudio de voz em texto escrito, localizar rostos ou objetos em fotografias ou filtrar mensagens indesejadas. Nesse caso, o dado de entrada é o sinal sonoro do microfone, os pixels de uma imagem ou os caracteres de uma mensagem."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "3.3. Prever texto, rotas e comportamentos"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. As Três Funções da IA no Cotidiano: Recomendar, Reconhecer e Prever",
+      "texto": "Um sistema de predição estima o que tem maior chance de acontecer a seguir com base em padrões históricos e dados em tempo real. A Aula 03 destaca dois exemplos cotidianos claros: aplicativos de mapas prevendo o trânsito e o tempo de chegada com base na velocidade de deslocamento e no histórico da via, e o teclado do celular prevendo a próxima palavra enquanto você digita uma mensagem."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "3. As Três Funções da IA no Cotidiano: Recomendar, Reconhecer e Prever",
+      "conteudo": "ERROS FREQUENTES — A Recomendação NÃO É Neutra nem Aleatória Um equívoco conceitual comum é acreditar que as sugestões de vídeos, músicas ou resultados de busca aparecem por acaso ou de forma totalmente neutra. Na prática, todo sistema de recomendação é otimizado por critérios definidos por quem o projetou (como manter você mais tempo conectado ou destacar certos formatos), usando os dados que você mesmo gera ao navegar."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "3. As Três Funções da IA no Cotidiano: Recomendar, Reconhecer e Prever",
+      "legenda": "Tabela 2 — Síntese das três funções da IA no cotidiano com exemplos e dados de entrada",
+      "cabecalho": [
+        "Função da IA",
+        "O Que o Sistema Faz",
+        "Exemplo Cotidiano (Currículo)",
+        "Dados de Entrada Utilizados"
+      ],
+      "linhas": [
+        [
+          "Recomendação",
+          "Sugere conteúdos, produtos ou contatos alinhados ao perfil de uso.",
+          "Plataforma sugerindo filmes ou vídeos.",
+          "Histórico de visualizações, buscas, curtidas e tempo de tela."
+        ],
+        [
+          "Reconhecimento",
+          "Identifica padrões em som, imagem ou escrita para classificar ou transcrever.",
+          "Reconhecimento de voz em áudio ou de rostos em filtros de fotos.",
+          "Onda sonora da fala (áudio) ou pixels da fotografia."
+        ],
+        [
+          "Predição",
+          "Estima a continuação provável de uma sequência ou condição futura.",
+          "Mapas prevendo trânsito; teclado prevendo a próxima palavra.",
+          "Localização/velocidade em tempo real; palavras já digitadas e histórico."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. As Três Funções da IA no Cotidiano: Recomendar, Reconhecer e Prever",
+      "texto": "Fonte: Elaboração própria, fundamentada na Aula 03 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "3. As Três Funções da IA no Cotidiano: Recomendar, Reconhecer e Prever",
+      "conteudo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — TABELA 2 A Tabela 2 organiza em quatro colunas (Função da IA, O Que o Sistema Faz, Exemplo Cotidiano e Dados de Entrada Utilizados) e três linhas as três categorias centrais da Aula 03. A coluna final torna explícita a relação técnica entre serviço e insumo: sem dados de entrada (histórico, áudio, pixels, localização ou texto prévio), nenhuma das três funções consegue operar."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. As Três Funções da IA no Cotidiano: Recomendar, Reconhecer e Prever",
+      "titulo": "Ilustração 1 — Entrada, Função e Saída nos Serviços Digitais (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "ILUSTRAÇÃO 1 — COMO A IA TRANSFORMA DADOS COTIDIANOS EM RESPOSTAS",
+        "Título: Por Baixo dos Panos do Celular: Do Dado de Entrada à Função da IA",
+        "Função Pedagógica: Demonstrar visualmente a relação Entrada → Função da IA → Saída nos três exemplos reais trabalhados na Aula 03.",
+        "Fonte: Elaboração própria, com base na Aula 03 (Currículo da Disciplina, v2.0).",
+        "Composição em três faixas horizontais paralelas: Cada faixa representa um aplicativo cotidiano dividido em três colunas conectadas por setas: \"Dado de Entrada (O que você fornece)\", \"Função da IA (O que o sistema faz)\" e \"Resposta na Tela (O que você vê)\".",
+        "Faixa 1 — Plataforma de Vídeos: Entrada: ícone de lista com filmes já assistidos (\"Histórico e cliques\") → Função: selo textual \"RECOMENDAÇÃO\" → Saída: tela com sugestão \"Próximo filme para você\".",
+        "Faixa 2 — Aplicativo de Mapas: Entrada: ícone de GPS e carros em movimento (\"Localização e histórico da via\") → Função: selo textual \"PREDIÇÃO\" → Saída: rota destacada com aviso \"Trânsito lento — +12 min\".",
+        "Faixa 3 — Teclado do Celular e Áudio: Entrada: ícone de palavras digitadas (\"Contexto da frase\") ou microfone (\"Voz\") → Função: selo textual \"PREDIÇÃO / RECONHECIMENTO\" → Saída: barra de sugestões com a próxima palavra ou texto transcrito.",
+        "Acessibilidade (DUA): Cada faixa possui rótulos textuais completos, ícones de alto contraste e bordas diferenciadas, permitindo compreensão integral em impressão monocromática e por leitores de tela."
+      ]
+    },
+    {
+      "tipo": "box",
+      "variante": "dica-profissional",
+      "rotulo": "DICA PROFISSIONAL",
+      "secao": "3. As Três Funções da IA no Cotidiano: Recomendar, Reconhecer e Prever",
+      "conteudo": "DICA PROFISSIONAL — Rastreando o Fluxo \"Entrada → Função\" na Informática Sempre que analisar um software ou serviço digital, pratique o hábito técnico de perguntar: \"Qual é o dado de entrada aqui?\" Um mesmo aplicativo pode combinar várias funções — por exemplo, um aplicativo de música usa reconhecimento (ao identificar uma música pelo som) e recomendação (ao montar sua lista semanal)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Benefícios, Comodidades e Dependência Algorítmica"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Benefícios, Comodidades e Dependência Algorítmica",
+      "texto": "Na Etapa 3 da aula (15 minutos), a turma discute um ponto central para a cidadania digital: as comodidades trazidas por essas funções de IA versus os riscos da dependência algorítmica. Por um lado, prever o trânsito economiza tempo e combustível; prever palavras agiliza a digitação e apoia a acessibilidade; recomendar conteúdos ajuda a encontrar materiais úteis rapidamente."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Benefícios, Comodidades e Dependência Algorítmica",
+      "texto": "Por outro lado, confiar sem questionamento em recomendações e predições pode gerar dependência algorítmica — quando deixamos de pesquisar ativamente, aceitamos apenas o que aparece primeiro na tela ou ficamos presos a conteúdos repetitivos que reforçam sempre os mesmos interesses e opiniões. Além disso, muitas funções exigem coleta contínua de dados pessoais, tema que será aprofundado no Módulo 3 (Ética e LGPD)."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. Benefícios, Comodidades e Dependência Algorítmica",
+      "titulo": "Infográfico 2 — Comodidade × Dependência Algorítmica (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "INFOGRÁFICO 2 — USO CONSCIENTE DAS FUNÇÕES DE IA NO COTIDIANO",
+        "Título: Dois Lados da Mesma Moeda: Benefícios Práticos e Cuidados com a Dependência Algorítmica",
+        "Função Pedagógica: Sintetizar o debate da plenária (Etapa 3), evitando tanto a visão ingênua quanto a rejeição absoluta da tecnologia.",
+        "Fonte: Elaboração própria, alinhada ao planejamento da Aula 03 (Currículo da Disciplina, v2.0).",
+        "Estrutura visual: Quadro comparativo em duas colunas simétricas ligadas por uma barra central de equilíbrio intitulada \"Supervisão e Escolha Humana\".",
+        "Coluna Esquerda — \"Benefícios e Comodidades\": Lista três ganhos claros: (1) Agilidade na busca de rotas, textos e conteúdos; (2) Personalização de serviços conforme o contexto; (3) Apoio à acessibilidade (transcrição de voz e sugestão de escrita).",
+        "Coluna Direita — \"Riscos da Dependência Algorítmica\": Lista três alertas: (1) Redução da autonomia quando o usuário aceita recomendações sem critério; (2) Limitação de repertório ao ver apenas conteúdos semelhantes aos anteriores; (3) Coleta contínua de dados de navegação para alimentar os modelos."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Mão na Massa: Mapeamento de 3 Serviços e Painel Coletivo"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Mapeamento de 3 Serviços e Painel Coletivo",
+      "texto": "Durante os 25 minutos da Etapa 2, você e seu grupo construirão o Painel de Serviços e Funções da turma. A atividade pode ser feita em papel/cartolina ou diretamente na lousa, sem necessidade de computadores ou internet."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Mapeamento de 3 Serviços e Painel Coletivo",
+      "texto": "Passo 1 — Escolher 3 serviços: Em grupo, selecionem 3 aplicativos ou serviços digitais que a turma realmente utiliza no cotidiano (escola, transporte, comunicação, estudo ou lazer)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Mapeamento de 3 Serviços e Painel Coletivo",
+      "texto": "Passo 2 — Identificar a função da IA: Para cada serviço escolhido, classifiquem qual função principal está operando: recomendação, reconhecimento ou predição (ou mais de uma, especificando cada caso)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Mapeamento de 3 Serviços e Painel Coletivo",
+      "texto": "Passo 3 — Indicar o dado de entrada: Descrevam com precisão qual dado alimenta aquela função (ex.: histórico de vídeos, áudio do microfone, localização em tempo real, texto digitado)."
+    },
+    {
+      "tipo": "box",
+      "variante": "conexao-interdisciplinar",
+      "rotulo": "CONEXÃO INTERDISCIPLINAR",
+      "secao": "5. Mão na Massa: Mapeamento de 3 Serviços e Painel Coletivo",
+      "conteudo": "CONEXÃO INTERDISCIPLINAR — Língua Portuguesa Esta atividade integra a Informática à Língua Portuguesa por meio da categorização semântica (enquadrar exemplos concretos nas categorias conceituais corretas: recomendação, reconhecimento e predição) e da síntese informativa (registrar em frases curtas e precisas a relação entre serviço, função e dado de entrada)."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "5. Mão na Massa: Mapeamento de 3 Serviços e Painel Coletivo",
+      "legenda": "Tabela 3 — Modelo de Painel de Serviços e Funções da Aula 03",
+      "cabecalho": [
+        "Serviço Digital Escolhido",
+        "Recurso Observado no Uso",
+        "Função da IA (Recomendar / Reconhecer / Prever)",
+        "Dado de Entrada que Alimenta a Função",
+        "Benefício e Risco de Dependência"
+      ],
+      "linhas": [
+        [
+          "Exemplo modelo: Aplicativo de Mapas",
+          "Estimativa de horário de chegada e rota alternativa.",
+          "Predição (estima trânsito futuro e tempo).",
+          "Localização GPS, velocidade média e histórico da via.",
+          "Economiza tempo; risco de seguir rota sem checar sinalização local."
+        ],
+        [
+          "Serviço 1: (Preencher)",
+          "(Descrever)",
+          "(Classificar função)",
+          "(Indicar dado)",
+          "(Analisar)"
+        ],
+        [
+          "Serviço 2: (Preencher)",
+          "(Descrever)",
+          "(Classificar função)",
+          "(Indicar dado)",
+          "(Analisar)"
+        ],
+        [
+          "Serviço 3: (Preencher)",
+          "(Descrever)",
+          "(Classificar função)",
+          "(Indicar dado)",
+          "(Analisar)"
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Mapeamento de 3 Serviços e Painel Coletivo",
+      "texto": "Fonte: Elaboração própria, alinhada à Atividade de Aprendizagem da Aula 03 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "5. Mão na Massa: Mapeamento de 3 Serviços e Painel Coletivo",
+      "conteudo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — TABELA 3 A Tabela 3 apresenta cinco colunas (Serviço Digital Escolhido, Recurso Observado no Uso, Função da IA, Dado de Entrada que Alimenta a Função e Benefício e Risco de Dependência) e quatro linhas: a primeira traz um exemplo modelo preenchido (Aplicativo de Mapas) e as três seguintes funcionam como campos abertos para os 3 serviços investigados pelo grupo."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "Avaliação e Alternativa de Acessibilidade (DUA)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Mapeamento de 3 Serviços e Painel Coletivo",
+      "texto": "Evidência e instrumento: Painel de serviços e funções construído em grupo e socializado no Painel coletivo."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Mapeamento de 3 Serviços e Painel Coletivo",
+      "texto": "Critério de desempenho: Associar corretamente a função da IA e o dado de entrada nos 3 serviços escolhidos."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Mapeamento de 3 Serviços e Painel Coletivo",
+      "texto": "Intervenção pedagógica: Caso haja dúvida na associação, o professor exemplificará o fluxo completo entrada → função em 1 serviço conhecido de toda a turma."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Mapeamento de 3 Serviços e Painel Coletivo",
+      "texto": "Alternativa offline / DUA: Painel em papel com rótulos textuais explícitos para cada categoria (sem depender apenas de cores para diferenciar recomendação, reconhecimento e predição), aceitando também explicação oral durante a plenária."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Missão Pós-Aula e Preparação para a Aula 04"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Missão Pós-Aula e Preparação para a Aula 04",
+      "texto": "Para conectar o mapeamento dos serviços reais de hoje ao tema da próxima aula, o planejamento prevê uma missão rápida de observação fora da sala de aula."
+    },
+    {
+      "tipo": "box",
+      "variante": "missao-pos-aula",
+      "rotulo": "ATIVIDADE DE CONSOLIDAÇÃO",
+      "secao": "6. Missão Pós-Aula e Preparação para a Aula 04",
+      "conteudo": "ATIVIDADE DE CONSOLIDAÇÃO — Ponte para a Aula 04 (Mitos e Verdades) Sua missão antes da Aula 04: Trazer 1 notícia ou afirmação exagerada sobre Inteligência Artificial vista em redes sociais (ou ouvida no dia a dia) para analisar na próxima aula. Por que isso importa? Na Aula 04 (Semana 02 • Módulo 1) — Mitos e verdades, que encerra o Módulo 1, você e sua dupla vão analisar manchetes e afirmações populares sobre consciência, emoções e autonomia da IA para separar cálculo estatístico de compreensão humana."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Autoavaliação e Síntese da Aula 03"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Autoavaliação e Síntese da Aula 03",
+      "texto": "Confira os quatro pontos abaixo para avaliar seu aprendizado ao final da Aula 03:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Autoavaliação e Síntese da Aula 03",
+      "texto": "Síntese da Aula 03: Sistemas de IA no dia a dia operam recomendando conteúdos, reconhecendo padrões em voz ou imagem e prevendo texto ou rotas a partir dos dados que fornecemos; compreender essa relação entre dado de entrada, função e resposta permite aproveitar a comodidade dos aplicativos sem cair em dependência algorítmica."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "10. Questões de Discussão e Síntese"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "Debata as cinco questões abertas abaixo com seu grupo para aprofundar a visão crítica sobre o uso cotidiano da IA:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "1. Pense no seu aplicativo de vídeos ou músicas favorito: você sente que as recomendações ajudam a descobrir coisas úteis ou acabam prendendo você sempre no mesmo tipo de conteúdo?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "2. Entre as três funções (recomendar, reconhecer e prever), qual você considera mais útil para a rotina escolar e qual exige mais cuidado quanto à privacidade dos dados fornecidos?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "3. Como podemos aproveitar a comodidade de corretores e teclados preditivos sem perder a autonomia na escrita e na revisão dos nossos próprios textos?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "4. Se dois colegas pesquisarem o mesmo assunto no mesmo buscador ou plataforma de vídeos, por que podem receber resultados ou recomendações diferentes?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "5. Que afirmações exageradas sobre IA você já viu circulando em redes sociais e que valeria a pena trazer para testar na Aula 04?"
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Recordação — Tipo A) Quais são as três principais funções desempenhadas por sistemas de Inteligência Artificial no cotidiano apresentadas na Aula 03?"
+    },
+    {
+      "numero": 2,
+      "texto": "(Recordação — Tipo A) Cite os três exemplos cotidianos de aplicação dessas funções mencionados no planejamento da Aula 03."
+    },
+    {
+      "numero": 3,
+      "texto": "(Compreensão — Tipo B) Explique a diferença entre uma função de recomendação e uma função de predição usando exemplos do celular."
+    },
+    {
+      "numero": 4,
+      "texto": "(Compreensão — Tipo B) Por que é um equívoco conceitual afirmar que as recomendações feitas por plataformas de vídeo ou música são neutras e aleatórias?"
+    },
+    {
+      "numero": 5,
+      "texto": "(Aplicação — Tipo C) Ao digitar uma mensagem no celular, a barra acima do teclado sugere a próxima palavra. Qual função da IA está atuando e qual é o dado de entrada principal?"
+    },
+    {
+      "numero": 6,
+      "texto": "(Aplicação — Tipo C) Quando você envia um áudio e o aplicativo o transforma automaticamente em texto escrito, qual função da IA foi mobilizada e qual dado entrou no sistema?"
+    },
+    {
+      "numero": 7,
+      "texto": "(Análise — Tipo D) Um aplicativo de mapas estima que você levará 25 minutos até a escola por causa de um engarrafamento. Analise: qual é o benefício prático dessa predição e qual risco surge se o motorista segui-la sem atenção?"
+    },
+    {
+      "numero": 8,
+      "texto": "(Análise — Tipo D) O que significa \"dependência algorítmica\" no uso diário de plataformas digitais que recomendam notícias, vídeos e buscas?"
+    },
+    {
+      "numero": 9,
+      "texto": "(Integração Interdisciplinar — Tipo F) De que forma o preenchimento do Painel de Serviços e Funções na Aula 03 mobiliza conhecimentos de Língua Portuguesa?"
+    },
+    {
+      "numero": 10,
+      "texto": "(Aplicação Pós-Aula — Tipo C) Qual é a tarefa de consolidação da Aula 03 e como ela prepara o encerramento do Módulo 1 na Aula 04?"
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "Três funções principais: Recomendação (sugerir conteúdos), reconhecimento (identificar padrões em voz, imagem ou texto) e predição (estimar rotas, texto ou eventos prováveis)."
+    },
+    {
+      "numero": 2,
+      "texto": "Exemplos do currículo: Mapas prevendo trânsito, plataforma sugerindo filmes e teclado prevendo a próxima palavra."
+    },
+    {
+      "numero": 3,
+      "texto": "Recomendação × Predição: A recomendação sugere opções alinhadas ao perfil e histórico de interesse do usuário (como filmes); a predição estima a continuação mais provável de uma sequência ou situação (como a próxima palavra digitada ou o tempo de trânsito)."
+    },
+    {
+      "numero": 4,
+      "texto": "Não neutralidade: Porque as recomendações dependem dos dados coletados do usuário e dos critérios definidos no projeto do sistema (como engajamento ou popularidade), não sendo sorteadas ao acaso."
+    },
+    {
+      "numero": 5,
+      "texto": "Teclado preditivo: Atua a função de predição; o dado de entrada principal é o texto já digitado no contexto da frase (além do histórico de escrita)."
+    },
+    {
+      "numero": 6,
+      "texto": "Transcrição de áudio: Atua a função de reconhecimento (reconhecimento de padrões de voz); o dado de entrada é o sinal de áudio captado pelo microfone."
+    },
+    {
+      "numero": 7,
+      "texto": "Mapas e trânsito: O benefício é economizar tempo e evitar vias congestionadas; o risco é confiar cegamente na rota sugerida sem observar condições reais da via ou sinalização local."
+    },
+    {
+      "numero": 8,
+      "texto": "Dependência algorítmica: É o hábito de aceitar passivamente o que os algoritmos recomendam ou preveem, reduzindo a iniciativa de busca crítica e restringindo o repertório de informações."
+    },
+    {
+      "numero": 9,
+      "texto": "Integração com Língua Portuguesa: Ocorre por meio da categorização semântica (enquadrar serviços nas três funções) e da síntese informativa clara e objetiva no painel."
+    },
+    {
+      "numero": 10,
+      "texto": "Missão pós-aula: Trazer 1 notícia ou afirmação exagerada sobre IA vista em redes sociais, que servirá de matéria-prima para a análise crítica de mitos e verdades na Aula 04."
+    }
+  ],
+  "autoavaliacao": [
+    "Consigo diferenciar as três funções principais da IA no cotidiano: recomendação, reconhecimento e predição?",
+    "Consigo apontar qual dado de entrada alimenta um serviço digital (como histórico de vídeos, voz, imagem, texto ou localização)?",
+    "Entendo por que uma recomendação de aplicativo não é neutra nem aleatória?",
+    "Participei do mapeamento de 3 serviços no painel coletivo e já separei minha notícia/afirmação exagerada para a Aula 04?"
+  ],
+  "glossario": [
+    {
+      "termo": "Dado de entrada",
+      "definicao": "Informação fornecida pelo usuário ou pelo ambiente (cliques, texto, áudio, imagem, localização) que alimenta o funcionamento do sistema de IA."
+    },
+    {
+      "termo": "Dependência algorítmica",
+      "definicao": "Tendência a delegar escolhas cotidianas (o que assistir, ler, comprar ou qual caminho seguir) às sugestões automáticas dos aplicativos sem análise crítica."
+    },
+    {
+      "termo": "Predição",
+      "definicao": "Função da IA que estima resultados futuros ou a continuação provável de uma sequência, como prever condições de trânsito ou a próxima palavra em um teclado."
+    },
+    {
+      "termo": "Recomendação",
+      "definicao": "Função da IA que sugere conteúdos, produtos ou ações com base em padrões de histórico e preferências identificadas nos dados."
+    },
+    {
+      "termo": "Reconhecimento",
+      "definicao": "Função da IA que identifica padrões em dados como voz, imagens ou textos para classificá-los ou convertê-los (ex.: fala em texto, identificação facial)."
+    }
+  ],
+  "referencias": [
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Ensino Médio Integrado: Introdução à Inteligência Artificial. Versão 2.0. Coordenação do Curso Técnico, 09/12/2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Coordenação do Curso Técnico, 02/01/2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 10,
+    "qtd_respostas": 10,
+    "alertas": []
+  }
+}

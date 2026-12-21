@@ -1,0 +1,551 @@
+{
+  "arquivo_origem": "20-guia-estudo-aula.docx",
+  "ordem": 20,
+  "slug": "aula-20",
+  "titulo": "Aula 20: Projeto de Vida e IA",
+  "modulo": 3,
+  "modulo_titulo": "Ética, Sociedade, Privacidade e Mundo do Trabalho",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da Trilha de IA)",
+    "Localização no Plano": "Módulo 3 (Ética, Sociedade, Privacidade e Mundo do Trabalho) • Semana 10 • Aula 20 de 40",
+    "Duração e Tema Central": "50 minutos • Planejamento realista de estudo contínuo e postura cidadã diante das tecnologias inteligentes",
+    "Conhecimentos Prévios": "Módulo 3 (Aulas 13 a 19: ética, viés algorítmico, LGPD, responsabilidade humana, profissões, carreiras e formação técnica)"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Fechamento do Módulo 3: Por Que Planejar Seu Percurso Com Realismo"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Fechamento do Módulo 3: Por Que Planejar Seu Percurso Com Realismo",
+      "texto": "A Aula 20 encerra o Módulo 3 — Ética, Sociedade, Privacidade e Mundo do Trabalho — convidando você a transformar tudo o que analisou nas últimas semanas em escolhas concretas para a sua formação e para a sua atuação cidadã. Depois de investigar dilemas éticos, auditar casos de viés algorítmico, avaliar permissões à luz da LGPD, debater responsabilidade humana e decompor tarefas profissionais no Técnico em Informática, chega o momento de olhar para o seu próprio caminho."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Fechamento do Módulo 3: Por Que Planejar Seu Percurso Com Realismo",
+      "texto": "Em um campo tecnológico dinâmico como o da Inteligência Artificial, novas ferramentas surgem e mudam rapidamente. Por isso, este guia apoia você antes da aula (para retomar suas reflexões do Módulo 3), durante os 50 minutos da Aula 20 (na construção do seu roteiro individual de Projeto de Vida e IA) e após a aula (como ponto de partida para as oficinas práticas e para o Projeto Integrador Social do Módulo 4)."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Fechamento do Módulo 3: Por Que Planejar Seu Percurso Com Realismo",
+      "conteudo": "SITUAÇÃO-PROBLEMA DO MÓDULO 3 (SÍNTESE DE FECHAMENTO) Se sistemas de IA refletem dados humanos e escolhas de projeto, quem responde por vieses, invasão de privacidade e mudanças no trabalho — e como você planeja sua formação técnica e sua postura cidadã diante desse cenário?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. A Aula 20 na Jornada do Módulo 3 e a Ponte Para o Módulo 4"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. A Aula 20 na Jornada do Módulo 3 e a Ponte Para o Módulo 4",
+      "texto": "Para elaborar metas realistas de estudo e atuação ética, é necessário enxergar como a Aula 20 amarra as sete aulas anteriores do Módulo 3 e prepara a transição para a segunda metade do componente curricular. A Tabela 1 sintetiza o percurso das Semanas 7 a 10, evidenciando o papel de fechamento da Aula 20."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "2. A Aula 20 na Jornada do Módulo 3 e a Ponte Para o Módulo 4",
+      "legenda": "Tabela 1 — Percurso completo do Módulo 3 (Semanas 7 a 10 • Aulas 13 a 20)",
+      "cabecalho": [
+        "Aula / Semana",
+        "Tema da Aula",
+        "Foco Central Construído",
+        "Conexão Direta com a Aula 20"
+      ],
+      "linhas": [
+        [
+          "Aula 13 (S07)",
+          "Ética em IA",
+          "Princípios de transparência, justiça, privacidade e supervisão humana.",
+          "Fornece os princípios que sustentam sua postura cidadã."
+        ],
+        [
+          "Aula 14 (S07)",
+          "Viés algorítmico",
+          "Distorções em dados históricos e danos sociais em decisões automatizadas.",
+          "Lembra que todo sistema exige leitura crítica dos dados."
+        ],
+        [
+          "Aula 15 (S08)",
+          "Privacidade e dados",
+          "Coleta excessiva, desvio de finalidade e princípios da LGPD.",
+          "Define limites éticos ao testar e adotar tecnologias."
+        ],
+        [
+          "Aula 16 (S08)",
+          "Responsabilidade humana",
+          "Deveres morais e técnicos de criadores, instituições e usuários.",
+          "Reforça que a responsabilidade nunca é transferida à máquina."
+        ],
+        [
+          "Aula 17 (S09)",
+          "IA e profissões",
+          "Separação entre tarefa automatizável e ocupação humana.",
+          "Evita catastrofismo ao planejar escolhas profissionais."
+        ],
+        [
+          "Aula 18 (S09)",
+          "Carreiras e dados",
+          "Funções emergentes (curadoria, auditoria, dados) e competências duráveis.",
+          "Ajuda a mapear interesses e áreas de aprofundamento."
+        ],
+        [
+          "Aula 19 (S10)",
+          "IA e formação técnica",
+          "Conexão do letramento em IA ao perfil do Técnico em Informática.",
+          "Mostra por que a base conceitual precede a etapa aplicada."
+        ],
+        [
+          "Aula 20 (S10)",
+          "Projeto de vida e IA",
+          "Roteiro individual de formação contínua, metas e postura ética.",
+          "Consolida o Módulo 3 e prepara o Módulo 4 (Aulas 21 a 40)."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. A Aula 20 na Jornada do Módulo 3 e a Ponte Para o Módulo 4",
+      "texto": "Fonte: Elaboração própria, com base no Currículo da Disciplina — Introdução à Inteligência Artificial (v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "2. A Aula 20 na Jornada do Módulo 3 e a Ponte Para o Módulo 4",
+      "conteudo": "Descrição Textual Detalhada e Contextualizada A Tabela 1 apresenta quatro colunas (Aula/Semana, Tema da Aula, Foco Central Construído e Conexão Direta com a Aula 20) e oito linhas correspondentes às Aulas 13 a 20. A estrutura simples, sem células mescladas, demonstra que o Projeto de Vida da Aula 20 não nasce isolado: ele sintetiza ética, LGPD, responsabilidade, análise do trabalho e identidade técnica antes da entrada no Módulo 4 (Experimentação Crítica e Projeto Integrador Social)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. A Aula 20 na Jornada do Módulo 3 e a Ponte Para o Módulo 4",
+      "texto": "Com o fechamento do Módulo 3 nesta aula, você conclui toda a base ética, social e profissional do componente. A partir da Semana 11 (Aula 21), inicia-se o Módulo 4 — Experimentação Crítica e Projeto Integrador Social, em que você aplicará esses critérios ao testar ferramentas gratuitas, revisar textos e imagens, treinar um classificador simples e desenvolver uma solução para a escola ou comunidade."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "2. A Aula 20 na Jornada do Módulo 3 e a Ponte Para o Módulo 4",
+      "titulo": "Infográfico 1 — Encerramento do Módulo 3 e Ponte Para o Módulo 4 (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: Da Consciência Ética à Experimentação Crítica: O Papel da Aula 20 na Trilha de 40 Aulas",
+        "Função Pedagógica: Situar o estudante na conclusão da metade teórica e crítica da disciplina (Semana 10, Aula 20) e mostrar como o Projeto de Vida conecta os Módulos 1, 2 e 3 às práticas do Módulo 4.",
+        "Fonte: Elaboração própria, alinhada ao Currículo da Disciplina (v2.0) e ao Anexo K das Diretrizes Institucionais EPT (v1.0).",
+        "• Estrutura visual geral: Diagrama em formato de ponte horizontal dividido em três zonas com alto contraste (azul-acinzentado para a base acumulada, verde institucional com destaque para a Aula 20 no centro e verde-água para o horizonte do Módulo 4), com rótulos textuais completos.",
+        "• Zona esquerda (Base Acumulada — Aulas 01 a 19): Reúne três pilares empilhados: Módulo 1 (Fundamentos: IA × Automação), Módulo 2 (História, IA Fraca × Forte e AM) e Módulo 3 (Ética, Viés, LGPD, Responsabilidade e Trabalho).",
+        "• Centro em destaque (Marco 'Você está aqui' — Aula 20): Um bloco central em verde institucional intitulado 'Projeto de Vida e IA' exibe três engrenagens conectadas: 'Interesses Reais', '2 Metas de Estudo Contínuo' e 'Postura Ética e Cidadã'.",
+        "• Zona direita (Próxima Etapa — Aulas 21 a 40): Setas avançam para o Módulo 4, dividido em Experimentação Crítica (Semanas 11 a 14: ferramentas gratuitas, revisão de texto/imagem e treino/teste de AM) e Projeto Integrador Social (Semanas 15 a 20: solução local com validação humana)."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Objetivos e Roteiro Cronológico dos 50 Minutos da Aula 20"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Objetivos e Roteiro Cronológico dos 50 Minutos da Aula 20",
+      "texto": "Alinhada à competência H3-PPC (cidadania digital, ética aplicada e pensamento crítico sobre o trabalho — código a validar pela Coordenação do Curso Técnico no PPC vigente), a Aula 20 busca três objetivos observáveis: elaborar um roteiro individual de formação e uso responsável de IA, definir metas realistas de aprendizagem contínua e autoavaliar sua evolução crítica ao final do Módulo 3."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "3. Objetivos e Roteiro Cronológico dos 50 Minutos da Aula 20",
+      "legenda": "Tabela 2 — Roteiro cronológico da Aula 20 (Total: 50 minutos)",
+      "cabecalho": [
+        "Etapa e Duração",
+        "O Que o Professor Faz",
+        "O Que Você Faz",
+        "Estratégia e Produto Esperado"
+      ],
+      "linhas": [
+        [
+          "Etapa 1 (10 min)",
+          "Apresenta a proposta de roteiro individual de formação e postura cidadã.",
+          "Reflete sobre seu percurso ao longo das Aulas 13 a 19.",
+          "Orientação inicial; compreensão do roteiro base."
+        ],
+        [
+          "Etapa 2 (25 min)",
+          "Orienta a escrita do texto de Projeto de Vida e IA, acompanhando dúvidas.",
+          "Lista interesses, define 2 metas realistas e justifica postura ética.",
+          "Produção individual; preenchimento da folha de roteiro."
+        ],
+        [
+          "Etapa 3 (15 min)",
+          "Promove partilha voluntária de metas e conduz o fechamento do Módulo 3.",
+          "Compartilha metas (se desejar) e conclui sua autoavaliação.",
+          "Partilha e fechamento; entrega do texto de Projeto de Vida."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Objetivos e Roteiro Cronológico dos 50 Minutos da Aula 20",
+      "texto": "Fonte: Elaboração própria, com base no Planejamento Detalhado da Aula 20 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "3. Objetivos e Roteiro Cronológico dos 50 Minutos da Aula 20",
+      "conteudo": "Descrição Textual Detalhada e Contextualizada A Tabela 2 organiza os 50 minutos da aula em quatro colunas e três linhas. Metade do tempo total (25 minutos) é reservada à produção individual guiada na Etapa 2, garantindo que cada estudante construa metas próprias sem pressa, com 10 minutos iniciais de orientação e 15 minutos finais para partilha voluntária e autoavaliação de encerramento do Módulo 3."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Objetivos e Roteiro Cronológico dos 50 Minutos da Aula 20",
+      "titulo": "Infográfico 2 — Fluxo dos 50 Minutos da Aula 20 (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: Anatomia da Aula 20: Orientação, Produção Individual e Fechamento do Módulo 3",
+        "Função Pedagógica: Permitir que o estudante gerencie seu tempo durante a aula e entenda o foco de cada etapa.",
+        "Fonte: Elaboração própria, com base no roteiro cronológico da Aula 20 (Currículo da Disciplina, v2.0).",
+        "• Formato visual: Barra horizontal proporcional dividida em três blocos contínuos que somam 50 minutos, com percentuais, ícones e entregáveis identificados por texto.",
+        "• Bloco 1 — 10 minutos (20% da aula): Bloco em azul-acinzentado intitulado 'Orientação e Retomada'. Mostra o roteiro base sendo apresentado para conectar formação técnica, ética e metas de estudo.",
+        "• Bloco 2 — 25 minutos (50% da aula — maior bloco): Bloco central em verde institucional intitulado 'Produção Individual'. Exibe os 3 passos da atividade: 1. Listar interesses → 2. Definir 2 metas → 3. Justificar postura ética.",
+        "• Bloco 3 — 15 minutos (30% da aula): Bloco em verde-água intitulado 'Partilha Voluntária e Fechamento do Módulo 3'. Representa a socialização respeitosa das metas e o registro da autoavaliação crítica antes do Módulo 4."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Autonomia Intelectual: Fundamentos Duráveis Acima de Modismos"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Autonomia Intelectual: Fundamentos Duráveis Acima de Modismos",
+      "texto": "O conceito central da Aula 20 é a autonomia intelectual: a capacidade de aprender continuamente em um campo tecnológico dinâmico sem perder o senso crítico. No Técnico em Informática, isso significa compreender que ferramentas específicas mudam de versão, de nome ou de política de uso, enquanto os fundamentos científicos e éticos permanecem válidos como bússola profissional."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Autonomia Intelectual: Fundamentos Duráveis Acima de Modismos",
+      "texto": "Por essa razão, um planejamento realista de estudo contínuo prioriza consolidar bases duráveis — como fundamentos de lógica, inglês técnico e leitura crítica — antes de correr atrás de ferramentas avançadas ou promessas imediatistas. Quem domina lógica e sabe ler documentação e termos de uso com senso crítico consegue avaliar qualquer nova tecnologia que surgir ao longo da carreira."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "4. Autonomia Intelectual: Fundamentos Duráveis Acima de Modismos",
+      "conteudo": "ERROS FREQUENTES — Reduzir o Projeto de Vida à 'Ferramenta da Moda' Um equívoco comum é reduzir o projeto de vida profissional à escolha de uma única ferramenta de IA do momento (por exemplo, achar que basta dominar um aplicativo específico de geração de texto ou imagem). Ferramentas são passageiras; o que sustenta sua formação são os fundamentos de lógica, leitura crítica, inglês técnico, responsabilidade ética e capacidade de aprender continuamente."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Autonomia Intelectual: Fundamentos Duráveis Acima de Modismos",
+      "texto": "Além da dimensão técnica, o Projeto de Vida envolve postura cidadã. Como você estudou no Módulo 3, o uso responsável da IA exige verificar fontes, recusar a coleta indevida de dados pessoais, desconfiar de respostas automáticas sem revisão humana e avaliar quem pode ser afetado por uma decisão automatizada."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. Autonomia Intelectual: Fundamentos Duráveis Acima de Modismos",
+      "titulo": "Ilustração 1 — Formação Sólida × Corrida Por Modismos Tecnológicos (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Título: Construindo uma Trajetória Durável em Tecnologia: Raízes Sólidas ou Atalhos Passageiros?",
+        "Função Pedagógica: Contrastar visualmente o planejamento focado em fundamentos duráveis e ética com a armadilha de depender apenas de uma ferramenta da moda.",
+        "Fonte: Elaboração própria, fundamentada na Aula 20 (Currículo da Disciplina, v2.0).",
+        "• Composição comparativa: Quadro dividido verticalmente em duas cenas lado a lado, com rótulos textuais explícitos para garantir leitura acessível mesmo em impressão preto e branco.",
+        "• Metade esquerda (Rótulo: 'Atalho Frágil — Foco em Modismo'): Mostra um estudante equilibrando-se sobre uma caixa frágil com o rótulo 'App do Momento'. Ao redor, placas indicam 'Sem checar dados' e 'Sem entender limites'. Quando a versão muda, o apoio cede.",
+        "• Metade direita (Rótulo: 'Projeto Realista — Autonomia Intelectual'): Mostra uma estudante sobre uma base sólida de três degraus rotulados como 'Fundamentos de Lógica', 'Leitura Crítica e Inglês Técnico' e 'Ética, LGPD e Responsabilidade'. Acima, setas apontam para 'Metas Realistas de Estudo' e 'Adaptação Contínua'."
+      ]
+    },
+    {
+      "tipo": "box",
+      "variante": "dica-profissional",
+      "rotulo": "DICA PROFISSIONAL",
+      "secao": "4. Autonomia Intelectual: Fundamentos Duráveis Acima de Modismos",
+      "conteudo": "DICA PROFISSIONAL — Metas Realistas Cabem na Sua Rotina Uma meta de estudo realista não é uma promessa vaga como 'vou aprender tudo sobre IA este ano'. Uma boa meta especifica o que você vai consolidar, por que isso fortalece sua formação técnica e qual hábito concreto cabe na sua semana escolar (por exemplo: revisar conceitos de lógica ou praticar leitura de termos técnicos em inglês por 20 minutos semanais)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Mão na Massa: Roteiro Individual de Formação e Postura Ética"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Roteiro Individual de Formação e Postura Ética",
+      "texto": "Na Etapa 2 da Aula 20 (25 minutos), você realizará uma produção individual: redigir o seu texto de Projeto de Vida e IA articulando formação técnica, ética e metas realistas de estudo. A atividade integra diretamente o componente de Projeto de Vida, trabalhando planejamento formativo e autorregulação."
+    },
+    {
+      "tipo": "box",
+      "variante": "conexao-interdisciplinar",
+      "rotulo": "CONEXÃO INTERDISCIPLINAR",
+      "secao": "5. Mão na Massa: Roteiro Individual de Formação e Postura Ética",
+      "conteudo": "CONEXÃO INTERDISCIPLINAR — Projeto de Vida Esta atividade articula os fundamentos de Inteligência Artificial ao componente de Projeto de Vida por meio do planejamento formativo e da autorregulação: você traduz aprendizados técnicos e éticos em escolhas pessoais conscientes, avaliando interesses, limites atuais e próximos passos."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Roteiro Individual de Formação e Postura Ética",
+      "texto": "Procedimentos da atividade: Siga exatamente os três procedimentos definidos no planejamento da aula:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Roteiro Individual de Formação e Postura Ética",
+      "texto": "1. Listar interesses: Anote quais temas ou áreas da tecnologia, dos dados, da cidadania digital ou do Técnico em Informática mais despertaram seu interesse ao longo dos Módulos 1, 2 e 3."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Roteiro Individual de Formação e Postura Ética",
+      "texto": "2. Definir 2 metas realistas: Escreva duas metas concretas de estudo contínuo (por exemplo, fortalecer lógica, inglês técnico ou leitura crítica) indicando o que fará e como acompanhará seu progresso."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Roteiro Individual de Formação e Postura Ética",
+      "texto": "3. Justificar postura ética: Explique, com base no Módulo 3 (transparência, justiça, LGPD e responsabilidade humana), que compromissos éticos guiarão o seu uso de ferramentas digitais e futuras decisões profissionais."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "5. Mão na Massa: Roteiro Individual de Formação e Postura Ética",
+      "legenda": "Tabela 3 — Ficha de Roteiro Individual: Projeto de Vida e IA (Aula 20)",
+      "cabecalho": [
+        "Bloco do Roteiro",
+        "Pergunta Orientadora",
+        "Seu Registro (Texto Curto ou Esquema Visual)"
+      ],
+      "linhas": [
+        [
+          "1. Meus Interesses",
+          "Quais temas de IA, dados ou formação técnica mais me interessam após os Módulos 1 a 3?",
+          "(Listar 2 ou 3 interesses concretos ligados ao curso ou cotidiano)"
+        ],
+        [
+          "2. Meta Realista 1",
+          "Qual fundamento durável (ex.: lógica, leitura crítica, inglês técnico) quero consolidar primeiro?",
+          "(Descrever a meta, como praticar e como verificar o avanço)"
+        ],
+        [
+          "3. Meta Realista 2",
+          "Que habilidade prática ou cidadã quero desenvolver no Módulo 4 e no curso técnico?",
+          "(Descrever a segunda meta de forma realista e alcançável)"
+        ],
+        [
+          "4. Postura Ética e Cidadã",
+          "Quais cuidados com viés, privacidade (LGPD) e responsabilidade humana vou manter?",
+          "(Justificar sua postura ética com base no que estudou no Módulo 3)"
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Roteiro Individual de Formação e Postura Ética",
+      "texto": "Fonte: Elaboração própria, alinhada à Atividade de Aprendizagem da Aula 20 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "5. Mão na Massa: Roteiro Individual de Formação e Postura Ética",
+      "conteudo": "Descrição Textual Detalhada e Contextualizada A Tabela 3 apresenta três colunas (Bloco do Roteiro, Pergunta Orientadora e Seu Registro) e quatro linhas correspondentes aos passos da produção individual. O preenchimento pode ser feito em folha pautada, editor de texto ou esquema visual estruturado."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "Avaliação e Alternativas de Acessibilidade (DUA)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Roteiro Individual de Formação e Postura Ética",
+      "texto": "O instrumento avaliativo da Aula 20 é a produção individual (evidência: texto de Projeto de Vida). O critério de desempenho verifica se você articula formação técnica, postura ética e duas metas realistas coerentes com o percurso do curso. Caso tenha dificuldade para organizar o planejamento por escrito, o professor oferecerá orientação individualizada."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Roteiro Individual de Formação e Postura Ética",
+      "texto": "Em conformidade com o Desenho Universal para a Aprendizagem (DUA), a atividade prevê opção de entrega em esquema visual (mapa ou tópicos conectados) ou em texto curto, além de partilha estritamente voluntária na Etapa 3, respeitando diferentes ritmos e formas de expressão."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Autoavaliação do Módulo 3 e Preparação Para o Módulo 4"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Autoavaliação do Módulo 3 e Preparação Para o Módulo 4",
+      "texto": "Na Etapa 3 da Aula 20, você conclui a autoavaliação da sua evolução crítica ao longo do Módulo 3. Antes de avançar para os exercícios, responda com sinceridade aos pontos abaixo:"
+    },
+    {
+      "tipo": "box",
+      "variante": "missao-pos-aula",
+      "rotulo": "ATIVIDADE DE CONSOLIDAÇÃO",
+      "secao": "6. Autoavaliação do Módulo 3 e Preparação Para o Módulo 4",
+      "conteudo": "MISSÃO PÓS-AULA — Ponte Para o Módulo 4 (Aula 21: Ferramentas Gratuitas) Preparar-se para iniciar os experimentos práticos e o Projeto Integrador Social no Módulo 4. Na Aula 21 (Semana 11), você comparará finalidade, tipo de entrada, limites e privacidade de 3 ferramentas gratuitas de IA — aplicando exatamente os cuidados éticos e de proteção de dados consolidados até aqui."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Síntese da Aula 20 e Fechamento do Módulo 3"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Síntese da Aula 20 e Fechamento do Módulo 3",
+      "texto": "A Aula 20 conclui o Módulo 3 transformando a análise ética, legal (LGPD) e profissional em um compromisso pessoal de formação contínua. Em vez de reduzir o futuro profissional à escolha de uma ferramenta da moda, o estudante do Técnico em Informática fortalece a autonomia intelectual por meio de fundamentos duráveis — lógica, inglês técnico e leitura crítica — e de metas realistas alinhadas à cidadania digital, abrindo caminho para a experimentação prática do Módulo 4."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "10. Questões de Discussão e Síntese"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "As cinco questões a seguir estimulam a reflexão pessoal e o diálogo com os colegas sobre escolhas de estudo e cidadania digital:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "1. Observando tudo o que você estudou no Módulo 3 (ética, viés, privacidade/LGPD, responsabilidade e mundo do trabalho), qual aprendizado mudou mais a sua forma de enxergar os aplicativos que usa diariamente?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "2. Por que dominar leitura crítica, lógica e inglês técnico ajuda um Técnico em Informática a se adaptar mesmo quando as ferramentas de IA mudam de um ano para o outro?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "3. Ao pensar nas suas duas metas realistas de estudo contínuo, quais obstáculos da sua rotina escolar ou familiar podem dificultar o cumprimento delas — e como você pode contorná-los?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "4. De que maneira uma postura cidadã e ética diante da IA pode fazer diferença tanto na sua futura atuação profissional quanto em problemas concretos da escola ou do seu bairro?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "5. Que tipo de problema escolar ou comunitário você gostaria de investigar no Projeto Integrador Social do Módulo 4 mantendo os cuidados de privacidade e ética discutidos até aqui?"
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Fixação) Qual é o tema central e a duração da Aula 20 no planejamento da disciplina Introdução à Inteligência Artificial?"
+    },
+    {
+      "numero": 2,
+      "texto": "(Fixação) Quais são os três objetivos de aprendizagem previstos para a Aula 20?"
+    },
+    {
+      "numero": 3,
+      "texto": "(Compreensão) O que significa 'autonomia intelectual' no contexto de um campo tecnológico dinâmico como o da Inteligência Artificial?"
+    },
+    {
+      "numero": 4,
+      "texto": "(Compreensão) Por que o planejamento da Aula 20 afirma que reduzir o Projeto de Vida à escolha de uma 'ferramenta da moda' é um equívoco conceitual?"
+    },
+    {
+      "numero": 5,
+      "texto": "(Aplicação) Cite três exemplos de fundamentos duráveis mencionados na Aula 20 que um estudante deve consolidar antes de buscar ferramentas avançadas."
+    },
+    {
+      "numero": 6,
+      "texto": "(Compreensão de roteiro) Como os 50 minutos da Aula 20 estão distribuídos entre orientação, produção individual e partilha/fechamento?"
+    },
+    {
+      "numero": 7,
+      "texto": "(Aplicação) Quais são os três procedimentos obrigatórios que você deve seguir ao elaborar seu texto de Projeto de Vida e IA?"
+    },
+    {
+      "numero": 8,
+      "texto": "(Acessibilidade / DUA) Quais alternativas acessíveis (DUA) a Aula 20 prevê para a entrega do roteiro individual de formação?"
+    },
+    {
+      "numero": 9,
+      "texto": "(Integração interdisciplinar) Qual componente curricular da formação geral é integrado diretamente na Aula 20 e quais dois processos formativos essa integração mobiliza?"
+    },
+    {
+      "numero": 10,
+      "texto": "(Análise e continuidade) Como a Aula 20 fecha o Módulo 3 e prepara a entrada no Módulo 4 (especificamente a Aula 21)?"
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "Tema e duração: A Aula 20 (Semana 10 • Módulo 3) dura 50 minutos e tem como tema central o planejamento realista de estudo contínuo e a postura cidadã diante das tecnologias inteligentes."
+    },
+    {
+      "numero": 2,
+      "texto": "Três objetivos: Elaborar roteiro individual de formação e uso responsável de IA; definir metas realistas de aprendizagem contínua; e autoavaliar a evolução crítica ao final do Módulo 3."
+    },
+    {
+      "numero": 3,
+      "texto": "Autonomia intelectual: Significa saber aprender continuamente em um campo tecnológico que muda rápido, mantendo senso crítico para avaliar ferramentas, dados e impactos."
+    },
+    {
+      "numero": 4,
+      "texto": "Equívoco da ferramenta da moda: Porque ferramentas específicas mudam ou deixam de existir rapidamente. Um Projeto de Vida sólido apoia-se em fundamentos técnicos duráveis e critérios éticos, não em modismos passageiros."
+    },
+    {
+      "numero": 5,
+      "texto": "Três fundamentos duráveis: Fundamentos de lógica, inglês técnico e leitura crítica (mencionados explicitamente como base anterior a ferramentas avançadas)."
+    },
+    {
+      "numero": 6,
+      "texto": "Distribuição dos 50 minutos: Etapa 1 (10 min): orientação e apresentação do roteiro base; Etapa 2 (25 min): escrita individual do texto de Projeto de Vida e IA; Etapa 3 (15 min): partilha voluntária de metas e autoavaliação de fechamento do Módulo 3."
+    },
+    {
+      "numero": 7,
+      "texto": "Três procedimentos: 1. Listar interesses; 2. Definir 2 metas realistas; 3. Justificar postura ética."
+    },
+    {
+      "numero": 8,
+      "texto": "Alternativas DUA: O estudante pode optar pela entrega em esquema visual ou em texto curto, além de contar com orientação individualizada caso tenha dificuldade de planejamento."
+    },
+    {
+      "numero": 9,
+      "texto": "Integração interdisciplinar: Integra-se ao componente de Projeto de Vida por meio do planejamento formativo e da autorregulação."
+    },
+    {
+      "numero": 10,
+      "texto": "Fechamento e ponte para o Módulo 4: A Aula 20 encerra o Módulo 3 consolidando ética, LGPD, responsabilidade e metas de formação, preparando os estudantes para iniciar os experimentos práticos e o Projeto Integrador Social na Aula 21 (Ferramentas gratuitas)."
+    }
+  ],
+  "autoavaliacao": [
+    "Ética e viés algorítmico: Consigo explicar como dados históricos desiguais geram viés e identificar quem é afetado?",
+    "Privacidade e responsabilidade: Consigo avaliar permissões de aplicativos à luz da LGPD e atribuir deveres a criadores, instituições e usuários sem culpar a máquina?",
+    "Trabalho e formação técnica: Consigo diferenciar automação de tarefas da extinção de profissões e explicar como o letramento em IA apoia o Técnico em Informática?",
+    "Projeto de Vida: Defini 2 metas realistas de estudo contínuo (priorizando fundamentos duráveis) e justifiquei minha postura ética?"
+  ],
+  "glossario": [
+    {
+      "termo": "Autonomia intelectual",
+      "definicao": "Capacidade de aprender continuamente, investigar com rigor e tomar decisões fundamentadas sem depender de modismos ou reprodução mecânica."
+    },
+    {
+      "termo": "Autorregulação da aprendizagem",
+      "definicao": "Processo em que o estudante avalia seus próprios avanços, identifica lacunas e planeja metas realistas para continuar aprendendo."
+    },
+    {
+      "termo": "Cidadania digital",
+      "definicao": "Postura crítica, ética e responsável no uso e desenvolvimento de tecnologias digitais, respeitando direitos, privacidade e diversidade."
+    },
+    {
+      "termo": "Desenho Universal para a Aprendizagem (DUA)",
+      "definicao": "Abordagem pedagógica que prevê múltiplas formas de representação, participação e expressão (como texto curto ou esquema visual)."
+    },
+    {
+      "termo": "LGPD (Lei nº 13.709/2018)",
+      "definicao": "Lei Geral de Proteção de Dados Pessoais, que exige finalidade clara, necessidade mínima e proteção contra exposição indevida de dados."
+    },
+    {
+      "termo": "Projeto Integrador Social",
+      "definicao": "Trabalho desenvolvido no Módulo 4 (Semanas 15 a 20) voltado a um problema concreto da escola ou comunidade, com uso proporcional e ético da IA."
+    }
+  ],
+  "referencias": [
+    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Ensino Médio Integrado: Introdução à Inteligência Artificial. Versão 2.0. Coordenação do Curso Técnico, 09/12/2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Coordenação do Curso Técnico, 02/01/2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 10,
+    "qtd_respostas": 10,
+    "alertas": []
+  }
+}

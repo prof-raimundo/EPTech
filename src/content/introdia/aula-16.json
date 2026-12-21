@@ -1,0 +1,497 @@
+{
+  "arquivo_origem": "16-guia-estudo-aula.docx",
+  "ordem": 16,
+  "slug": "aula-16",
+  "titulo": "Aula 16: Responsabilidade Humana",
+  "modulo": 3,
+  "modulo_titulo": "Ética, Sociedade, Privacidade e Mundo do Trabalho",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Curso / Eixo Tecnológico": "Técnico em Informática (Ensino Médio Integrado à EPT — 2ª Série/Ano) • Eixo Informação e Comunicação",
+    "Componente Curricular": "Introdução à Inteligência Artificial (Etapa 1 da trilha de IA)",
+    "Localização no Plano": "Módulo 3 (Ética, Sociedade, Privacidade e Mundo do Trabalho) • Semana 08 • Aula 16 de 40",
+    "Duração e Competência": "50 minutos • Competência H3-PPC (cidadania digital, ética aplicada e pensamento crítico sobre o trabalho)",
+    "Conhecimentos Prévios": "Princípios éticos em IA, viés algorítmico e privacidade/LGPD (Aulas 13 a 15)",
+    "Integração Curricular": "Filosofia: responsabilidade moral versus execução técnica automatizada"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Quando a Máquina Erra, Quem Responde pelo Prejuízo?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Quando a Máquina Erra, Quem Responde pelo Prejuízo?",
+      "texto": "Quando um sistema automatizado bloqueia injustamente o benefício de uma família, recusa um currículo por viés nos dados ou expõe informações de estudantes sem autorização, é comum ouvir a frase \"foi erro do sistema\" ou \"a culpa é do algoritmo\". Na Aula 16 — Responsabilidade Humana, você aprenderá a desmontar essa desculpa técnica e a rastrear quem realmente deve responder pelas decisões automatizadas."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Quando a Máquina Erra, Quem Responde pelo Prejuízo?",
+      "texto": "Esta aula conclui a segunda semana do Módulo 3 — Ética, Sociedade, Privacidade e Mundo do Trabalho (Aulas 13 a 20), conectando os princípios éticos de transparência e justiça (Aula 13), a auditoria de viés algorítmico (Aula 14) e a proteção de dados pela LGPD (Aula 15) à atribuição concreta de deveres. Em consonância com as Diretrizes Institucionais da EPT, este guia apoia você antes da aula (revisando os atores envolvidos), durante a aula (no debate estruturado por papéis e no preenchimento da síntese) e após a aula (com exercícios, autoavaliação e preparação para a Aula 17)."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Quando a Máquina Erra, Quem Responde pelo Prejuízo?",
+      "conteudo": "SITUAÇÃO-PROBLEMA DO MÓDULO 3 Se sistemas de IA refletem dados humanos e escolhas de projeto, quem responde por vieses, invasão de privacidade e mudanças no trabalho?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Objetivos e Roteiro Cronológico dos 50 Minutos"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro Cronológico dos 50 Minutos",
+      "texto": "Ao final desta aula, você deverá demonstrar três desempenhos observáveis que articulam cidadania digital e responsabilidade profissional:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro Cronológico dos 50 Minutos",
+      "texto": "1. Distinguir responsabilidade moral e técnica entre desenvolvedores (quem cria), instituições (quem contrata/adota) e usuários (quem opera)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro Cronológico dos 50 Minutos",
+      "texto": "2. Argumentar em debate estruturado sobre uma falha automatizada, defendendo os deveres éticos e legais do papel atribuído ao seu grupo."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro Cronológico dos 50 Minutos",
+      "texto": "3. Rejeitar a desculpa de \"culpa do algoritmo\", identificando decisões humanas concretas por trás de qualquer falha computacional."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro Cronológico dos 50 Minutos",
+      "texto": "Os 50 minutos da Aula 16 são distribuídos de forma flexível para privilegiar a argumentação coletiva: mais da metade do tempo (26 minutos) é reservada ao debate estruturado com divisão de papéis, conforme detalhado na Tabela 1."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "2. Objetivos e Roteiro Cronológico dos 50 Minutos",
+      "legenda": "Tabela 1 — Roteiro cronológico da Aula 16 (Total: 50 minutos)",
+      "cabecalho": [
+        "Etapa e Duração",
+        "Ação do Professor",
+        "Ação dos Estudantes",
+        "Estratégia e Produto"
+      ],
+      "linhas": [
+        [
+          "Etapa 1 (10 min)",
+          "Apresenta caso de decisão automatizada que causou prejuízo injusto.",
+          "Leem o caso e identificam todos os atores envolvidos.",
+          "Problematização com caso impresso; mapeamento inicial de atores."
+        ],
+        [
+          "Etapa 2 (26 min)",
+          "Conduz debate estruturado dividindo papéis (criador, gestor, usuário, afetado).",
+          "Preparam argumentos e defendem os deveres éticos e legais de cada papel.",
+          "Debate estruturado com cartões de papel; defesa oral fundamentada."
+        ],
+        [
+          "Etapa 3 (14 min)",
+          "Sintetiza a cadeia de responsabilidade humana no quadro.",
+          "Registram por escrito os deveres de criador, adotante e usuário.",
+          "Fechamento; produção da Síntese de responsabilidades individual."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos e Roteiro Cronológico dos 50 Minutos",
+      "texto": "Fonte: Elaboração própria, com base no Planejamento Detalhado da Aula 16 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "2. Objetivos e Roteiro Cronológico dos 50 Minutos",
+      "conteudo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — TABELA 1 A Tabela 1 apresenta quatro colunas simples (Etapa e Duração, Ação do Professor, Ação dos Estudantes, Estratégia e Produto) e três linhas correspondentes às fases da aula, sem células mescladas. A distribuição temporal evidencia o protagonismo estudantil: após 10 minutos de problematização inicial, 26 minutos (52% da aula) concentram-se no debate estruturado por papéis, culminando em 14 minutos de sistematização escrita da cadeia de responsabilidade humana."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Por Que Algoritmos Não Respondem Judicialmente: A Cadeia de Responsabilidade"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Por Que Algoritmos Não Respondem Judicialmente: A Cadeia de Responsabilidade",
+      "texto": "Sistemas de Inteligência Artificial são artefatos de software construídos por pessoas e operados por organizações. Sistemas de IA não são sujeitos de direito nem respondem judicialmente: um algoritmo não possui patrimônio, liberdade para responder a sanções, consciência moral ou intenção própria. Quando um sistema falha ou produz discriminação, a responsabilidade ética e legal recai sempre sobre quem projeta, contrata, implanta e opera a tecnologia."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "3. Por Que Algoritmos Não Respondem Judicialmente: A Cadeia de Responsabilidade",
+      "conteudo": "ERROS FREQUENTES — O Mito da \"Culpa do Algoritmo\" Equívoco a evitar: culpar o software como se fosse um agente autônomo isento de donos. Dizer \"o sistema decidiu assim\" oculta escolhas humanas reais: quem selecionou a base de treino, quem aprovou o modelo sem auditoria e quem aplicou a resposta sem revisão."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Por Que Algoritmos Não Respondem Judicialmente: A Cadeia de Responsabilidade",
+      "texto": "Para evitar essa transferência indevida de culpa, é necessário distinguir três elos principais da cadeia de responsabilidade humana — além de considerar a perspectiva de quem sofre os efeitos da decisão (o afetado):"
+    },
+    {
+      "tipo": "tabela",
+      "secao": "3. Por Que Algoritmos Não Respondem Judicialmente: A Cadeia de Responsabilidade",
+      "legenda": "Tabela 2 — Deveres éticos e técnicos na cadeia de responsabilidade humana em IA",
+      "cabecalho": [
+        "Ator Humano",
+        "Papel no Ciclo do Sistema",
+        "Deveres Éticos, Técnicos e Legais"
+      ],
+      "linhas": [
+        [
+          "Criador / Desenvolvedor",
+          "Coleta dados, treina, testa e documenta o modelo de IA.",
+          "Garantir qualidade e representatividade dos dados, auditar vieses antes da entrega, documentar limites de uso e não prometer precisão inexistente."
+        ],
+        [
+          "Instituição / Gestor Adotante",
+          "Contrata, implanta e define regras de uso do sistema na escola ou empresa.",
+          "Exigir auditoria prévia (Aula 14), respeitar a LGPD (Aula 15), manter supervisão humana e oferecer canal de revisão ao cidadão."
+        ],
+        [
+          "Usuário / Operador Técnico",
+          "Opera a ferramenta no dia a dia e interpreta suas saídas.",
+          "Conferir recomendações antes de agir, não inserir dados pessoais sensíveis sem base legal e reportar erros ou comportamentos discriminatórios."
+        ],
+        [
+          "Pessoa Afetada (Cidadão / Estudante)",
+          "Recebe o impacto da decisão automatizada.",
+          "Direito à informação clara, explicação compreensível e contestação humana de decisões que afetem seus direitos."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Por Que Algoritmos Não Respondem Judicialmente: A Cadeia de Responsabilidade",
+      "texto": "Fonte: Elaboração própria, fundamentada nas Aulas 13 a 16 do Currículo da Disciplina (v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "3. Por Que Algoritmos Não Respondem Judicialmente: A Cadeia de Responsabilidade",
+      "conteudo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — TABELA 2 A Tabela 2 organiza-se em três colunas (Ator Humano, Papel no Ciclo do Sistema, Deveres Éticos, Técnicos e Legais) e quatro linhas de dados sem células mescladas. A estrutura demonstra que uma escola ou empresa que adota um sistema sem auditoria continua responsável pelas decisões tomadas, pois a delegação técnica não elimina o dever institucional de proteção aos afetados."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Por Que Algoritmos Não Respondem Judicialmente: A Cadeia de Responsabilidade",
+      "titulo": "Infográfico 1 — Cadeia de Responsabilidade Humana (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "INFOGRÁFICO 1 — Da Escolha do Dado à Decisão Final: Onde Mora a Responsabilidade?",
+        "Título: Cadeia de Responsabilidade Humana em Sistemas Automatizados",
+        "Função Pedagógica: Visualizar como falhas em etapas anteriores (dados, projeto, implantação) propagam danos até o afetado e por que a responsabilidade permanece humana em cada elo.",
+        "Estrutura visual geral: Diagrama de fluxo horizontal em quatro blocos conectados por setas contínuas, usando a paleta institucional (azul-acinzentado, verde institucional, verde-água e laranja para alertas), com rótulos textuais completos para leitura independente de cores.",
+        "Elo 1 — Projeto e Dados (Criador): Ícone de banco de dados e engrenagem humana. Pergunta-chave: \"A base histórica tinha lacunas ou rótulos enviesados?\" Responsável por testar limites e documentar riscos.",
+        "Elo 2 — Contratação e Implantação (Instituição/Gestor): Ícone de prédio escolar/empresarial com selo de auditoria. Pergunta-chave: \"A instituição auditou o sistema e garantiu conformidade com a LGPD?\" Adotar sem auditoria mantém a instituição responsável pelo dano.",
+        "Elo 3 — Operação Cotidiana (Usuário/Operador): Ícone de pessoa revisando tela. Pergunta-chave: \"O operador conferiu a saída ou aceitou no piloto automático?\" Exige supervisão humana ativa.",
+        "Elo 4 — Impacto e Direito de Revisão (Afetado): Ícone de balança e balão de contestação. Marca o ponto em que o prejuízo ocorre e exige resposta humana identificável — nunca uma placa dizendo \"Culpa do Algoritmo\" (marcada com símbolo de proibido em laranja)."
+      ]
+    },
+    {
+      "tipo": "box",
+      "variante": "conexao-interdisciplinar",
+      "rotulo": "CONEXÃO INTERDISCIPLINAR",
+      "secao": "3. Por Que Algoritmos Não Respondem Judicialmente: A Cadeia de Responsabilidade",
+      "conteudo": "CONEXÃO INTERDISCIPLINAR — Filosofia: Moralidade × Execução Técnica Na Filosofia, apenas agentes dotados de consciência, intenção e liberdade de escolha são agentes morais capazes de responder por seus atos. Um sistema computacional executa cálculos e estatísticas — é um instrumento técnico, não um sujeito moral. Separar falha de projeto, dado ruim e uso indevido permite julgar com justiça quem falhou no dever de cuidado, sem atribuir agência moral a linhas de código."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Exemplo Comentado: A Escola ou Empresa Que Terceiriza Sem Auditoria"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplo Comentado: A Escola ou Empresa Que Terceiriza Sem Auditoria",
+      "texto": "Considere o exemplo previsto no planejamento da Aula 16: uma escola ou empresa contrata um sistema automatizado para triagem de solicitações (como concessão de bolsas ou seleção de candidatos) e passa a aplicar as recusas automaticamente, sem verificar como os dados foram treinados e sem oferecer revisão humana."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplo Comentado: A Escola ou Empresa Que Terceiriza Sem Auditoria",
+      "texto": "O que deu errado tecnicamente: o sistema reproduziu padrões desiguais da base histórica (viés algorítmico, Aula 14) e coletou dados além do necessário (violação da finalidade da LGPD, Aula 15)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplo Comentado: A Escola ou Empresa Que Terceiriza Sem Auditoria",
+      "texto": "Onde está o erro de responsabilidade: quando um prejudicado reclama, a gestão responde que \"o software é automático e não pode ser alterado\". Isso é inválido porque a escola ou empresa escolheu adotar o sistema sem auditoria e abriu mão da supervisão humana."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplo Comentado: A Escola ou Empresa Que Terceiriza Sem Auditoria",
+      "texto": "Como corrigir na prática: exigir relatório de testes do criador, treinar os operadores para revisar casos limítrofes e garantir ao afetado o direito de contestar a decisão perante uma equipe humana."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. Exemplo Comentado: A Escola ou Empresa Que Terceiriza Sem Auditoria",
+      "titulo": "Ilustração 1 — \"A Desculpa do Algoritmo\" × Cadeia Real de Deveres (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "ILUSTRAÇÃO 1 — Quem Assina a Decisão Automatizada?",
+        "Título: Desmontando a Culpa do Algoritmo na Prática Profissional",
+        "Função Pedagógica: Contrastar visualmente a transferência de culpa para a máquina com a responsabilização ética e legal dos atores humanos.",
+        "Cena esquerda (Selo \"Prática Incorreta — Transferência de Culpa\"): Diante de um balcão de atendimento, uma estudante recebe um aviso impresso de \"Solicitação Negada\". O atendente aponta para o monitor do computador e diz: \"Não posso fazer nada, foi o algoritmo que decidiu\". Um rótulo em destaque alerta: \"Software não é sujeito de direito nem responde judicialmente.\"",
+        "Cena direita (Selo \"Prática Ética — Responsabilidade Humana\"): A mesma situação é resolvida com três quadros conectados ao monitor: (1) Desenvolvedor revisando a base de treino; (2) Gestor da instituição garantindo auditoria e conformidade com a LGPD; (3) Operador realizando revisão humana e explicando os critérios à estudante. Tarja inferior: \"Quem projeta, contrata, implanta e opera responde pela decisão.\"",
+        "Acessibilidade (DUA): Quadros numerados sequencialmente, alto contraste e falas transcritas em balões com bordas sólidas, garantindo leitura completa em impressão monocromática."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Mão na Massa: Debate Estruturado e Síntese de Responsabilidades"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Debate Estruturado e Síntese de Responsabilidades",
+      "texto": "Na Etapa 2 da aula (26 minutos), a turma será dividida em grupos para representar quatro papéis diante de um caso concreto de decisão automatizada que causou prejuízo injusto: Criador (Desenvolvedor), Gestor (Instituição Adotante), Usuário (Operador) e Afetado (Pessoa Prejudicada)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Debate Estruturado e Síntese de Responsabilidades",
+      "texto": "Passo 1 — Preparar argumento: Leia o caso impresso e o cartão do papel atribuído ao seu grupo. Liste 2 deveres concretos que esse papel precisa cumprir (ou exigir, no caso do afetado) para evitar o prejuízo."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Debate Estruturado e Síntese de Responsabilidades",
+      "texto": "Passo 2 — Debater por papéis: Cada grupo defende seus deveres e responde a questionamentos dos demais papéis, evitando transferir a culpa para o software."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Debate Estruturado e Síntese de Responsabilidades",
+      "texto": "Passo 3 — Registrar síntese: Na Etapa 3 (14 minutos), preencha individualmente a Tabela 3 atribuindo deveres concretos aos três papéis responsáveis (criador, adotante e usuário)."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "5. Mão na Massa: Debate Estruturado e Síntese de Responsabilidades",
+      "legenda": "Tabela 3 — Ficha de Síntese Individual de Responsabilidades (Aula 16)",
+      "cabecalho": [
+        "Papel no Caso Analisado",
+        "Erro ou Omissão Identificada",
+        "Dever Ético, Técnico ou Legal Atribuído"
+      ],
+      "linhas": [
+        [
+          "Criador (Desenvolvedor)",
+          "(Ex.: usou base histórica sem testar viés)",
+          "(Definir dever concreto do criador)"
+        ],
+        [
+          "Adotante (Gestor / Instituição)",
+          "(Ex.: implantou sem auditoria ou revisão)",
+          "(Definir dever concreto da instituição)"
+        ],
+        [
+          "Usuário (Operador)",
+          "(Ex.: aceitou saída automática sem checar)",
+          "(Definir dever concreto do usuário)"
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: Debate Estruturado e Síntese de Responsabilidades",
+      "texto": "Fonte: Elaboração própria, alinhada à Atividade de Aprendizagem e Avaliação da Aula 16 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "5. Mão na Massa: Debate Estruturado e Síntese de Responsabilidades",
+      "conteudo": "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA — TABELA 3 A Tabela 3 apresenta três colunas (Papel no Caso Analisado, Erro ou Omissão Identificada, Dever Ético, Técnico ou Legal Atribuído) e três linhas correspondentes aos papéis exigidos nos critérios de avaliação da Aula 16 (criador, adotante e usuário). Os exemplos orientadores na segunda coluna auxiliam o preenchimento em papel pautado ou formato digital acessível."
+    },
+    {
+      "tipo": "box",
+      "variante": "acessibilidade-dua",
+      "rotulo": "ACESSIBILIDADE E ALTERNATIVA OFFLINE (DUA)",
+      "secao": "5. Mão na Massa: Debate Estruturado e Síntese de Responsabilidades",
+      "conteudo": "ACESSIBILIDADE (DUA) E CRITÉRIOS DE AVALIAÇÃO DA AULA 16 Instrumentos e Critérios: Debate estruturado e Síntese de responsabilidades. Espera-se que o estudante defina deveres concretos para os três papéis (criador, adotante e usuário) sem transferir a culpa para a máquina. Intervenção pedagógica: Caso algum argumento pareça frágil durante o debate, o professor orientará a revisão imediata de 1 argumento com base nos fatos do caso. Alternativa offline e DUA: Toda a dinâmica utiliza cartões de papel e caso impresso, dispensando internet. Estudantes que necessitem podem realizar a participação no debate oral com apoio de roteiro escrito em tópicos curtos e fonte legível."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Consolidação Pós-Aula, Autoavaliação e Síntese"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Consolidação Pós-Aula, Autoavaliação e Síntese",
+      "texto": "Missão de Consolidação para a Aula 17 (IA e Profissões): Observe profissões presentes na sua família ou no seu bairro e anote quais tarefas parecem repetitivas e quais exigem julgamento humano, empatia ou responsabilidade direta. Essa observação preparará você para distinguir tarefa automatizada de ocupação humana na próxima aula."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "6. Consolidação Pós-Aula, Autoavaliação e Síntese",
+      "titulo": "SÍNTESE VISUAL DA AULA 16",
+      "detalhes": [
+        "Fatos do Caso (Falha/Prejuízo) → Rastreamento Humano (Dados + Projeto + Adoção + Operação) → Atribuição de Deveres (Criador + Instituição + Usuário) → Direito de Revisão ao Afetado (Zero \"Culpa do Algoritmo\")."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "9. Questões de Discussão e Síntese"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "Reflita e debata com seus colegas as cinco questões abertas abaixo:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "1. Em um serviço público digital (como saúde ou educação), que garantias mínimas você considera indispensáveis antes de permitir que uma IA apoie decisões sobre pessoas?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "2. Quando um profissional de Informática desenvolve um sistema sabendo que a base de dados está incompleta, como ele deve agir eticamente diante da pressão por prazos?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "3. Por que o papel do \"Afetado\" é tão importante no debate da Aula 16 quanto os papéis de Criador, Gestor e Usuário?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "4. Como a transparência (explicar quando e como um sistema decide) facilita a cobrança de responsabilidade humana?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "9. Questões de Discussão e Síntese",
+      "texto": "5. Pensando no Projeto Integrador Social do Módulo 4, que cláusula de responsabilidade humana sua equipe já poderia adotar desde o planejamento?"
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Recordação) Por que sistemas de Inteligência Artificial não podem responder judicialmente por um prejuízo causado a um cidadão?"
+    },
+    {
+      "numero": 2,
+      "texto": "(Recordação) Quais são os quatro papéis divididos no debate estruturado da Etapa 2 da Aula 16?"
+    },
+    {
+      "numero": 3,
+      "texto": "(Compreensão) Explique por que dizer \"a culpa é do algoritmo\" é considerado um equívoco conceitual e ético."
+    },
+    {
+      "numero": 4,
+      "texto": "(Aplicação a cenário) Uma escola adota um sistema automático para distribuir vagas de monitoria sem realizar auditoria prévia. Se o sistema excluir estudantes de um turno específico, a escola fica isenta de responsabilidade? Justifique."
+    },
+    {
+      "numero": 5,
+      "texto": "(Compreensão) Qual é a principal diferença entre a responsabilidade do criador (desenvolvedor) e a do usuário (operador técnico) diante de um sistema de IA?"
+    },
+    {
+      "numero": 6,
+      "texto": "(Análise) De que maneira a Filosofia contribui para a discussão da Aula 16 ao distinguir responsabilidade moral de execução técnica automatizada?"
+    },
+    {
+      "numero": 7,
+      "texto": "(Aplicação a cenário) Um atendente utiliza um sistema de IA para analisar pedidos de auxílio e percebe que o sistema está recusando pedidos válidos por erro de cadastro. Que dever ético e técnico cabe a esse usuário/operador?"
+    },
+    {
+      "numero": 8,
+      "texto": "(Conexão curricular) Como os conteúdos de Viés Algorítmico (Aula 14) e Privacidade/LGPD (Aula 15) se conectam à cadeia de responsabilidade humana da Aula 16?"
+    },
+    {
+      "numero": 9,
+      "texto": "(Compreensão / DUA) Quais recursos e alternativas de acessibilidade (DUA) garantem que todos os estudantes participem da dinâmica da Aula 16 mesmo sem internet?"
+    },
+    {
+      "numero": 10,
+      "texto": "(Aplicação pós-aula) Qual é a atividade de consolidação proposta ao final da Aula 16 e como ela se relaciona à Aula 17?"
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "Sujeitos de direito: Porque sistemas de IA são softwares, não são sujeitos de direito, não possuem consciência nem patrimônio para responder judicialmente; a responsabilidade recai sempre sobre quem projeta, contrata, implanta e opera."
+    },
+    {
+      "numero": 2,
+      "texto": "Papéis do debate: Criador (desenvolvedor), Gestor (instituição adotante), Usuário (operador) e Afetado (pessoa impactada pela decisão)."
+    },
+    {
+      "numero": 3,
+      "texto": "Equívoco da culpa do algoritmo: Culpar o software oculta escolhas humanas concretas na coleta de dados, no treinamento, na contratação sem auditoria e na operação sem supervisão."
+    },
+    {
+      "numero": 4,
+      "texto": "Responsabilidade institucional: Não. Conforme o planejamento da Aula 16, uma escola ou empresa que adota um sistema sem auditoria continua responsável pelas decisões tomadas."
+    },
+    {
+      "numero": 5,
+      "texto": "Criador × Usuário: O criador responde pela construção, qualidade dos dados, testes e documentação de limites; o usuário responde pela operação cuidadosa, conferência das saídas e reporte de falhas."
+    },
+    {
+      "numero": 6,
+      "texto": "Contribuição da Filosofia: Separa falha de projeto, dado ruim e uso indevido, mostrando que apenas seres humanos têm agência moral para responder por escolhas."
+    },
+    {
+      "numero": 7,
+      "texto": "Dever do operador: Não aplicar a recusa no piloto automático; revisar o caso manualmente, proteger o direito do afetado e reportar a falha ao gestor/criador."
+    },
+    {
+      "numero": 8,
+      "texto": "Conexão com Aulas 14 e 15: Se o viés vem de dados desiguais (Aula 14) e a coleta excessiva viola a LGPD (Aula 15), a Aula 16 define quem responde legal e eticamente por prevenir e corrigir esses dois problemas."
+    },
+    {
+      "numero": 9,
+      "texto": "Acessibilidade (DUA): Uso de caso impresso e cartões físicos de papéis (sem internet), com debate oral apoiado por roteiro escrito em fonte legível."
+    },
+    {
+      "numero": 10,
+      "texto": "Missão pós-aula: Observar profissões da família ou do bairro para preparar o debate da Aula 17 (IA e profissões), diferenciando tarefa automatizada de ocupação humana."
+    }
+  ],
+  "autoavaliacao": [
+    "Distinção de papéis: Consigo diferenciar a responsabilidade técnica e moral de quem cria, quem adota e quem opera um sistema de IA?",
+    "Argumentação fundamentada: Participei do debate estruturado apresentando deveres concretos sem transferir a culpa para o algoritmo?",
+    "Síntese escrita: Registrei na ficha individual ao menos um dever verificável para cada um dos três papéis?"
+  ],
+  "glossario": [
+    {
+      "termo": "Cadeia de responsabilidade humana",
+      "definicao": "Conjunto articulado de deveres éticos, técnicos e legais atribuídos a quem projeta, contrata, implanta e opera um sistema de IA."
+    },
+    {
+      "termo": "Debate estruturado",
+      "definicao": "Estratégia pedagógica em que grupos assumem papéis definidos para argumentar com base em evidências e critérios éticos explícitos."
+    },
+    {
+      "termo": "LGPD (Lei nº 13.709/2018)",
+      "definicao": "Lei Geral de Proteção de Dados Pessoais, que exige finalidade clara, necessidade e responsabilização no tratamento de dados."
+    },
+    {
+      "termo": "Supervisão humana",
+      "definicao": "Acompanhamento e revisão crítica realizados por pessoas para validar, corrigir ou suspender decisões apoiadas por sistemas automatizados."
+    },
+    {
+      "termo": "Viés algorítmico",
+      "definicao": "Distorção sistemática nas decisões de um sistema, frequentemente originada em dados históricos desiguais ou escolhas de projeto."
+    }
+  ],
+  "referencias": [
+    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Ensino Médio Integrado: Introdução à Inteligência Artificial. Versão 2.0. Coordenação do Curso Técnico, 09/12/2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Coordenação do Curso Técnico, 02/01/2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 10,
+    "qtd_respostas": 10,
+    "alertas": []
+  }
+}

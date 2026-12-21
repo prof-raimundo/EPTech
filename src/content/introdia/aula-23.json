@@ -1,0 +1,515 @@
+{
+  "arquivo_origem": "23-guia-estudo-aula.docx",
+  "ordem": 23,
+  "slug": "aula-23",
+  "titulo": "Aula 23: Imagem e Comando",
+  "modulo": 4,
+  "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Componente / Curso": "Introdução à Inteligência Artificial — Técnico em Informática (Ensino Médio Integrado)",
+    "Localização na Trilha": "Módulo 4 (Experimentação Crítica e Projeto Integrador Social) • Semana 12 • Aula 23 de 40",
+    "Duração / Competência": "50 minutos • H4-PPC (experimentação crítica, comunicação autoral, testes e projeto integrador)",
+    "Tema Central e Conteúdo": "Avaliação da aderência entre descrição textual (prompt) e imagem gerada para fins educativos",
+    "Conhecimentos Prévios": "Revisão crítica de rascunhos e autoria em saídas automáticas (Aula 22)",
+    "Integração Curricular": "Língua Portuguesa: precisão descritiva e vocabulário visual"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Do Rascunho de Texto ao Comando Visual: Por que Descrever Bem Importa"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Do Rascunho de Texto ao Comando Visual: Por que Descrever Bem Importa",
+      "texto": "Na Aula 22, você praticou a revisão crítica de textos gerados por Inteligência Artificial, identificando generalizações e assumindo a autoria pela reescrita. Nesta Aula 23, o mesmo olhar crítico se volta para a geração de imagens educativas: quando escrevemos um comando curto e vago, o sistema preenche as lacunas com padrões estatísticos frequentes — o que muitas vezes produz erros visuais, cenas fora do contexto escolar brasileiro ou estereótipos sociais."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Do Rascunho de Texto ao Comando Visual: Por que Descrever Bem Importa",
+      "conteudo": "SITUAÇÃO-PROBLEMA DA AULA Cenário: Sua equipe precisa criar uma ilustração educativa para um cartaz da escola sobre profissões da saúde e atendimento comunitário. Alguém digita apenas \"médico trabalhando\" em uma ferramenta gratuita de geração de imagens. Desafio: Ao observar a imagem gerada, a turma nota um consultório luxuoso distante da realidade local e a repetição automática de um único perfil de pessoa. Como transformar esse comando vago em uma descrição detalhada que gere uma imagem diversa, clara, contextualizada e útil para fins educativos?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "Ao concluir esta aula e suas atividades, você deverá ser capaz de demonstrar três desempenhos observáveis:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "Redigir uma descrição textual detalhada (prompt) voltada à criação de uma imagem com finalidade educativa."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "Avaliar a aderência entre o comando escrito e o resultado visual obtido, identificando falhas e estereótipos."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "Refinar a descrição original (passando da versão v1 para a versão v2) para corrigir distorções e melhorar a adequação pedagógica."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "A Tabela 1 apresenta a distribuição cronológica dos 50 minutos previstos no planejamento oficial da disciplina."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "legenda": "Tabela 1 — Roteiro cronológico da Aula 23 (Total: 50 minutos)",
+      "cabecalho": [
+        "Tempo",
+        "Etapa e Estratégia",
+        "O que você faz nesta etapa",
+        "Recurso e Resultado Esperado"
+      ],
+      "linhas": [
+        [
+          "10 min",
+          "Abertura: Exposição dialogada",
+          "Analisa pares comando-imagem apresentados pelo professor, identificando como pedidos vagos geram confusão ou estereótipos.",
+          "Pares comando-imagem (projetor ou impressos)."
+        ],
+        [
+          "25 min",
+          "Mão na massa: Prática iterativa",
+          "Redige ou analisa 2 descrições educativas (v1), avalia falhas de aderência e produz versões refinadas (v2), anotando as mudanças.",
+          "Ferramenta gratuita ou cartões pré-impressos + Ficha de ajuste."
+        ],
+        [
+          "15 min",
+          "Fechamento: Debate e registro",
+          "Discute estereótipos visuais e cuidados com direitos de imagem; finaliza o registro comparativo entre v1 e v2.",
+          "Imagem + registro de ajuste (evidência da aula)."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Objetivos de Aprendizagem e Roteiro dos 50 Minutos",
+      "texto": "Fonte: Currículo da Disciplina — Introdução à Inteligência Artificial (Aula 23)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Mapa Conceitual Inicial: O Caminho da Descrição ao Recurso Educativo"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Mapa Conceitual Inicial: O Caminho da Descrição ao Recurso Educativo",
+      "texto": "Antes de escrever seus próprios comandos, observe como os conceitos centrais desta aula se conectam em um ciclo contínuo de avaliação humana."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Mapa Conceitual Inicial: O Caminho da Descrição ao Recurso Educativo",
+      "titulo": "MAPA CONCEITUAL INICIAL (DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA)",
+      "detalhes": [
+        "Objetivo do mapa: Representar visualmente a relação entre intenção pedagógica, descrição textual (prompt), geração de imagem e revisão crítica humana.",
+        "Nó Central: No centro do diagrama encontra-se o bloco \"Imagem Educativa Adequada\", cercado por quatro blocos conectados por setas direcionais em sentido horário.",
+        "Bloco 1 (Topo — Intenção Pedagógica): Define quem vai ler a imagem (estudantes do Ensino Médio Integrado), qual conceito precisa ser explicado e onde o recurso será usado (cartaz, guia ou slide).",
+        "Bloco 2 (Direita — Descrição Estruturada / Prompt): Conecta-se ao Bloco 1 por uma seta rotulada \"traduz em palavras\". Reúne quatro elementos: Sujeito (quem/o quê), Contexto (cenário e ação), Estilo (ilustração limpa, fotografia didática) e Restrições (o que evitar, como texto dentro da imagem ou elementos confusos).",
+        "Bloco 3 (Base — Resultado Visual / Saída da IA): Recebe seta do Bloco 2 rotulada \"gera por padrões estatísticos\". Representa a imagem produzida na versão inicial (v1), que pode conter acertos parciais, distorções anatômicas, texto ilegível ou estereótipos.",
+        "Bloco 4 (Esquerda — Auditoria de Aderência e Ética): Recebe seta do Bloco 3 rotulada \"passa por revisão humana\" e devolve seta ao Bloco 2 rotulada \"refina para v2\". Verifica três perguntas: (a) A imagem corresponde ao comando? (b) Há estereótipos ou exclusões? (c) Respeita direitos de imagem e acessibilidade?"
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Desenvolvimento Conceitual: Precisão Descritiva, Estereótipos e Direitos"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "4.1. Como um comando vago abre espaço para estereótipos"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Desenvolvimento Conceitual: Precisão Descritiva, Estereótipos e Direitos",
+      "texto": "Ferramentas geradoras de imagem não \"compreendem\" a intenção educativa de quem digita o pedido; elas associam palavras a padrões visuais frequentes nas bases de dados em que foram treinadas. Quando você escreve um comando curto como \"médico trabalhando\", o modelo preenche automaticamente tudo o que não foi especificado: ambiente, iluminação, gênero, cor da pele, vestimenta e objetos."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Desenvolvimento Conceitual: Precisão Descritiva, Estereótipos e Direitos",
+      "texto": "Esse preenchimento automático costuma reproduzir estereótipos presentes nos dados de treinamento — por exemplo, associar determinadas profissões a um único perfil de pessoa ou criar cenários padronizados que não dialogam com a realidade da escola ou da comunidade. Quanto mais vaga a descrição, maior é o peso dos vieses estatísticos do modelo."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "4.2. Os quatro pilares de uma descrição visual educativa"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Desenvolvimento Conceitual: Precisão Descritiva, Estereótipos e Direitos",
+      "texto": "Na integração com Língua Portuguesa, escrever um bom comando (prompt) é um exercício de precisão descritiva e vocabulário visual. Em vez de usar adjetivos genéricos (\"bonito\", \"legal\", \"moderno\"), organize sua descrição em quatro blocos objetivos, detalhados na Tabela 2."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "4. Desenvolvimento Conceitual: Precisão Descritiva, Estereótipos e Direitos",
+      "legenda": "Tabela 2 — Os quatro pilares da descrição textual para imagens educativas",
+      "cabecalho": [
+        "Pilar Descritivo",
+        "O que especificar no comando",
+        "Exemplo de ganho educativo"
+      ],
+      "linhas": [
+        [
+          "1. Sujeito e diversidade",
+          "Quem ou o que aparece em primeiro plano, com características explícitas e representativas.",
+          "Em vez de \"estudante no computador\", usar \"duas estudantes adolescentes brasileiras em laboratório escolar\"."
+        ],
+        [
+          "2. Contexto e ação",
+          "Local, objetos reais, interação entre os elementos e momento da cena.",
+          "Especificar \"examinando um cartaz impresso com gráficos simples sobre uma mesa de madeira\"."
+        ],
+        [
+          "3. Estilo e composição",
+          "Linguagem visual (ilustração didática plana, esquema técnico, foto documental), enquadramento e iluminação.",
+          "Solicitar \"ilustração didática em cores suaves, fundo claro e boa legibilidade\"."
+        ],
+        [
+          "4. Restrições explícitas",
+          "O que NÃO deve aparecer na imagem para evitar ruído visual ou falhas comuns da IA.",
+          "Indicar \"sem texto escrito dentro da imagem, sem logotipos comerciais e sem elementos futuristas irreais\"."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Desenvolvimento Conceitual: Precisão Descritiva, Estereótipos e Direitos",
+      "texto": "Fonte: Elaboração própria, alinhada à Fundamentação Conceitual da Aula 23."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "4. Desenvolvimento Conceitual: Precisão Descritiva, Estereótipos e Direitos",
+      "conteudo": "ERROS FREQUENTES: ACEITAR A PRIMEIRA IMAGEM SEM AUDITORIA Equívoco comum: Achar que basta a imagem parecer visualmente chamativa para servir ao material didático. Por que evitar: A primeira saída frequentemente traz mãos ou objetos distorcidos, palavras embaralhadas inseridas pela IA ou estereótipos de gênero, raça e classe social. A revisão crítica e o refinamento (v1 → v2) são parte obrigatória do trabalho autoral."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "4.3. Direitos de imagem, privacidade e ética visual"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Desenvolvimento Conceitual: Precisão Descritiva, Estereótipos e Direitos",
+      "texto": "Ao gerar ou selecionar imagens educativas, você também aplica os princípios éticos estudados no Módulo 3:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Desenvolvimento Conceitual: Precisão Descritiva, Estereótipos e Direitos",
+      "texto": "Privacidade: Nunca envie fotografias reais de colegas, professores ou familiares sem autorização explícita para ferramentas externas, respeitando a Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Desenvolvimento Conceitual: Precisão Descritiva, Estereótipos e Direitos",
+      "texto": "Direitos autorais: Evite solicitar imitação de estilo de artistas vivos específicos ou reprodução de personagens e marcas protegidas por direitos autorais."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Desenvolvimento Conceitual: Precisão Descritiva, Estereótipos e Direitos",
+      "texto": "Acessibilidade (DUA): Garanta contraste adequado e evite transmitir informações importantes apenas por cor ou por textos minúsculos gerados dentro da imagem."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Recursos Visuais Comentados: Anatomia do Comando e Comparação v1 × v2"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Recursos Visuais Comentados: Anatomia do Comando e Comparação v1 × v2",
+      "texto": "Os dois recursos a seguir estão apresentados em formato de Descrição Textual Detalhada e Contextualizada, garantindo acesso integral ao conteúdo tanto em sala conectada quanto em estudo impresso ou por leitor de tela."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "5. Recursos Visuais Comentados: Anatomia do Comando e Comparação v1 × v2",
+      "titulo": "INFOGRÁFICO 1 — ANATOMIA DE UM COMANDO (PROMPT) VISUAL EDUCATIVO (DESCRIÇÃO TEXTUAL DETALHADA)",
+      "detalhes": [
+        "Título do infográfico: Da Descrição Vaga (v1) ao Comando Educativo Preciso (v2): 4 Camadas de Refinamento.",
+        "Estrutura visual: Painel vertical dividido em duas colunas comparativas — à esquerda, um bloco cinza rotulado \"Comando v1 (Vago)\"; à direita, um bloco verde-institucional dividido em quatro faixas horizontais empilhadas, rotuladas \"Comando v2 (Estruturado)\".",
+        "Coluna Esquerda (v1 — 2 palavras): Exibe apenas a frase \"médico trabalhando\". Três setas de alerta apontam para fora do bloco indicando as lacunas deixadas à IA: (1) \"Quem é a pessoa?\", (2) \"Onde está atendendo?\" e (3) \"Qual é o objetivo didático?\".",
+        "Coluna Direita (v2 — 4 camadas conectadas): Faixa 1 (Sujeito): \"Médica negra brasileira com jaleco branco e estetoscópio\". Faixa 2 (Contexto): \"atendendo uma paciente idosa em posto de saúde comunitário iluminado, dialogando com atenção\". Faixa 3 (Estilo): \"ilustração educativa em traço limpo, cores equilibradas e plano médio\". Faixa 4 (Restrições): \"sem texto na imagem, sem marcas comerciais e sem equipamentos futuristas\".",
+        "Rodapé do infográfico: Destaca a conclusão pedagógica: \"Quanto mais claro o texto, menor a chance de estereótipo e maior a aderência ao tema da aula.\""
+      ]
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "5. Recursos Visuais Comentados: Anatomia do Comando e Comparação v1 × v2",
+      "titulo": "ILUSTRAÇÃO 1 — COMPARAÇÃO LADO A LADO: RESULTADO DE COMANDO VAGO VS. COMANDO REFINADO (DESCRIÇÃO TEXTUAL DETALHADA)",
+      "detalhes": [
+        "Contexto da cena: Ilustração comparativa em dois quadros lado a lado para demonstrar o impacto do refinamento textual na qualidade educativa da imagem gerada.",
+        "Quadro A — Resultado do Comando v1 (\"médico trabalhando\"): Mostra um consultório hospitalar corporativo e impessoal, com um único profissional homem branco de meia-idade olhando para uma tela escura cheia de gráficos abstratos sem sentido. Ao fundo, há um texto embaralhado e ilegível na parede gerado automaticamente pelo modelo. O paciente não aparece, reduzindo o valor comunicativo para uma campanha de saúde comunitária.",
+        "Quadro B — Resultado do Comando v2 (descrição detalhada e contextualizada): Mostra uma médica negra brasileira em uma unidade básica de saúde acolhedora, sentada à altura de uma paciente idosa, explicando um folheto visual simples sobre prevenção. A iluminação é natural, os traços são limpos, não há texto distorcido nas paredes e o foco está na relação humana de cuidado e informação acessível.",
+        "Leitura crítica para o estudante: A comparação evidencia que o Quadro B não apenas evita o estereótipo do Quadro A, mas cumpre a função educativa de comunicar atendimento humanizado em saúde pública."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Exemplos Comentados: Auditando e Refinando Descrições"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Exemplos Comentados: Auditando e Refinando Descrições",
+      "texto": "Veja como aplicar o processo de avaliação de aderência em dois temas escolares reais antes de iniciar sua prática."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "6. Exemplos Comentados: Auditando e Refinando Descrições",
+      "legenda": "Tabela 3 — Exemplos comentados de diagnóstico de falhas e refinamento (v1 → v2)",
+      "cabecalho": [
+        "Tema Educativo",
+        "Descrição Inicial (v1)",
+        "Falhas de Aderência / Estereótipos Observados",
+        "Descrição Refinada (v2) e Justificativa"
+      ],
+      "linhas": [
+        [
+          "Campanha de coleta seletiva na escola",
+          "\"lixo reciclável na escola\"",
+          "Imagem gerou caçambas industriais de rua, sacos rasgados no chão e placas com palavras inventadas em inglês.",
+          "\"Ilustração didática de pátio escolar brasileiro limpo, com três lixeiras identificadas por símbolos simples (papel, plástico, orgânico) e dois estudantes depositando garrafa plástica; sem texto escrito na imagem.\" Corrige cenário, remove texto ilegível e mostra ação educativa."
+        ],
+        [
+          "Uso seguro de laboratório de informática",
+          "\"aluno programando no computador\"",
+          "Imagem gerou quarto escuro com luzes neon, capuz e múltiplas telas de filmes de ação.",
+          "\"Fotografia realista ou ilustração clara de laboratório escolar diurno, com estudante usando cadeira ergonômica e monitor único em ambiente organizado, acompanhado por professora ao fundo; sem cabos soltos nem estética de hacker.\" Substitui clichê visual por ambiente técnico real."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Exemplos Comentados: Auditando e Refinando Descrições",
+      "texto": "Fonte: Elaboração própria, alinhada aos critérios de precisão descritiva da Aula 23."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Aplicações no Técnico em Informática e Conexão com Língua Portuguesa"
+    },
+    {
+      "tipo": "box",
+      "variante": "dica-profissional",
+      "rotulo": "DICA PROFISSIONAL",
+      "secao": "7. Aplicações no Técnico em Informática e Conexão com Língua Portuguesa",
+      "conteudo": "DICA PROFISSIONAL — ONDE ESSA COMPETÊNCIA É USADA NA PRÁTICA Documentação e interfaces acessíveis: No curso Técnico em Informática e no Projeto Integrador Social (Semanas 15 a 20), você precisará criar cartilhas, telas explicativas e apresentações claras para a comunidade escolar. Critério de qualidade: Saber auditar se uma imagem realmente ajuda o leitor a entender o problema — e saber evitar texto dentro da imagem gerado por IA — economiza tempo de retrabalho e evita erros conceituais."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Aplicações no Técnico em Informática e Conexão com Língua Portuguesa",
+      "texto": "Conexão Interdisciplinar — Língua Portuguesa:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Aplicações no Técnico em Informática e Conexão com Língua Portuguesa",
+      "texto": "A qualidade de uma imagem gerada depende diretamente da clareza sintática e da escolha lexical em Língua Portuguesa. Substantivos específicos (\"unidade básica de saúde\" em vez de \"lugar\"), adjuntos adnominais precisos (\"iluminação natural diurna\") e orações restritivas (\"sem textos ou rótulos\") funcionam como instruções objetivas que reduzem a ambiguidade."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "8. Atividade Prática Guiada: Ciclo v1 → Auditoria → v2"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Atividade Prática Guiada: Ciclo v1 → Auditoria → v2",
+      "texto": "Esta atividade corresponde aos 25 minutos centrais da aula. Você trabalhará em dupla (ou individualmente, conforme orientação docente) para criar e refinar duas descrições voltadas a temas educativos da escola ou do curso técnico."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Atividade Prática Guiada: Ciclo v1 → Auditoria → v2",
+      "texto": "Procedimentos passo a passo:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Atividade Prática Guiada: Ciclo v1 → Auditoria → v2",
+      "texto": "Passo 1 — Escolha e escrita da v1: Escolha 2 temas educativos (por exemplo: acessibilidade na escola, descarte correto de lixo eletrônico, prevenção contra golpes digitais ou estudo colaborativo)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Atividade Prática Guiada: Ciclo v1 → Auditoria → v2",
+      "texto": "Passo 2 — Geração ou análise inicial: Escreva a primeira descrição (v1) de forma simples e gere a imagem em ferramenta gratuita (como Canva IA, Adobe Firefly ou Leonardo.ai) — ou analise o par comando-imagem impresso entregue pelo professor."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Atividade Prática Guiada: Ciclo v1 → Auditoria → v2",
+      "texto": "Passo 3 — Auditoria de aderência: Avalie a imagem (ou o cartão impresso) respondendo: O que faltou? Há estereótipos? Há distorções visuais ou texto ilegível?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Atividade Prática Guiada: Ciclo v1 → Auditoria → v2",
+      "texto": "Passo 4 — Refinamento para v2: Reescreva o comando na versão v2 aplicando os 4 pilares (Sujeito, Contexto, Estilo e Restrições). Gere novamente (ou faça um esboço manual anotado no caderno) e registre a evolução."
+    },
+    {
+      "tipo": "box",
+      "variante": "acessibilidade-dua",
+      "rotulo": "ACESSIBILIDADE E ALTERNATIVA OFFLINE (DUA)",
+      "secao": "8. Atividade Prática Guiada: Ciclo v1 → Auditoria → v2",
+      "conteudo": "ALTERNATIVA OFFLINE E ACESSIBILIDADE (DUA) Sem internet ou laboratório: Utilize os pares comando-imagem pré-impressos fornecidos pelo professor. Analise as falhas da imagem v1 diretamente no papel, redija a descrição v2 na tabela abaixo e represente as correções por meio de um esboço esquemático manual com setas e rótulos textuais. Acessibilidade: As instruções e registros não dependem exclusivamente de cor; você pode apresentar o comparativo por texto estruturado, tópicos ou explicação oral acompanhada de roteiro."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "8. Atividade Prática Guiada: Ciclo v1 → Auditoria → v2",
+      "legenda": "Tabela 4 — Ficha de Registro Iterativo (Evidência de Aprendizagem da Aula 23)",
+      "cabecalho": [
+        "Tema Educativo",
+        "Descrição v1",
+        "Falhas / Estereótipos na v1",
+        "Descrição Refinada v2 (4 pilares)",
+        "O que melhorou na v2?"
+      ],
+      "linhas": [
+        [
+          "Tema 1: ____________________",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Tema 2: ____________________",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "8. Atividade Prática Guiada: Ciclo v1 → Auditoria → v2",
+      "texto": "Fonte: Elaboração própria. Critério de avaliação: demonstra evolução clara entre a descrição v1 e a v2."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "10. Síntese Visual e Autoavaliação da Aprendizagem"
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "10. Síntese Visual e Autoavaliação da Aprendizagem",
+      "titulo": "SÍNTESE VISUAL — FLUXOGRAMA DE DECISÃO E REFINAMENTO VISUAL (DESCRIÇÃO TEXTUAL DETALHADA)",
+      "detalhes": [
+        "Fluxo em 5 etapas sequenciais: (1) Definir objetivo educativo da imagem → (2) Redigir Comando v1 com Sujeito, Contexto, Estilo e Restrições → (3) Gerar ou analisar imagem → (4) Ponto de Decisão: \"A imagem é fiel ao objetivo, livre de estereótipos e sem falhas visuais?\"",
+        "Se NÃO (ramo de retorno): Identificar exatamente o que falhou (cenário, perfil representado, distorção ou texto ilegível), ajustar a descrição para Comando v2 e retornar à etapa 3.",
+        "Se SIM (ramo de conclusão): Aprovar a imagem, adicionar legenda e descrição textual alternativa (acessibilidade DUA) no documento final e registrar a fonte/ferramenta utilizada.",
+        "Fonte: Elaboração própria (Seção 21 das Diretrizes Institucionais EPT)."
+      ]
+    },
+    {
+      "tipo": "box",
+      "variante": "missao-pos-aula",
+      "rotulo": "ATIVIDADE DE CONSOLIDAÇÃO",
+      "secao": "11. Ponte para a Aula 24, Glossário e Referências",
+      "conteudo": "ATIVIDADE DE CONSOLIDAÇÃO — PREPARAÇÃO PARA A AULA 24 (HUMANO × IA) Tarefa pós-aula: Após praticar a revisão crítica de texto (Aula 22) e o refinamento de comandos visuais (Aula 23), reflita: em quais tarefas sobre a sua escola ou comunidade você acha que escrever diretamente à mão é mais rápido e preciso do que corrigir uma saída genérica de IA? Traga um exemplo pensado para o experimento comparativo da Aula 24."
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "[Categoria A — Fixação] Ao redigir um comando para gerar uma imagem educativa, quais são os quatro pilares que ajudam a reduzir ambiguidades e estereótipos?\na) Preço da ferramenta, tamanho do arquivo, senha do usuário e rede social. b) Sujeito, contexto/ação, estilo/composição e restrições explícitas. c) Apenas adjetivos positivos como \"bonito\", \"perfeito\" e \"incrível\". d) Número de curtidas, cor favorita e nome de celebridades."
+    },
+    {
+      "numero": 2,
+      "texto": "[Categoria B — Compreensão] Por que a instrução \"sem texto escrito dentro da imagem\" é recomendada como restrição ao gerar ilustrações educativas com IA?\na) Porque modelos geradores de imagem frequentemente produzem palavras distorcidas ou ilegíveis, prejudicando a leitura e a precisão didática. b) Porque é proibido por lei colocar qualquer palavra em cartazes escolares. c) Porque imagens sem texto não precisam de legenda nem de texto alternativo. d) Porque a ferramenta só funciona se o comando tiver menos de três palavras."
+    },
+    {
+      "numero": 3,
+      "texto": "[Categoria C — Aplicação] Uma equipe precisa ilustrar uma oficina de manutenção preventiva de computadores na escola. O comando v1 foi \"técnico de TI\". Qual alternativa apresenta uma versão v2 adequada?\na) \"Gênio da computação no espaço sideral com telas azuis brilhantes.\" b) \"Ilustração didática clara de técnica jovem brasileira em bancada escolar iluminada, realizando limpeza cuidadosa de gabinete com pulseira antiestática e ferramentas organizadas, sem texto na imagem.\" c) \"Homem misterioso de capuz preto digitando código verde no escuro.\" d) \"Foto real de um colega da turma sem autorização prévia.\""
+    },
+    {
+      "numero": 4,
+      "texto": "[Categoria D — Análise] Observe o caso: uma escola pediu a uma IA a imagem de \"família estudando tecnologia\" e recebeu uma foto de pessoas brancas em uma sala de estar luxuosa com três notebooks novos. Explique, em duas a três linhas, qual é o problema de aderência e por que isso ocorreu."
+    },
+    {
+      "numero": 5,
+      "texto": "[Categoria E — Projeto] Pense em um possível tema para o seu Projeto Integrador Social (ex.: combate à desinformação ou acessibilidade). Escreva um comando v2 completo (com os 4 pilares) para gerar uma imagem de capa desse material."
+    },
+    {
+      "numero": 6,
+      "texto": "[Categoria F — Integração Interdisciplinar: Língua Portuguesa e Ética] Explique como a precisão do vocabulário em Língua Portuguesa atua junto aos princípios éticos de representatividade e privacidade na criação de imagens educativas."
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "Alternativa B: Sujeito, contexto/ação, estilo/composição e restrições explícitas formam a estrutura que orienta o modelo e reduz lacunas."
+    },
+    {
+      "numero": 2,
+      "texto": "Alternativa A: Geradores de imagem costumam distorcer letras e palavras; o texto didático deve ser inserido depois pelo estudante em editor apropriado, garantindo legibilidade e acessibilidade."
+    },
+    {
+      "numero": 3,
+      "texto": "Alternativa B: A opção B especifica sujeito diverso, contexto escolar realista, equipamento de segurança, estilo didático e restrição de texto, além de não violar privacidade (como faria a opção D)."
+    },
+    {
+      "numero": 4,
+      "texto": "Resposta esperada: O comando vago deixou em aberto o perfil das pessoas e o ambiente; o modelo preencheu as lacunas com padrões estatísticos frequentes na base de treino, gerando falta de diversidade e um cenário distante da realidade da maioria dos estudantes."
+    },
+    {
+      "numero": 5,
+      "texto": "Critério de resposta: Deve conter sujeito definido, ação/cenário escolar ou comunitário, estilo visual adequado ao público e pelo menos uma restrição (ex.: sem texto distorcido, sem marcas comerciais)."
+    },
+    {
+      "numero": 6,
+      "texto": "Critério de resposta: A escolha precisa de palavras evita generalizações que reforçam estereótipos e permite descrever cenários diversos sem precisar enviar fotos reais de pessoas sem consentimento (LGPD)."
+    }
+  ],
+  "autoavaliacao": [
+    "Consigo estruturar um comando visual usando sujeito, contexto, estilo e restrições.",
+    "Consigo identificar estereótipos ou erros de aderência em uma imagem gerada por IA.",
+    "Sei refinar uma descrição v1 para uma versão v2 mais clara e contextualizada.",
+    "Respeito a privacidade (LGPD) e direitos de imagem ao escolher ou gerar recursos visuais."
+  ],
+  "glossario": [
+    {
+      "termo": "Aderência visual",
+      "definicao": "Grau de correspondência entre o que foi pedido na descrição textual e o que realmente aparece na imagem gerada."
+    },
+    {
+      "termo": "Comando (Prompt) visual",
+      "definicao": "Instrução em linguagem natural que descreve sujeito, contexto, estilo e restrições para orientar a geração de uma imagem."
+    },
+    {
+      "termo": "Estereótipo visual",
+      "definicao": "Representação simplificada e repetitiva de pessoas, profissões ou lugares gerada por padrões frequentes nos dados de treino."
+    },
+    {
+      "termo": "Refinamento iterativo (v1 → v2)",
+      "definicao": "Processo de avaliar falhas da primeira versão gerada e reescrever o comando com maior precisão para corrigir distorções."
+    }
+  ],
+  "referencias": [
+    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo da Disciplina — Introdução à Inteligência Artificial (v2.0). Ceará, 2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado (v1.0). Ceará, 2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 6,
+    "qtd_respostas": 6,
+    "alertas": []
+  }
+}

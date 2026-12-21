@@ -1,0 +1,660 @@
+{
+  "arquivo_origem": "01-guia-estudo-aula.docx",
+  "ordem": 1,
+  "slug": "aula-01",
+  "titulo": "Aula 01: Apresentação e Diagnóstico",
+  "modulo": 1,
+  "modulo_titulo": "Fundamentos e Letramento Inicial em IA",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Curso": "Técnico em Informática (Ensino Médio Integrado à EPT — 2ª Série/Ano)",
+    "Duração da Aula": "50 minutos (Carga total: 33h20min / 40 aulas)",
+    "Instituição": "EEEP Profª. Maria de Jesus Rodrigues Alves (SEDUC-CE)",
+    "Localização no Plano": "Módulo 1 • Semana 01 • Aula 01"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Abertura e Boas-Vindas: Por que Esta Primeira Aula Importa?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura e Boas-Vindas: Por que Esta Primeira Aula Importa?",
+      "texto": "Você provavelmente já interagiu com algum sistema de Inteligência Artificial (IA) hoje, mesmo antes de chegar à escola — ao abrir uma plataforma de vídeos, digitar uma mensagem no corretor do celular ou usar um filtro de foto. Apesar dessa presença constante no dia a dia, muitas pessoas ainda enxergam a IA como algo distante, cercado de mistérios ou restrito a robôs humanoides de filmes de ficção científica."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura e Boas-Vindas: Por que Esta Primeira Aula Importa?",
+      "texto": "Este guia de estudo foi preparado para acompanhar você na Aula 01 — Apresentação e Diagnóstico, que inaugura o componente curricular Introdução à Inteligência Artificial. Conforme estabelecem as Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos da EPT, um bom material didático apoia três momentos complementares da sua aprendizagem: antes da aula (para preparar o olhar e ativar o que você já sabe), durante a aula (como roteiro para a conversa em grupo e para o preenchimento da ficha diagnóstica) e após a aula (para revisar conceitos, tirar dúvidas e realizar a missão de consolidação)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura e Boas-Vindas: Por que Esta Primeira Aula Importa?",
+      "texto": "Ao concluir esta primeira aula, você compreenderá como a disciplina está organizada ao longo de 20 semanas, entenderá a diferença entre esta etapa introdutória e a disciplina futura de Inteligência Artificial Aplicada e terá participado de um mapeamento coletivo das ideias iniciais da sua turma sobre o que é e onde está a IA no cotidiano."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Abertura e Boas-Vindas: Por que Esta Primeira Aula Importa?",
+      "conteudo": "SITUAÇÃO-PROBLEMA DO MÓDULO 1 O que realmente é Inteligência Artificial nos aplicativos que usamos todos os dias e como diferenciá-la de uma automação comum?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Abertura e Boas-Vindas: Por que Esta Primeira Aula Importa?",
+      "texto": "Essa pergunta orientará todo o Módulo 1 — Fundamentos e Letramento Inicial em IA (Aulas 01 a 04). Na Aula 01, o ponto de partida não é decorar definições prontas, mas colocar na mesa o que você e seus colegas já observam, pensam e suspeitam sobre o tema."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Onde a Aula 01 Se Encaixa: A Jornada das 40 Aulas e a Fronteira com IA Aplicada"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Onde a Aula 01 Se Encaixa: A Jornada das 40 Aulas e a Fronteira com IA Aplicada",
+      "texto": "Antes de mergulhar nos conteúdos, é fundamental conhecer o mapa completo do caminho que você percorrerá neste semestre. O componente Introdução à Inteligência Artificial faz parte do Eixo Tecnológico Informação e Comunicação do curso Técnico em Informática e tem carga horária total efetiva de 33 horas e 20 minutos (equivalente a 2.000 minutos), distribuídos em 20 semanas letivas, com 2 aulas semanais de 50 minutos, totalizando 40 aulas."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Onde a Aula 01 Se Encaixa: A Jornada das 40 Aulas e a Fronteira com IA Aplicada",
+      "texto": "A disciplina foi planejada para evitar dois extremos comuns: ela não será um curso puramente teórico e desconectado da realidade, nem se limitará ao uso superficial e mecânico de ferramentas de IA generativa. Em vez disso, os conteúdos avançam em 4 módulos didáticos progressivos, respeitando pré-requisitos conceituais para que você compreenda os fundamentos antes de experimentar ferramentas e construir um Projeto Integrador Social voltado a um problema real da escola ou da comunidade."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Onde a Aula 01 Se Encaixa: A Jornada das 40 Aulas e a Fronteira com IA Aplicada",
+      "texto": "A Tabela 1 apresenta a visão panorâmica dos quatro módulos, destacando como cada etapa prepara a seguinte até culminar nas bancas finais da Semana 20."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "2. Onde a Aula 01 Se Encaixa: A Jornada das 40 Aulas e a Fronteira com IA Aplicada",
+      "legenda": "Tabela 1 — Organização macrocurricular dos 4 módulos de Introdução à Inteligência Artificial",
+      "cabecalho": [
+        "Módulo",
+        "Título do Módulo",
+        "Semanas e Aulas",
+        "Foco Principal de Aprendizagem"
+      ],
+      "linhas": [
+        [
+          "Módulo 1",
+          "Fundamentos e Letramento Inicial em IA",
+          "Semanas 1 a 2 (Aulas 01 a 04)",
+          "Mapear concepções prévias, separar IA de automação por regra fixa, identificar IA no cotidiano e refutar mitos."
+        ],
+        [
+          "Módulo 2",
+          "História e Funcionamento Intuitivo da IA",
+          "Semanas 3 a 6 (Aulas 05 a 12)",
+          "Situar marcos históricos desde 1950, distinguir IA Fraca de IA Forte e entender o Aprendizado de Máquina (AM) por dados."
+        ],
+        [
+          "Módulo 3",
+          "Ética, Sociedade, Privacidade e Mundo do Trabalho",
+          "Semanas 7 a 10 (Aulas 13 a 20)",
+          "Auditar viés algorítmico, aplicar princípios da LGPD, debater responsabilidade humana e planejar o Projeto de Vida."
+        ],
+        [
+          "Módulo 4",
+          "Experimentação Crítica e Projeto Integrador Social",
+          "Semanas 11 a 20 (Aulas 21 a 40)",
+          "Revisar textos e imagens, treinar e testar modelo simples de AM e desenvolver, testar e defender o Projeto Integrador Social."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Onde a Aula 01 Se Encaixa: A Jornada das 40 Aulas e a Fronteira com IA Aplicada",
+      "texto": "Fonte: Elaboração própria, com base no Currículo da Disciplina — Introdução à Inteligência Artificial (v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "2. Onde a Aula 01 Se Encaixa: A Jornada das 40 Aulas e a Fronteira com IA Aplicada",
+      "conteudo": "Descrição Textual Detalhada e Contextualizada da Tabela 1 A Tabela 1 organiza-se em quatro colunas simples (Módulo, Título do Módulo, Semanas e Aulas, e Foco Principal de Aprendizagem) e quatro linhas de dados, sem células mescladas, garantindo leitura linear por tecnologias assistivas. A leitura de cima para baixo revela a progressão pedagógica da disciplina: inicia-se com 4 aulas de nivelamento conceitual (Módulo 1), avança para 8 aulas sobre história e funcionamento intuitivo por dados (Módulo 2), aprofunda-se em 8 aulas sobre impactos éticos, LGPD e carreiras (Módulo 3) e culmina em 20 aulas práticas e de Projeto Integrador Social (Módulo 4)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Onde a Aula 01 Se Encaixa: A Jornada das 40 Aulas e a Fronteira com IA Aplicada",
+      "texto": "Como a trilha de Inteligência Artificial do curso Técnico em Informática possui duas etapas, um dos objetivos da Aula 01 é deixar clara a fronteira entre Introdução à Inteligência Artificial (Etapa 1) e Inteligência Artificial Aplicada (Etapa 2, para a qual esta disciplina é pré-requisito recomendado). Essa separação protege a sua aprendizagem: primeiro você constrói base científica, crítica e ética; depois, na etapa aplicada, avança para rotinas operacionais de Tecnologia da Informação (TI)."
+    },
+    {
+      "tipo": "box",
+      "variante": "conceito-chave",
+      "rotulo": "CONCEITO-CHAVE",
+      "secao": "2. Onde a Aula 01 Se Encaixa: A Jornada das 40 Aulas e a Fronteira com IA Aplicada",
+      "conteudo": "CONCEITO-CHAVE — Fronteira Curricular entre Introdução à IA e IA Aplicada Introdução à IA responde às perguntas \"o que é, como aprende e que impactos gera\" na escola, na cidadania e nas carreiras. Já atividades como suporte técnico, limpeza de planilhas, documentação de sistemas, análise de logs e segurança operacional ficam reservadas à disciplina Inteligência Artificial Aplicada, evitando repetição de conteúdos."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Onde a Aula 01 Se Encaixa: A Jornada das 40 Aulas e a Fronteira com IA Aplicada",
+      "texto": "Para visualizar essa jornada completa e a transição entre as duas etapas, examine atentamente o Infográfico 1, apresentado a seguir em formato de descrição textual detalhada e contextualizada."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "2. Onde a Aula 01 Se Encaixa: A Jornada das 40 Aulas e a Fronteira com IA Aplicada",
+      "titulo": "Infográfico 1 — Mapa da Jornada de 20 Semanas e Fronteira Curricular (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Infográfico 1 — Trilha de Formação em IA no Técnico em Informática: Da Aula 01 ao Projeto Integrador Social",
+        "Função Pedagógica: Localizar o estudante no percurso total de 40 aulas (33h20min), evidenciando a progressão lógica entre os quatro módulos e a fronteira com a disciplina subsequente (IA Aplicada).",
+        "Fonte: Elaboração própria, alinhada ao Currículo da Disciplina (v2.0) e ao Anexo K.10 das Diretrizes Institucionais EPT (v1.0).",
+        "Estrutura visual geral: O infográfico organiza-se em formato de trilha horizontal progressiva da esquerda para a direita, dividida em quatro grandes blocos coloridos com alto contraste (seguindo a paleta institucional em tons de azul-acinzentado, verde institucional, verde-água e laranja para marcos de transição), acompanhados de rótulos textuais explícitos para que nenhuma informação dependa apenas da cor.",
+        "Ponto de partida (extrema esquerda — Destaque \"Você está aqui\"): Um marcador em destaque aponta para a Semana 01 • Aula 01 (Apresentação e Diagnóstico), simbolizando a entrada na Etapa 1: Introdução à Inteligência Artificial, que exige apenas vivência cotidiana com aplicativos digitais, leitura crítica, interpretação de tabelas simples e uso básico de navegador.",
+        "Bloco 1 — Módulo 1 (Semanas 1 a 2 | 4 aulas): Representado por um bloco compacto intitulado Fundamentos e Letramento Inicial. Exibe ícones de lupa e cartões de classificação, indicando que aqui o estudante desconstrói mitos e separa automação de IA.",
+        "Bloco 2 — Módulo 2 (Semanas 3 a 6 | 8 aulas): Representado por uma linha do tempo que vai de 1950 aos sistemas atuais e por um fluxo simples Dados -> Padrão -> Modelo -> Avaliação, destacando a distinção entre IA Fraca (real) e IA Forte (hipotética) e os tipos de Aprendizado de Máquina (supervisionado e não supervisionado).",
+        "Bloco 3 — Módulo 3 (Semanas 7 a 10 | 8 aulas): Traz ícones de balança (ética e viés algorítmico), cadeado (privacidade e LGPD) e engrenagens humanas (mundo do trabalho e Projeto de Vida), reforçando que a tecnologia sempre envolve responsabilidade humana.",
+        "Bloco 4 — Módulo 4 (Semanas 11 a 20 | 20 aulas): O maior bloco da trilha, subdividido em duas fases: Experimentação Crítica (Semanas 11 a 14, com revisão de texto/imagem e treino/teste de 6 exemplos inéditos em classificador visual) e Projeto Integrador Social (Semanas 15 a 20, passando por Ideação, Canvas, Protótipo v1, Testes v2, Ensaio, Mostra e Bancas Finais com arguição individual de 1 minuto).",
+        "Linha de fronteira (extrema direita): Uma barra vertical tracejada separa a Etapa 1 (Introdução à IA — foco em o que é, como aprende e impactos) da Etapa 2 (Inteligência Artificial Aplicada — foco em suporte técnico, planilhas, documentação, logs e segurança operacional)."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Objetivos e Roteiro dos 50 Minutos da Aula 01"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Objetivos e Roteiro dos 50 Minutos da Aula 01",
+      "texto": "Para acompanhar a Aula 01 com aproveitamento, você não precisa saber programar nem dominar fórmulas matemáticas avançadas. O único conhecimento prévio exigido nesta aula inicial é a sua vivência cotidiana com aplicativos digitais (somada aos pré-requisitos gerais do componente: leitura crítica, interpretação de tabelas simples e uso básico de navegador)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Objetivos e Roteiro dos 50 Minutos da Aula 01",
+      "texto": "A aula está alinhada à competência H1-PPC (pensamento crítico e letramento digital inicial — código a ser validado pela Coordenação do Curso Técnico no PPC vigente) e busca alcançar três objetivos de aprendizagem claros e observáveis:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Objetivos e Roteiro dos 50 Minutos da Aula 01",
+      "texto": "1. Identificar concepções prévias sobre Inteligência Artificial (IA), trazendo para a sala de aula o que você já percebe no seu dia a dia."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Objetivos e Roteiro dos 50 Minutos da Aula 01",
+      "texto": "2. Reconhecer o propósito do componente curricular (Introdução à IA) e sua fronteira com a disciplina Inteligência Artificial Aplicada."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Objetivos e Roteiro dos 50 Minutos da Aula 01",
+      "texto": "3. Registrar expectativas e dúvidas iniciais de forma estruturada, criando um ponto de partida que será revisitado até a Aula 40 (Encerramento)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Objetivos e Roteiro dos 50 Minutos da Aula 01",
+      "texto": "Os 50 minutos da Aula 01 seguem um roteiro cronológico adaptado à dinâmica da turma — sem divisão mecânica de tempo —, reservando a maior parcela (23 minutos) para a conversa guiada e o preenchimento da ficha diagnóstica. A Tabela 2 detalha o que acontece em cada etapa."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "3. Objetivos e Roteiro dos 50 Minutos da Aula 01",
+      "legenda": "Tabela 2 — Roteiro cronológico da Aula 01 (Total: 50 minutos)",
+      "cabecalho": [
+        "Etapa e Duração",
+        "O que o Professor Faz",
+        "O que Você e os Colegas Fazem",
+        "Estratégia e Resultado Esperado"
+      ],
+      "linhas": [
+        [
+          "Etapa 1 (12 min)",
+          "Faz a acolhida da turma e apresenta os objetivos, os 4 módulos e o Projeto Integrador Social.",
+          "Ouvem a apresentação, acompanham a trilha da disciplina e tiram dúvidas iniciais.",
+          "Exposição dialogada; compreensão da ementa e da trilha de 20 semanas."
+        ],
+        [
+          "Etapa 2 (23 min)",
+          "Conduz uma conversa guiada perguntando onde os estudantes percebem a presença da IA no cotidiano.",
+          "Compartilham exemplos do dia a dia em grupo e preenchem a ficha diagnóstica.",
+          "Dinâmica diagnóstica; construção do quadro coletivo de percepções."
+        ],
+        [
+          "Etapa 3 (15 min)",
+          "Sistematiza as percepções da turma no quadro, sem julgar acertos ou erros nesta primeira aula.",
+          "Validam o mapa coletivo inicial criado a partir das contribuições dos grupos.",
+          "Sistematização; geração do registro diagnóstico coletivo da turma."
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Objetivos e Roteiro dos 50 Minutos da Aula 01",
+      "texto": "Fonte: Elaboração própria, com base no Planejamento Detalhado da Aula 01 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "3. Objetivos e Roteiro dos 50 Minutos da Aula 01",
+      "conteudo": "Descrição Textual Detalhada e Contextualizada da Tabela 2 Estruturada em quatro colunas (Etapa e Duração, Ação do Professor, Ação dos Estudantes e Estratégia/Resultado Esperado) e três linhas correspondentes às fases da aula, a Tabela 2 evidencia que quase metade do tempo (23 de 50 minutos) é dedicada à participação ativa da turma na dinâmica diagnóstica. Cada linha conecta diretamente a mediação docente ao produto construído pelos estudantes, culminando no Registro Diagnóstico Coletivo."
+    },
+    {
+      "tipo": "box",
+      "variante": "atencao",
+      "rotulo": "ATENÇÃO",
+      "secao": "3. Objetivos e Roteiro dos 50 Minutos da Aula 01",
+      "conteudo": "ATENÇÃO — Sem Medo de Errar no Diagnóstico Na Etapa 3 da Aula 01, o professor sistematiza as percepções da turma sem julgar acertos ou erros. O objetivo do diagnóstico é mapear o ponto de partida real da classe; as dúvidas e equívocos levantados agora serão retomados e esclarecidos com rigor a partir da Aula 02 (IA × Automação)."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Objetivos e Roteiro dos 50 Minutos da Aula 01",
+      "titulo": "Infográfico 2 — Fluxo dos 50 Minutos da Aula 01 (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Infográfico 2 — Anatomia da Aula 01: Acolhida, Diagnóstico Coletivo e Sistematização em 50 Minutos",
+        "Função Pedagógica: Permitir que o estudante visualize a distribuição proporcional do tempo da aula e entenda seu papel ativo em cada momento.",
+        "Fonte: Elaboração própria, com base no roteiro cronológico da Aula 01 (Currículo da Disciplina, v2.0).",
+        "Formato visual: Uma barra de tempo horizontal proporcional dividida em três segmentos contínuos que somam 50 minutos, com setas indicando a passagem de uma etapa à outra e rótulos de tempo e produto em cada bloco.",
+        "Segmento 1 — 12 minutos (24% da aula): Bloco introdutório em azul-acinzentado com o título Acolhida e Visão Geral. Mostra um ícone de mapa curricular conectando a Aula 01 aos 4 módulos e ao Projeto Integrador. Indica a ação principal do estudante: ouvir e perguntar.",
+        "Segmento 2 — 23 minutos (46% da aula — maior bloco): Bloco central em verde institucional com o título Dinâmica Diagnóstica em Grupos. Exibe um diagrama de três passos rápidos: Listar 4 usos cotidianos -> Explicar o que o sistema faz -> Registrar na ficha. Indica o protagonismo discente na troca de experiências sobre apps escolares e familiares.",
+        "Segmento 3 — 15 minutos (30% da aula): Bloco de fechamento em verde-água com o título Sistematização sem Julgamento. Representa as ideias dos grupos convergindo para um Quadro Coletivo Validado, que servirá de ponte para a Aula 02 e será revisitado na Aula 40 para medir o quanto a turma evoluiu."
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Separando Ficção de Realidade: O Que É IA no Seu Cotidiano"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Separando Ficção de Realidade: O Que É IA no Seu Cotidiano",
+      "texto": "Quando alguém fala em Inteligência Artificial, qual é a primeira imagem que vem à sua mente? Para muita gente, a resposta imediata envolve robôs humanoides que falam, sentem emoções e tomam decisões próprias como nos filmes de ficção científica. Essa associação é tão comum que aparece como o principal equívoco conceitual a evitar já na primeira aula do curso."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Separando Ficção de Realidade: O Que É IA no Seu Cotidiano",
+      "texto": "Na realidade, a IA que usamos hoje não tem corpo humanoide, não possui consciência nem sentimentos, e opera de forma muito mais silenciosa e integrada ao nosso cotidiano. Como resume a fundamentação conceitual da Aula 01, a IA está presente em recomendações, buscas e filtros cotidianos, mas compreendê-la de verdade exige separar a ficção do funcionamento real dos sistemas computacionais."
+    },
+    {
+      "tipo": "box",
+      "variante": "erros-frequentes",
+      "rotulo": "ERROS FREQUENTES",
+      "secao": "4. Separando Ficção de Realidade: O Que É IA no Seu Cotidiano",
+      "conteudo": "ERROS FREQUENTES — O Mito do Robô Humanoide Associar Inteligência Artificial apenas a robôs humanoides de filmes impede que você perceba os sistemas reais de IA que já influenciam o que você assiste, lê e pesquisa todos os dias no celular e no computador."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Separando Ficção de Realidade: O Que É IA no Seu Cotidiano",
+      "texto": "Para tornar essa diferença concreta, observe os três exemplos reais previstos no planejamento da Aula 01:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Separando Ficção de Realidade: O Que É IA no Seu Cotidiano",
+      "texto": "1. Sistemas de recomendação de vídeos: Quando uma plataforma sugere o próximo vídeo ou filme para você assistir, ela não faz isso ao acaso. O sistema analisa padrões no histórico de visualizações e interações para recomendar conteúdos com maior chance de interessar ao usuário."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Separando Ficção de Realidade: O Que É IA no Seu Cotidiano",
+      "texto": "2. Corretores ortográficos: Ao digitar uma mensagem ou um trabalho escolar, o corretor identifica padrões de escrita para sugerir correções ou prever palavras prováveis no contexto da frase."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Separando Ficção de Realidade: O Que É IA no Seu Cotidiano",
+      "texto": "3. Filtros de fotos: Ao aplicar um filtro que reconhece o contorno do rosto, ajusta o foco do fundo ou aplica um efeito específico em imagens, o aplicativo utiliza reconhecimento de padrões visuais."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Separando Ficção de Realidade: O Que É IA no Seu Cotidiano",
+      "texto": "Esses exemplos mostram uma diferença importante: enquanto a ficção imagina máquinas com inteligência humana geral (algo que, como você verá no Módulo 2, é chamado de IA Forte e permanece hipotético), a IA presente no mundo real e no mundo do trabalho atual é especializada em tarefas específicas — como recomendar, reconhecer padrões em imagens ou texto e apoiar buscas."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. Separando Ficção de Realidade: O Que É IA no Seu Cotidiano",
+      "titulo": "Ilustração 1 — Ficção Científica × Realidade Cotidiana da IA (Descrição Textual Detalhada e Contextualizada)",
+      "detalhes": [
+        "Ilustração 1 — Onde Mora a Inteligência Artificial? Do Imaginário dos Filmes aos Aplicativos Reais",
+        "Função Pedagógica: Desconstruir visualmente o equívoco de associar IA exclusivamente a robôs humanoides, ancorando o conceito em exemplos reais do cotidiano dos estudantes.",
+        "Fonte: Elaboração própria, fundamentada na Aula 01 (Currículo da Disciplina, v2.0).",
+        "Composição em cena dupla (lado a lado): A ilustração divide o quadro em duas metades verticais separadas por uma linha central clara com o rótulo \"Ficção × Realidade\".",
+        "Metade esquerda (Ficção — selo \"Mito / Cinema\"): Em um cenário futurista estilizado, aparece um robô humanoide metálico com olhos luminosos e expressão humana, cercado por balões de pensamento que sugerem emoções e vontade própria. Uma tarja informativa abaixo esclarece: \"Robôs conscientes e com sentimentos pertencem à ficção científica, não aos sistemas atuais.\"",
+        "Metade direita (Realidade — selo \"Cotidiano Real\"): Em um ambiente familiar e escolar realista, uma estudante do Ensino Médio segura um celular enquanto conversa com um colega que usa um notebook na mesa. Três balões conectados à tela dos dispositivos destacam aplicações reais da Aula 01: Balão 1 (ícone de vídeo — \"Recomendação de vídeos\"), Balão 2 (ícone de teclado — \"Corretor ortográfico\") e Balão 3 (ícone de câmera/retrato — \"Filtros de fotos\").",
+        "Acessibilidade (DUA): Todos os elementos possuem contornos nítidos, alto contraste e rótulos escritos diretamente nos quadros, garantindo compreensão plena mesmo em impressão em preto e branco ou por leitores de tela."
+      ]
+    },
+    {
+      "tipo": "box",
+      "variante": "dica-profissional",
+      "rotulo": "DICA PROFISSIONAL",
+      "secao": "4. Separando Ficção de Realidade: O Que É IA no Seu Cotidiano",
+      "conteudo": "DICA PROFISSIONAL — Olhar Técnico desde o Primeiro Dia Como futuro Técnico em Informática, acostume-se a olhar para um aplicativo e perguntar: \"O que esse sistema faz por baixo dos panos?\" Em vez de aceitar o resultado como \"mágica\", observe qual informação entra no sistema (suas buscas, cliques, texto digitado ou imagem da câmera) e qual resposta ele devolve."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Mão na Massa: A Dinâmica Diagnóstica e a Ficha de Registro"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: A Dinâmica Diagnóstica e a Ficha de Registro",
+      "texto": "Na Etapa 2 da Aula 01 (23 minutos), você e seu grupo participarão da Atividade de Aprendizagem Principal: mapear onde a IA aparece no dia a dia escolar e familiar. Essa tarefa não exige computador nem acesso à internet — basta usar a lousa ou papel pautado (caderno) e dialogar com clareza."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: A Dinâmica Diagnóstica e a Ficha de Registro",
+      "texto": "Para realizar a atividade com organização, siga exatamente os três passos do procedimento previsto no currículo:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: A Dinâmica Diagnóstica e a Ficha de Registro",
+      "texto": "1. Listar 4 usos cotidianos: Em grupo, conversem sobre aplicativos, sites ou recursos digitais que vocês usam na escola ou em casa com a família e escolham 4 exemplos em que vocês acreditam haver Inteligência Artificial."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: A Dinâmica Diagnóstica e a Ficha de Registro",
+      "texto": "2. Explicar o que acham que o sistema faz: Para cada um dos 4 exemplos, escrevam com suas próprias palavras o que o sistema está fazendo (por exemplo: sugerindo um vídeo, corrigindo uma palavra, reconhecendo um rosto na foto ou ordenando resultados de uma busca)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: A Dinâmica Diagnóstica e a Ficha de Registro",
+      "texto": "3. Registrar: Anotem as conclusões na ficha diagnóstica do grupo (ou no caderno) para compartilhar com a turma durante a sistematização no quadro coletivo."
+    },
+    {
+      "tipo": "box",
+      "variante": "conexao-interdisciplinar",
+      "rotulo": "CONEXÃO INTERDISCIPLINAR",
+      "secao": "5. Mão na Massa: A Dinâmica Diagnóstica e a Ficha de Registro",
+      "conteudo": "CONEXÃO INTERDISCIPLINAR — Língua Portuguesa Esta atividade articula diretamente o conteúdo técnico à Língua Portuguesa, pois exige expressão oral (ao defender os exemplos do grupo na conversa com a turma) e síntese escrita (ao registrar de forma clara, objetiva e sem rodeios o que cada sistema faz)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: A Dinâmica Diagnóstica e a Ficha de Registro",
+      "texto": "A Tabela 3 apresenta um modelo de Ficha Diagnóstica que você pode copiar no caderno ou usar como guia durante a aula. Ela foi estruturada de forma simples e acessível para facilitar a leitura e o preenchimento."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "5. Mão na Massa: A Dinâmica Diagnóstica e a Ficha de Registro",
+      "legenda": "Tabela 3 — Modelo de Ficha Diagnóstica da Aula 01 (Individual / Grupo)",
+      "cabecalho": [
+        "Item",
+        "Aplicativo ou Serviço Cotidiano",
+        "Onde É Usado (Escola / Família)",
+        "O Que Achamos Que o Sistema Faz",
+        "Dúvida ou Curiosidade Inicial"
+      ],
+      "linhas": [
+        [
+          "Exemplo 1",
+          "(Preencher com o grupo)",
+          "(Escola ou casa)",
+          "(Descrever ação observada)",
+          "(Registrar dúvida para a Aula 02)"
+        ],
+        [
+          "Exemplo 2",
+          "(Preencher com o grupo)",
+          "(Escola ou casa)",
+          "(Descrever ação observada)",
+          "(Registrar dúvida para a Aula 02)"
+        ],
+        [
+          "Exemplo 3",
+          "(Preencher com o grupo)",
+          "(Escola ou casa)",
+          "(Descrever ação observada)",
+          "(Registrar dúvida para a Aula 02)"
+        ],
+        [
+          "Exemplo 4",
+          "(Preencher com o grupo)",
+          "(Escola ou casa)",
+          "(Descrever ação observada)",
+          "(Registrar dúvida para a Aula 02)"
+        ]
+      ]
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: A Dinâmica Diagnóstica e a Ficha de Registro",
+      "texto": "Fonte: Elaboração própria, alinhada à Atividade de Aprendizagem e Avaliação da Aula 01 (Currículo da Disciplina, v2.0)."
+    },
+    {
+      "tipo": "box",
+      "variante": "descricao-dua",
+      "rotulo": "DESCRIÇÃO TEXTUAL DETALHADA (DUA)",
+      "secao": "5. Mão na Massa: A Dinâmica Diagnóstica e a Ficha de Registro",
+      "conteudo": "Descrição Textual Detalhada e Contextualizada da Tabela 3 A Tabela 3 é um instrumento de registro com cinco colunas (Item, Aplicativo ou Serviço Cotidiano, Onde É Usado, O Que Achamos Que o Sistema Faz, e Dúvida ou Curiosidade Inicial) e quatro linhas numeradas (Exemplos 1 a 4), refletindo exatamente os quatro usos solicitados no procedimento da atividade. As instruções entre parênteses orientam o preenchimento passo a passo em papel pautado ou formato digital acessível, servindo de base para o Registro Diagnóstico Coletivo que será retomado pelo professor tanto na Aula 02 quanto na retrospectiva da Aula 40 (Encerramento) para comparar os conhecimentos iniciais com os projetos finais da turma."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "Como Você Será Avaliado Nesta Aula e Alternativas de Acessibilidade (DUA)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: A Dinâmica Diagnóstica e a Ficha de Registro",
+      "texto": "Como a Aula 01 tem caráter diagnóstico, a avaliação busca mapear o que a turma já sabe para orientar as próximas aulas. O instrumento utilizado é a Ficha Diagnóstica (que compõe o Registro Diagnóstico Coletivo), e os critérios de desempenho esperados são:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: A Dinâmica Diagnóstica e a Ficha de Registro",
+      "texto": "Participação e clareza na descrição dos exemplos levantados pelo grupo."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: A Dinâmica Diagnóstica e a Ficha de Registro",
+      "texto": "Identificação de ao menos 3 aplicações cotidianas de forma compreensível, para acompanhamento posterior ao longo do semestre."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Mão na Massa: A Dinâmica Diagnóstica e a Ficha de Registro",
+      "texto": "Seguindo os princípios do Desenho Universal para a Aprendizagem (DUA) previstos nas Diretrizes Institucionais, caso você ou algum colega prefira ou necessite de outra forma de expressão, a atividade prevê alternativa offline e acessível: o registro pode ser feito oralmente (compartilhando diretamente na roda de conversa) ou por meio de desenho esquemático no caderno, sempre sem depender exclusivamente de cores para diferenciar informações."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Missão Pós-Aula e Preparação para a Aula 02"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Missão Pós-Aula e Preparação para a Aula 02",
+      "texto": "O aprendizado da Aula 01 continua depois que o sinal toca. O planejamento detalhado prevê uma Atividade de Consolidação curta e prática para ser feita em casa, ligando diretamente o diagnóstico de hoje ao tema da próxima aula."
+    },
+    {
+      "tipo": "box",
+      "variante": "missao-pos-aula",
+      "rotulo": "ATIVIDADE DE CONSOLIDAÇÃO",
+      "secao": "6. Missão Pós-Aula e Preparação para a Aula 02",
+      "conteudo": "MISSÃO PÓS-AULA (PARA A AULA 02) Observe 2 aplicativos que você usa no dia a dia em casa e anote no caderno se eles parecem \"aprender\" com o uso ou se fazem sempre a mesma coisa seguindo regras fixas."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Missão Pós-Aula e Preparação para a Aula 02",
+      "texto": "Por que essa observação é tão importante? Porque na Aula 02 (Semana 01 • Módulo 1) — IA × Automação, você usará exatamente esses exemplos cotidianos para aprender a distinguir uma automação por regra fixa (que apenas obedece a instruções programadas do tipo se X, então Y, como um semáforo temporizado ou um portão eletrônico) de um sistema baseado em Inteligência Artificial (que ajusta seu comportamento identificando padrões em dados). Trazer suas anotações prontas tornará a próxima aula muito mais produtiva!"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Autoavaliação e Síntese da Aula 01"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Autoavaliação e Síntese da Aula 01",
+      "texto": "Antes de passar para os exercícios de fixação, reserve dois minutos para verificar se os objetivos desta primeira aula foram alcançados. Conforme as Diretrizes Institucionais EPT (Seção 21.1), a autoavaliação serve para você identificar o que já consegue explicar e o que ainda precisa revisar."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Autoavaliação e Síntese da Aula 01",
+      "texto": "Ao final da Aula 01, verifique se você consegue responder \"sim\" a cada um dos pontos abaixo:"
+    },
+    {
+      "tipo": "box",
+      "variante": "sintese",
+      "rotulo": "SÍNTESE DA AULA",
+      "secao": "7. Autoavaliação e Síntese da Aula 01",
+      "conteudo": "SÍNTESE DA AULA 01 A Aula 01 marca a entrada na trilha de IA do curso Técnico em Informática ao longo de 20 semanas (40 aulas, 33h20min). Em vez de começar por fórmulas complexas ou pela ficção dos robôs humanoides, ela parte da sua própria vivência com aplicativos cotidianos — recomendações, buscas, corretores e filtros — para construir um diagnóstico coletivo sem julgamento e preparar a distinção fundamental entre automação e IA na Aula 02."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "10. Questões de Discussão e Síntese"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "As cinco questões a seguir não possuem gabarito fechado. Elas foram elaboradas para você refletir, debater com seus colegas e articular ideias entre o seu cotidiano, a tecnologia e o mundo do trabalho:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "1. Pense em três aplicativos que você mais usa durante a semana. De que maneira a recomendação de conteúdo ou a busca automática dentro desses aplicativos facilita a sua rotina — e em que momentos ela pode limitar o que você vê ou escolhe?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "2. Por que você acha que a mídia e o cinema costumam representar a Inteligência Artificial como um robô humanoide com sentimentos, quando na prática a maior parte da IA funciona de forma invisível dentro de telas e serviços digitais?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "3. Na sua opinião, por que um curso Técnico em Informática dedica um semestre inteiro a Introdução à Inteligência Artificial (com foco em fundamentos, ética, impactos sociais e projeto integrador) antes de passar para Inteligência Artificial Aplicada?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "4. Ao observar os títulos dos quatro módulos da disciplina, qual tema mais desperta sua curiosidade ou preocupação neste início de semestre (funcionamento do aprendizado por dados, viés algorítmico, privacidade/LGPD, futuro das profissões ou o Projeto Integrador Social)? Justifique sua escolha."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "10. Questões de Discussão e Síntese",
+      "texto": "5. Como a troca de exemplos na dinâmica diagnóstica em grupo ajuda a turma a perceber aplicações de IA que um estudante sozinho talvez não notasse?"
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Recordação) Qual é a carga horária total efetiva, o número de semanas e a quantidade total de aulas do componente Introdução à Inteligência Artificial?"
+    },
+    {
+      "numero": 2,
+      "texto": "(Recordação) Quais são os nomes dos quatro módulos que organizam o currículo da disciplina ao longo do semestre?"
+    },
+    {
+      "numero": 3,
+      "texto": "(Comparação) Qual é a principal diferença de foco entre a disciplina Introdução à Inteligência Artificial e a disciplina seguinte da trilha, Inteligência Artificial Aplicada?"
+    },
+    {
+      "numero": 4,
+      "texto": "(Compreensão) Por que o planejamento da Aula 01 afirma que a IA exige \"separar ficção de funcionamento real\"? Qual é o principal equívoco conceitual citado para esta aula?"
+    },
+    {
+      "numero": 5,
+      "texto": "(Aplicação a cenário) Cite três exemplos de recursos cotidianos mencionados na fundamentação da Aula 01 nos quais a IA já atua no dia a dia de estudantes e famílias."
+    },
+    {
+      "numero": 6,
+      "texto": "(Compreensão de roteiro) No roteiro cronológico de 50 minutos da Aula 01, qual etapa ocupa a maior parte do tempo (23 minutos) e qual é o papel dos estudantes nela?"
+    },
+    {
+      "numero": 7,
+      "texto": "(Análise) Por que o professor sistematiza as percepções da turma na Etapa 3 da Aula 01 sem julgar acertos ou erros?"
+    },
+    {
+      "numero": 8,
+      "texto": "(Aplicação a cenário / DUA) Durante a atividade em grupo da Aula 01, um estudante tem dificuldade para escrever textos longos em uma folha pautada. Que alternativas acessíveis (DUA) o planejamento da aula prevê para garantir sua participação?"
+    },
+    {
+      "numero": 9,
+      "texto": "(Integração interdisciplinar) Como a Aula 01 realiza uma integração concreta com o componente de Língua Portuguesa?"
+    },
+    {
+      "numero": 10,
+      "texto": "(Aplicação pós-aula) Qual é a tarefa de consolidação proposta ao final da Aula 01 e como ela se conecta à Aula 02?"
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "Carga horária e estrutura: O componente possui 33 horas e 20 minutos (2.000 minutos) de carga horária efetiva, distribuídos em 20 semanas letivas, com 2 aulas semanais de 50 minutos, totalizando 40 aulas."
+    },
+    {
+      "numero": 2,
+      "texto": "Os quatro módulos: Módulo 1 — Fundamentos e Letramento Inicial em IA (Aulas 01 a 04); Módulo 2 — História e Funcionamento Intuitivo da IA (Aulas 05 a 12); Módulo 3 — Ética, Sociedade, Privacidade e Mundo do Trabalho (Aulas 13 a 20); e Módulo 4 — Experimentação Crítica e Projeto Integrador Social (Aulas 21 a 40)."
+    },
+    {
+      "numero": 3,
+      "texto": "Fronteira curricular: Introdução à Inteligência Artificial responde \"o que é, como aprende e que impactos gera\" na escola, na cidadania e nas carreiras. Já Inteligência Artificial Aplicada concentra rotinas operacionais de TI, como suporte técnico, limpeza de planilhas, documentação de sistemas, logs e segurança operacional."
+    },
+    {
+      "numero": 4,
+      "texto": "Ficção × Realidade: Porque a IA está presente em sistemas comuns do cotidiano (como recomendações, buscas e filtros), mas muitas pessoas ainda a confundem com a ficção científica. O principal equívoco conceitual a evitar na Aula 01 é associar a IA apenas a robôs humanoides de filmes."
+    },
+    {
+      "numero": 5,
+      "texto": "Três exemplos cotidianos: Sistemas de recomendação de vídeos, corretores ortográficos e filtros de fotos (além de ferramentas de busca)."
+    },
+    {
+      "numero": 6,
+      "texto": "Etapa de maior duração: É a Etapa 2 (23 minutos) — Dinâmica diagnóstica. Nela, os estudantes compartilham exemplos do cotidiano em conversa guiada e preenchem a ficha diagnóstica em grupos, construindo o quadro coletivo."
+    },
+    {
+      "numero": 7,
+      "texto": "Sistematização sem julgamento: Porque o objetivo da Aula 01 é realizar um diagnóstico — mapear as concepções prévias, expectativas e dúvidas reais da turma. Julgar acertos ou erros logo na acolhida inibiria a participação; as dúvidas levantadas serão retomadas com rigor a partir da Aula 02."
+    },
+    {
+      "numero": 8,
+      "texto": "Alternativas acessíveis (DUA): O planejamento prevê o registro oral ou o desenho esquemático no caderno, garantindo múltiplas formas de expressão sem depender de computador, internet ou apenas de escrita extensa."
+    },
+    {
+      "numero": 9,
+      "texto": "Integração com Língua Portuguesa: A integração ocorre de forma prática por meio da expressão oral (na conversa guiada e socialização em grupo) e da síntese escrita das percepções prévias na ficha diagnóstica."
+    },
+    {
+      "numero": 10,
+      "texto": "Missão pós-aula e ponte para a Aula 02: A tarefa consiste em observar 2 aplicativos usados em casa e anotar se parecem \"aprender\" com o uso. Essa observação prepara diretamente a Aula 02 (IA × Automação), na qual a turma diferenciará sistemas com regras fixas de sistemas adaptativos baseados em dados."
+    }
+  ],
+  "autoavaliacao": [
+    "Consigo explicar o propósito geral da disciplina Introdução à Inteligência Artificial (o que é, como aprende e que impactos gera) e diferenciá-la de Inteligência Artificial Aplicada?",
+    "Consigo citar pelo menos 3 exemplos reais do cotidiano em que a IA aparece (como recomendações de vídeos, buscas, corretores ortográficos ou filtros de fotos)?",
+    "Entendo por que associar IA apenas a robôs humanoides de filmes é um equívoco conceitual?",
+    "Participei do registro diagnóstico do grupo e anotei minhas dúvidas iniciais e a missão de observar 2 aplicativos para a Aula 02?"
+  ],
+  "glossario": [
+    {
+      "termo": "Aprendizado de Máquina (AM)",
+      "definicao": "Subárea da Inteligência Artificial em que sistemas aprendem padrões a partir de exemplos e dados, ajustando-se por erro e acerto (tema aprofundado no Módulo 2 e experimentado no Módulo 4)."
+    },
+    {
+      "termo": "Automação por regra fixa",
+      "definicao": "Execução determinística de instruções pré-programadas (se-então), sem aprendizado com novos dados (conceito que será contrastado com IA na Aula 02)."
+    },
+    {
+      "termo": "Avaliação diagnóstica",
+      "definicao": "Levantamento inicial de conhecimentos prévios, percepções e dúvidas dos estudantes para orientar o planejamento e as intervenções pedagógicas das aulas seguintes."
+    },
+    {
+      "termo": "Desenho Universal para a Aprendizagem (DUA)",
+      "definicao": "Abordagem pedagógica que prevê múltiplas formas de representação, participação e expressão da aprendizagem, garantindo acessibilidade a todos os estudantes (inclusive com alternativas offline e não dependentes apenas de cor)."
+    },
+    {
+      "termo": "Inteligência Artificial Aplicada",
+      "definicao": "Disciplina subsequente na trilha do curso Técnico em Informática (Etapa 2), voltada a rotinas operacionais de TI como suporte técnico, limpeza de planilhas, documentação de sistemas, logs e segurança operacional."
+    },
+    {
+      "termo": "Introdução à Inteligência Artificial",
+      "definicao": "Componente curricular inicial da trilha de IA (Etapa 1), focado em responder o que é a IA, como ela aprende e quais impactos éticos e sociais gera na escola, na cidadania e nas carreiras."
+    },
+    {
+      "termo": "Projeto Integrador Social",
+      "definicao": "Trabalho desenvolvido em etapas nas Semanas 15 a 20 (Módulo 4) que mobiliza conceitos de IA, dados, ética, privacidade e revisão humana para propor solução a um problema concreto da escola ou da comunidade."
+    }
+  ],
+  "referencias": [
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Ensino Médio Integrado: Introdução à Inteligência Artificial. Versão 2.0. Coordenação do Curso Técnico, 09/12/2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Coordenação do Curso Técnico, 02/01/2027.",
+    "PROMPT INSTITUCIONAL — ELABORAÇÃO DO CURRÍCULO DA DISCIPLINA (Introdução à Inteligência Artificial). Documento orientador institucional."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 10,
+    "qtd_respostas": 10,
+    "alertas": []
+  }
+}

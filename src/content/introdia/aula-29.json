@@ -1,0 +1,634 @@
+{
+  "arquivo_origem": "29-guia-estudo-aula.docx",
+  "ordem": 29,
+  "slug": "aula-29",
+  "titulo": "Aula 29: Ideação Social",
+  "modulo": 4,
+  "modulo_titulo": "Experimentação Crítica e Projeto Integrador Social",
+  "autoria": {
+    "autor": "Prof. Raimundo Nonato de Sousa",
+    "formacao": [
+      "Especialista em Docência para a Educação Profissional e Tecnológica",
+      "Especialista em Tecnologias Educacionais para a Educação Básica",
+      "Bacharel em Sistemas de Informação"
+    ],
+    "aviso_legal": "Material didático de autoria independente destinado ao Ensino Técnico Profissionalizante."
+  },
+  "ficha_tecnica": {
+    "Instituição / Curso": "EEEP Profª. Maria de Jesus Rodrigues Alves • Técnico em Informática (Ensino Médio Integrado)",
+    "Componente Curricular": "Introdução à Inteligência Artificial (33h20min • 40 aulas de 50 min • 20 semanas)",
+    "Módulo e Posição": "Módulo 4 — Experimentação Crítica e Projeto Integrador Social (Início da etapa do Projeto Integrador: Aulas 29 a 39)",
+    "Tema Central": "Escolha de problema escolar ou comunitário concreto para o Projeto Integrador Social",
+    "Pré-requisitos": "Módulos 1 a 3 e experimentação prática das Aulas 21 a 28 (especialmente o Mapa de Adequação da Aula 28)",
+    "Produto Esperado na Aula": "Lista priorizada de ideias (3 problemas levantados + 1 ideia priorizada com justificativa ética e papéis da equipe)"
+  },
+  "blocos": [
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "1. Da Experimentação ao Impacto Real: Por Que Começar pelo Problema?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Da Experimentação ao Impacto Real: Por Que Começar pelo Problema?",
+      "texto": "Nas Aulas 21 a 28, você explorou ferramentas gratuitas de Inteligência Artificial (IA), revisou textos e imagens de forma crítica e treinou modelos simples de Aprendizado de Máquina (AM) com dados variados. A partir da Aula 29, o percurso muda de escala: em vez de testar exemplos isolados, sua equipe iniciará o Projeto Integrador Social (Semanas 15 a 20), conectando fundamentos de IA, ética e privacidade a uma demanda concreta da escola ou da comunidade."
+    },
+    {
+      "tipo": "box",
+      "variante": "situacao-problema",
+      "rotulo": "SITUAÇÃO-PROBLEMA",
+      "secao": "1. Da Experimentação ao Impacto Real: Por Que Começar pelo Problema?",
+      "conteudo": "SITUAÇÃO-PROBLEMA ORIENTADORA Ao olhar para o cotidiano da sua escola ou do seu bairro, você percebe situações que dificultam a vida das pessoas — como boatos digitais circulando entre colegas, dúvidas frequentes sobre reciclagem ou barreiras de acesso à informação. O desafio da Aula 29 é responder: qual problema real da nossa escola ou comunidade é relevante, ético e viável para enfrentar com apoio proporcional de IA nas próximas semanas, sem inventar soluções desconectadas da realidade nem coletar dados pessoais sensíveis?"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "1.1 Objetivos de Aprendizagem da Aula 29"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Da Experimentação ao Impacto Real: Por Que Começar pelo Problema?",
+      "texto": "Ao concluir os 50 minutos desta aula e realizar a consolidação, você deverá ser capaz de:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Da Experimentação ao Impacto Real: Por Que Começar pelo Problema?",
+      "texto": "Levantar problemas escolares ou comunitários concretos e relevantes, ligados à realidade vivida pela turma."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Da Experimentação ao Impacto Real: Por Que Começar pelo Problema?",
+      "texto": "Identificar as pessoas afetadas por cada problema, os dados disponíveis e os critérios éticos e de privacidade envolvidos."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Da Experimentação ao Impacto Real: Por Que Começar pelo Problema?",
+      "texto": "Priorizar 1 ideia viável para o Projeto Integrador Social, compatível com o tempo e os recursos das aulas restantes."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "1.2 Conhecimentos Prévios que Você Vai Mobilizar"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Da Experimentação ao Impacto Real: Por Que Começar pelo Problema?",
+      "texto": "Para evitar ideias genéricas ou irrealizáveis, esta aula retoma diretamente quatro aprendizados anteriores:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Da Experimentação ao Impacto Real: Por Que Começar pelo Problema?",
+      "texto": "Fundamentos (Módulos 1 e 2): Diferença entre automação por regras fixas e IA (Aula 2) e limites da IA Fraca (Aula 7)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Da Experimentação ao Impacto Real: Por Que Começar pelo Problema?",
+      "texto": "Ética e Cidadania (Módulo 3): Princípios de transparência, justiça e supervisão humana (Aula 13), prevenção ao viés algorítmico (Aula 14) e proteção de dados pela Lei Geral de Proteção de Dados Pessoais — LGPD (Aula 15)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Da Experimentação ao Impacto Real: Por Que Começar pelo Problema?",
+      "texto": "Oficinas Críticas (Módulo 4): Revisão crítica de texto e imagem (Aulas 22–23) e comparação entre produção manual e assistida (Aula 24)."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "1. Da Experimentação ao Impacto Real: Por Que Começar pelo Problema?",
+      "texto": "Mapa de Adequação (Aula 28): Capacidade de avaliar quando o AM simples faz sentido diante dos dados reais disponíveis (Aula 28)."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "2. Roteiro Cronológico da Aula (50 Minutos)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "2. Roteiro Cronológico da Aula (50 Minutos)",
+      "texto": "O tempo da Aula 29 foi distribuído para garantir que a equipe conheça primeiro os critérios de avaliação do projeto, tenha fôlego para investigar problemas locais e termine a aula com o escopo validado antes do planejamento em Canvas na Aula 30."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "2. Roteiro Cronológico da Aula (50 Minutos)",
+      "legenda": "Quadro de Dados",
+      "cabecalho": [
+        "Etapa e Tempo",
+        "O Que Faz o Professor",
+        "O Que Fazem os Estudantes",
+        "Estratégia / Recurso",
+        "Resultado Esperado"
+      ],
+      "linhas": [
+        [
+          "Etapa 1 12 min",
+          "Apresenta os objetivos e os 5 critérios da rubrica do Projeto Integrador Social (Quadro 13 do currículo).",
+          "Formam as equipes, tiram dúvidas sobre o que será avaliado e conferem os critérios.",
+          "Orientação (Rubrica do projeto)",
+          "Equipes organizadas e cientes das exigências éticas e técnicas."
+        ],
+        [
+          "Etapa 2 24 min",
+          "Orienta o levantamento de 3 problemas locais e a aplicação do filtro de viabilidade e ética.",
+          "Listam 3 problemas da escola/bairro, identificam pessoas afetadas e verificam dados e limites éticos.",
+          "Ideação colaborativa (Roteiro de ideação impresso)",
+          "3 problemas mapeados com análise de afetados, dados e riscos."
+        ],
+        [
+          "Etapa 3 14 min",
+          "Valida o escopo de cada equipe, ajudando a delimitar propostas amplas demais.",
+          "Registram a 1 ideia priorizada com justificativa ética e papéis iniciais da equipe.",
+          "Validação (Lista priorizada de ideias)",
+          "Lista priorizada de ideias validada e pronta para o Canvas (Aula 30)."
+        ]
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "3. Fundamentação Conceitual: Como Nasce um Projeto Social com IA?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Fundamentação Conceitual: Como Nasce um Projeto Social com IA?",
+      "texto": "Um erro comum em projetos escolares de tecnologia é escolher primeiro uma ferramenta famosa e só depois procurar um problema para encaixar nela. Na ideação social, o caminho é o inverso: o ponto de partida é a necessidade real das pessoas na escola ou no bairro, e a IA só entra se trouxer ganho real com segurança e supervisão humana."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Fundamentação Conceitual: Como Nasce um Projeto Social com IA?",
+      "titulo": "MAPA CONCEITUAL INICIAL — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA",
+      "detalhes": [
+        "Título visual: Fluxo da Ideação Social para o Projeto Integrador (Aula 29).",
+        "Estrutura espacial: Diagrama horizontal em cinco blocos conectados por setas direcionais da esquerda para a direita, acompanhados por rótulos numéricos [1] a [5] para leitura acessível sem dependência de cor.",
+        "Bloco [1] Realidade Escolar ou Comunitária: Caixa inicial com exemplos de eixos locais (Acessibilidade, Combate à Desinformação, Organização Escolar e Sustentabilidade). Conecta-se pela seta 'observação situada' ao Bloco [2].",
+        "Bloco [2] Pessoas Afetadas e Dor Concreta: Identifica quem enfrenta o problema no dia a dia (estudantes, famílias, professores, moradores) e qual barreira precisa ser reduzida. Seta 'verificação de critérios' leva ao Bloco [3].",
+        "Bloco [3] Filtro de Viabilidade e Ética (LGPD): Triagem em três perguntas-chave: (a) Tem vínculo local? (b) Cabe nas aulas restantes (Aulas 29–39)? (c) Evita coleta de dados pessoais sensíveis? Se falhar em qualquer item, uma seta de retorno indica 'Redefinir ou descartar ideia'.",
+        "Bloco [4] Papel Proporcional da IA: Decisão técnica baseada na Aula 28: onde a IA ajuda (revisão de guia, classificação visual simples com dados públicos/fictícios) e onde o controle humano é obrigatório.",
+        "Bloco [5] Ideia Priorizada (Saída da Aula 29): Bloco final destacado com borda dupla, representando a Lista Priorizada de Ideias que alimentará o Canvas Enxuto na Aula 30."
+      ]
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Fundamentação Conceitual: Como Nasce um Projeto Social com IA?",
+      "titulo": "Figura 1 — Mapa conceitual da Ideação Social em descrição textual contextualizada. Fonte: Elaboração própria.",
+      "detalhes": []
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "3.1 Os Quatro Eixos do Projeto Integrador Social"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Fundamentação Conceitual: Como Nasce um Projeto Social com IA?",
+      "texto": "O currículo da disciplina indica quatro frentes prioritárias onde problemas escolares ou comunitários podem ser enfrentados com fundamentos de IA, revisão humana e rigor ético:"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Fundamentação Conceitual: Como Nasce um Projeto Social com IA?",
+      "texto": "Acessibilidade: Barreiras de leitura, sinalização, compreensão de avisos escolares ou apoio à navegação de colegas com diferentes necessidades."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Fundamentação Conceitual: Como Nasce um Projeto Social com IA?",
+      "texto": "Combate à desinformação: Circulação de boatos digitais, golpes em mensagens ou notícias sem fonte verificável no ambiente escolar e familiar."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Fundamentação Conceitual: Como Nasce um Projeto Social com IA?",
+      "texto": "Organização escolar: Dificuldade de localizar regras, cronogramas, orientações de estudos ou informações úteis da escola."
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Fundamentação Conceitual: Como Nasce um Projeto Social com IA?",
+      "texto": "Sustentabilidade: Separação incorreta de resíduos recicláveis, desperdício de materiais ou uso consciente de recursos na escola e no bairro."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Fundamentação Conceitual: Como Nasce um Projeto Social com IA?",
+      "titulo": "INFOGRÁFICO 1 (DESCRIÇÃO TEXTUAL DETALHADA) — JORNADA DO PROJETO INTEGRADOR SOCIAL (SEMANAS 15 A 20)",
+      "detalhes": [
+        "Propósito pedagógico: Situar a Aula 29 dentro da sequência completa de 11 aulas do Projeto Integrador, mostrando como cada entrega prepara a próxima até as bancas finais.",
+        "Linha de tempo em 7 marcos sequenciais:",
+        "Marco 1 — Aula 29 (Semana 15): Ideação Social. Levantamento de 3 problemas locais, filtro ético e entrega da Lista Priorizada de Ideias.",
+        "Marco 2 — Aula 30 (Semana 15): Planejamento (Canvas). Definição de escopo, papel proporcional da IA, ferramenta gratuita e divisão de responsabilidades individuais.",
+        "Marco 3 — Aula 31 (Semana 16): Desenvolvimento Inicial. Construção do Protótipo v1 (guia educativo revisado, cartilha ou classificador visual simples).",
+        "Marco 4 — Aula 32 (Semana 16): Testes e Ajustes. Aplicação de roteiro de testes com exemplos variados ou leitores reais, gerando Protótipo v2 e log de ajustes.",
+        "Marco 5 — Aulas 33 e 34 (Semana 17): Roteiro e Finalização. Organização das falas de 1 minuto por integrante, conferência de fontes verificáveis e checagem de ausência de dados sensíveis.",
+        "Marco 6 — Aulas 35 e 36 (Semana 18): Ensaio e Apresentação Parcial. Ensaio cronometrado com teste de plano offline e apresentação prévia para receber crítica formativa entre pares.",
+        "Marco 7 — Aulas 37, 38 e 39 (Semanas 19 e 20): Mostra e Bancas Finais. Organização das estações acessíveis (Aula 37) e defesa em banca com rubrica analítica e arguição individual de 1 minuto (Aulas 38–39).",
+        "Destaque transversal (rodapé do infográfico): Todo integrante assina registro individual de contribuição descrevendo sua entrega e uma decisão em que revisou ou corrigiu uma saída de IA."
+      ]
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Fundamentação Conceitual: Como Nasce um Projeto Social com IA?",
+      "titulo": "Figura 2 — Infográfico em descrição textual da jornada do Projeto Integrador Social (Aulas 29 a 39). Fonte: Elaboração própria com base no Quadro 8 do Currículo.",
+      "detalhes": []
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "3.2 O Filtro de Três Barreiras: Vínculo Local, Viabilidade e Ética"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "3. Fundamentação Conceitual: Como Nasce um Projeto Social com IA?",
+      "texto": "Nem toda boa intenção vira um bom projeto para 10 aulas práticas. Antes de escolher a ideia principal da equipe, cada problema levantado deve passar por três barreiras de validação."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Fundamentação Conceitual: Como Nasce um Projeto Social com IA?",
+      "titulo": "INFOGRÁFICO 2 (DESCRIÇÃO TEXTUAL DETALHADA) — FILTRO DE IDEAÇÃO ÉTICA E VIÁVEL EM 3 BARREIRAS",
+      "detalhes": [
+        "Estrutura visual: Três funis verticais alinhados em sequência, cada um identificado por número, ícone geométrico e texto explicativo (acessível em impressão preto e branco).",
+        "Barreira 1 [Vínculo Local — Ícone: Pino de Mapa]: Pergunta: 'O problema acontece de fato na nossa escola ou no nosso bairro, com pessoas afetadas identificáveis?' Se a resposta for 'Não, é um problema nacional ou abstrato', a ideia é barrada para recorte local.",
+        "Barreira 2 [Viabilidade e Papel da IA — Ícone: Relógio e Engrenagem]: Pergunta: 'Conseguimos construir e testar um protótipo funcional ou guia revisado até a Aula 32 usando ferramentas gratuitas ou formato offline?' Se exigir infraestrutura paga ou meses de programação, a ideia é ajustada.",
+        "Barreira 3 [Ética e Privacidade / LGPD — Ícone: Escudo com Cadeado]: Pergunta: 'A solução dispensa coleta de dados pessoais ou sensíveis de estudantes e moradores, usando apenas dados públicos, fictícios ou anonimizados?' Se depender de fotos de rostos sem consentimento, notas escolares privadas ou dados de saúde reais, a ideia é reprovada na hora.",
+        "Resultado aprovado [Selo: Ideia Pronta para o Canvas]: Apenas ideias que superam as 3 barreiras avançam para a Lista Priorizada de Ideias."
+      ]
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "3. Fundamentação Conceitual: Como Nasce um Projeto Social com IA?",
+      "titulo": "Figura 3 — Infográfico do Filtro de Ideação em 3 Barreiras em descrição textual. Fonte: Elaboração própria.",
+      "detalhes": [
+        "ERROS FREQUENTES NA IDEAÇÃO SOCIAL (E COMO EVITÁ-LOS)",
+        "1. Escopo amplo demais: Propor 'acabar com as fake news na internet' é impossível em 10 aulas. Delimite para 'criar um guia ilustrado de checagem de notícias voltado aos estudantes do 1º ano da nossa escola'.",
+        "2. Coleta invasiva de dados: Propor 'um sistema que fotografa alunos na entrada para controlar atrasos' viola a privacidade e expõe dados biométricos de menores. Substitua por dados públicos, fictícios ou anonimizados.",
+        "3. IA sem necessidade real: Colocar IA onde um cartaz claro ou uma tabela simples resolveria melhor. Lembre-se da Aula 28: se não há padrão complexo ou dados adequados, não force o uso de IA."
+      ]
+    },
+    {
+      "tipo": "box",
+      "variante": "conexao-interdisciplinar",
+      "rotulo": "CONEXÃO INTERDISCIPLINAR",
+      "secao": "3. Fundamentação Conceitual: Como Nasce um Projeto Social com IA?",
+      "conteudo": "CONEXÃO INTERDISCIPLINAR — SOCIOLOGIA E PROJETO DE VIDA Leitura crítica da realidade escolar e comunitária: Na Sociologia, aprendemos que problemas cotidianos não surgem do nada: eles afetam grupos específicos de forma desigual (por exemplo, quem tem menos acesso à internet ou precisa de acessibilidade). Em Projeto de Vida, exercitamos a responsabilidade cidadã de transformar diagnóstico em ação concreta e ética. Na Aula 29, você une essas duas áreas ao perguntar 'quem é mais afetado por este problema e como nossa solução técnica evita excluir alguém?'"
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "4. Exemplos Comentados: Do Problema Vago à Ideia Viável"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "4. Exemplos Comentados: Do Problema Vago à Ideia Viável",
+      "texto": "Observar propostas reais e descartadas ajuda a calibrar o tamanho e o cuidado ético do seu projeto. A ilustração comparativa a seguir mostra como uma mesma preocupação social pode gerar uma ideia inviável ou uma ideia excelente."
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. Exemplos Comentados: Do Problema Vago à Ideia Viável",
+      "titulo": "ILUSTRAÇÃO COMPARATIVA (DESCRIÇÃO TEXTUAL DETALHADA) — PROPOSTA REJEITADA × PROPOSTA APROVADA",
+      "detalhes": [
+        "Cena e composição: Quadro dividido em duas colunas lado a lado, com cabeçalhos distintos por texto e símbolo ('[X] Recusada no Filtro' à esquerda e '[OK] Aprovada no Filtro' à direita).",
+        "Lado Esquerdo — [X] Proposta Recusada ('App de diagnóstico médico para o posto do bairro'): Mostra uma equipe tentando coletar sintomas e dados de saúde reais de moradores para treinar um modelo. Três alertas aparecem destacados: (1) Risco clínico grave se o modelo errar; (2) Coleta de dados pessoais sensíveis de saúde (proibido pela LGPD e pelo currículo); (3) Escopo incompatível com 10 aulas.",
+        "Lado Direito — [OK] Proposta Aprovada ('Guia interativo/impresso de checagem de desinformação sobre saúde para a escola'): Mostra a mesma preocupação com saúde comunitária transformada em produto educativo: a equipe usa rascunhos revisados criticamente por humanos (Aula 22), checa fontes oficiais de saúde pública e cria um guia acessível (digital e impresso) ensinando estudantes a identificar boatos. Zero coleta de dados pessoais e 100% de validação humana."
+      ]
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "4. Exemplos Comentados: Do Problema Vago à Ideia Viável",
+      "titulo": "Figura 4 — Ilustração comparativa entre proposta inviável/invasiva e proposta situada e ética. Fonte: Elaboração própria.",
+      "detalhes": []
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "4.1 Três Exemplos Comentados Alinhados ao Currículo"
+    },
+    {
+      "tipo": "tabela",
+      "secao": "4. Exemplos Comentados: Do Problema Vago à Ideia Viável",
+      "legenda": "Quadro de Dados",
+      "cabecalho": [
+        "Ideia de Projeto Social",
+        "Problema Local e Afetados",
+        "Papel Proporcional da IA",
+        "Cuidado Ético e Alternativa Offline"
+      ],
+      "linhas": [
+        [
+          "1. Guia de checagem de desinformação para estudantes",
+          "Colegas compartilham boatos sobre bolsas, editais ou saúde nos grupos da escola.",
+          "Apoio de IA de texto para rascunho de roteiros e exemplos, sempre com revisão crítica e checagem humana de fontes.",
+          "Não expõe prints com nomes/rostos de colegas; funciona em cartilha impressa e digital."
+        ],
+        [
+          "2. Protótipo de triagem de resíduos recicláveis",
+          "Lixeiras da escola recebem plástico, papel e orgânicos misturados por dúvida na hora do descarte.",
+          "Classificador visual simples (ex.: Teachable Machine) treinado com fotos variadas de embalagens limpas.",
+          "Usa apenas fotos de objetos (sem pessoas); possui versão offline com cartões de classificação."
+        ],
+        [
+          "3. Orientador acessível sobre espaços e serviços escolares",
+          "Estudantes novatos têm dificuldade para encontrar biblioteca, coordenação, horários e regras.",
+          "Estruturação de perguntas frequentes com apoio de texto revisado e descrições visuais acessíveis.",
+          "Sem coleta de dados de usuários; fonte ampliada, alto contraste e guia impresso na portaria."
+        ]
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "5. Como Seu Projeto Será Avaliado: Conheça a Rubrica Oficial"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "5. Como Seu Projeto Será Avaliado: Conheça a Rubrica Oficial",
+      "texto": "Na Etapa 1 da aula, você conhece os cinco critérios da Rubrica Analítica do Projeto Integrador (Quadro 13 do Currículo). Conhecer essa régua desde a Aula 29 evita surpresas nas bancas finais das Aulas 38 e 39."
+    },
+    {
+      "tipo": "tabela",
+      "secao": "5. Como Seu Projeto Será Avaliado: Conheça a Rubrica Oficial",
+      "legenda": "Quadro de Dados",
+      "cabecalho": [
+        "Critério",
+        "Insuficiente",
+        "Parcialmente Atendido",
+        "Atendido",
+        "Supera o Esperado"
+      ],
+      "linhas": [
+        [
+          "Problema e escopo",
+          "Vago ou sem ligação escolar/local",
+          "Descrito, mas amplo demais",
+          "Claro, situado e viável no componente",
+          "Delimita afetados, dados e critério de sucesso"
+        ],
+        [
+          "Uso pertinente da IA",
+          "IA usada sem necessidade",
+          "Função pouco explicada",
+          "Papel da IA claro e proporcional",
+          "Compara ganho e limite frente ao modo manual"
+        ],
+        [
+          "Validação e testes",
+          "Sem teste documentado",
+          "Testa só exemplos fáceis",
+          "Registra acertos, erros e ajustes",
+          "Explica causa provável de cada erro"
+        ],
+        [
+          "Ética e privacidade",
+          "Ignora riscos",
+          "Cita ética de modo genérico",
+          "Evita dados sensíveis e aponta limites",
+          "Define medida concreta de mitigação"
+        ],
+        [
+          "Comunicação e autoria",
+          "Leitura mecânica sem domínio",
+          "Parte do grupo não explica",
+          "Fala clara com papel individual",
+          "Responde objeções com evidências"
+        ]
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "6. Atividade Prática Guiada: Roteiro de Ideação Social"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Atividade Prática Guiada: Roteiro de Ideação Social",
+      "texto": "Esta atividade ocupa a Etapa 2 (24 min) e a Etapa 3 (14 min) da aula. O produto final é a Lista Priorizada de Ideias da sua equipe, validada pelo professor."
+    },
+    {
+      "tipo": "box",
+      "variante": "acessibilidade-dua",
+      "rotulo": "ACESSIBILIDADE E ALTERNATIVA OFFLINE (DUA)",
+      "secao": "6. Atividade Prática Guiada: Roteiro de Ideação Social",
+      "conteudo": "FICHA TÉCNICA DA ATIVIDADE PRÁTICA E ACESSIBILIDADE (DUA) Objetivo: Listar 3 problemas escolares ou comunitários concretos e priorizar 1 ideia viável com justificativa ética. Recursos: Este roteiro impresso ou caderno, caneta/lápis (não exige internet nem computador). Procedimentos numerados: 1. Mapear 3 problemas reais da escola ou bairro; 2. Identificar quem é afetado e que dados seriam necessários em cada um; 3. Aplicar o Filtro de 3 Barreiras (vínculo local, viabilidade e ética/LGPD); 4. Priorizar 1 ideia, justificar sua escolha ética e registrar os papéis iniciais da equipe. Alternativa de acessibilidade e DUA: O registro pode ser feito em papel com fonte legível, em tópicos curtos, por esquema visual desenhado no caderno ou com apoio de registro oral na equipe. Categorias são identificadas por texto e número, nunca apenas por cor."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "6.1 Parte A — Levantamento de 3 Problemas Locais (24 min)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Atividade Prática Guiada: Roteiro de Ideação Social",
+      "texto": "Em equipe, preencham a tabela abaixo com 3 problemas observados na escola ou na comunidade:"
+    },
+    {
+      "tipo": "tabela",
+      "secao": "6. Atividade Prática Guiada: Roteiro de Ideação Social",
+      "legenda": "Quadro de Dados",
+      "cabecalho": [
+        "Nº",
+        "Problema Escolar ou Comunitário Concreto",
+        "Quem é Afetado?",
+        "Quais Dados Envolve? (Públicos / Fictícios / Sensíveis?)",
+        "Passa nas 3 Barreiras? (Sim / Não e por quê)"
+      ],
+      "linhas": [
+        [
+          "1",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 3,
+      "texto": "6.2 Parte B — Lista Priorizada: 1 Ideia Escolhida e Papéis da Equipe (14 min)"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "6. Atividade Prática Guiada: Roteiro de Ideação Social",
+      "texto": "Após validar o escopo com o professor, registrem a decisão final da equipe:"
+    },
+    {
+      "tipo": "tabela",
+      "secao": "6. Atividade Prática Guiada: Roteiro de Ideação Social",
+      "legenda": "Quadro de Dados",
+      "cabecalho": [
+        "Campo de Registro da Ideia Priorizada",
+        "Preenchimento da Equipe"
+      ],
+      "linhas": [
+        [
+          "Problema priorizado (delimitação clara e local)",
+          ""
+        ],
+        [
+          "Pessoas afetadas e benefício social esperado",
+          ""
+        ],
+        [
+          "Como a IA entrará (de forma proporcional) e o que será feito por humanos",
+          ""
+        ],
+        [
+          "Justificativa ética e de privacidade (como evitam dados sensíveis e viés)",
+          ""
+        ],
+        [
+          "Papéis iniciais da equipe (nome + responsabilidade inicial de cada integrante)",
+          ""
+        ],
+        [
+          "Validação do escopo pelo professor (Aprovado / Ajustar antes da Aula 30)",
+          ""
+        ]
+      ]
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "7. Estudo de Caso Comentado: Qual Ideia Deve Ser Priorizada?"
+    },
+    {
+      "tipo": "paragrafo",
+      "secao": "7. Estudo de Caso Comentado: Qual Ideia Deve Ser Priorizada?",
+      "texto": "Analise o cenário simulado abaixo antes ou depois da aula para treinar o olhar crítico da sua equipe na hora de escolher o tema do projeto."
+    },
+    {
+      "tipo": "box",
+      "variante": "estudo-caso",
+      "rotulo": "ESTUDO DE CASO / EXEMPLO",
+      "secao": "7. Estudo de Caso Comentado: Qual Ideia Deve Ser Priorizada?",
+      "conteudo": "CASO SIMULADO — A DECISÃO DA EQUIPE 'CONEXÃO ESCOLAR' Contexto: Na Aula 29, uma equipe do 2º ano do Técnico em Informática levantou duas ideias para a escola: (Ideia A) criar um classificador de reconhecimento facial na porta da biblioteca para registrar automaticamente quem entra e sai; e (Ideia B) criar um guia acessível (digital e impresso) com apoio de IA revisada por humanos para ajudar estudantes novatos a entender normas de estágio, horários de laboratório e combate a boatos sobre matrículas. Perguntas orientadoras: 1. Qual das duas ideias viola o princípio de privacidade e minimização de dados da LGPD? Por quê? 2. Na Ideia B, qual é o papel proporcional da IA e onde entra a revisão humana obrigatória? 3. Se você fosse validar o escopo dessa equipe, que ajuste pediria para tornar a Ideia B ainda mais mensurável? Solução comentada para o estudante: A Ideia A deve ser descartada na Barreira 3 (Ética e LGPD), pois coleta dados biométricos (rostos) de estudantes sem necessidade real — um crachá ou caderno de registro simples já resolveria sem risco de vigilância ou erro de reconhecimento. A Ideia B é viável, situada na escola, não coleta dados pessoais sensíveis e usa a IA de modo proporcional (apoio na redação/organização de rascunhos, com checagem humana de todas as datas e normas oficiais da escola). Como ajuste de escopo, recomenda-se focar apenas nos 3 tópicos que mais geram dúvidas entre os novatos."
+    },
+    {
+      "tipo": "heading",
+      "nivel": 2,
+      "texto": "9. Autoavaliação, Síntese Visual e Preparação para a Aula 30"
+    },
+    {
+      "tipo": "recurso-visual",
+      "secao": "9. Autoavaliação, Síntese Visual e Preparação para a Aula 30",
+      "titulo": "SÍNTESE VISUAL (DESCRIÇÃO TEXTUAL CONTEXTUALIZADA) — EQUAÇÃO DA IDEAÇÃO SOCIAL",
+      "detalhes": [
+        "Esquema em 4 caixas somadas: [Problema Local Real] + [Pessoas Afetadas Identificadas] + [Filtro Ético/LGPD Sem Dados Sensíveis] + [Papel Proporcional da IA] = [Ideia Priorizada e Validada para o Canvas da Aula 30].",
+        "Regra de ouro: Se qualquer um dos quatro elementos estiver ausente ou exagerado, o projeto perde relevância social ou viabilidade técnica."
+      ]
+    },
+    {
+      "tipo": "box",
+      "variante": "missao-pos-aula",
+      "rotulo": "ATIVIDADE DE CONSOLIDAÇÃO",
+      "secao": "9. Autoavaliação, Síntese Visual e Preparação para a Aula 30",
+      "conteudo": "ATIVIDADE DE CONSOLIDAÇÃO (PÓS-AULA — PREPARAÇÃO PARA A AULA 30) Para a próxima aula (Planejamento — Canvas): Antes da Aula 30, cada integrante da equipe deve anotar no caderno: (1) o objetivo específico da ideia priorizada; (2) qual ferramenta gratuita (ou método offline) pretende usar; e (3) dois cuidados éticos ou de acessibilidade que serão registrados no Canvas enxuto da equipe."
+    }
+  ],
+  "quiz": [
+    {
+      "numero": 1,
+      "texto": "(Tipo A — Fixação) Quais são os três objetivos principais previstos para a Aula 29 (Ideação Social) no currículo da disciplina?"
+    },
+    {
+      "numero": 2,
+      "texto": "(Tipo B — Compreensão) Explique por que o Projeto Integrador Social proíbe a coleta de dados pessoais sensíveis de colegas ou moradores, indicando que tipos de dados são permitidos."
+    },
+    {
+      "numero": 3,
+      "texto": "(Tipo C — Aplicação) Uma equipe quer criar um 'sistema de triagem de resíduos recicláveis para a escola' usando um classificador visual simples. Liste 2 cuidados que ela precisa ter ao montar as fotos de treino para que o projeto seja viável e ético."
+    },
+    {
+      "numero": 4,
+      "texto": "(Tipo D — Análise) Compare as duas formulações de problema abaixo e aponte qual passa no filtro de escopo da Aula 29, justificando: (I) 'Acabar com o desperdício de alimentos no Brasil com IA'; (II) 'Criar cartazes e um fluxo educativo revisado para reduzir o desperdício de merenda no refeitório da nossa escola'."
+    },
+    {
+      "numero": 5,
+      "texto": "(Tipo E — Projeto) Imagine que sua equipe escolheu combater boatos digitais na escola. Escreva um rascunho de 3 linhas definindo: (a) quem são os afetados; (b) qual será o produto entregue; (c) como vocês farão a revisão humana."
+    },
+    {
+      "numero": 6,
+      "texto": "(Tipo F — Integração Interdisciplinar) Articulando conhecimentos de Sociologia, Projeto de Vida e Introdução à IA, explique por que ouvir as pessoas afetadas antes de propor uma solução tecnológica evita que o projeto exclua quem mais precisa dele."
+    }
+  ],
+  "gabarito": [
+    {
+      "numero": 1,
+      "texto": "Levantar problemas escolares ou comunitários concretos e relevantes; identificar pessoas afetadas e critérios éticos envolvidos; e priorizar 1 ideia viável para o Projeto Integrador."
+    },
+    {
+      "numero": 2,
+      "texto": "Para proteger a privacidade e respeitar a LGPD (finalidade e necessidade), evitando exposição indevida de estudantes ou moradores. São permitidos apenas dados públicos, fictícios ou anonimizados."
+    },
+    {
+      "numero": 3,
+      "texto": "Primeiro, fotografar apenas os objetos recicláveis em fundos e iluminações variadas (sem incluir rostos de pessoas). Segundo, prever alternativa offline (cartões de classificação) para não depender apenas de câmera ou internet."
+    },
+    {
+      "numero": 4,
+      "texto": "A formulação (II) passa no filtro porque tem vínculo local claro, pessoas afetadas identificáveis e escopo compatível com as aulas restantes. A formulação (I) é ampla e abstrata demais."
+    },
+    {
+      "numero": 5,
+      "texto": "Resposta esperada deve citar estudantes/famílias da escola como afetados, definir um produto tangível (ex.: guia ou cartilha de checagem) e prever verificação humana de todas as fontes oficiais antes da publicação."
+    },
+    {
+      "numero": 6,
+      "texto": "A Sociologia mostra que desigualdades de acesso e repertório afetam grupos diferentes; sem ouvir os afetados, a equipe pode criar soluções digitais inacessíveis (ex.: só em app pesado ou com fonte pequena). Ouvir a comunidade garante acessibilidade e justiça social alinhadas ao Projeto de Vida cidadão."
+    }
+  ],
+  "autoavaliacao": [
+    "Consigo identificar problemas reais e situados na escola ou comunidade?",
+    "Sei identificar quem é afetado e evitar coleta de dados pessoais sensíveis?",
+    "Consigo justificar se a IA é realmente necessária e proporcional na ideia escolhida?",
+    "Entendi os 5 critérios da rubrica final (Quadro 13) e o papel de cada membro da equipe?"
+  ],
+  "glossario": [
+    {
+      "termo": "Ideação Social",
+      "definicao": "Etapa de levantamento e priorização de problemas reais da escola ou comunidade para construir soluções úteis com responsabilidade ética."
+    },
+    {
+      "termo": "Projeto Integrador Social",
+      "definicao": "Percurso prático (Aulas 29 a 39) que articula fundamentos de IA, dados, ética, privacidade e revisão humana em um produto demonstrável."
+    },
+    {
+      "termo": "Escopo Viável",
+      "definicao": "Delimitação clara do problema e da entrega para que o projeto possa ser construído, testado e apresentado dentro do tempo disponível."
+    },
+    {
+      "termo": "LGPD",
+      "definicao": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018), que exige finalidade clara e proíbe exposição indevida de dados pessoais ou sensíveis."
+    },
+    {
+      "termo": "Papel Proporcional da IA",
+      "definicao": "Uso da IA apenas onde ela traz benefício real e justificável, mantendo supervisão e revisão humana obrigatórias."
+    },
+    {
+      "termo": "DUA",
+      "definicao": "Desenho Universal para a Aprendizagem: planejamento de materiais e atividades acessíveis, com múltiplas formas de participação e sem depender apenas de cor ou internet."
+    }
+  ],
+  "referencias": [
+    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo da Disciplina — Introdução à Inteligência Artificial (Técnico em Informática — Ensino Médio Integrado). Versão 2.0. Ceará, 2026.",
+    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Ceará, 2027.",
+    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
+    "RUSSELL, Stuart; NORVIG, Peter. Inteligência Artificial. 4. ed. Rio de Janeiro: LTC/Elsevier, 2022.",
+    "SANTAELLA, Lucia. A inteligência artificial e o humano. São Paulo: Paulus, 2018.",
+    "TEIXEIRA, Adriano; MEDEIROS, Luciano. Inteligência Artificial: conceitos, fundamentos e aplicações. São Paulo: Érica, 2021."
+  ],
+  "auditoria": {
+    "tem_ficha": true,
+    "tem_situacao_problema": true,
+    "tem_descricao_dua": true,
+    "qtd_questoes": 6,
+    "qtd_respostas": 6,
+    "alertas": []
+  }
+}
