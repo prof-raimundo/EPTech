@@ -1,6 +1,6 @@
 # Caderno de Prompts Mestres — Introdução à Inteligência Artificial (`introdia`)
 
-**Padrão visual de referência:** `public/media/referencia/IA - Verões e Invernos.png` (`1408 × 768 px`, estilo infográfico editorial ilustrado com tipografia PT-BR integrada).  
+**Padrão visual de referência:** `public/media/referencia/IA - Verões e Invernos.png` (estilo editorial ilustrado realista, proporção natural adequada a cada recurso, tipografia PT-BR integrada).  
 **Total de aulas:** 40  
 
 > Use `python scripts/batch_generate_images.py --only-missing` para geração automática via Gemini API com a imagem de referência, ou copie qualquer prompt abaixo para gerar manualmente no Gemini / Nano Banana e depois execute `python scripts/convert_and_sync_media.py`.
@@ -10,13 +10,13 @@
 ### `aula-01-rv-01.png` — Infográfico 1 — Mapa da Jornada de 20 Semanas e Fronteira Curricular (⏳ PENDENTE)
 - **Aula:** Aula 01: Apresentação e Diagnóstico · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico em gradiente quente creme/bege-claro à esquerda evoluindo para azul-petróleo suave e brilho verde-esmeralda institucional à direita, transmitindo descoberta científica acessível (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico em gradiente quente creme/bege-claro à esquerda evoluindo para azul-petróleo suave e brilho verde-esmeralda institucional à direita, transmitindo descoberta científica acessível (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "MAPA DA JORNADA DE 20 SEMANAS E FRONTEIRA CURRICULAR"
@@ -33,22 +33,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 01 (Aula 01: Apresentação e Diagnóstico) A REPR
 - Linha de fronteira (extrema direita): Uma barra vertical tracejada separa a Etapa 1 (Introdução à IA — foco em o que é, como aprende e impactos) da Etapa 2 (Inteligência Artificial Aplicada — foco em suporte técnico, planilhas, documentação, logs e segurança operacional).
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-01-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-01-rv-01.png.
 ```
 
 ### `aula-01-rv-02.png` — Infográfico 2 — Fluxo dos 50 Minutos da Aula 01 (⏳ PENDENTE)
 - **Aula:** Aula 01: Apresentação e Diagnóstico · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico em gradiente quente creme/bege-claro à esquerda evoluindo para azul-petróleo suave e brilho verde-esmeralda institucional à direita, transmitindo descoberta científica acessível (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico em gradiente quente creme/bege-claro à esquerda evoluindo para azul-petróleo suave e brilho verde-esmeralda institucional à direita, transmitindo descoberta científica acessível (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "FLUXO DOS 50 MINUTOS DA AULA 01"
@@ -62,22 +62,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 01 (Aula 01: Apresentação e Diagnóstico) A REPR
 - Segmento 3 — 15 minutos (30% da aula): Bloco de fechamento em verde-água com o título Sistematização sem Julgamento. Representa as ideias dos grupos convergindo para um Quadro Coletivo Validado, que servirá de ponte para a Aula 02 e será revisitado na Aula 40 para medir o quanto a turma evoluiu.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-01-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-01-rv-02.png.
 ```
 
 ### `aula-01-rv-03.png` — Ilustração 1 — Ficção Científica × Realidade Cotidiana da IA (⏳ PENDENTE)
 - **Aula:** Aula 01: Apresentação e Diagnóstico · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico em gradiente quente creme/bege-claro à esquerda evoluindo para azul-petróleo suave e brilho verde-esmeralda institucional à direita, transmitindo descoberta científica acessível (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico em gradiente quente creme/bege-claro à esquerda evoluindo para azul-petróleo suave e brilho verde-esmeralda institucional à direita, transmitindo descoberta científica acessível (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "FICÇÃO CIENTÍFICA × REALIDADE COTIDIANA DA IA"
@@ -91,22 +91,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 01 (Aula 01: Apresentação e Diagnóstico) A REPR
 - Acessibilidade (DUA): Todos os elementos possuem contornos nítidos, alto contraste e rótulos escritos diretamente nos quadros, garantindo compreensão plena mesmo em impressão em preto e branco ou por leitores de tela.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-01-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-01-rv-03.png.
 ```
 
 ### `aula-02-rv-01.png` — Infográfico 1 — Anatomia dos 50 Minutos da Aula 02 (⏳ PENDENTE)
 - **Aula:** Aula 02: IA × Automação · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico em gradiente quente creme/bege-claro à esquerda evoluindo para azul-petróleo suave e brilho verde-esmeralda institucional à direita, transmitindo descoberta científica acessível (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico em gradiente quente creme/bege-claro à esquerda evoluindo para azul-petróleo suave e brilho verde-esmeralda institucional à direita, transmitindo descoberta científica acessível (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "ANATOMIA DOS 50 MINUTOS DA AULA 02"
@@ -120,22 +120,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 02 (Aula 02: IA × Automação) A REPRESENTAR VISU
 - Bloco 3 — 15 minutos (30% da aula): Bloco final em verde-água intitulado 'Sistematização e Ajuste'. Representa uma tabela com marcas de verificação e revisão de justificativas, indicando a consolidação dos critérios de decisão.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-02-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-02-rv-01.png.
 ```
 
 ### `aula-02-rv-02.png` — Ilustração 1 — Semáforo Temporizado × Semáforo Adaptativo (⏳ PENDENTE)
 - **Aula:** Aula 02: IA × Automação · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico em gradiente quente creme/bege-claro à esquerda evoluindo para azul-petróleo suave e brilho verde-esmeralda institucional à direita, transmitindo descoberta científica acessível (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção vertical ou equilibrada conforme a densidade dos níveis (sem achatar elementos — priorize leitura natural de cima para baixo). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico em gradiente quente creme/bege-claro à esquerda evoluindo para azul-petróleo suave e brilho verde-esmeralda institucional à direita, transmitindo descoberta científica acessível (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "SEMÁFORO TEMPORIZADO × SEMÁFORO ADAPTATIVO"
@@ -149,22 +149,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 02 (Aula 02: IA × Automação) A REPRESENTAR VISU
 - Acessibilidade (DUA): Todas as luzes e fluxos possuem rótulos escritos ('Verde', 'Amarelo', 'Vermelho', 'Regra fixa', 'Dados em tempo real'), não dependendo apenas da cor para compreensão.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-02-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-02-rv-02.png.
 ```
 
 ### `aula-02-rv-03.png` — Infográfico 2 — Fluxo de Decisão: É Automação ou IA? (⏳ PENDENTE)
 - **Aula:** Aula 02: IA × Automação · **Tipo:** Fluxograma / Síntese Visual Ilustrada
 ```text
-Crie um Fluxograma / Síntese Visual Ilustrada panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Fluxograma / Síntese Visual Ilustrada de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico em gradiente quente creme/bege-claro à esquerda evoluindo para azul-petróleo suave e brilho verde-esmeralda institucional à direita, transmitindo descoberta científica acessível (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção vertical ou equilibrada conforme a densidade dos níveis (sem achatar elementos — priorize leitura natural de cima para baixo). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico em gradiente quente creme/bege-claro à esquerda evoluindo para azul-petróleo suave e brilho verde-esmeralda institucional à direita, transmitindo descoberta científica acessível (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "FLUXO DE DECISÃO: É AUTOMAÇÃO OU IA?"
@@ -178,22 +178,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 02 (Aula 02: IA × Automação) A REPRESENTAR VISU
 - Passo 3 (Verificação de dados): Ramo 'Não' segue para a caixa: 'Ele ajusta seu comportamento identificando padrões em dados?' → Ramo 'Sim' aponta para a caixa 'Inteligência Artificial (IA)' (ex.: filtro de spam, recomendação musical).
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-02-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-02-rv-03.png.
 ```
 
 ### `aula-03-rv-01.png` — Infográfico 1 — Anatomia dos 50 Minutos da Aula 03 (⏳ PENDENTE)
 - **Aula:** Aula 03: IA no cotidiano · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico em gradiente quente creme/bege-claro à esquerda evoluindo para azul-petróleo suave e brilho verde-esmeralda institucional à direita, transmitindo descoberta científica acessível (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico em gradiente quente creme/bege-claro à esquerda evoluindo para azul-petróleo suave e brilho verde-esmeralda institucional à direita, transmitindo descoberta científica acessível (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "ANATOMIA DOS 50 MINUTOS DA AULA 03"
@@ -208,22 +208,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 03 (Aula 03: IA no cotidiano) A REPRESENTAR VISUAL
 - Segmento 3 — 15 minutos (30% da aula): Bloco final em verde-água intitulado "Plenária Crítica". Mostra dois pratos de uma balança: Benefícios e Comodidades de um lado, Dependência Algorítmica do outro, consolidando a visão crítica antes da missão para a Aula 04.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-03-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-03-rv-01.png.
 ```
 
 ### `aula-03-rv-02.png` — Ilustração 1 — Entrada, Função e Saída nos Serviços Digitais (⏳ PENDENTE)
 - **Aula:** Aula 03: IA no cotidiano · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico em gradiente quente creme/bege-claro à esquerda evoluindo para azul-petróleo suave e brilho verde-esmeralda institucional à direita, transmitindo descoberta científica acessível (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico em gradiente quente creme/bege-claro à esquerda evoluindo para azul-petróleo suave e brilho verde-esmeralda institucional à direita, transmitindo descoberta científica acessível (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "ENTRADA, FUNÇÃO E SAÍDA NOS SERVIÇOS DIGITAIS"
@@ -239,22 +239,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 03 (Aula 03: IA no cotidiano) A REPRESENTAR VISUAL
 - Acessibilidade (DUA): Cada faixa possui rótulos textuais completos, ícones de alto contraste e bordas diferenciadas, permitindo compreensão integral em impressão monocromática e por leitores de tela.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-03-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-03-rv-02.png.
 ```
 
 ### `aula-03-rv-03.png` — Infográfico 2 — Comodidade × Dependência Algorítmica (⏳ PENDENTE)
 - **Aula:** Aula 03: IA no cotidiano · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico em gradiente quente creme/bege-claro à esquerda evoluindo para azul-petróleo suave e brilho verde-esmeralda institucional à direita, transmitindo descoberta científica acessível (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico em gradiente quente creme/bege-claro à esquerda evoluindo para azul-petróleo suave e brilho verde-esmeralda institucional à direita, transmitindo descoberta científica acessível (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "COMODIDADE × DEPENDÊNCIA ALGORÍTMICA"
@@ -268,22 +268,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 03 (Aula 03: IA no cotidiano) A REPRESENTAR VISUAL
 - Coluna Direita — "Riscos da Dependência Algorítmica": Lista três alertas: (1) Redução da autonomia quando o usuário aceita recomendações sem critério; (2) Limitação de repertório ao ver apenas conteúdos semelhantes aos anteriores; (3) Coleta contínua de dados de navegação para alimentar os modelos.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-03-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-03-rv-03.png.
 ```
 
 ### `aula-04-rv-01.png` — Infográfico 1 — Fluxo dos 50 Minutos da Aula 04 (⏳ PENDENTE)
 - **Aula:** Aula 04: Mitos e Verdades · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico em gradiente quente creme/bege-claro à esquerda evoluindo para azul-petróleo suave e brilho verde-esmeralda institucional à direita, transmitindo descoberta científica acessível (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico em gradiente quente creme/bege-claro à esquerda evoluindo para azul-petróleo suave e brilho verde-esmeralda institucional à direita, transmitindo descoberta científica acessível (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "FLUXO DOS 50 MINUTOS DA AULA 04"
@@ -297,22 +297,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 04 (Aula 04: Mitos e Verdades) A REPRESENTAR VISUA
 - Bloco 3 — 18 minutos (36% da aula): Segmento em verde-água intitulado 'Sistematização e Ponte para o Módulo 2'. Mostra a síntese individual por escrito e uma seta apontando para a Aula 05 (Origem da IA, 1950).
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-04-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-04-rv-01.png.
 ```
 
 ### `aula-04-rv-02.png` — Ilustração 1 — Por Trás do 'Eu Sinto Muito': Simulação Estatística × Consciência Humana (⏳ PENDENTE)
 - **Aula:** Aula 04: Mitos e Verdades · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico em gradiente quente creme/bege-claro à esquerda evoluindo para azul-petróleo suave e brilho verde-esmeralda institucional à direita, transmitindo descoberta científica acessível (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção vertical ou equilibrada conforme a densidade dos níveis (sem achatar elementos — priorize leitura natural de cima para baixo). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico em gradiente quente creme/bege-claro à esquerda evoluindo para azul-petróleo suave e brilho verde-esmeralda institucional à direita, transmitindo descoberta científica acessível (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "POR TRÁS DO 'EU SINTO MUITO': SIMULAÇÃO ESTATÍSTICA × CONSCIÊNCIA HUMANA"
@@ -326,22 +326,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 04 (Aula 04: Mitos e Verdades) A REPRESENTAR VISUA
 - Acessibilidade (DUA): Contornos nítidos, alto contraste e uso de rótulos textuais ('Mito' e 'Evidência Técnica') para garantir leitura clara mesmo em impressão em preto e branco ou por leitores de tela.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-04-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-04-rv-02.png.
 ```
 
 ### `aula-04-rv-03.png` — Infográfico 2 — Síntese do Módulo 1 e Transição para o Módulo 2 (⏳ PENDENTE)
 - **Aula:** Aula 04: Mitos e Verdades · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico em gradiente quente creme/bege-claro à esquerda evoluindo para azul-petróleo suave e brilho verde-esmeralda institucional à direita, transmitindo descoberta científica acessível (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico em gradiente quente creme/bege-claro à esquerda evoluindo para azul-petróleo suave e brilho verde-esmeralda institucional à direita, transmitindo descoberta científica acessível (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "SÍNTESE DO MÓDULO 1 E TRANSIÇÃO PARA O MÓDULO 2"
@@ -357,10 +357,10 @@ CONTEÚDO PEDAGÓGICO DA AULA 04 (Aula 04: Mitos e Verdades) A REPRESENTAR VISUA
 - Transição à direita (Aula 05 — Origem da IA): Mostra que, superados os mitos, o estudante está pronto para situar a IA como campo científico cumulativo desde a década de 1950.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-04-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-04-rv-03.png.
 ```
 
 ## Módulo 2 — História e Funcionamento Intuitivo da IA
@@ -368,13 +368,13 @@ REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
 ### `aula-05-rv-01.png` — Infográfico 1 — Mapa do Módulo 2 e Posição da Aula 05 (⏳ PENDENTE)
 - **Aula:** Aula 05: Origem da IA · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "MAPA DO MÓDULO 2 E POSIÇÃO DA AULA 05"
@@ -384,22 +384,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 05 (Aula 05: Origem da IA) A REPRESENTAR VISUALMEN
 - Estrutura visual geral: Faixa horizontal progressiva da esquerda para a direita com quatro blocos semanais (Semanas 3, 4, 5 e 6), utilizando alto contraste e rótulos textuais explícitos em cada etapa, sem depender apenas de cor.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-05-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-05-rv-01.png.
 ```
 
 ### `aula-05-rv-02.png` — Infográfico 2 — Anatomia dos 50 Minutos da Aula 05 (⏳ PENDENTE)
 - **Aula:** Aula 05: Origem da IA · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "ANATOMIA DOS 50 MINUTOS DA AULA 05"
@@ -412,22 +412,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 05 (Aula 05: Origem da IA) A REPRESENTAR VISUALMEN
 - Bloco 3 — 15 min (30%): Identificado pelo rótulo Sistematização e Invernos da IA, destacando os limites históricos de hardware/dados e gerando o produto final: Linha do Tempo Comentada.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-05-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-05-rv-02.png.
 ```
 
-### `aula-05-rv-03.png` — Ilustração 1 — Linha do Tempo Comentada: Da Hipótese de 1950 aos Sistemas Modernos (✅ PRONTO (PNG 1408×768))
+### `aula-05-rv-03.png` — Ilustração 1 — Linha do Tempo Comentada: Da Hipótese de 1950 aos Sistemas Modernos (✅ PRONTO (PNG Editorial Realista))
 - **Aula:** Aula 05: Origem da IA · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "LINHA DO TEMPO COMENTADA: DA HIPÓTESE DE 1950 AOS SISTEMAS MODERNOS"
@@ -437,22 +437,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 05 (Aula 05: Origem da IA) A REPRESENTAR VISUALMEN
 - Composição visual: Linha ondulada horizontal da esquerda para a direita representando altos (picos de avanço) e baixos (vales chamados "Invernos da IA"), com marcadores numerados e rótulos escritos diretamente sobre cada ponto.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-05-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-05-rv-03.png.
 ```
 
 ### `aula-06-rv-01.png` — Infográfico 1 — Fluxo dos 50 Minutos da Aula 06 (⏳ PENDENTE)
 - **Aula:** Aula 06: Evolução Tecnológica · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "FLUXO DOS 50 MINUTOS DA AULA 06"
@@ -467,22 +467,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 06 (Aula 06: Evolução Tecnológica) A REPRESENTA
 - Bloco 3 — Etapa 3 (15 min | 30% da aula): Bloco final em verde-água intitulado "Sistematização do Tripé". Exibe um triângulo de sustentação com três vértices rotulados ("Algoritmos", "Dados" e "Capacidade Computacional") ligado ao selo "Ficha Comparativa Validada".
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-06-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-06-rv-01.png.
 ```
 
 ### `aula-06-rv-02.png` — Infográfico 2 — O Tripé da Evolução Tecnológica da IA (⏳ PENDENTE)
 - **Aula:** Aula 06: Evolução Tecnológica · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "O TRIPÉ DA EVOLUÇÃO TECNOLÓGICA DA IA"
@@ -498,22 +498,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 06 (Aula 06: Evolução Tecnológica) A REPRESENTA
 - Topo da Plataforma — Resultado: Faixa superior intitulada "Avanço Recente da IA", conectada por setas às três colunas, reforçando que a evolução resulta da combinação dos três fatores, e não de um código isolado.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-06-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-06-rv-02.png.
 ```
 
 ### `aula-06-rv-03.png` — Ilustração 1 — Tradutores dos Anos 2000 × Tradutores Contextuais Atuais (⏳ PENDENTE)
 - **Aula:** Aula 06: Evolução Tecnológica · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "TRADUTORES DOS ANOS 2000 × TRADUTORES CONTEXTUAIS ATUAIS"
@@ -527,22 +527,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 06 (Aula 06: Evolução Tecnológica) A REPRESENTA
 - Acessibilidade (DUA): Quadros separados por linha vertical nítida, com rótulos textuais "Antes" e "Depois" em destaque e explicação completa em texto, garantindo leitura acessível em impressão preto e branco e por leitores de tela.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-06-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-06-rv-03.png.
 ```
 
 ### `aula-07-rv-01.png` — Infográfico 1 — Fluxo dos 50 Minutos da Aula 07 (⏳ PENDENTE)
 - **Aula:** Aula 07: IA Fraca × IA Forte · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "FLUXO DOS 50 MINUTOS DA AULA 07"
@@ -556,22 +556,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 07 (Aula 07: IA Fraca × IA Forte) A REPRESENTAR V
 - Bloco 3 — 15 minutos (30% da aula): Rótulo 'Debate Guiado: Versatilidade ≠ Consciência'. Mostra um balão de chat de texto sendo conectado ao lado da 'IA Fraca', reforçando a revisão final das justificativas.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-07-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-07-rv-01.png.
 ```
 
 ### `aula-07-rv-02.png` — Ilustração 1 — Especialista Estatística × Mente Hipotética (⏳ PENDENTE)
 - **Aula:** Aula 07: IA Fraca × IA Forte · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção vertical ou equilibrada conforme a densidade dos níveis (sem achatar elementos — priorize leitura natural de cima para baixo). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "ESPECIALISTA ESTATÍSTICA × MENTE HIPOTÉTICA"
@@ -585,22 +585,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 07 (Aula 07: IA Fraca × IA Forte) A REPRESENTAR V
 - Acessibilidade (DUA): As figuras usam contornos sólidos para sistemas reais e linhas tracejadas para a hipótese teórica, acompanhadas de rótulos textuais completos para leitura independente de cor.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-07-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-07-rv-02.png.
 ```
 
 ### `aula-07-rv-03.png` — Infográfico 2 — Árvore de Decisão: É IA Fraca ou IA Forte? (⏳ PENDENTE)
 - **Aula:** Aula 07: IA Fraca × IA Forte · **Tipo:** Fluxograma / Síntese Visual Ilustrada
 ```text
-Crie um Fluxograma / Síntese Visual Ilustrada panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Fluxograma / Síntese Visual Ilustrada de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção vertical ou equilibrada conforme a densidade dos níveis (sem achatar elementos — priorize leitura natural de cima para baixo). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "ÁRVORE DE DECISÃO: É IA FRACA OU IA FORTE?"
@@ -614,22 +614,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 07 (Aula 07: IA Fraca × IA Forte) A REPRESENTAR V
 - Pergunta 3: 'O exemplo descreve uma máquina com consciência própria, emoções reais e capacidade cognitiva humana geral para qualquer domínio?' → Se SIM, trata-se de IA Forte (Geral / AGI — Hipotética).
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-07-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-07-rv-03.png.
 ```
 
 ### `aula-08-rv-01.png` — Infográfico 1 — Fluxo dos 50 Minutos da Aula 08 (⏳ PENDENTE)
 - **Aula:** Aula 08: Aplicações Sociais · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "FLUXO DOS 50 MINUTOS DA AULA 08"
@@ -643,22 +643,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 08 (Aula 08: Aplicações Sociais) A REPRESENTAR V
 - Bloco 3 — 15 minutos (30% da aula): Segmento final em verde-água intitulado 'Plenária e Relatório Curto'. Mostra os grupos compartilhando seus casos sob a pergunta crítica: 'Quem é prejudicado se o sistema errar?'
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-08-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-08-rv-01.png.
 ```
 
 ### `aula-08-rv-02.png` — Ilustração 1 — Equilíbrio Crítico: Potencial Social × Limite Técnico (⏳ PENDENTE)
 - **Aula:** Aula 08: Aplicações Sociais · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "EQUILÍBRIO CRÍTICO: POTENCIAL SOCIAL × LIMITE TÉCNICO"
@@ -672,22 +672,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 08 (Aula 08: Aplicações Sociais) A REPRESENTAR V
 - Acessibilidade (DUA): Traços nítidos, alto contraste e texto completo dentro de cada cartão, permitindo compreensão integral sem depender de cores.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-08-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-08-rv-02.png.
 ```
 
 ### `aula-08-rv-03.png` — Infográfico 2 — Anatomia do Relatório Curto Equilibrado (⏳ PENDENTE)
 - **Aula:** Aula 08: Aplicações Sociais · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "ANATOMIA DO RELATÓRIO CURTO EQUILIBRADO"
@@ -701,22 +701,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 08 (Aula 08: Aplicações Sociais) A REPRESENTAR V
 - Pilar 3 — Limite e Risco: Identifica falha possível, impacto desigual e quem é prejudicado se não houver supervisão humana.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-08-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-08-rv-03.png.
 ```
 
 ### `aula-09-rv-01.png` — Infográfico 1 — Fluxo dos 50 Minutos da Aula 09 (⏳ PENDENTE)
 - **Aula:** Aula 09: Como a IA aprende · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "FLUXO DOS 50 MINUTOS DA AULA 09"
@@ -730,22 +730,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 09 (Aula 09: Como a IA aprende) A REPRESENTAR VISU
 - Bloco 3 — 14 minutos (28% da aula): Em verde-água, apresenta o ícone de lápis e folha com os quatro elementos obrigatórios do produto final: Entrada → Treino → Ajuste → Avaliação.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-09-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-09-rv-01.png.
 ```
 
 ### `aula-09-rv-02.png` — Infográfico 2 — O Ciclo Dados → Padrão → Modelo → Avaliação (⏳ PENDENTE)
 - **Aula:** Aula 09: Como a IA aprende · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "O CICLO DADOS → PADRÃO → MODELO → AVALIAÇÃO"
@@ -755,22 +755,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 09 (Aula 09: Como a IA aprende) A REPRESENTAR VISU
 - Função Pedagógica: Explicar de forma intuitiva e sequencial cada etapa do ciclo de aprendizado de um modelo de IA, destacando o papel do ajuste por erro.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-09-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-09-rv-02.png.
 ```
 
 ### `aula-09-rv-03.png` — Ilustração 1 — Programar Regra Fixa × Treinar por Erro e Acerto (⏳ PENDENTE)
 - **Aula:** Aula 09: Como a IA aprende · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com transição atmosférica narrativa da esquerda (tons quentes âmbar/sépia e nuvens de alerta para o equívoco/risco) para a direita (tons luminosos verde-esmeralda, azul-petróleo e luz clara para a prática técnica e ética adequada) (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com transição atmosférica narrativa da esquerda (tons quentes âmbar/sépia e nuvens de alerta para o equívoco/risco) para a direita (tons luminosos verde-esmeralda, azul-petróleo e luz clara para a prática técnica e ética adequada) (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "PROGRAMAR REGRA FIXA × TREINAR POR ERRO E ACERTO"
@@ -780,22 +780,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 09 (Aula 09: Como a IA aprende) A REPRESENTAR VISU
 - Função Pedagógica: Contrastar visualmente a lógica da automação determinística (Aula 02) com o ajuste iterativo do Aprendizado de Máquina (Aula 09).
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-09-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-09-rv-03.png.
 ```
 
 ### `aula-10-rv-01.png` — Infográfico 1 — Fluxo dos 50 Minutos da Aula 10 (⏳ PENDENTE)
 - **Aula:** Aula 10: Dados e Decisão · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "FLUXO DOS 50 MINUTOS DA AULA 10"
@@ -808,22 +808,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 10 (Aula 10: Dados e Decisão) A REPRESENTAR VISUA
 - Bloco 3 — 15 minutos (30% da aula | Verde-água): Intitulado "Sistematização: Qualidade e Representatividade". Exibe ícones de lupa sobre o fluxograma comentado, destacando a regra central: dados ausentes ou desbalanceados geram decisões distorcidas.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-10-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-10-rv-01.png.
 ```
 
 ### `aula-10-rv-02.png` — Ilustração 1 — Mesma Máquina, Bases Diferentes, Decisões Opostas (⏳ PENDENTE)
 - **Aula:** Aula 10: Dados e Decisão · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "MESMA MÁQUINA, BASES DIFERENTES, DECISÕES OPOSTAS"
@@ -836,22 +836,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 10 (Aula 10: Dados e Decisão) A REPRESENTAR VISUA
 - Acessibilidade (DUA): Todos os grupos e resultados contam com rótulos textuais explícitos, contornos de alto contraste e símbolos de alerta distintos, dispensando a cor como único indicador.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-10-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-10-rv-02.png.
 ```
 
 ### `aula-10-rv-03.png` — Infográfico 2 — Anatomia do Fluxograma Comentado (⏳ PENDENTE)
 - **Aula:** Aula 10: Dados e Decisão · **Tipo:** Fluxograma / Síntese Visual Ilustrada
 ```text
-Crie um Fluxograma / Síntese Visual Ilustrada panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Fluxograma / Síntese Visual Ilustrada de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção vertical ou equilibrada conforme a densidade dos níveis (sem achatar elementos — priorize leitura natural de cima para baixo). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "ANATOMIA DO FLUXOGRAMA COMENTADO"
@@ -865,22 +865,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 10 (Aula 10: Dados e Decisão) A REPRESENTAR VISUA
 - Caixa 4 — Comentário Crítico (O "Porquê" da Distorção): Conectada por uma seta de destaque com o rótulo "Análise de Causa", registra a explicação do grupo relacionando diretamente o dado faltante à decisão distorcida.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-10-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-10-rv-03.png.
 ```
 
 ### `aula-11-rv-01.png` — Infográfico 1 — Fluxo Temporal dos 50 Minutos da Aula 11 (⏳ PENDENTE)
 - **Aula:** Aula 11: Aprendizado de Máquina Supervisionado · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "FLUXO TEMPORAL DOS 50 MINUTOS DA AULA 11"
@@ -890,22 +890,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 11 (Aula 11: Aprendizado de Máquina Supervisionad
 - Estrutura visual: Barra horizontal proporcional dividida em três blocos contíguos da esquerda para a direita, com rótulos de tempo, percentual e entrega esperada em cada segmento.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-11-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-11-rv-01.png.
 ```
 
 ### `aula-11-rv-02.png` — Ilustração 1 — Da Rotulagem Humana à Classificação de Novos Itens (⏳ PENDENTE)
 - **Aula:** Aula 11: Aprendizado de Máquina Supervisionado · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "DA ROTULAGEM HUMANA À CLASSIFICAÇÃO DE NOVOS ITENS"
@@ -914,22 +914,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 11 (Aula 11: Aprendizado de Máquina Supervisionad
 - Título: O Caminho do Gabarito no Filtro de Spam | Função Pedagógica: Tornar visível a dependência de rotulagem humana prévia usando a analogia da prova com gabarito e o exemplo do filtro de e-mail.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-11-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-11-rv-02.png.
 ```
 
 ### `aula-11-rv-03.png` — Infográfico 2 — Anatomia do Aprendizado Supervisionado (⏳ PENDENTE)
 - **Aula:** Aula 11: Aprendizado de Máquina Supervisionado · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "ANATOMIA DO APRENDIZADO SUPERVISIONADO"
@@ -941,22 +941,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 11 (Aula 11: Aprendizado de Máquina Supervisionad
 - Bloco 3 (Previsão em Caso Novo): Um item sem rótulo é analisado pelo modelo, que devolve a categoria mais provável segundo o treino.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-11-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-11-rv-03.png.
 ```
 
 ### `aula-12-rv-01.png` — Infográfico 1 — Fluxo dos 50 Minutos da Aula 12 (⏳ PENDENTE)
 - **Aula:** Aula 12: AM Não Supervisionado: Agrupamento por Semelhança Sem Rótulos · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "FLUXO DOS 50 MINUTOS DA AULA 12"
@@ -970,22 +970,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 12 (Aula 12: AM Não Supervisionado: Agrupamento p
 - Bloco 3 — 15 minutos (30% da aula): Segmento final em verde-água com o título 'Fechamento do Módulo 2'. Exibe uma seta ligando a experiência prática ao 'Quadro Supervisionado × Não Supervisionado'.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-12-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-12-rv-01.png.
 ```
 
 ### `aula-12-rv-02.png` — Ilustração 1 — Classificação Supervisionada × Agrupamento Não Supervisionado (⏳ PENDENTE)
 - **Aula:** Aula 12: AM Não Supervisionado: Agrupamento por Semelhança Sem Rótulos · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "CLASSIFICAÇÃO SUPERVISIONADA × AGRUPAMENTO NÃO SUPERVISIONADO"
@@ -998,22 +998,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 12 (Aula 12: AM Não Supervisionado: Agrupamento p
 - Painel direito — AM Não Supervisionado (Aula 12): Na entrada aparecem cartões sem nenhuma etiqueta, diferenciados apenas por características próprias (formas geométricas grandes/pequenas e texturas). Um bloco intermediário ('Agrupamento por Semelhança / Clustering') reúne os itens próximos em 'Grupo 1' e 'Grupo 2', acompanhado da legenda: 'Sem gabarito prévio: o algoritmo aproxima itens parecidos; o humano interpreta os grupos.'
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-12-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-12-rv-02.png.
 ```
 
 ### `aula-12-rv-03.png` — Infográfico 2 — Síntese do Módulo 2 e Ponte para o Módulo 3 (⏳ PENDENTE)
 - **Aula:** Aula 12: AM Não Supervisionado: Agrupamento por Semelhança Sem Rótulos · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico editorial em transição de pergaminho histórico / luz dourada suave à esquerda para fluxos de dados azul-cobalto e verde-esmeralda luminoso à direita (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "SÍNTESE DO MÓDULO 2 E PONTE PARA O MÓDULO 3"
@@ -1028,10 +1028,10 @@ CONTEÚDO PEDAGÓGICO DA AULA 12 (Aula 12: AM Não Supervisionado: Agrupamento p
 - Ponte à direita (Seta de transição para Aula 13): Pergunta de passagem destacada em bloco laranja claro: 'Se os dados definem os padrões e grupos, quem responde quando classificações ou agrupamentos geram injustiça?' — conectando diretamente ao Módulo 3 (Ética, Sociedade, Privacidade e Mundo do Trabalho).
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-12-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-12-rv-03.png.
 ```
 
 ## Módulo 3 — Ética, Sociedade, Privacidade e Mundo do Trabalho
@@ -1039,13 +1039,13 @@ REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
 ### `aula-13-rv-01.png` — Infográfico 1 — Os Pilares Éticos da IA e sua Conexão com o Módulo 3 (⏳ PENDENTE)
 - **Aula:** Aula 13: Ética em IA · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "OS PILARES ÉTICOS DA IA E SUA CONEXÃO COM O MÓDULO 3"
@@ -1062,22 +1062,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 13 (Aula 13: Ética em IA) A REPRESENTAR VISUALMEN
 - Tabuleiro superior (Destino): Seta para a direita indicando a aplicação prática no Projeto Integrador Social (Módulo 4), onde todo protótipo precisará comprovar ética e privacidade.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-13-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-13-rv-01.png.
 ```
 
 ### `aula-13-rv-02.png` — Infográfico 2 — Fluxo dos 50 Minutos da Aula 13 (⏳ PENDENTE)
 - **Aula:** Aula 13: Ética em IA · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "FLUXO DOS 50 MINUTOS DA AULA 13"
@@ -1091,22 +1091,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 13 (Aula 13: Ética em IA) A REPRESENTAR VISUALMEN
 - Bloco 3 — 15 minutos (30% da aula): Bloco final em verde-água intitulado 'Plenária e Texto Reflexivo'. Indica a consolidação individual por escrito (ou alternativa oral/tópicos DUA) aplicando ao menos 2 princípios éticos.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-13-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-13-rv-02.png.
 ```
 
 ### `aula-13-rv-03.png` — Ilustração 1 — Decisão Opaca ('Caixa-Preta') × Sistema com Critérios Éticos (⏳ PENDENTE)
 - **Aula:** Aula 13: Ética em IA · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com transição atmosférica narrativa da esquerda (tons quentes âmbar/sépia e nuvens de alerta para o equívoco/risco) para a direita (tons luminosos verde-esmeralda, azul-petróleo e luz clara para a prática técnica e ética adequada) (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção vertical ou equilibrada conforme a densidade dos níveis (sem achatar elementos — priorize leitura natural de cima para baixo). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com transição atmosférica narrativa da esquerda (tons quentes âmbar/sépia e nuvens de alerta para o equívoco/risco) para a direita (tons luminosos verde-esmeralda, azul-petróleo e luz clara para a prática técnica e ética adequada) (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "DECISÃO OPACA ('CAIXA-PRETA') × SISTEMA COM CRITÉRIOS ÉTICOS"
@@ -1120,22 +1120,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 13 (Aula 13: Ética em IA) A REPRESENTAR VISUALMEN
 - Acessibilidade (DUA): Todas as diferenças entre as cenas são comunicadas por ícones distintos (cadeado fechado vs. documento aberto + revisão humana) e rótulos escritos completos, sem depender exclusivamente de cores.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-13-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-13-rv-03.png.
 ```
 
 ### `aula-14-rv-01.png` — Infográfico 1 — Fluxo dos 50 Minutos da Aula 14 (⏳ PENDENTE)
 - **Aula:** Aula 14: Viés Algorítmico · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "FLUXO DOS 50 MINUTOS DA AULA 14"
@@ -1149,22 +1149,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 14 (Aula 14: Viés Algorítmico) A REPRESENTAR VIS
 - Bloco 3 — 15 min (30%): Cor turquesa institucional, título "Discussão Crítica e Sociologia". Ícone de balança e grupo. Ação discente: propor medidas humanas de mitigação e compartilhar conclusões.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-14-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-14-rv-01.png.
 ```
 
 ### `aula-14-rv-02.png` — Ilustração 1 — Como Dados Desiguais Geram Erro Desigual (⏳ PENDENTE)
 - **Aula:** Aula 14: Viés Algorítmico · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com transição atmosférica narrativa da esquerda (tons quentes âmbar/sépia e nuvens de alerta para o equívoco/risco) para a direita (tons luminosos verde-esmeralda, azul-petróleo e luz clara para a prática técnica e ética adequada) (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção vertical ou equilibrada conforme a densidade dos níveis (sem achatar elementos — priorize leitura natural de cima para baixo). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com transição atmosférica narrativa da esquerda (tons quentes âmbar/sépia e nuvens de alerta para o equívoco/risco) para a direita (tons luminosos verde-esmeralda, azul-petróleo e luz clara para a prática técnica e ética adequada) (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "COMO DADOS DESIGUAIS GERAM ERRO DESIGUAL"
@@ -1178,22 +1178,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 14 (Aula 14: Viés Algorítmico) A REPRESENTAR VIS
 - Quadro 3 — "O Dano Social na Saída": Apresenta uma catraca ou tela de validação facial diante de dois usuários. Para o perfil super-representado, aparece o selo textual "Reconhecido"; para a pessoa negra, aparece o alerta textual "Falha / Erro de identificação — Acesso negado". Abaixo, uma faixa de síntese conclui: "Sem auditoria humana e base representativa, a tecnologia reproduz exclusões".
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-14-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-14-rv-02.png.
 ```
 
 ### `aula-14-rv-03.png` — Infográfico 2 — Guia Visual dos 4 Passos da Auditoria de Viés (⏳ PENDENTE)
 - **Aula:** Aula 14: Viés Algorítmico · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com transição atmosférica narrativa da esquerda (tons quentes âmbar/sépia e nuvens de alerta para o equívoco/risco) para a direita (tons luminosos verde-esmeralda, azul-petróleo e luz clara para a prática técnica e ética adequada) (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção vertical ou equilibrada conforme a densidade dos níveis (sem achatar elementos — priorize leitura natural de cima para baixo). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com transição atmosférica narrativa da esquerda (tons quentes âmbar/sépia e nuvens de alerta para o equívoco/risco) para a direita (tons luminosos verde-esmeralda, azul-petróleo e luz clara para a prática técnica e ética adequada) (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "GUIA VISUAL DOS 4 PASSOS DA AUDITORIA DE VIÉS"
@@ -1208,22 +1208,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 14 (Aula 14: Viés Algorítmico) A REPRESENTAR VIS
 - Degrau 4 — Mitigação: "Como o humano corrige?" — Define equilíbrio da base, auditoria periódica e supervisão humana obrigatória.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-14-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-14-rv-03.png.
 ```
 
 ### `aula-15-rv-01.png` — Fluxo dos 50 Minutos da Aula 15: Da Provocação à Lista de Proteção (LGPD) (⏳ PENDENTE)
 - **Aula:** Aula 15: Privacidade e Dados · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "FLUXO DOS 50 MINUTOS DA AULA 15: DA PROVOCAÇÃO À LISTA DE PROTEÇÃO (LGPD)"
@@ -1236,22 +1236,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 15 (Aula 15: Privacidade e Dados) A REPRESENTAR VI
 - Bloco 3 — 15 min (30% da aula) | Sistematização LGPD: Mostra um escudo com três pilares escritos ('Finalidade', 'Necessidade', 'Consentimento') convergindo para o produto final: a Lista Prática de Proteção de Dados Pessoais.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-15-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-15-rv-01.png.
 ```
 
 ### `aula-15-rv-02.png` — Os 3 Filtros da LGPD Antes de Aceitar Permissões em Aplicativos (⏳ PENDENTE)
 - **Aula:** Aula 15: Privacidade e Dados · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção vertical ou equilibrada conforme a densidade dos níveis (sem achatar elementos — priorize leitura natural de cima para baixo). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "OS 3 FILTROS DA LGPD ANTES DE ACEITAR PERMISSÕES EM APLICATIVOS"
@@ -1264,22 +1264,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 15 (Aula 15: Privacidade e Dados) A REPRESENTAR VI
 - Degrau 3 — Princípio do Consentimento: Pergunta-chave: 'Eu concordei de forma livre e informada, podendo recusar permissões opcionais?'. Saída do funil: decisão consciente em vez de clique automático.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-15-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-15-rv-02.png.
 ```
 
 ### `aula-15-rv-03.png` — Raio-X de Permissões: O que o Editor de Imagem Precisa vs. O que Ele Pede (⏳ PENDENTE)
 - **Aula:** Aula 15: Privacidade e Dados · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "RAIO-X DE PERMISSÕES: O QUE O EDITOR DE IMAGEM PRECISA VS. O QUE ELE PEDE"
@@ -1292,22 +1292,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 15 (Aula 15: Privacidade e Dados) A REPRESENTAR VI
 - Acessibilidade (DUA): Todos os status usam marcadores textuais ([OK] e [!]) além das formas e setas, permitindo compreensão plena em impressão monocromática.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-15-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-15-rv-03.png.
 ```
 
 ### `aula-16-rv-01.png` — Infográfico 1 — Cadeia de Responsabilidade Humana (⏳ PENDENTE)
 - **Aula:** Aula 16: Responsabilidade Humana · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "CADEIA DE RESPONSABILIDADE HUMANA"
@@ -1323,22 +1323,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 16 (Aula 16: Responsabilidade Humana) A REPRESENTA
 - Elo 4 — Impacto e Direito de Revisão (Afetado): Ícone de balança e balão de contestação. Marca o ponto em que o prejuízo ocorre e exige resposta humana identificável — nunca uma placa dizendo "Culpa do Algoritmo" (marcada com símbolo de proibido em laranja).
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-16-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-16-rv-01.png.
 ```
 
 ### `aula-16-rv-02.png` — Ilustração 1 — "A Desculpa do Algoritmo" × Cadeia Real de Deveres (⏳ PENDENTE)
 - **Aula:** Aula 16: Responsabilidade Humana · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 ""A DESCULPA DO ALGORITMO" × CADEIA REAL DE DEVERES"
@@ -1352,22 +1352,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 16 (Aula 16: Responsabilidade Humana) A REPRESENTA
 - Acessibilidade (DUA): Quadros numerados sequencialmente, alto contraste e falas transcritas em balões com bordas sólidas, garantindo leitura completa em impressão monocromática.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-16-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-16-rv-02.png.
 ```
 
 ### `aula-16-rv-03.png` — SÍNTESE VISUAL DA AULA 16 (⏳ PENDENTE)
 - **Aula:** Aula 16: Responsabilidade Humana · **Tipo:** Fluxograma / Síntese Visual Ilustrada
 ```text
-Crie um Fluxograma / Síntese Visual Ilustrada panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Fluxograma / Síntese Visual Ilustrada de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "SÍNTESE VISUAL DA AULA 16"
@@ -1376,22 +1376,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 16 (Aula 16: Responsabilidade Humana) A REPRESENTA
 - Fatos do Caso (Falha/Prejuízo) → Rastreamento Humano (Dados + Projeto + Adoção + Operação) → Atribuição de Deveres (Criador + Instituição + Usuário) → Direito de Revisão ao Afetado (Zero "Culpa do Algoritmo").
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-16-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-16-rv-03.png.
 ```
 
 ### `aula-17-rv-01.png` — Infográfico 1 — Fluxo dos 50 Minutos da Aula 17 (⏳ PENDENTE)
 - **Aula:** Aula 17: IA e Profissões · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "FLUXO DOS 50 MINUTOS DA AULA 17"
@@ -1406,22 +1406,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 17 (Aula 17: IA e Profissões) A REPRESENTAR VISUA
 - Bloco 3 — 15 min (30% da aula) | Plenária Sem Catastrofismo: Ícone de painel coletivo com seta de síntese. Reúne os cinco setores no Quadro de Mudanças e reforça a regra de ouro: tecnologia transforma perfis profissionais e exige atualização contínua.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-17-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-17-rv-01.png.
 ```
 
 ### `aula-17-rv-02.png` — Ilustração 1 — Decomposição do Atendimento ao Cliente (⏳ PENDENTE)
 - **Aula:** Aula 17: IA e Profissões · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "DECOMPOSIÇÃO DO ATENDIMENTO AO CLIENTE"
@@ -1436,22 +1436,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 17 (Aula 17: IA e Profissões) A REPRESENTAR VISUA
 - Acessibilidade (DUA): Todos os blocos utilizam bordas definidas, ícones simples e rótulos textuais completos, garantindo compreensão plena em impressão monocromática e por leitores de tela.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-17-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-17-rv-02.png.
 ```
 
 ### `aula-17-rv-03.png` — Infográfico 2 — Como Ocupações Se Transformam Sem Desaparecer (⏳ PENDENTE)
 - **Aula:** Aula 17: IA e Profissões · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "COMO OCUPAÇÕES SE TRANSFORMAM SEM DESAPARECER"
@@ -1466,22 +1466,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 17 (Aula 17: IA e Profissões) A REPRESENTAR VISUA
 - Degrau 3 — Ocupação Transformada (Requalificação): O profissional passa a concentrar tempo em análise crítica, revisão humana, atendimento complexo e uso ético das ferramentas, exigindo novas competências técnicas e cidadãs.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-17-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-17-rv-03.png.
 ```
 
 ### `aula-18-rv-01.png` — Infográfico 1 — Fluxo dos 50 Minutos da Aula 18: Dos 5 Perfis ao Painel de Competências (⏳ PENDENTE)
 - **Aula:** Aula 18: Carreiras e Dados · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "FLUXO DOS 50 MINUTOS DA AULA 18: DOS 5 PERFIS AO PAINEL DE COMPETÊNCIAS"
@@ -1495,22 +1495,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 18 (Aula 18: Carreiras e Dados) A REPRESENTAR VISU
 - Bloco 3 — 15 minutos (30% da aula): Sinalizado em verde-água com o título 'Painel Coletivo de Competências'. Representa as sínteses dos grupos convergindo para um mural único validado pela turma.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-18-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-18-rv-01.png.
 ```
 
 ### `aula-18-rv-02.png` — Ilustração 1 — Mitos de Carreira × Realidade do Ecossistema de Dados e IA (⏳ PENDENTE)
 - **Aula:** Aula 18: Carreiras e Dados · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com transição atmosférica narrativa da esquerda (tons quentes âmbar/sépia e nuvens de alerta para o equívoco/risco) para a direita (tons luminosos verde-esmeralda, azul-petróleo e luz clara para a prática técnica e ética adequada) (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com transição atmosférica narrativa da esquerda (tons quentes âmbar/sépia e nuvens de alerta para o equívoco/risco) para a direita (tons luminosos verde-esmeralda, azul-petróleo e luz clara para a prática técnica e ética adequada) (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "MITOS DE CARREIRA × REALIDADE DO ECOSSISTEMA DE DADOS E IA"
@@ -1524,22 +1524,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 18 (Aula 18: Carreiras e Dados) A REPRESENTAR VISU
 - Painel 3 (Direita — Realidade Integrada): Mostra uma equipe diversa colaborando em torno de quatro pilares conectados: Curadoria de Dados (lupa sobre tabela), Auditoria de Qualidade (checklist de revisão), Proteção e Segurança/LGPD (cadeado) e Documentação e Ética (prancheta de critérios).
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-18-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-18-rv-02.png.
 ```
 
 ### `aula-18-rv-03.png` — Infográfico 2 — Conexão Entre os 5 Perfis de Dados/IA e o Curso Técnico em Informática (⏳ PENDENTE)
 - **Aula:** Aula 18: Carreiras e Dados · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção equilibrada (paisagem moderada ou quase quadrada, conforme o número de ramificações ao redor do núcleo central). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "CONEXÃO ENTRE OS 5 PERFIS DE DADOS/IA E O CURSO TÉCNICO EM INFORMÁTICA"
@@ -1553,22 +1553,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 18 (Aula 18: Carreiras e Dados) A REPRESENTAR VISU
 - Cinco pontas conectadas: Cada ponta exibe o nome de um perfil da Tabela 2 e destaca a pergunta-chave da função: Analista ('O que os dados mostram?'), Curador ('A amostra representa todos?'), Revisor ('A informação é verdadeira e clara?'), Especialista em LGPD ('A coleta é necessária e legal?') e Auditor ('Quem pode ser prejudicado se o modelo errar?').
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-18-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-18-rv-03.png.
 ```
 
 ### `aula-19-rv-01.png` — Infográfico 1 — Fluxo dos 50 Minutos da Aula 19 (⏳ PENDENTE)
 - **Aula:** Aula 19: IA e Formação Técnica · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "FLUXO DOS 50 MINUTOS DA AULA 19"
@@ -1577,22 +1577,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 19 (Aula 19: IA e Formação Técnica) A REPRESENT
 - Função Pedagógica: A barra de tempo horizontal abaixo representa a distribuição proporcional das três etapas da Aula 19, evidenciando a passagem da retomada do perfil profissional para a análise aplicada de um caso de suporte técnico e o fechamento em síntese.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-19-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-19-rv-01.png.
 ```
 
 ### `aula-19-rv-02.png` — Ilustração 1 — Ponte entre Letramento Crítico e Rotina Técnica em TI (⏳ PENDENTE)
 - **Aula:** Aula 19: IA e Formação Técnica · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "PONTE ENTRE LETRAMENTO CRÍTICO E ROTINA TÉCNICA EM TI"
@@ -1602,22 +1602,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 19 (Aula 19: IA e Formação Técnica) A REPRESENT
 - Composição em dois pilares e uma ponte central: À esquerda, um bloco sólido em azul-acinzentado representa a base de "Introdução à IA (Etapa 1)" com quatro tijolos rotulados: "Automação × IA", "Qualidade dos Dados", "Viés Algorítmico" e "LGPD e Responsabilidade".
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-19-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-19-rv-02.png.
 ```
 
 ### `aula-20-rv-01.png` — Infográfico 1 — Encerramento do Módulo 3 e Ponte Para o Módulo 4 (⏳ PENDENTE)
 - **Aula:** Aula 20: Projeto de Vida e IA · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "ENCERRAMENTO DO MÓDULO 3 E PONTE PARA O MÓDULO 4"
@@ -1631,22 +1631,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 20 (Aula 20: Projeto de Vida e IA) A REPRESENTAR V
 - Zona direita (Próxima Etapa — Aulas 21 a 40): Setas avançam para o Módulo 4, dividido em Experimentação Crítica (Semanas 11 a 14: ferramentas gratuitas, revisão de texto/imagem e treino/teste de AM) e Projeto Integrador Social (Semanas 15 a 20: solução local com validação humana).
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-20-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-20-rv-01.png.
 ```
 
 ### `aula-20-rv-02.png` — Infográfico 2 — Fluxo dos 50 Minutos da Aula 20 (⏳ PENDENTE)
 - **Aula:** Aula 20: Projeto de Vida e IA · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "FLUXO DOS 50 MINUTOS DA AULA 20"
@@ -1660,22 +1660,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 20 (Aula 20: Projeto de Vida e IA) A REPRESENTAR V
 - Bloco 3 — 15 minutos (30% da aula): Bloco em verde-água intitulado 'Partilha Voluntária e Fechamento do Módulo 3'. Representa a socialização respeitosa das metas e o registro da autoavaliação crítica antes do Módulo 4.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-20-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-20-rv-02.png.
 ```
 
 ### `aula-20-rv-03.png` — Ilustração 1 — Formação Sólida × Corrida Por Modismos Tecnológicos (⏳ PENDENTE)
 - **Aula:** Aula 20: Projeto de Vida e IA · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção vertical ou equilibrada conforme a densidade dos níveis (sem achatar elementos — priorize leitura natural de cima para baixo). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico equilibrado combinando azul-ardósia institucional, verde-água e acentos âmbar dourado, evocando cidadania digital, transparência ética e mundo do trabalho (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "FORMAÇÃO SÓLIDA × CORRIDA POR MODISMOS TECNOLÓGICOS"
@@ -1688,10 +1688,10 @@ CONTEÚDO PEDAGÓGICO DA AULA 20 (Aula 20: Projeto de Vida e IA) A REPRESENTAR V
 - Metade direita (Rótulo: 'Projeto Realista — Autonomia Intelectual'): Mostra uma estudante sobre uma base sólida de três degraus rotulados como 'Fundamentos de Lógica', 'Leitura Crítica e Inglês Técnico' e 'Ética, LGPD e Responsabilidade'. Acima, setas apontam para 'Metas Realistas de Estudo' e 'Adaptação Contínua'.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-20-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-20-rv-03.png.
 ```
 
 ## Módulo 4 — Experimentação Crítica e Projeto Integrador Social
@@ -1699,13 +1699,13 @@ REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
 ### `aula-21-rv-01.png` — Infográfico 1 — Fluxo dos 50 Minutos e Caminho do Módulo 4 (⏳ PENDENTE)
 - **Aula:** Aula 21: Ferramentas Gratuitas · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "FLUXO DOS 50 MINUTOS E CAMINHO DO MÓDULO 4"
@@ -1714,22 +1714,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 21 (Aula 21: Ferramentas Gratuitas) A REPRESENTAR 
 - Título: Da Análise de Ferramentas Gratuitas ao Projeto Integrador Social Função Pedagógica: Situar a Aula 21 como porta de entrada do Módulo 4 e visualizar a proporção de tempo dedicada à experimentação segura. Fonte: Elaboração própria, com base no Currículo da Disciplina (v2.0) e no Anexo K.10 das Diretrizes Institucionais EPT (v1.0).
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-21-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-21-rv-01.png.
 ```
 
 ### `aula-21-rv-02.png` — Ilustração 1 — Uso Responsável × Uso Descuidado de Ferramentas Gratuitas (⏳ PENDENTE)
 - **Aula:** Aula 21: Ferramentas Gratuitas · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção vertical ou equilibrada conforme a densidade dos níveis (sem achatar elementos — priorize leitura natural de cima para baixo). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "USO RESPONSÁVEL × USO DESCUIDADO DE FERRAMENTAS GRATUITAS"
@@ -1739,22 +1739,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 21 (Aula 21: Ferramentas Gratuitas) A REPRESENTAR 
 - Composição em cena dupla (lado a lado): Quadro dividido verticalmente ao centro com os rótulos explícitos "Prática Insegura (Evitar)" à esquerda e "Prática Responsável (Adotar)" à direita.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-21-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-21-rv-02.png.
 ```
 
 ### `aula-22-rv-01.png` — INFOGRÁFICO 1: OS 4 SINAIS DE ALERTA EM TEXTOS DE IA (⏳ PENDENTE)
 - **Aula:** Aula 22: Texto com Revisão Crítica · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção vertical ou equilibrada conforme a densidade dos níveis (sem achatar elementos — priorize leitura natural de cima para baixo). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "OS 4 SINAIS DE ALERTA EM TEXTOS DE IA"
@@ -1768,22 +1768,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 22 (Aula 22: Texto com Revisão Crítica) A REPRES
 - Rodapé do Infográfico: Regra de ouro da revisão: marcar o código ao lado do trecho → consultar fonte confiável → reescrever com precisão → comparar antes e depois.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-22-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-22-rv-01.png.
 ```
 
 ### `aula-22-rv-02.png` — ILUSTRAÇÃO 1: DUAS POSTURAS DIANTE DO RASCUNHO DE IA (⏳ PENDENTE)
 - **Aula:** Aula 22: Texto com Revisão Crítica · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "DUAS POSTURAS DIANTE DO RASCUNHO DE IA"
@@ -1795,22 +1795,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 22 (Aula 22: Texto com Revisão Crítica) A REPRES
 - Função pedagógica: Demonstrar visualmente que a ferramenta gratuita funciona apenas como ponto de partida provisório; o trabalho intelectual de checagem e escrita pertence ao estudante.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-22-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-22-rv-02.png.
 ```
 
 ### `aula-22-rv-03.png` — SÍNTESE VISUAL: FLUXO DA REVISÃO CRÍTICA EM 4 ETAPAS (⏳ PENDENTE)
 - **Aula:** Aula 22: Texto com Revisão Crítica · **Tipo:** Fluxograma / Síntese Visual Ilustrada
 ```text
-Crie um Fluxograma / Síntese Visual Ilustrada panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Fluxograma / Síntese Visual Ilustrada de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "SÍNTESE VISUAL: FLUXO DA REVISÃO CRÍTICA EM 4 ETAPAS"
@@ -1823,22 +1823,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 22 (Aula 22: Texto com Revisão Crítica) A REPRES
 - Caixa 4 [Saída Autoral]: Texto Revisado + Validação em Dupla (clareza, precisão conceitual e responsabilidade humana).
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-22-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-22-rv-03.png.
 ```
 
 ### `aula-23-rv-01.png` — MAPA CONCEITUAL INICIAL (⏳ PENDENTE)
 - **Aula:** Aula 23: Imagem e Comando · **Tipo:** Mapa Conceitual Ilustrado
 ```text
-Crie um Mapa Conceitual Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Mapa Conceitual Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção equilibrada (paisagem moderada ou quase quadrada, conforme o número de ramificações ao redor do núcleo central). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "INICIAL"
@@ -1852,22 +1852,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 23 (Aula 23: Imagem e Comando) A REPRESENTAR VISUA
 - Bloco 4 (Esquerda — Auditoria de Aderência e Ética): Recebe seta do Bloco 3 rotulada "passa por revisão humana" e devolve seta ao Bloco 2 rotulada "refina para v2". Verifica três perguntas: (a) A imagem corresponde ao comando? (b) Há estereótipos ou exclusões? (c) Respeita direitos de imagem e acessibilidade?
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-23-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-23-rv-01.png.
 ```
 
 ### `aula-23-rv-02.png` — INFOGRÁFICO 1 — ANATOMIA DE UM COMANDO (PROMPT) VISUAL EDUCATIVO (⏳ PENDENTE)
 - **Aula:** Aula 23: Imagem e Comando · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção vertical ou equilibrada conforme a densidade dos níveis (sem achatar elementos — priorize leitura natural de cima para baixo). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "ANATOMIA DE UM COMANDO (PROMPT) VISUAL EDUCATIVO"
@@ -1880,22 +1880,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 23 (Aula 23: Imagem e Comando) A REPRESENTAR VISUA
 - Rodapé do infográfico: Destaca a conclusão pedagógica: "Quanto mais claro o texto, menor a chance de estereótipo e maior a aderência ao tema da aula."
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-23-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-23-rv-02.png.
 ```
 
 ### `aula-23-rv-03.png` — ILUSTRAÇÃO 1 — COMPARAÇÃO LADO A LADO: RESULTADO DE COMANDO VAGO VS. COMANDO REFINADO (⏳ PENDENTE)
 - **Aula:** Aula 23: Imagem e Comando · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "COMPARAÇÃO LADO A LADO: RESULTADO DE COMANDO VAGO VS. COMANDO REFINADO"
@@ -1907,22 +1907,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 23 (Aula 23: Imagem e Comando) A REPRESENTAR VISUA
 - Leitura crítica para o estudante: A comparação evidencia que o Quadro B não apenas evita o estereótipo do Quadro A, mas cumpre a função educativa de comunicar atendimento humanizado em saúde pública.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-23-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-23-rv-03.png.
 ```
 
 ### `aula-23-rv-04.png` — SÍNTESE VISUAL — FLUXOGRAMA DE DECISÃO E REFINAMENTO VISUAL (⏳ PENDENTE)
 - **Aula:** Aula 23: Imagem e Comando · **Tipo:** Fluxograma / Síntese Visual Ilustrada
 ```text
-Crie um Fluxograma / Síntese Visual Ilustrada panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Fluxograma / Síntese Visual Ilustrada de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "SÍNTESE VISUAL — FLUXOGRAMA DE DECISÃO E REFINAMENTO VISUAL"
@@ -1933,22 +1933,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 23 (Aula 23: Imagem e Comando) A REPRESENTAR VISUA
 - Se SIM (ramo de conclusão): Aprovar a imagem, adicionar legenda e descrição textual alternativa (acessibilidade DUA) no documento final e registrar a fonte/ferramenta utilizada.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-23-rv-04.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-23-rv-04.png.
 ```
 
 ### `aula-24-rv-01.png` — MAPA CONCEITUAL 1 — EIXOS DE COMPARAÇÃO HUMANO × IA (⏳ PENDENTE)
 - **Aula:** Aula 24: Humano × IA — Contexto, Precisão e Autoria · **Tipo:** Mapa Conceitual Ilustrado
 ```text
-Crie um Mapa Conceitual Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Mapa Conceitual Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção equilibrada (paisagem moderada ou quase quadrada, conforme o número de ramificações ao redor do núcleo central). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "EIXOS DE COMPARAÇÃO HUMANO × IA"
@@ -1961,22 +1961,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 24 (Aula 24: Humano × IA — Contexto, Precisão 
 - Síntese decisória: Se o tema é altamente local ou autoral e a IA exige longa correção, dispensar a IA e escrever manualmente é a escolha mais eficiente e rigorosa.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-24-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-24-rv-01.png.
 ```
 
 ### `aula-24-rv-02.png` — INFOGRÁFICO 1 — BALANÇA DA EFICIÊNCIA: ESCRITA MANUAL × REVISÃO DE IA (⏳ PENDENTE)
 - **Aula:** Aula 24: Humano × IA — Contexto, Precisão e Autoria · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "BALANÇA DA EFICIÊNCIA: ESCRITA MANUAL × REVISÃO DE IA"
@@ -1988,22 +1988,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 24 (Aula 24: Humano × IA — Contexto, Precisão 
 - Conclusão visual destacada: Em temas locais e autorais, escrever manualmente costuma ser mais direto, fiel à realidade e autoral do que tentar consertar um texto genérico de IA.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-24-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-24-rv-02.png.
 ```
 
 ### `aula-24-rv-03.png` — ILUSTRAÇÃO 1 — COMPARAÇÃO LADO A LADO SOBRE UM PROBLEMA DA ESCOLA (⏳ PENDENTE)
 - **Aula:** Aula 24: Humano × IA — Contexto, Precisão e Autoria · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "COMPARAÇÃO LADO A LADO SOBRE UM PROBLEMA DA ESCOLA"
@@ -2015,22 +2015,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 24 (Aula 24: Humano × IA — Contexto, Precisão 
 - Destaque visual da ilustração: Setas apontam na folha da IA os trechos marcados como 'vago/genérico' e 'fora da realidade local', enquanto na folha manual apontam 'dado real observado' e 'solução viável'.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-24-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-24-rv-03.png.
 ```
 
 ### `aula-24-rv-04.png` — SÍNTESE VISUAL — O QUE LEVAR DA AULA 24 (⏳ PENDENTE)
 - **Aula:** Aula 24: Humano × IA — Contexto, Precisão e Autoria · **Tipo:** Fluxograma / Síntese Visual Ilustrada
 ```text
-Crie um Fluxograma / Síntese Visual Ilustrada panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Fluxograma / Síntese Visual Ilustrada de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "SÍNTESE VISUAL — O QUE LEVAR DA AULA 24"
@@ -2041,22 +2041,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 24 (Aula 24: Humano × IA — Contexto, Precisão 
 - Bloco 3 — Regra de ouro: Se a IA não conhece seu contexto e exige longa correção, a escrita manual direta é mais precisa, autoral e eficiente.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-24-rv-04.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-24-rv-04.png.
 ```
 
 ### `aula-25-rv-01.png` — Fluxo Interno de um Classificador Visual (Entrada → Padrão → Classificação → Confiança) (⏳ PENDENTE)
 - **Aula:** Aula 25: Aprendizado de Máquina (AM) na Prática · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "FLUXO INTERNO DE UM CLASSIFICADOR VISUAL (ENTRADA → PADRÃO → CLASSIFICAÇÃO → CONFIANÇA)"
@@ -2070,22 +2070,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 25 (Aula 25: Aprendizado de Máquina (AM) na Prát
 - Síntese visual: A seta principal só se completa na etapa humana; sem inspeção crítica, uma probabilidade alta pode mascarar uma classificação incorreta.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-25-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-25-rv-01.png.
 ```
 
 ### `aula-25-rv-02.png` — Três Cenas de Inspeção em Sala: Luz Adequada, Sombra Forte e Objeto Inédito (⏳ PENDENTE)
 - **Aula:** Aula 25: Aprendizado de Máquina (AM) na Prática · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "TRÊS CENAS DE INSPEÇÃO EM SALA: LUZ ADEQUADA, SOMBRA FORTE E OBJETO INÉDITO"
@@ -2098,22 +2098,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 25 (Aula 25: Aprendizado de Máquina (AM) na Prát
 - Conclusão da cena: A comparação visual entre os quadros A, B e C comprova que a confiabilidade do modelo depende diretamente da variedade do conjunto de treino e da verificação humana da saída.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-25-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-25-rv-02.png.
 ```
 
 ### `aula-25-rv-03.png` — Estrutura-Modelo para o Seu Diagrama de Fluxo no Caderno (⏳ PENDENTE)
 - **Aula:** Aula 25: Aprendizado de Máquina (AM) na Prática · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "ESTRUTURA-MODELO PARA O SEU DIAGRAMA DE FLUXO NO CADERNO"
@@ -2126,22 +2126,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 25 (Aula 25: Aprendizado de Máquina (AM) na Prát
 - Caixa 4 — DECISÃO HUMANA: Registre a verificação crítica com marca textual "[ACERTO]" ou "[ERRO — objeto fora do treino / pouca variação de luz]".
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-25-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-25-rv-03.png.
 ```
 
 ### `aula-26-rv-01.png` — Mapa Conceitual: Da Coleta de Exemplos ao Modelo Testável (⏳ PENDENTE)
 - **Aula:** Aula 26: Treino de Modelo Simples: Equilíbrio, Variação e Separação de Teste · **Tipo:** Mapa Conceitual Ilustrado
 ```text
-Crie um Mapa Conceitual Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Mapa Conceitual Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção equilibrada (paisagem moderada ou quase quadrada, conforme o número de ramificações ao redor do núcleo central). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "DA COLETA DE EXEMPLOS AO MODELO TESTÁVEL"
@@ -2155,22 +2155,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 26 (Aula 26: Treino de Modelo Simples: Equilíbrio
 - Síntese inferior: Uma barra horizontal em verde conecta os três ramos até o resultado final: 'Registro do Modelo Documentado e Auditável'.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-26-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-26-rv-01.png.
 ```
 
 ### `aula-26-rv-02.png` — Os 3 Pilares de um Conjunto de Treino Simples Confiável (⏳ PENDENTE)
 - **Aula:** Aula 26: Treino de Modelo Simples: Equilíbrio, Variação e Separação de Teste · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "OS 3 PILARES DE UM CONJUNTO DE TREINO SIMPLES CONFIÁVEL"
@@ -2182,22 +2182,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 26 (Aula 26: Treino de Modelo Simples: Equilíbrio
 - Coluna 3 — SEPARAÇÃO (Ícone: Duas caixas isoladas): Título: 'Treino separado do Teste'. Regra prática: 'Reservar 6 exemplos inéditos fora do treino antes de testar'. Alerta inferior: 'Testar com as mesmas imagens do treino mascara falhas de generalização'.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-26-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-26-rv-02.png.
 ```
 
 ### `aula-26-rv-03.png` — Comparação Visual: Treino Viciado em Fundo Único × Treino Variado ('Caderno' e 'Caneta') (⏳ PENDENTE)
 - **Aula:** Aula 26: Treino de Modelo Simples: Equilíbrio, Variação e Separação de Teste · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção vertical ou equilibrada conforme a densidade dos níveis (sem achatar elementos — priorize leitura natural de cima para baixo). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "COMPARAÇÃO VISUAL: TREINO VICIADO EM FUNDO ÚNICO × TREINO VARIADO ('CADERNO' E 'CANETA')"
@@ -2208,22 +2208,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 26 (Aula 26: Treino de Modelo Simples: Equilíbrio
 - Conclusão da ilustração: A única diferença entre os dois modelos não foi o algoritmo utilizado, mas a diversidade intencional dos dados coletados pelos estudantes.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-26-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-26-rv-03.png.
 ```
 
 ### `aula-26-rv-04.png` — Fluxograma de Verificação Rápida: Meu Treino Está Pronto para a Aula 27? (⏳ PENDENTE)
 - **Aula:** Aula 26: Treino de Modelo Simples: Equilíbrio, Variação e Separação de Teste · **Tipo:** Fluxograma / Síntese Visual Ilustrada
 ```text
-Crie um Fluxograma / Síntese Visual Ilustrada panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Fluxograma / Síntese Visual Ilustrada de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "DE VERIFICAÇÃO RÁPIDA: MEU TREINO ESTÁ PRONTO PARA A AULA 27?"
@@ -2236,22 +2236,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 26 (Aula 26: Treino de Modelo Simples: Equilíbrio
 - Passo 5 (Fim): Treinar modelo e preencher a Tabela 3 (Registro do Modelo) → Pronto para os testes reais na Aula 27.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-26-rv-04.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-26-rv-04.png.
 ```
 
 ### `aula-27-rv-01.png` — MAPA CONCEITUAL 1 — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA: CICLO DE AVALIAÇÃO COM ENTRADAS INÉDITAS (⏳ PENDENTE)
 - **Aula:** Aula 27: Testes, Acertos e Erros: Medindo o Desempenho de Modelos com Entradas Inéditas · **Tipo:** Mapa Conceitual Ilustrado
 ```text
-Crie um Mapa Conceitual Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Mapa Conceitual Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção equilibrada (paisagem moderada ou quase quadrada, conforme o número de ramificações ao redor do núcleo central). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA: CICLO DE AVALIAÇÃO COM ENTRADAS INÉDITAS"
@@ -2264,22 +2264,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 27 (Aula 27: Testes, Acertos e Erros: Medindo o De
 - Bloco Inferior (Síntese Matemática e Melhoria): Os 6 registros alimentam duas caixas finais: à esquerda, 'Taxa de Acerto (%) = (Acertos / 6) × 100'; à direita, 'Diagnóstico do Erro → Hipótese sobre Dados Insuficientes ou Pouco Variados → Novo Ajuste no Treino'.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-27-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-27-rv-01.png.
 ```
 
 ### `aula-27-rv-02.png` — ILUSTRAÇÃO 1 — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA: O ERRO DA CANETA AZUL SOBRE O CADERNO AZUL (⏳ PENDENTE)
 - **Aula:** Aula 27: Testes, Acertos e Erros: Medindo o Desempenho de Modelos com Entradas Inéditas · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com transição atmosférica narrativa da esquerda (tons quentes âmbar/sépia e nuvens de alerta para o equívoco/risco) para a direita (tons luminosos verde-esmeralda, azul-petróleo e luz clara para a prática técnica e ética adequada) (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com transição atmosférica narrativa da esquerda (tons quentes âmbar/sépia e nuvens de alerta para o equívoco/risco) para a direita (tons luminosos verde-esmeralda, azul-petróleo e luz clara para a prática técnica e ética adequada) (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA: O ERRO DA CANETA AZUL SOBRE O CADERNO AZUL"
@@ -2290,22 +2290,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 27 (Aula 27: Testes, Acertos e Erros: Medindo o De
 - Legenda Analítica Integrada: Uma seta liga a Cena A à Cena B com o texto: 'O modelo não falhou por defeito mágico; ele nunca viu caneta sobre fundo azul durante o treino. Confiança alta (78%) não garante acerto em cenário inédito.'
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-27-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-27-rv-02.png.
 ```
 
 ### `aula-27-rv-03.png` — INFOGRÁFICO 1 — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA: ANATOMIA DE UM TESTE DE MODELO EM 4 ETAPAS (⏳ PENDENTE)
 - **Aula:** Aula 27: Testes, Acertos e Erros: Medindo o Desempenho de Modelos com Entradas Inéditas · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA: ANATOMIA DE UM TESTE DE MODELO EM 4 ETAPAS"
@@ -2317,22 +2317,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 27 (Aula 27: Testes, Acertos e Erros: Medindo o De
 - Painel 4 — Diagnosticar e Melhorar: Ícone de lupa sobre os casos marcados como '[ERRO]'. Pergunta-guia: 'O que faltou no treino da Aula 26 para o modelo errar este caso?'. Conclusão: cada erro orienta a próxima coleta de dados.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-27-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-27-rv-03.png.
 ```
 
 ### `aula-28-rv-01.png` — MAPA CONCEITUAL 1 — Descrição Textual Detalhada e Contextualizada: Critérios de Adequação do AM (⏳ PENDENTE)
 - **Aula:** Aula 28: AM no Cotidiano · **Tipo:** Mapa Conceitual Ilustrado
 ```text
-Crie um Mapa Conceitual Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Mapa Conceitual Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção equilibrada (paisagem moderada ou quase quadrada, conforme o número de ramificações ao redor do núcleo central). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA: CRITÉRIOS DE ADEQUAÇÃO DO AM"
@@ -2345,22 +2345,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 28 (Aula 28: AM no Cotidiano) A REPRESENTAR VISUAL
 - Síntese Convergente (Base): Somente quando um problema exige reconhecimento de padrões + possui dados variados e éticos + mantém supervisão humana, o AM SIMPLES É ADEQUADO [VIÁVEL]. Nos demais casos, adota-se Regra Fixa ou Ação Humana.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-28-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-28-rv-01.png.
 ```
 
 ### `aula-28-rv-02.png` — ILUSTRAÇÃO 1 — Descrição Textual Detalhada e Contextualizada: A Balança dos Três Caminhos (⏳ PENDENTE)
 - **Aula:** Aula 28: AM no Cotidiano · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA: A BALANÇA DOS TRÊS CAMINHOS"
@@ -2373,22 +2373,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 28 (Aula 28: AM no Cotidiano) A REPRESENTAR VISUAL
 - Significado pedagógico: A cena mostra que a competência técnica não está em forçar o uso da Bancada 2 em tudo, mas em saber encaminhar cada problema para a bancada correta.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-28-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-28-rv-02.png.
 ```
 
 ### `aula-28-rv-03.png` — INFOGRÁFICO 1 — Descrição Textual Detalhada e Contextualizada: Fluxograma Decisório de 4 Filtros (⏳ PENDENTE)
 - **Aula:** Aula 28: AM no Cotidiano · **Tipo:** Fluxograma / Síntese Visual Ilustrada
 ```text
-Crie um Fluxograma / Síntese Visual Ilustrada panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Fluxograma / Síntese Visual Ilustrada de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA: FLUXOGRAMA DECISÓRIO DE 4 FILTROS"
@@ -2401,22 +2401,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 28 (Aula 28: AM no Cotidiano) A REPRESENTAR VISUAL
 - Filtro 4 — Ética e Supervisão Humana: Pergunta: 'O erro do modelo é tolerável com revisão humana e sem causar exclusão injusta?' Se NÃO → Marcar [INADEQUADO DELEGAR / AÇÃO HUMANA]. Se SIM → Marcar [AM SIMPLES ADEQUADO], definindo protocolo de testes como na Aula 27.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-28-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-28-rv-03.png.
 ```
 
 ### `aula-29-rv-01.png` — MAPA CONCEITUAL INICIAL — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA (⏳ PENDENTE)
 - **Aula:** Aula 29: Ideação Social · **Tipo:** Mapa Conceitual Ilustrado
 ```text
-Crie um Mapa Conceitual Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Mapa Conceitual Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção equilibrada (paisagem moderada ou quase quadrada, conforme o número de ramificações ao redor do núcleo central). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "INICIAL — DESCRIÇÃO TEXTUAL DETALHADA E CONTEXTUALIZADA"
@@ -2432,22 +2432,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 29 (Aula 29: Ideação Social) A REPRESENTAR VISUA
 - Figura 1 — Mapa conceitual da Ideação Social em descrição textual contextualizada. Fonte: Elaboração própria.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-29-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-29-rv-01.png.
 ```
 
 ### `aula-29-rv-02.png` — INFOGRÁFICO 1 — JORNADA DO PROJETO INTEGRADOR SOCIAL (SEMANAS 15 A 20) (⏳ PENDENTE)
 - **Aula:** Aula 29: Ideação Social · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "JORNADA DO PROJETO INTEGRADOR SOCIAL (SEMANAS 15 A 20)"
@@ -2465,22 +2465,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 29 (Aula 29: Ideação Social) A REPRESENTAR VISUA
 - Destaque transversal (rodapé do infográfico): Todo integrante assina registro individual de contribuição descrevendo sua entrega e uma decisão em que revisou ou corrigiu uma saída de IA.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-29-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-29-rv-02.png.
 ```
 
 ### `aula-29-rv-03.png` — INFOGRÁFICO 2 — FILTRO DE IDEAÇÃO ÉTICA E VIÁVEL EM 3 BARREIRAS (⏳ PENDENTE)
 - **Aula:** Aula 29: Ideação Social · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "FILTRO DE IDEAÇÃO ÉTICA E VIÁVEL EM 3 BARREIRAS"
@@ -2494,22 +2494,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 29 (Aula 29: Ideação Social) A REPRESENTAR VISUA
 - Figura 3 — Infográfico do Filtro de Ideação em 3 Barreiras em descrição textual. Fonte: Elaboração própria.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-29-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-29-rv-03.png.
 ```
 
 ### `aula-29-rv-04.png` — ILUSTRAÇÃO COMPARATIVA — PROPOSTA REJEITADA × PROPOSTA APROVADA (⏳ PENDENTE)
 - **Aula:** Aula 29: Ideação Social · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "COMPARATIVA — PROPOSTA REJEITADA × PROPOSTA APROVADA"
@@ -2521,22 +2521,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 29 (Aula 29: Ideação Social) A REPRESENTAR VISUA
 - Figura 4 — Ilustração comparativa entre proposta inviável/invasiva e proposta situada e ética. Fonte: Elaboração própria.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-29-rv-04.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-29-rv-04.png.
 ```
 
 ### `aula-29-rv-05.png` — SÍNTESE VISUAL — EQUAÇÃO DA IDEAÇÃO SOCIAL (⏳ PENDENTE)
 - **Aula:** Aula 29: Ideação Social · **Tipo:** Fluxograma / Síntese Visual Ilustrada
 ```text
-Crie um Fluxograma / Síntese Visual Ilustrada panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Fluxograma / Síntese Visual Ilustrada de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "SÍNTESE VISUAL — EQUAÇÃO DA IDEAÇÃO SOCIAL"
@@ -2546,22 +2546,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 29 (Aula 29: Ideação Social) A REPRESENTAR VISUA
 - Regra de ouro: Se qualquer um dos quatro elementos estiver ausente ou exagerado, o projeto perde relevância social ou viabilidade técnica.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-29-rv-05.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-29-rv-05.png.
 ```
 
 ### `aula-30-rv-01.png` — FIGURA 1 — MAPA CONCEITUAL DO PLANEJAMENTO ENXUTO (CANVAS) (⏳ PENDENTE)
 - **Aula:** Aula 30: Planejamento (Canvas) · **Tipo:** Mapa Conceitual Ilustrado
 ```text
-Crie um Mapa Conceitual Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Mapa Conceitual Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção equilibrada (paisagem moderada ou quase quadrada, conforme o número de ramificações ao redor do núcleo central). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "MAPA CONCEITUAL DO PLANEJAMENTO ENXUTO (CANVAS)"
@@ -2575,22 +2575,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 30 (Aula 30: Planejamento (Canvas)) A REPRESENTAR 
 - Ramo 5 — Plano de Testes e Papéis Individuais (ponte para Aulas 31–39): Define com antecedência como o Protótipo v1 será testado na Aula 32 e qual entrega específica cada estudante assina e defenderá em 1 minuto na banca final.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-30-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-30-rv-01.png.
 ```
 
 ### `aula-30-rv-02.png` — INFOGRÁFICO 1 — ANATOMIA DO CANVAS ENXUTO DO PROJETO INTEGRADOR (⏳ PENDENTE)
 - **Aula:** Aula 30: Planejamento (Canvas) · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção vertical ou equilibrada conforme a densidade dos níveis (sem achatar elementos — priorize leitura natural de cima para baixo). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "ANATOMIA DO CANVAS ENXUTO DO PROJETO INTEGRADOR"
@@ -2606,22 +2606,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 30 (Aula 30: Planejamento (Canvas)) A REPRESENTAR 
 - Bloco 7 — Responsabilidades Individuais Assinadas: Lista o nome de cada integrante da equipe, sua entrega técnica específica e o ponto que explicará na arguição individual de 1 minuto.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-30-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-30-rv-02.png.
 ```
 
 ### `aula-30-rv-03.png` — ILUSTRAÇÃO 1 — COMPARAÇÃO ENTRE USO PROPORCIONAL E USO GRATUITO DA IA (⏳ PENDENTE)
 - **Aula:** Aula 30: Planejamento (Canvas) · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "COMPARAÇÃO ENTRE USO PROPORCIONAL E USO GRATUITO DA IA"
@@ -2631,22 +2631,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 30 (Aula 30: Planejamento (Canvas)) A REPRESENTAR 
 - Cena B (Lado Direito — Uso Proporcional / Adequado): Outra equipe quer ajudar estudantes a identificar notícias falsas sobre editais de bolsas e estágios. A equipe usa uma ferramenta gratuita de texto apenas para gerar rascunhos de exemplos simulados de mensagens suspeitas, aplica revisão crítica humana com base em fontes oficiais da escola e entrega um guia visual de checagem em 4 passos, com versão impressa de contingência. Resultado: a IA apoia a produção de exemplos sob supervisão humana e o produto resolve uma necessidade real.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-30-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-30-rv-03.png.
 ```
 
 ### `aula-30-rv-04.png` — FLUXOGRAMA 1 — DECISÃO DO PONTO DE CONTROLE DO CANVAS (⏳ PENDENTE)
 - **Aula:** Aula 30: Planejamento (Canvas) · **Tipo:** Fluxograma / Síntese Visual Ilustrada
 ```text
-Crie um Fluxograma / Síntese Visual Ilustrada panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Fluxograma / Síntese Visual Ilustrada de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "DECISÃO DO PONTO DE CONTROLE DO CANVAS"
@@ -2659,22 +2659,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 30 (Aula 30: Planejamento (Canvas)) A REPRESENTAR 
 - Etapa 5 (Saída Aprovada): Canvas validado pelo docente no Ponto de Controle → equipe liberada para construir o Protótipo v1 na Aula 31.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-30-rv-04.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-30-rv-04.png.
 ```
 
 ### `aula-31-rv-01.png` — MAPA CONCEITUAL DA AULA 31 (⏳ PENDENTE)
 - **Aula:** Aula 31: Desenvolvimento Inicial do Projeto Integrador Social (Protótipo v1) · **Tipo:** Mapa Conceitual Ilustrado
 ```text
-Crie um Mapa Conceitual Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Mapa Conceitual Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção equilibrada (paisagem moderada ou quase quadrada, conforme o número de ramificações ao redor do núcleo central). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "DA AULA 31"
@@ -2689,22 +2689,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 31 (Aula 31: Desenvolvimento Inicial do Projeto In
 - Síntese de leitura: O mapa demonstra que um Protótipo v1 só é considerado pronto quando une materialidade (existe como objeto testável), revisão humana (não é cópia bruta) e rastreabilidade de autoria.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-31-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-31-rv-01.png.
 ```
 
 ### `aula-31-rv-02.png` — INFOGRÁFICO: CICLO DE PRODUÇÃO DO PROTÓTIPO v1 (⏳ PENDENTE)
 - **Aula:** Aula 31: Desenvolvimento Inicial do Projeto Integrador Social (Protótipo v1) · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "CICLO DE PRODUÇÃO DO PROTÓTIPO V1"
@@ -2718,22 +2718,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 31 (Aula 31: Desenvolvimento Inicial do Projeto In
 - Mensagem de rodapé do infográfico: Qualidade na v1 não é estética perfeita; é clareza, veracidade e capacidade de ser testada.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-31-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-31-rv-02.png.
 ```
 
 ### `aula-31-rv-03.png` — ILUSTRAÇÃO COMPARATIVA (⏳ PENDENTE)
 - **Aula:** Aula 31: Desenvolvimento Inicial do Projeto Integrador Social (Protótipo v1) · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "COMPARATIVA"
@@ -2745,22 +2745,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 31 (Aula 31: Desenvolvimento Inicial do Projeto In
 - Conclusão visual: A diferença entre os dois painéis não está no uso de software caro, mas no trabalho humano de edição, contextualização e responsabilidade.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-31-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-31-rv-03.png.
 ```
 
 ### `aula-31-rv-04.png` — FLUXOGRAMA DE CONTINUIDADE (⏳ PENDENTE)
 - **Aula:** Aula 31: Desenvolvimento Inicial do Projeto Integrador Social (Protótipo v1) · **Tipo:** Fluxograma / Síntese Visual Ilustrada
 ```text
-Crie um Fluxograma / Síntese Visual Ilustrada panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Fluxograma / Síntese Visual Ilustrada de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "DE CONTINUIDADE"
@@ -2773,22 +2773,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 31 (Aula 31: Desenvolvimento Inicial do Projeto In
 - Bloco 4 (Saída): Protótipo v1 salvo + Lista de Pontos a Testar -> Próxima parada: Aula 32 (Testes e ajustes para gerar o Protótipo v2).
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-31-rv-04.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-31-rv-04.png.
 ```
 
 ### `aula-32-rv-01.png` — Figura 1 — Mapa Conceitual: Ciclo de Testes, Diagnóstico e Evolução (⏳ PENDENTE)
 - **Aula:** Aula 32: Testes e Ajustes: Validando o Protótipo v1 com Leitores Reais e Entradas Inéditas · **Tipo:** Mapa Conceitual Ilustrado
 ```text
-Crie um Mapa Conceitual Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Mapa Conceitual Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção vertical ou equilibrada conforme a densidade dos níveis (sem achatar elementos — priorize leitura natural de cima para baixo). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "MAPA CONCEITUAL: CICLO DE TESTES, DIAGNÓSTICO E EVOLUÇÃO"
@@ -2800,22 +2800,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 32 (Aula 32: Testes e Ajustes: Validando o Protót
 - Convergência (Base): Os três ramos convergem por setas rotuladas como 'gera evidência em' para o nó [Log de Ajustes (Registro de Falha → Causa → Correção)], que por sua vez aponta para o produto final [Protótipo v2 Auditado e Pronto para a Aula 33].
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-32-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-32-rv-01.png.
 ```
 
 ### `aula-32-rv-02.png` — Figura 2 — Infográfico: As Três Lentes de Auditoria do Protótipo v1 (⏳ PENDENTE)
 - **Aula:** Aula 32: Testes e Ajustes: Validando o Protótipo v1 com Leitores Reais e Entradas Inéditas · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "INFOGRÁFICO: AS TRÊS LENTES DE AUDITORIA DO PROTÓTIPO V1"
@@ -2827,22 +2827,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 32 (Aula 32: Testes e Ajustes: Validando o Protót
 - Coluna 3 — Lente de Acessibilidade e Contingência (DUA e Anexo K.11): Pergunta-chave: 'Todos conseguem ler, navegar e usar mesmo sem internet?' Indicadores observáveis: fonte legível e alto contraste entre texto e fundo; categorias diferenciadas por texto ou símbolo (nunca só por cor); existência de versão impressa ou offline funcional.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-32-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-32-rv-02.png.
 ```
 
 ### `aula-32-rv-03.png` — Figura 3 — Ilustração Comparativa: Teste Interno vs. Teste Externo (⏳ PENDENTE)
 - **Aula:** Aula 32: Testes e Ajustes: Validando o Protótipo v1 com Leitores Reais e Entradas Inéditas · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "ILUSTRAÇÃO COMPARATIVA: TESTE INTERNO VS. TESTE EXTERNO"
@@ -2853,22 +2853,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 32 (Aula 32: Testes e Ajustes: Validando o Protót
 - Quadro Direito — Teste Externo com Entradas Variadas (Descoberta de Lacunas): Mostra um colega de outra equipe testando o mesmo material. No classificador, ao colocar uma garrafa sobre carteira de madeira com sombra lateral, o modelo erra a classe; no guia impresso, o leitor marca com lápis um termo técnico sem explicação e uma tabela com pouco contraste. O bloco de notas ao lado registra 3 falhas concretas que alimentam imediatamente a correção para a versão v2.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-32-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-32-rv-03.png.
 ```
 
 ### `aula-32-rv-04.png` — Figura 4 — Fluxograma de Síntese: Do Protótipo v1 ao Protótipo v2 Auditado (⏳ PENDENTE)
 - **Aula:** Aula 32: Testes e Ajustes: Validando o Protótipo v1 com Leitores Reais e Entradas Inéditas · **Tipo:** Fluxograma / Síntese Visual Ilustrada
 ```text
-Crie um Fluxograma / Síntese Visual Ilustrada panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Fluxograma / Síntese Visual Ilustrada de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "FLUXOGRAMA DE SÍNTESE: DO PROTÓTIPO V1 AO PROTÓTIPO V2 AUDITADO"
@@ -2882,22 +2882,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 32 (Aula 32: Testes e Ajustes: Validando o Protót
 - Etapa 5 [Retângulo Duplo — Saída]: Protótipo v2 + Log de Ajustes validados pelo professor → base pronta para estruturar o Roteiro de Apresentação na Aula 33.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-32-rv-04.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-32-rv-04.png.
 ```
 
 ### `aula-33-rv-01.png` — Figura 1 — Mapa Conceitual Inicial — Arquitetura do Roteiro de Apresentação e Defesa em Banca (⏳ PENDENTE)
 - **Aula:** Aula 33: Roteiro de Apresentação · **Tipo:** Mapa Conceitual Ilustrado
 ```text
-Crie um Mapa Conceitual Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Mapa Conceitual Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção vertical ou equilibrada conforme a densidade dos níveis (sem achatar elementos — priorize leitura natural de cima para baixo). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "MAPA CONCEITUAL INICIAL — ARQUITETURA DO ROTEIRO DE APRESENTAÇÃO E DEFESA EM BANCA"
@@ -2913,22 +2913,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 33 (Aula 33: Roteiro de Apresentação) A REPRESEN
 - Síntese interpretativa (o que observar): Nenhum bloco é acessório: se a equipe suprimir o Bloco 3 (erros dos testes) ou o Bloco 4 (limites e ética), ou se um integrante não tiver fala técnica definida no ramo inferior, o roteiro deixa lacunas diretas na avaliação final.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-33-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-33-rv-01.png.
 ```
 
 ### `aula-33-rv-02.png` — Infográfico 1 — Anatomia da Apresentação em 4 Blocos e Conexão com a Rubrica (⏳ PENDENTE)
 - **Aula:** Aula 33: Roteiro de Apresentação · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "ANATOMIA DA APRESENTAÇÃO EM 4 BLOCOS E CONEXÃO COM A RUBRICA"
@@ -2944,22 +2944,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 33 (Aula 33: Roteiro de Apresentação) A REPRESEN
 - Síntese interpretativa (o que observar): Observe que o Bloco 3 (Testes) recebe a maior fatia de tempo (30%), pois é nele que a equipe comprova empiricamente que validou o protótipo em vez de apenas copiar resultados automáticos.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-33-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-33-rv-02.png.
 ```
 
 ### `aula-33-rv-03.png` — Ilustração 1 — Cena Comparativa — Apresentação Fragmentada versus Defesa Coesa e Equilibrada (⏳ PENDENTE)
 - **Aula:** Aula 33: Roteiro de Apresentação · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "CENA COMPARATIVA — APRESENTAÇÃO FRAGMENTADA VERSUS DEFESA COESA E EQUILIBRADA"
@@ -2972,22 +2972,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 33 (Aula 33: Roteiro de Apresentação) A REPRESEN
 - Síntese interpretativa (o que observar): A diferença central não está em ter equipamentos caros, mas em planejar o roteiro com tópicos curtos, dividir o protagonismo técnico entre todos e manter evidências visuais legíveis (inclusive em papel).
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-33-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-33-rv-03.png.
 ```
 
 ### `aula-33-rv-04.png` — Recurso Visual Didático (⏳ PENDENTE)
 - **Aula:** Aula 33: Roteiro de Apresentação · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "RECURSO VISUAL DIDÁTICO"
@@ -3003,22 +3003,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 33 (Aula 33: Roteiro de Apresentação) A REPRESEN
 - Síntese interpretativa (o que observar): O roteiro construído hoje é o mapa que guia todas as etapas finais: quanto mais claro e realista ele estiver agora, mais produtivas serão a conferência da Aula 34 e o ensaio cronometrado da Aula 35.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-33-rv-04.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-33-rv-04.png.
 ```
 
 ### `aula-34-rv-01.png` — Figura 1 — Relações Entre Coerência, Fontes, Privacidade e Autoria no Pacote Final (⏳ PENDENTE)
 - **Aula:** Aula 34: Finalização · **Tipo:** Mapa Conceitual Ilustrado
 ```text
-Crie um Mapa Conceitual Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Mapa Conceitual Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção vertical ou equilibrada conforme a densidade dos níveis (sem achatar elementos — priorize leitura natural de cima para baixo). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "RELAÇÕES ENTRE COERÊNCIA, FONTES, PRIVACIDADE E AUTORIA NO PACOTE FINAL"
@@ -3031,22 +3031,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 34 (Aula 34: Finalização) A REPRESENTAR VISUALME
 - Nível 3 (Convergência na base): Todas as quatro linhas convergem para a caixa de saída na base: 'LIBERAÇÃO PARA O ENSAIO CRONOMETRADO (AULA 35)', condicionada ao selo 'Sem pendências críticas'.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-34-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-34-rv-01.png.
 ```
 
 ### `aula-34-rv-02.png` — Figura 2 — Os 4 Pilares da Auditoria Final do Pacote Integrador (⏳ PENDENTE)
 - **Aula:** Aula 34: Finalização · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "OS 4 PILARES DA AUDITORIA FINAL DO PACOTE INTEGRADOR"
@@ -3060,22 +3060,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 34 (Aula 34: Finalização) A REPRESENTAR VISUALME
 - Coluna 4 — Pilar 4: Autoria e Contribuição Individual: Pergunta-chave: 'Cada membro sabe explicar o que fez e o que revisou?' Exige registro curto assinado com a entrega individual, uma decisão revisada sobre saída de IA e a fala de 1 minuto.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-34-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-34-rv-02.png.
 ```
 
 ### `aula-34-rv-03.png` — Figura 3 — Pacote Final Reprovado na Auditoria × Pacote Final Validado (⏳ PENDENTE)
 - **Aula:** Aula 34: Finalização · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção vertical ou equilibrada conforme a densidade dos níveis (sem achatar elementos — priorize leitura natural de cima para baixo). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "PACOTE FINAL REPROVADO NA AUDITORIA × PACOTE FINAL VALIDADO"
@@ -3087,22 +3087,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 34 (Aula 34: Finalização) A REPRESENTAR VISUALME
 - Lado direito (Correções aplicadas): 1) Foto substituída por ilustração de objetos sem rostos ou por imagem com crédito completo e autorização/licença livre. 2) Estatística checada em órgão público oficial (com fonte completa e ano) ou removida se não verificável. 3) Registro individual assinado por cada integrante, detalhando entrega, revisão crítica de IA e fala de 1 minuto.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-34-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-34-rv-03.png.
 ```
 
 ### `aula-34-rv-04.png` — Figura 4 — Da Validação do Pacote Final (Aula 34) ao Ensaio Cronometrado (Aula 35) (⏳ PENDENTE)
 - **Aula:** Aula 34: Finalização · **Tipo:** Fluxograma / Síntese Visual Ilustrada
 ```text
-Crie um Fluxograma / Síntese Visual Ilustrada panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Fluxograma / Síntese Visual Ilustrada de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "DA VALIDAÇÃO DO PACOTE FINAL (AULA 34) AO ENSAIO CRONOMETRADO (AULA 35)"
@@ -3112,22 +3112,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 34 (Aula 34: Finalização) A REPRESENTAR VISUALME
 - Sequência linear da esquerda para a direita em 4 blocos: Bloco 1 ('Pacote Auditado na Aula 34': coerência + fontes + zero dados sensíveis + autoria assinada) -> seta 'Validação Docente' -> Bloco 2 ('Pacote Final Arquivado': cópia digital local e pasta física offline pronta) -> seta 'Consolidar Pós-Aula' -> Bloco 3 ('Treino Individual da Fala de 1 Minuto': sem leitura mecânica) -> seta 'Entrada na Aula 35' -> Bloco 4 ('Ensaio Cronometrado e Teste do Plano Offline').
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-34-rv-04.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-34-rv-04.png.
 ```
 
 ### `aula-35-rv-01.png` — Figura 1 — Mapa Conceitual da Aula 35 — Ensaio Cronometrado e Validação Comunicativa (⏳ PENDENTE)
 - **Aula:** Aula 35: Ensaio Cronometrado · **Tipo:** Mapa Conceitual Ilustrado
 ```text
-Crie um Mapa Conceitual Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Mapa Conceitual Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção equilibrada (paisagem moderada ou quase quadrada, conforme o número de ramificações ao redor do núcleo central). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "MAPA CONCEITUAL DA AULA 35 — ENSAIO CRONOMETRADO E VALIDAÇÃO COMUNICATIVA"
@@ -3139,22 +3139,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 35 (Aula 35: Ensaio Cronometrado) A REPRESENTAR VI
 - Convergência e saída: Os três eixos convergem para o bloco 'Devolutiva entre Pares e Docente', que alimenta o produto final da aula: 'Roteiro Ajustado', preparando diretamente a 'Apresentação Parcial (Aula 36)'.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-35-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-35-rv-01.png.
 ```
 
 ### `aula-35-rv-02.png` — Figura 2 — Os 4 Pilares do Ensaio Cronometrado de Sucesso (⏳ PENDENTE)
 - **Aula:** Aula 35: Ensaio Cronometrado · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção vertical ou equilibrada conforme a densidade dos níveis (sem achatar elementos — priorize leitura natural de cima para baixo). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "OS 4 PILARES DO ENSAIO CRONOMETRADO DE SUCESSO"
@@ -3167,22 +3167,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 35 (Aula 35: Ensaio Cronometrado) A REPRESENTAR VI
 - Faixa 4 — Devolutiva Acionável: Apresenta um ciclo curto entre duas duplas: Dupla A apresenta → Dupla B registra 1 ponto forte e 1 ajuste concreto → Dupla A atualiza o 'Roteiro Ajustado'.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-35-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-35-rv-02.png.
 ```
 
 ### `aula-35-rv-03.png` — Figura 3 — Comparação de Postura: Leitura Mecânica × Exposição Segura com Plano Offline (⏳ PENDENTE)
 - **Aula:** Aula 35: Ensaio Cronometrado · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "COMPARAÇÃO DE POSTURA: LEITURA MECÂNICA × EXPOSIÇÃO SEGURA COM PLANO OFFLINE"
@@ -3194,22 +3194,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 35 (Aula 35: Ensaio Cronometrado) A REPRESENTAR VI
 - Mensagem-chave: A segurança vem da preparação em tópicos e da contingência testada, não da memorização ou leitura literal.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-35-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-35-rv-03.png.
 ```
 
 ### `aula-35-rv-04.png` — Figura 4 — Fluxograma de Continuidade: Da Finalização (Aula 34) à Apresentação Parcial (Aula 36) (⏳ PENDENTE)
 - **Aula:** Aula 35: Ensaio Cronometrado · **Tipo:** Fluxograma / Síntese Visual Ilustrada
 ```text
-Crie um Fluxograma / Síntese Visual Ilustrada panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Fluxograma / Síntese Visual Ilustrada de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "FLUXOGRAMA DE CONTINUIDADE: DA FINALIZAÇÃO (AULA 34) À APRESENTAÇÃO PARCIAL (AULA 36)"
@@ -3220,22 +3220,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 35 (Aula 35: Ensaio Cronometrado) A REPRESENTAR VI
 - Próximo passo: Com o 'Roteiro Ajustado' validado, a seta final aponta para 'Aula 36 — Apresentação Parcial (Prévia Formativa)', onde a equipe receberá crítica construtiva antes da mostra e das bancas finais (Aulas 37–39).
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-35-rv-04.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-35-rv-04.png.
 ```
 
 ### `aula-36-rv-01.png` — Figura 1 — Mapa Conceitual: Da Prévia Formativa à Banca Final (⏳ PENDENTE)
 - **Aula:** Aula 36: Apresentação Parcial · **Tipo:** Mapa Conceitual Ilustrado
 ```text
-Crie um Mapa Conceitual Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Mapa Conceitual Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção equilibrada (paisagem moderada ou quase quadrada, conforme o número de ramificações ao redor do núcleo central). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "MAPA CONCEITUAL: DA PRÉVIA FORMATIVA À BANCA FINAL"
@@ -3250,22 +3250,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 36 (Aula 36: Apresentação Parcial) A REPRESENTAR
 - Leitura pedagógica (o que observar): O mapa mostra que a prévia não serve para atribuir nota definitiva, mas para revelar pontos cegos de argumentação, clareza ou acessibilidade enquanto ainda há tempo de corrigir.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-36-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-36-rv-01.png.
 ```
 
 ### `aula-36-rv-02.png` — Figura 2 — Infográfico: Os 4 Passos da Crítica Formativa Construtiva (⏳ PENDENTE)
 - **Aula:** Aula 36: Apresentação Parcial · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "INFOGRÁFICO: OS 4 PASSOS DA CRÍTICA FORMATIVA CONSTRUTIVA"
@@ -3279,22 +3279,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 36 (Aula 36: Apresentação Parcial) A REPRESENTAR
 - Leitura pedagógica (o que observar): O infográfico evidencia que crítica construtiva exige método tanto de quem pergunta quanto de quem apresenta: sem registro escrito, o feedback não vira melhoria.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-36-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-36-rv-02.png.
 ```
 
 ### `aula-36-rv-03.png` — Figura 3 — Fluxograma de Síntese: Conexão da Aula 36 com as Aulas 37 a 39 (⏳ PENDENTE)
 - **Aula:** Aula 36: Apresentação Parcial · **Tipo:** Fluxograma / Síntese Visual Ilustrada
 ```text
-Crie um Fluxograma / Síntese Visual Ilustrada panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Fluxograma / Síntese Visual Ilustrada de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "FLUXOGRAMA DE SÍNTESE: CONEXÃO DA AULA 36 COM AS AULAS 37 A 39"
@@ -3309,22 +3309,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 36 (Aula 36: Apresentação Parcial) A REPRESENTAR
 - Leitura pedagógica (o que observar): O fluxograma demonstra que o intervalo entre a Aula 36 e a Aula 37 é a última janela prática de correção antes da montagem das estações da mostra.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-36-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-36-rv-03.png.
 ```
 
 ### `aula-37-rv-01.png` — Figura 1 — Mapa Conceitual: Da Versão Ajustada (Aula 36) à Estação Validada (Aula 37) (⏳ PENDENTE)
 - **Aula:** Aula 37: Organização da Mostra · **Tipo:** Mapa Conceitual Ilustrado
 ```text
-Crie um Mapa Conceitual Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Mapa Conceitual Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção equilibrada (paisagem moderada ou quase quadrada, conforme o número de ramificações ao redor do núcleo central). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "MAPA CONCEITUAL: DA VERSÃO AJUSTADA (AULA 36) À ESTAÇÃO VALIDADA (AULA 37)"
@@ -3338,22 +3338,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 37 (Aula 37: Organização da Mostra) A REPRESENTA
 - Função pedagógica: Sintetizar visualmente que a qualidade de um projeto de IA também se mede pela clareza com que é comunicado e pela independência de infraestrutura.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-37-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-37-rv-01.png.
 ```
 
 ### `aula-37-rv-02.png` — Figura 2 — Infográfico: Os 4 Critérios da Estação Acessível (Referência EPT / WCAG 2.2 AA) (⏳ PENDENTE)
 - **Aula:** Aula 37: Organização da Mostra · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "INFOGRÁFICO: OS 4 CRITÉRIOS DA ESTAÇÃO ACESSÍVEL (REFERÊNCIA EPT / WCAG 2.2 AA)"
@@ -3365,22 +3365,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 37 (Aula 37: Organização da Mostra) A REPRESENTA
 - Bloco 4 — Autonomia Offline e Cópia Impressa: Salve apresentações, imagens e registros de teste localmente (no computador ou pendrive) e leve cópia impressa legível. Se a internet cair ou o projetor falhar, a exposição continua sem interrupção.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-37-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-37-rv-02.png.
 ```
 
 ### `aula-37-rv-03.png` — Figura 3 — Comparação de Duas Estações da Mostra: Frágil (Esquerda) vs. Validada (Direita) (⏳ PENDENTE)
 - **Aula:** Aula 37: Organização da Mostra · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com transição atmosférica narrativa da esquerda (tons quentes âmbar/sépia e nuvens de alerta para o equívoco/risco) para a direita (tons luminosos verde-esmeralda, azul-petróleo e luz clara para a prática técnica e ética adequada) (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com transição atmosférica narrativa da esquerda (tons quentes âmbar/sépia e nuvens de alerta para o equívoco/risco) para a direita (tons luminosos verde-esmeralda, azul-petróleo e luz clara para a prática técnica e ética adequada) (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "COMPARAÇÃO DE DUAS ESTAÇÕES DA MOSTRA: FRÁGIL (ESQUERDA) VS. VALIDADA (DIREITA)"
@@ -3391,22 +3391,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 37 (Aula 37: Organização da Mostra) A REPRESENTA
 - Conclusão visual: A Estação Validada cumpre integralmente a Aula 37 porque funciona em qualquer cenário de infraestrutura e acolhe diferentes perfis de leitores.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-37-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-37-rv-03.png.
 ```
 
 ### `aula-37-rv-04.png` — Figura 4 — Fluxo Final do Projeto Integrador (Aulas 36 a 40) (⏳ PENDENTE)
 - **Aula:** Aula 37: Organização da Mostra · **Tipo:** Fluxograma / Síntese Visual Ilustrada
 ```text
-Crie um Fluxograma / Síntese Visual Ilustrada panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Fluxograma / Síntese Visual Ilustrada de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "FLUXO FINAL DO PROJETO INTEGRADOR (AULAS 36 A 40)"
@@ -3418,22 +3418,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 37 (Aula 37: Organização da Mostra) A REPRESENTA
 - Seta para Etapa 4 — Aula 40 (Encerramento): Autoavaliação guiada final comparando o diagnóstico da Aula 1 com os avanços demonstrados até a Aula 39, preparando a transição para Inteligência Artificial Aplicada.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-37-rv-04.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-37-rv-04.png.
 ```
 
 ### `aula-38-rv-01.png` — Figura 1 — Arquitetura da Defesa Somativa e Arguição Individual na Aula 38 (⏳ PENDENTE)
 - **Aula:** Aula 38: Apresentação Final I (Banca Avaliativa — Parte 1) · **Tipo:** Mapa Conceitual Ilustrado
 ```text
-Crie um Mapa Conceitual Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Mapa Conceitual Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção equilibrada (paisagem moderada ou quase quadrada, conforme o número de ramificações ao redor do núcleo central). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "ARQUITETURA DA DEFESA SOMATIVA E ARGUIÇÃO INDIVIDUAL NA AULA 38"
@@ -3448,22 +3448,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 38 (Aula 38: Apresentação Final I (Banca Avaliat
 - Saída Avaliativa: Preenchimento da Rubrica Analítica (Quadro 13) pela banca e registro das devolutivas para consolidação ou recuperação dirigida.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-38-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-38-rv-01.png.
 ```
 
 ### `aula-38-rv-02.png` — Infográfico 1 — Anatomia dos 5 Critérios da Rubrica Analítica (Quadro 13) e Níveis de Desempenho (⏳ PENDENTE)
 - **Aula:** Aula 38: Apresentação Final I (Banca Avaliativa — Parte 1) · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "ANATOMIA DOS 5 CRITÉRIOS DA RUBRICA ANALÍTICA (QUADRO 13) E NÍVEIS DE DESEMPENHO"
@@ -3478,22 +3478,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 38 (Aula 38: Apresentação Final I (Banca Avaliat
 - Critério 5 — Comunicação e Autoria: Vai de 'leitura mecânica sem domínio' (Insuficiente) até 'responde objeções com evidências e papel individual claro' (Supera).
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-38-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-38-rv-02.png.
 ```
 
 ### `aula-38-rv-03.png` — Ilustração 1 — Leitura Mecânica versus Defesa Baseada em Evidências (⏳ PENDENTE)
 - **Aula:** Aula 38: Apresentação Final I (Banca Avaliativa — Parte 1) · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "LEITURA MECÂNICA VERSUS DEFESA BASEADA EM EVIDÊNCIAS"
@@ -3504,22 +3504,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 38 (Aula 38: Apresentação Final I (Banca Avaliat
 - Conclusão Visual: A diferença entre os dois painéis não está no uso de equipamentos caros, mas na preparação autoral, no domínio dos testes realizados e na clareza da responsabilidade humana.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-38-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-38-rv-03.png.
 ```
 
 ### `aula-38-rv-04.png` — Fluxograma 1 — Da Organização da Mostra (Aula 37) à Consolidação Final (Aula 40) (⏳ PENDENTE)
 - **Aula:** Aula 38: Apresentação Final I (Banca Avaliativa — Parte 1) · **Tipo:** Fluxograma / Síntese Visual Ilustrada
 ```text
-Crie um Fluxograma / Síntese Visual Ilustrada panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Fluxograma / Síntese Visual Ilustrada de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "DA ORGANIZAÇÃO DA MOSTRA (AULA 37) À CONSOLIDAÇÃO FINAL (AULA 40)"
@@ -3531,22 +3531,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 38 (Aula 38: Apresentação Final I (Banca Avaliat
 - Fechamento — Aula 40 (Encerramento): Retrospectiva comparando o diagnóstico da Aula 1 com os projetos finais, autoavaliação guiada e transição para Inteligência Artificial Aplicada.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-38-rv-04.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-38-rv-04.png.
 ```
 
 ### `aula-39-rv-01.png` — Figura 1 — Arquitetura Avaliativa da Apresentação Final II (Aula 39) (⏳ PENDENTE)
 - **Aula:** Aula 39: Apresentação Final II: Conclusão das Bancas e Devolutiva Geral · **Tipo:** Mapa Conceitual Ilustrado
 ```text
-Crie um Mapa Conceitual Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Mapa Conceitual Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção equilibrada (paisagem moderada ou quase quadrada, conforme o número de ramificações ao redor do núcleo central). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "ARQUITETURA AVALIATIVA DA APRESENTAÇÃO FINAL II (AULA 39)"
@@ -3559,22 +3559,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 39 (Aula 39: Apresentação Final II: Conclusão d
 - Ramo 4 — Devolutiva e Continuidade (10 min): Evita encerrar sem retorno por critério → entrega feedbacks claros → orienta recuperação dirigida (se houver critério insuficiente) e prepara o balanço pessoal da Aula 40.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-39-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-39-rv-01.png.
 ```
 
 ### `aula-39-rv-02.png` — Infográfico 1 — Comparação dos Três Eixos Sociais no Projeto Integrador (⏳ PENDENTE)
 - **Aula:** Aula 39: Apresentação Final II: Conclusão das Bancas e Devolutiva Geral · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "COMPARAÇÃO DOS TRÊS EIXOS SOCIAIS NO PROJETO INTEGRADOR"
@@ -3587,22 +3587,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 39 (Aula 39: Apresentação Final II: Conclusão d
 - Síntese do Infográfico: Independentemente do eixo, todo projeto aprovado combina utilidade comunitária, testes documentados e supervisão humana.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-39-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-39-rv-02.png.
 ```
 
 ### `aula-39-rv-03.png` — Ilustração 1 — Encerramento sem Devolutiva versus Consolidação com Devolutiva por Critério (⏳ PENDENTE)
 - **Aula:** Aula 39: Apresentação Final II: Conclusão das Bancas e Devolutiva Geral · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção horizontal panorâmica adequada à sequência de etapas da esquerda para a direita (sem espremer texto nem figuras). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "ENCERRAMENTO SEM DEVOLUTIVA VERSUS CONSOLIDAÇÃO COM DEVOLUTIVA POR CRITÉRIO"
@@ -3613,22 +3613,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 39 (Aula 39: Apresentação Final II: Conclusão d
 - Conclusão Visual: A devolutiva transparente transforma a nota final em aprendizagem real e prepara o terreno para a autoavaliação da Aula 40.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-39-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-39-rv-03.png.
 ```
 
 ### `aula-39-rv-04.png` — Fluxograma 1 — Conexão entre Aula 38, Aula 39 e Aula 40 (⏳ PENDENTE)
 - **Aula:** Aula 39: Apresentação Final II: Conclusão das Bancas e Devolutiva Geral · **Tipo:** Fluxograma / Síntese Visual Ilustrada
 ```text
-Crie um Fluxograma / Síntese Visual Ilustrada panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Fluxograma / Síntese Visual Ilustrada de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "CONEXÃO ENTRE AULA 38, AULA 39 E AULA 40"
@@ -3639,22 +3639,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 39 (Aula 39: Apresentação Final II: Conclusão d
 - Seta de Encaminhamento → Etapa 3 — Aula 40 (Encerramento): Retrospectiva comparando a Aula 1 com os projetos das Aulas 38–39 → autoavaliação guiada final → preparação para o próximo componente da trilha (Inteligência Artificial Aplicada).
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-39-rv-04.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-39-rv-04.png.
 ```
 
 ### `aula-40-rv-01.png` — Mapa Conceitual 1 — Arquitetura da Trajetória Formativa (Aula 1 → Aula 40 → IA Aplicada) (⏳ PENDENTE)
 - **Aula:** Aula 40: Encerramento · **Tipo:** Mapa Conceitual Ilustrado
 ```text
-Crie um Mapa Conceitual Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Mapa Conceitual Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção equilibrada (paisagem moderada ou quase quadrada, conforme o número de ramificações ao redor do núcleo central). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "ARQUITETURA DA TRAJETÓRIA FORMATIVA (AULA 1 → AULA 40 → IA APLICADA)"
@@ -3667,22 +3667,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 40 (Aula 40: Encerramento) A REPRESENTAR VISUALMEN
 - Ramo 4 — Próxima Etapa (IA Aplicada): Parte do Ramo 3 pela relação 'prepara criticamente para'. Mostra que os critérios de transparência, não exposição de dados pessoais e validação humana acompanham o estudante nas rotinas técnicas de TI (planilhas, logs, documentação e segurança operacional).
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-40-rv-01.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-40-rv-01.png.
 ```
 
 ### `aula-40-rv-02.png` — Infográfico 1 — Linha Evolutiva da Aprendizagem nas 20 Semanas (Módulos 1 a 4) (⏳ PENDENTE)
 - **Aula:** Aula 40: Encerramento · **Tipo:** Infográfico Editorial Ilustrado
 ```text
-Crie um Infográfico Editorial Ilustrado panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Infográfico Editorial Ilustrado de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "LINHA EVOLUTIVA DA APRENDIZAGEM NAS 20 SEMANAS (MÓDULOS 1 A 4)"
@@ -3696,22 +3696,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 40 (Aula 40: Encerramento) A REPRESENTAR VISUALMEN
 - Síntese Visual do Rodapé: A seta final indica que o letramento inicial concluído não se encerra na prova: ele funciona como pré-requisito crítico para a disciplina Inteligência Artificial Aplicada.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-40-rv-02.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-40-rv-02.png.
 ```
 
 ### `aula-40-rv-03.png` — Ilustração 1 — Autoavaliação Genérica versus Autoavaliação Fundamentada em Evidências (⏳ PENDENTE)
 - **Aula:** Aula 40: Encerramento · **Tipo:** Ilustração Editorial Comparativa
 ```text
-Crie um Ilustração Editorial Comparativa panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Ilustração Editorial Comparativa de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "AUTOAVALIAÇÃO GENÉRICA VERSUS AUTOAVALIAÇÃO FUNDAMENTADA EM EVIDÊNCIAS"
@@ -3722,22 +3722,22 @@ CONTEÚDO PEDAGÓGICO DA AULA 40 (Aula 40: Encerramento) A REPRESENTAR VISUALMEN
 - Conclusão Visual: A autoavaliação só orienta a próxima etapa quando aponta o que já está consolidado com provas e o que ainda precisa de reforço dirigido.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-40-rv-03.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-40-rv-03.png.
 ```
 
 ### `aula-40-rv-04.png` — Síntese Visual 1 — Fluxo de Consolidação e Transição para IA Aplicada (⏳ PENDENTE)
 - **Aula:** Aula 40: Encerramento · **Tipo:** Fluxograma / Síntese Visual Ilustrada
 ```text
-Crie um Fluxograma / Síntese Visual Ilustrada panorâmico de altíssima qualidade editorial (1408x768, proporção 16:9) seguindo EXATAMENTE o mesmo estilo visual da imagem de referência 'IA - Verões e Invernos.png':
+Crie um Fluxograma / Síntese Visual Ilustrada de altíssima qualidade editorial e estilo visual realista ilustrado, seguindo a linguagem artística da imagem de referência 'IA - Verões e Invernos.png':
 
-ESTILO VISUAL OBRIGATÓRIO (REFERÊNCIA):
-- Estilo revista científica / Visual Thinking / HQ educativa moderna (nível National Geographic / Superinteressante).
-- Contornos nítidos desenhados a nanquim escuro (#1E293B) com coloração pictórica rica, sombreamento suave, brilho luminoso sutil e texturas orgânicas (papel, vidro, luz, circuitos sutis).
-- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias).
-- Metáforas visuais concretas, personagens brasileiros diversos quando houver estudantes/profissionais, ícones ilustrados e conexões orgânicas (trilhas luminosas, setas curvas desenhadas à mão, faixas narrativas).
+ESTILO VISUAL E QUALIDADE (PRIORIDADE MÁXIMA):
+- Estilo editorial ilustrado realista de revista científica de alto padrão (nível National Geographic / Superinteressante / Visual Thinking), combinando riqueza pictórica realista, iluminação natural/volumétrica, texturas verossímeis (madeira, papel, vidro, metal, luz, ambientes escolares e profissionais reais do Brasil) e acabamento refinado.
+- Proporção e enquadramento: proporção livre e ideal à cena/diagrama (paisagem, equilibrada ou vertical conforme a composição pedir, priorizando qualidade visual e legibilidade). NÃO distorcer nem espremer a cena em uma proporção fixa.
+- Fundo contínuo com fundo atmosférico moderno de laboratório e inovação social, transitando de bege-claro editorial para verde-esmeralda, azul-cobalto e azul-noturno tecnológico luminoso com circuitos sutis (evitar fundo branco chapado com caixas corporativas frias ou estilo flat infantilizado).
+- Metáforas visuais realistas e concretas, personagens brasileiros diversos e expressivos quando houver pessoas, objetos e telas realistas conectados por fluxos visuais orgânicos (trilhas luminosas, setas limpas, transições suaves).
 
 TÍTULO PRINCIPAL NO TOPO (EM PORTUGUÊS DO BRASIL, CAIXA ALTA CONDENSADA EM NEGRITO):
 "SÍNTESE VISUAL 1 — FLUXO DE CONSOLIDAÇÃO E TRANSIÇÃO PARA IA APLICADA"
@@ -3750,8 +3750,8 @@ CONTEÚDO PEDAGÓGICO DA AULA 40 (Aula 40: Encerramento) A REPRESENTAR VISUALMEN
 - Etapa 5 — Encaminhamento para IA Aplicada (Etapa 2): Duas setas convergentes: estudantes com fundamentos consolidados e plano de revisão executado avançam levando postura ética, proteção de dados e validação humana como critérios permanentes para rotinas técnicas de TI.
 
 REGRAS DE TIPOGRAFIA E QUALIDADE (OBRIGATÓRIAS):
-- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e diretos (2 a 6 palavras por ponto — nunca parágrafos longos).
-- Garantir alto contraste entre letras e fundo, legibilidade confortável em tela e em impressão A4.
-- Manter margens de respiro limpas nas quatro bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
-- Nome de referência deste recurso: aula-40-rv-04.png.
+- Todo texto na imagem deve estar em Português do Brasil (PT-BR) perfeitamente grafado e acentuado, com rótulos curtos e legíveis (2 a 6 palavras por ponto — sem blocos extensos de texto).
+- Garantir alto contraste entre letras e fundo, máxima nitidez de detalhes em tela e na impressão A4.
+- Manter margens de respiro limpas nas bordas; NÃO incluir brasões, selos governamentais, marcas d'água ou assinaturas no canto.
+- Nome de destino deste recurso: aula-40-rv-04.png.
 ```

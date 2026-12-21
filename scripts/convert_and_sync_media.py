@@ -4,34 +4,40 @@ import re
 import subprocess
 import sys
 from pathlib import Path
-from PIL import Image, ImageOps
+from PIL import Image
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 CONTENT_DIR = ROOT_DIR / "src" / "content"
 MEDIA_DIR = ROOT_DIR / "public" / "media"
 DOCS_DIR = ROOT_DIR / "docs"
 
-TARGET_SIZE = (1408, 768)
+DEFAULT_MAX_SIDE = 2400
 RASTER_EXTS = {".png", ".jpg", ".jpeg", ".webp"}
 
 
-def normalize_raster_to_png(src: Path, dest_png: Path, convert_existing: bool = False) -> str:
+def convert_preserving_aspect(src: Path, dest_png: Path, max_side: int = DEFAULT_MAX_SIDE) -> str:
+    """Converte para PNG otimizado preservando 100% a proporção natural da imagem (sem recorte rígido)."""
     with Image.open(src) as im:
-        orig_size = im.size
-        needs_resize = orig_size != TARGET_SIZE
+        orig_w, orig_h = im.size
+        needs_resize = bool(max_side and max(orig_w, orig_h) > max_side)
         needs_format = src.suffix.lower() != ".png"
 
-        if not needs_resize and not needs_format and src.resolve() == dest_png.resolve() and not convert_existing:
-            return f"ok ({orig_size[0]}x{orig_size[1]})"
+        if not needs_resize and not needs_format and src.resolve() == dest_png.resolve():
+            return f"preservado ({orig_w}×{orig_h} PNG)"
 
         rgb = im.convert("RGB")
-        fitted = ImageOps.fit(rgb, TARGET_SIZE, method=Image.Resampling.LANCZOS, centering=(0.5, 0.5))
+        if needs_resize:
+            rgb.thumbnail((max_side, max_side), Image.Resampling.LANCZOS)
+
         dest_png.parent.mkdir(parents=True, exist_ok=True)
-        fitted.save(dest_png, format="PNG", optimize=True)
-        return f"convertido {orig_size[0]}x{orig_size[1]} -> {TARGET_SIZE[0]}x{TARGET_SIZE[1]} PNG"
+        rgb.save(dest_png, format="PNG", optimize=True)
+        new_w, new_h = rgb.size
+        if (new_w, new_h) != (orig_w, orig_h):
+            return f"convertido {orig_w}×{orig_h} → {new_w}×{new_h} PNG (proporção preservada)"
+        return f"convertido para PNG ({new_w}×{new_h}, qualidade original)"
 
 
-def ingest_inbox(inbox_dir: Path, disc_media_dir: Path, clean_old: bool = True) -> int:
+def ingest_inbox(inbox_dir: Path, disc_media_dir: Path, max_side: int, clean_old: bool = True) -> int:
     if not inbox_dir.exists():
         print(f"Pasta de entrada não encontrada: {inbox_dir}")
         return 0
@@ -46,7 +52,7 @@ def ingest_inbox(inbox_dir: Path, disc_media_dir: Path, clean_old: bool = True) 
             continue
         stem = f"aula-{int(m.group(1)):02d}-rv-{int(m.group(2)):02d}"
         dest_png = disc_media_dir / f"{stem}.png"
-        status = normalize_raster_to_png(f, dest_png, convert_existing=True)
+        status = convert_preserving_aspect(f, dest_png, max_side=max_side)
         if clean_old:
             for ext in (".svg", ".jpg", ".jpeg", ".webp"):
                 old = disc_media_dir / f"{stem}{ext}"
@@ -57,21 +63,21 @@ def ingest_inbox(inbox_dir: Path, disc_media_dir: Path, clean_old: bool = True) 
     return count
 
 
-def convert_all_rasters_in_media(disc_media_dir: Path, convert_jpgs: bool = False) -> int:
+def optimize_existing_media(disc_media_dir: Path, max_side: int, convert_jpgs: bool = False) -> int:
     converted = 0
     for f in sorted(disc_media_dir.iterdir()):
         if not f.is_file():
             continue
         ext = f.suffix.lower()
-        if ext == ".png":
+        if ext == ".png" and max_side:
             with Image.open(f) as im:
-                if im.size != TARGET_SIZE:
-                    st = normalize_raster_to_png(f, f, convert_existing=True)
-                    print(f"  [PADRONIZADO] {f.name}: {st}")
+                if max(im.size) > max_side:
+                    st = convert_preserving_aspect(f, f, max_side=max_side)
+                    print(f"  [OTIMIZADO] {f.name}: {st}")
                     converted += 1
         elif convert_jpgs and ext in (".jpg", ".jpeg", ".webp"):
             dest_png = f.with_suffix(".png")
-            st = normalize_raster_to_png(f, dest_png, convert_existing=True)
+            st = convert_preserving_aspect(f, dest_png, max_side=max_side)
             f.unlink()
             print(f"  [CONVERTIDO] {f.name} -> {dest_png.name}: {st}")
             converted += 1
@@ -84,7 +90,7 @@ def generate_migration_report(disc_id: str) -> Path:
     report_path = DOCS_DIR / f"media-migration-report-{disc_id}.md"
 
     rows = []
-    png_1408 = 0
+    png_realista = 0
     legacy_jpg = 0
     legacy_svg = 0
     missing = 0
@@ -105,13 +111,13 @@ def generate_migration_report(disc_id: str) -> Path:
             if png_p.exists():
                 with Image.open(png_p) as im:
                     dims = f"{im.size[0]}×{im.size[1]}"
-                status = f"✅ PNG Ilustrado ({dims})"
-                png_1408 += 1
+                status = f"✅ PNG Editorial Realista ({dims})"
+                png_realista += 1
             elif jpg_p.exists():
-                status = "🔄 JPG Anterior (aguardando novo padrão)"
+                status = "🔄 JPG Anterior (aguardando novo padrão realista)"
                 legacy_jpg += 1
             elif svg_p.exists():
-                status = "🔄 SVG Anterior (aguardando novo padrão)"
+                status = "🔄 SVG Anterior (aguardando novo padrão realista)"
                 legacy_svg += 1
             else:
                 status = "❌ Ausente"
@@ -120,14 +126,16 @@ def generate_migration_report(disc_id: str) -> Path:
             short_title = re.sub(r"\s*\(Descri[çc][ãa]o Textual[^)]*\)", "", b.get("titulo", ""), flags=re.I)[:64]
             rows.append(f"| {aula_num:02d} | `{stem}` | {short_title} | {status} |")
 
-    total = png_1408 + legacy_jpg + legacy_svg + missing
+    total = png_realista + legacy_jpg + legacy_svg + missing
     lines = [
-        f"# Relatório de Migração Visual (`1408×768` Padrão Editorial Ilustrado) — `{disc_id}`",
+        f"# Relatório de Migração Visual (Padrão Editorial Realista · Proporção Natural) — `{disc_id}`",
         "",
         f"- **Total de recursos visuais nas 40 aulas:** {total}",
-        f"- **No novo padrão PNG `1408×768` (`IA - Verões e Invernos.png`):** **{png_1408}/{total}**",
+        f"- **No novo padrão PNG Editorial Realista (`IA - Verões e Invernos.png`):** **{png_realista}/{total}**",
         f"- **Em formato anterior (JPG/SVG) prontos para substituição:** {legacy_jpg + legacy_svg} ({legacy_jpg} JPG + {legacy_svg} SVG)",
         f"- **Ausentes:** {missing}",
+        "",
+        "> **Regra de proporção:** nenhuma imagem sofre recorte rígido; cada recurso preserva a proporção natural ideal ao seu conteúdo e máxima nitidez.",
         "",
         "| Aula | ID do Recurso | Título | Status Atual |",
         "| :---: | :--- | :--- | :--- |",
@@ -136,17 +144,23 @@ def generate_migration_report(disc_id: str) -> Path:
     ]
     DOCS_DIR.mkdir(parents=True, exist_ok=True)
     report_path.write_text("\n".join(lines), encoding="utf-8")
-    print(f"Relatório salvo em {report_path} ({png_1408}/{total} no novo padrão PNG 1408x768).")
+    print(f"Relatório salvo em {report_path} ({png_realista}/{total} no padrão PNG Editorial Realista).")
     return report_path
 
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Padroniza imagens em 1408x768 PNG, importa pasta inbox e sincroniza JSONs do EPTech."
+        description="Converte imagens para PNG preservando a proporção natural (sem recorte rígido), importa pasta inbox e sincroniza JSONs do EPTech."
     )
     parser.add_argument("--disciplina", default="introdia", help="ID da disciplina (padrão: introdia)")
     parser.add_argument("--inbox", type=Path, help="Pasta com novas imagens nomeadas como aula-XX-rv-YY.{png,jpg,webp}")
-    parser.add_argument("--convert-existing-jpg", action="store_true", help="Converter também JPGs atuais em PNG 1408x768")
+    parser.add_argument(
+        "--max-side",
+        type=int,
+        default=DEFAULT_MAX_SIDE,
+        help=f"Limite máximo opcional do lado maior preservando a proporção (0 = sem redimensionamento; padrão: {DEFAULT_MAX_SIDE})",
+    )
+    parser.add_argument("--convert-existing-jpg", action="store_true", help="Converter também JPGs atuais para PNG sem alterar proporção")
     parser.add_argument("--skip-build-curriculum", action="store_true", help="Não reexecutar build_curriculum.py")
     args = parser.parse_args()
 
@@ -154,9 +168,9 @@ def main():
     disc_media.mkdir(parents=True, exist_ok=True)
 
     if args.inbox:
-        ingest_inbox(args.inbox, disc_media)
+        ingest_inbox(args.inbox, disc_media, max_side=args.max_side)
 
-    convert_all_rasters_in_media(disc_media, convert_jpgs=args.convert_existing_jpg)
+    optimize_existing_media(disc_media, max_side=args.max_side, convert_jpgs=args.convert_existing_jpg)
 
     if not args.skip_build_curriculum:
         subprocess.run([sys.executable, str(ROOT_DIR / "scripts" / "build_curriculum.py")], check=True)

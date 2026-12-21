@@ -7,7 +7,7 @@ import subprocess
 import sys
 import time
 from pathlib import Path
-from PIL import Image, ImageOps
+from PIL import Image
 import requests
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
@@ -15,27 +15,29 @@ DOCS_DIR = ROOT_DIR / "docs"
 MEDIA_DIR = ROOT_DIR / "public" / "media"
 REFERENCE_IMAGE = MEDIA_DIR / "referencia" / "IA - Verões e Invernos.png"
 
-TARGET_SIZE = (1408, 768)
 DEFAULT_MODEL = "gemini-2.5-flash-image"
+MAX_SIDE_PX = 2048
 
 
 def load_reference_b64(ref_path: Path) -> str:
-    # Redimensiona cópia leve da referência em memória para economizar tokens mantendo fidelidade visual
+    # Redimensiona cópia leve da referência em memória preservando a proporção original
     with Image.open(ref_path) as im:
         im = im.convert("RGB")
-        im.thumbnail((1024, 558), Image.Resampling.LANCZOS)
+        im.thumbnail((1024, 1024), Image.Resampling.LANCZOS)
         buf = io.BytesIO()
-        im.save(buf, format="JPEG", quality=88)
+        im.save(buf, format="JPEG", quality=90)
         return base64.b64encode(buf.getvalue()).decode("ascii")
 
 
-def save_normalized_png(raw_bytes: bytes, dest_path: Path) -> None:
+def save_high_quality_png(raw_bytes: bytes, dest_path: Path, max_side: int = MAX_SIDE_PX) -> tuple:
     with Image.open(io.BytesIO(raw_bytes)) as im:
         im = im.convert("RGB")
-        # Enquadra exatamente em 1408x768 sem distorção
-        fitted = ImageOps.fit(im, TARGET_SIZE, method=Image.Resampling.LANCZOS, centering=(0.5, 0.5))
+        # Preserva integralmente a proporção natural da imagem (sem recorte rígido)
+        if max_side and max(im.size) > max_side:
+            im.thumbnail((max_side, max_side), Image.Resampling.LANCZOS)
         dest_path.parent.mkdir(parents=True, exist_ok=True)
-        fitted.save(dest_path, format="PNG", optimize=True)
+        im.save(dest_path, format="PNG", optimize=True)
+        return im.size
 
 
 def call_gemini_image(api_key: str, model: str, prompt: str, ref_b64: str) -> bytes:
@@ -91,7 +93,7 @@ def remove_old_siblings(dest_png: Path) -> None:
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Gera imagens editoriais ilustradas (1408x768 PNG) em lote usando Gemini API + imagem de referência."
+        description="Gera imagens editoriais ilustradas realistas (PNG em proporção natural) em lote usando Gemini API + imagem de referência."
     )
     parser.add_argument("--disciplina", default="introdia", help="ID da disciplina (padrão: introdia)")
     parser.add_argument("--aula", type=int, help="Gerar apenas para uma aula específica (ex.: 32)")
@@ -152,10 +154,10 @@ def main():
         print(f"[{idx}/{len(selected)}] Gerando {item['stem']}.png — {item['titulo'][:60]}...")
         try:
             raw_bytes = call_gemini_image(api_key, args.model, item["prompt"], ref_b64)
-            save_normalized_png(raw_bytes, dest)
+            w, h = save_high_quality_png(raw_bytes, dest)
             remove_old_siblings(dest)
             ok_count += 1
-            print(f"   OK -> {dest} ({dest.stat().st_size // 1024} KB)")
+            print(f"   OK -> {dest} ({w}x{h}, {dest.stat().st_size // 1024} KB)")
         except RuntimeError as exc:
             fail_count += 1
             print(f"   ERRO: {exc}")

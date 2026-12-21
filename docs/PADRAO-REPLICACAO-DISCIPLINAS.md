@@ -118,18 +118,18 @@ O script `scripts/build_curriculum.py` converte todos os `.docx` em JSONs estrut
 
 ---
 
-## 4. Padrão Visual Alvo — Infográficos Editoriais Ilustrados (`1408×768` PNG)
+## 4. Padrão Visual Alvo — Infográficos Editoriais Ilustrados Realistas (Proporção Livre)
 
-> **Atualização oficial de padrão visual:** com base na referência aprovada `public/media/referencia/IA - Verões e Invernos.png` (aplicada ao vivo na Aula 05 como `aula-05-rv-03.png`), o padrão visual alvo para todos os recursos gráficos do portal passa a ser o **Infográfico Editorial Ilustrado (`1408 × 768 px`, PNG)** — estilo revista científica / *Visual Thinking* com traço a nanquim escuro, coloração pictórica, atmosfera gradiente narrativa e tipografia curta em PT-BR integrada.
+> **Atualização oficial de padrão visual:** com base na referência aprovada `public/media/referencia/IA - Verões e Invernos.png` (aplicada ao vivo na Aula 05 como `aula-05-rv-03.png`), o padrão visual alvo para todos os recursos gráficos do portal passa a ser o **Infográfico Editorial Ilustrado Realista (PNG)** — priorizando **máxima qualidade visual, estilo realista editorial** (revista científica / *Visual Thinking*) e **proporção livre adequada a cada recurso** (sem recorte rígido).
 >
 > Consulte a especificação completa e o passo a passo de geração/conversão em lote em [`docs/GUIA-ESTILO-INFOGRAFICOS-ILUSTRADOS.md`](./GUIA-ESTILO-INFOGRAFICOS-ILUSTRADOS.md).
 
 ### Artefatos de Produção e Conversão em Escala
 - **Referência visual oficial:** `public/media/referencia/IA - Verões e Invernos.png`
-- **Gerador de prompts mestres:** `python scripts/generate_image_prompts.py` → gera `docs/prompts-imagens-<id>.json` e `docs/prompts-imagens-<id>.md` (um prompt editorial completo para cada recurso visual da disciplina).
-- **Gerador em lote via Gemini API (com referência visual):** `python scripts/batch_generate_images.py --only-missing` (usa `GEMINI_API_KEY`, aceita `--aula`, `--modulo`, `--stem`, `--delay`).
-- **Conversor e sincronizador (`1408×768` PNG):** `python scripts/convert_and_sync_media.py --inbox public/media/inbox` (normaliza dimensões sem distorção, substitui SVGs/JPGs antigos, executa `build_curriculum.py` e atualiza `docs/media-migration-report-<id>.md`).
-- **Fallback provisório em SVG:** `scripts/generate_svgs.py` permanece disponível apenas como cobertura vetorial provisória enquanto os PNGs editoriais ilustrados são produzidos (em `build_curriculum.py`, arquivos `.webp`/`.png` têm prioridade automática sobre `.jpg` e `.svg`).
+- **Gerador de prompts mestres:** `python scripts/generate_image_prompts.py` → gera `docs/prompts-imagens-<id>.json` e `docs/prompts-imagens-<id>.md` (um prompt editorial realista com orientação/proporção adaptada para cada recurso visual da disciplina).
+- **Gerador em lote via Gemini API (com referência visual):** `python scripts/batch_generate_images.py --only-missing` (usa `GEMINI_API_KEY`, preserva a proporção natural sem cortes rígidos, aceita `--aula`, `--modulo`, `--stem`, `--delay`).
+- **Conversor e sincronizador (PNG preservando proporção natural):** `python scripts/convert_and_sync_media.py --inbox public/media/inbox` (converte sem recorte nem distorção, substitui SVGs/JPGs antigos, executa `build_curriculum.py` e atualiza `docs/media-migration-report-<id>.md`).
+- **Fallback provisório em SVG:** `scripts/generate_svgs.py` permanece disponível apenas como cobertura vetorial provisória enquanto os PNGs editoriais realistas são produzidos (em `build_curriculum.py`, arquivos `.webp`/`.png` têm prioridade automática sobre `.jpg` e `.svg`).
 
 ---
 

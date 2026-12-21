@@ -12,10 +12,10 @@ A imagem de referência **`IA - Verões e Invernos.png`** define o padrão visua
 
 | Característica | Especificação da Referência |
 | :--- | :--- |
-| **Dimensões & Proporção** | `1408 × 768 px` (panorâmico widescreen `1.833:1` / ~`16:9`) |
-| **Formato de Arquivo** | `PNG` otimizado (alta nitidez de traço e tipografia; suporte a `WebP` opcional) |
-| **Estilo Gráfico** | **Infográfico Editorial Ilustrado** (revista científica / *Visual Thinking* / HQ técnica moderna) |
-| **Traço e Acabamento** | Contornos finos e nítidos a nanquim escuro (`#1E293B`) combinados com coloração pictórica suave, luzes volumétricas e texturas orgânicas sutis |
+| **Dimensões & Proporção** | **Livre / adaptada ao conteúdo** (sem recorte rígido; ex.: panorâmica para linhas do tempo como `1408×768`, equilibrada para mapas conceituais, vertical para fluxogramas e funis) |
+| **Formato de Arquivo** | `PNG` em qualidade máxima (preservando proporção natural e nitidez editorial) |
+| **Estilo Gráfico** | **Infográfico Editorial Ilustrado Realista** (revista científica / *National Geographic* / *Visual Thinking* de alta definição) |
+| **Traço e Acabamento** | Acabamento realista e detalhado com contornos limpos, iluminação natural/volumétrica, sombreamento rico e texturas verossímeis (papel, vidro, metal, madeira, circuitos luminosos) |
 | **Fundo Narrativo** | **Atmosfera contínua em gradiente temático** (ex.: pergaminho quente → azul-gelo glacial → luz dourada → azul-noturno tecnológico), nunca fundo branco chapado com caixas frias isoladas |
 | **Metáforas Visuais** | Elementos pictóricos concretos integrados ao fluxo de leitura (pergaminhos, ondas congeladas, circuitos luminosos, cérebros/redes neurais, globos, cenas escolares/profissionais, telas reais) |
 | **Tipografia Integrada** | Português (PT-BR) nativo: título principal em **CAIXA ALTA condensada negrito** no topo; títulos de colunas/fases no topo e/ou rodapé; **legendas telegráficas curtas** (2 a 6 palavras por ponto) |
@@ -28,8 +28,8 @@ A imagem de referência **`IA - Verões e Invernos.png`** define o padrão visua
 
 Para garantir consistência visual entre todas as 133 imagens (e em disciplinas futuras), todo prompt gerado por `scripts/generate_image_prompts.py` segue 6 blocos fixos:
 
-1. **Diretriz de Estilo + Referência:** instrução explícita para replicar o estilo editorial ilustrado de revista científica da imagem de referência (`IA - Verões e Invernos.png`), com traço a nanquim escuro, coloração pictórica rica e fundo atmosférico contínuo.
-2. **Formato e Enquadramento:** composição widescreen panorâmica `1408×768` (`16:9`), margem de respiro segura nas bordas, leitura fluida da esquerda para a direita.
+1. **Diretriz de Estilo Realista + Referência:** instrução explícita para priorizar **qualidade visual máxima e estilo editorial ilustrado realista** inspirado em `IA - Verões e Invernos.png`, com iluminação rica, texturas reais e fundo atmosférico contínuo.
+2. **Proporção Adaptativa ao Conteúdo:** cada imagem usa a proporção ideal ao seu tipo (horizontal panorâmica para linhas do tempo e trilhas, equilibrada para mapas conceituais e cenas duplas, vertical para árvores de decisão e funis), **sem recorte rígido**.
 3. **Título Principal (PT-BR):** frase curta em caixa alta centralizada no topo da imagem.
 4. **Estrutura de Fases / Colunas / Painéis:** extraída diretamente da descrição textual DUA da aula, convertendo cada bloco em **metáfora visual concreta + rótulo curto em português**.
 5. **Paleta Atmosférica e Contraste:** transição cromática coerente com o tema pedagógico (ex.: quente/âmbar para alertas ou mitos, verde esmeralda/azul-petróleo para boas práticas e soluções técnicas, azul-noturno luminoso para conceitos avançados).
@@ -62,7 +62,7 @@ python scripts/batch_generate_images.py --modulo 1
 python scripts/batch_generate_images.py --only-missing --delay 8
 ```
 
-> O script envia automaticamente `public/media/referencia/IA - Verões e Invernos.png` como **referência visual de estilo** junto ao prompt de cada aula, salva em `public/media/introdia/aula-XX-rv-YY.png` já padronizado em `1408×768`, remove o `.svg`/`.jpg` anterior daquele slot e reexecuta `scripts/build_curriculum.py`.
+> O script envia automaticamente `public/media/referencia/IA - Verões e Invernos.png` como **referência visual de estilo** junto ao prompt de cada aula, salva em `public/media/introdia/aula-XX-rv-YY.png` **preservando a proporção natural e máxima qualidade** (sem recorte rígido), remove o `.svg`/`.jpg` anterior daquele slot e reexecuta `scripts/build_curriculum.py`.
 
 ### Passo 3 — Converter imagens produzidas manualmente (Nano Banana / Gemini Web)
 Se você gerar imagens manualmente (ex.: no Gemini ou Nano Banana) e salvá-las em uma pasta de entrada (como `public/media/inbox/`) com o nome `aula-32-rv-02.png` (ou `.jpg`/`.webp`), rode:
@@ -72,10 +72,10 @@ python scripts/convert_and_sync_media.py --inbox public/media/inbox
 ```
 
 O script:
-1. Padroniza todas as imagens para **`1408 × 768 px` PNG** (sem distorção, usando recorte/enquadramento inteligente Lanczos).
+1. Converte as imagens para **PNG otimizado preservando 100% a proporção natural e a qualidade visual** (zero recorte ou distorção).
 2. Move para `public/media/introdia/aula-XX-rv-YY.png` e remove versões antigas `.svg`/`.jpg` substituídas.
 3. Atualiza automaticamente os 40 JSONs via `scripts/build_curriculum.py`.
-4. Gera o painel de progresso em `docs/media-migration-report.md`.
+4. Gera o painel de progresso em `docs/media-migration-report-introdia.md`.
 
 ---
 
