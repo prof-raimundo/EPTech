@@ -503,11 +503,7 @@
       "definicao": "Facilidade com que letras, tabelas e esquemas visuais são lidos à distância, dependendo de tamanho de fonte, espaçamento e contraste."
     }
   ],
-  "referencias": [
-    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo da Disciplina — Introdução à Inteligência Artificial (v2.0). Ceará, 09 dez. 2026.",
-    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado (v1.0). Ceará, 2027.",
-    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023."
-  ],
+  "referencias": [],
   "auditoria": {
     "tem_ficha": true,
     "tem_situacao_problema": true,

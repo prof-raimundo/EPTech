@@ -482,13 +482,7 @@
       "definicao": "Correspondência exata entre as afirmações de um texto e os fatos verificáveis na realidade ou em fontes confiáveis."
     }
   ],
-  "referencias": [
-    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Ensino Médio Integrado: Introdução à Inteligência Artificial (v2.0). Ceará, 2026.",
-    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado (v1.0). Ceará, 2027.",
-    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
-    "RUSSELL, Stuart; NORVIG, Peter. Inteligência Artificial. 4. ed. Rio de Janeiro: LTC/Elsevier, 2022.",
-    "SANTAELLA, Lucia. A inteligência artificial e o humano. São Paulo: Paulus, 2018."
-  ],
+  "referencias": [],
   "auditoria": {
     "tem_ficha": true,
     "tem_situacao_problema": true,

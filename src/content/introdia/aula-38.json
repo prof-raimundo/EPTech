@@ -496,12 +496,7 @@
       "definicao": "Instrumento com critérios explícitos e níveis de desempenho observáveis (Insuficiente a Supera o Esperado) conhecido antes da defesa."
     }
   ],
-  "referencias": [
-    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
-    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Introdução à Inteligência Artificial (Ensino Médio Integrado / Técnico em Informática). Versão 2.0. Ceará, 2026.",
-    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. Ceará, 2027.",
-    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023."
-  ],
+  "referencias": [],
   "auditoria": {
     "tem_ficha": true,
     "tem_situacao_problema": true,

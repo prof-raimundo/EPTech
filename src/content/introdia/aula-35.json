@@ -526,16 +526,7 @@
       "definicao": "Versão atualizada da sequência de apresentação após incorporar as correções de tempo, clareza e plano offline."
     }
   ],
-  "referencias": [
-    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
-    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Introdução à Inteligência Artificial (v2.0). Ceará, 2026.",
-    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado (v1.0). Ceará, 2027.",
-    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
-    "RUSSELL, Stuart; NORVIG, Peter. Inteligência Artificial. 4. ed. Rio de Janeiro: LTC/Elsevier, 2022.",
-    "SANTAELLA, Lucia. A inteligência artificial e o humano. São Paulo: Paulus, 2018.",
-    "TEIXEIRA, Adriano; MEDEIROS, Luciano. Inteligência Artificial: conceitos, fundamentos e aplicações. São Paulo: Érica, 2021.",
-    "Próximo passo: Atividade de consolidação pós-aula: Revise sua fala individual de 1 minuto com base no Roteiro Ajustado e confira o material impresso de contingência para a Apresentação Parcial da Aula 36."
-  ],
+  "referencias": [],
   "auditoria": {
     "tem_ficha": true,
     "tem_situacao_problema": true,

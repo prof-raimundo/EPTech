@@ -456,13 +456,7 @@
       "definicao": "Alternativa impressa ou física (cartazes, folhetos, cartões) que garante a demonstração e o acesso ao projeto mesmo sem internet ou energia."
     }
   ],
-  "referencias": [
-    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
-    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — Introdução à Inteligência Artificial (v2.0). Coordenação do Curso Técnico, 2026.",
-    "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado (v1.0). Ceará, 2027.",
-    "GOVERNO DO ESTADO DO CEARÁ. Manual de Identidade Visual — Governo do Estado do Ceará. Fortaleza: Governo do Estado do Ceará, 2023.",
-    "Material complementar (Pós-aula): Revisar o Quadro 4 (Registro de Melhorias) com sua equipe e executar todos os ajustes priorizados para a organização da mostra na Aula 37."
-  ],
+  "referencias": [],
   "auditoria": {
     "tem_ficha": true,
     "tem_situacao_problema": true,

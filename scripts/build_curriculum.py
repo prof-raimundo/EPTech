@@ -790,7 +790,11 @@ def parse_aula_docx(docx_path: Path, fallback_order: int, modulo_info: dict = No
 
             # Parágrafos dentro de Referências
             if current_mode == "referencias" or current_submode == "referencias":
-                if not re.match(r"^Fonte:", text, re.IGNORECASE):
+                if not re.match(
+                    r"^(?:Fonte:|Material complementar|Pr[óo]ximo passo|Atividade de consolida)",
+                    text,
+                    re.IGNORECASE,
+                ):
                     aula_data["referencias"].append(text)
                 continue
 
@@ -1107,6 +1111,50 @@ def parse_aula_docx(docx_path: Path, fallback_order: int, modulo_info: dict = No
     return aula_data
 
 
+def canonicalize_referencia(ref: str) -> str:
+    r = clean_text(ref)
+    rn = norm(r)
+
+    # Ignora eventuais anotações pós-aula que não sejam referências bibliográficas
+    if any(
+        rn.startswith(p)
+        for p in ("material complementar", "proximo passo", "atividade de consolidacao", "fonte:")
+    ):
+        return ""
+
+    # Unifica variações redacionais do mesmo documento oficial/curricular
+    if "curriculo" in rn and "introducao a inteligencia artificial" in rn and ("2.0" in rn or "v2.0" in rn):
+        return (
+            "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Currículo de Componente Curricular — "
+            "Ensino Médio Integrado: Introdução à Inteligência Artificial. Versão 2.0. "
+            "Coordenação do Curso Técnico, 09/12/2026."
+        )
+    if "diretrizes institucionais para planejamento, producao e avaliacao de materiais didaticos" in rn:
+        return (
+            "EEEP PROFª. MARIA DE JESUS RODRIGUES ALVES. Diretrizes Institucionais para Planejamento, "
+            "Produção e Avaliação de Materiais Didáticos — EPT/Ensino Médio Integrado. Versão 1.0. "
+            "Coordenação do Curso Técnico, 02/01/2027."
+        )
+    if rn.startswith("prompt institucional") and "curriculo" in rn:
+        return (
+            "PROMPT INSTITUCIONAL — ELABORAÇÃO DO CURRÍCULO DA DISCIPLINA "
+            "(Introdução à Inteligência Artificial). Documento orientador institucional."
+        )
+    return r
+
+
+def consolidate_referencias(all_refs: list) -> list:
+    seen = {}
+    for raw in all_refs:
+        canon = canonicalize_referencia(raw)
+        if not canon:
+            continue
+        key = re.sub(r"[^a-z0-9]+", " ", norm(canon)).strip()
+        if key not in seen or len(canon) > len(seen[key]):
+            seen[key] = canon
+    return sorted(seen.values(), key=lambda s: norm(s))
+
+
 def find_modulo_for_aula(curso_meta: dict, order: int):
     for mod in curso_meta.get("modulos", []):
         ini = mod.get("aula_inicio")
@@ -1156,10 +1204,21 @@ def main():
         total_ok = 0
         table_rows = []
         aulas_index = []
+        parsed_aulas = []
+        all_disc_refs = []
 
         for idx, docx_file in enumerate(docx_files, start=1):
             mod_info = find_modulo_for_aula(curso_meta, idx)
             parsed = parse_aula_docx(docx_file, idx, mod_info)
+            all_disc_refs.extend(parsed["referencias"])
+            parsed_aulas.append((idx, docx_file, parsed))
+
+        # Consolida todas as referências únicas na última aula da disciplina e remove das anteriores
+        consolidated_refs = consolidate_referencias(all_disc_refs)
+        last_idx = len(parsed_aulas)
+
+        for idx, docx_file, parsed in parsed_aulas:
+            parsed["referencias"] = consolidated_refs if idx == last_idx else []
             out_json = disc_out_dir / f"aula-{idx:02d}.json"
             out_json.write_text(json.dumps(parsed, ensure_ascii=False, indent=2), encoding="utf-8")
 
