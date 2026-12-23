@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./public/media/logo-eptech-dark.png" />
+    <img src="./public/media/logo-eptech.png" alt="EPTech — Tech Education 3.0" height="84" />
+  </picture>
+</p>
+
 # EPTech — Tech Education 3.0
 
 Plataforma web estática de **Material Didático Digital Interativo** para o Ensino Técnico Profissionalizante, construída com **Vite + React + TypeScript + Tailwind CSS + Lucide Icons**, focada em legibilidade, acessibilidade (**WCAG 2.2 AA / DUA**) e impressão limpa em formato **A4**.

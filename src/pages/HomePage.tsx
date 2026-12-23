@@ -13,6 +13,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { AuthorBadge } from '../components/AuthorBadge';
+import { BrandLogo } from '../components/BrandLogo';
 import type { DisciplinaIndex } from '../types/curriculum';
 
 interface HomePageProps {
@@ -59,9 +60,12 @@ export const HomePage: React.FC<HomePageProps> = ({
         />
 
         <div className="relative max-w-3xl">
-          <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1 font-mono text-xs font-semibold text-emerald-300">
-            <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>EPTech · Design System Tech Education 3.0</span>
+          <div className="flex flex-wrap items-center gap-4">
+            <BrandLogo size="lg" variant="dark" />
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 font-mono text-[11px] font-semibold text-emerald-300">
+              <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>Ensino Técnico Profissionalizante</span>
+            </span>
           </div>
 
           <h1 className="mt-5 font-display text-3xl font-bold leading-tight tracking-tight text-white sm:text-5xl">
@@ -278,9 +282,10 @@ export const HomePage: React.FC<HomePageProps> = ({
       <AuthorBadge variant="home" />
 
       {/* Rodapé Discreto da Home */}
-      <footer className="border-t border-slate-200/80 pt-6 text-center text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">
+      <footer className="flex flex-col items-center gap-3 border-t border-slate-200/80 pt-7 text-center text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">
+        <BrandLogo size="sm" />
         <p>
-          EPTech — Tech Education 3.0 · Material didático digital de autoria independente do{' '}
+          Material didático digital de autoria independente do{' '}
           <strong className="font-semibold text-[#0F172A] dark:text-slate-200">
             Prof. Raimundo Nonato de Sousa
           </strong>

@@ -5,7 +5,6 @@ import {
   ChevronDown,
   ChevronRight,
   Circle,
-  Home,
   PanelLeftClose,
   X,
 } from 'lucide-react';
@@ -68,10 +67,21 @@ export const Sidebar: React.FC<SidebarProps> = ({
               onCloseMobile();
               onGoHome();
             }}
-            className="inline-flex items-center gap-1.5 font-mono text-xs font-semibold text-[#465564] transition-colors hover:text-[#008241] dark:text-slate-400 dark:hover:text-emerald-400"
+            className="inline-flex items-center gap-2 font-mono text-xs font-semibold text-[#465564] transition-colors hover:text-[#008241] dark:text-slate-400 dark:hover:text-emerald-400"
           >
-            <Home className="h-3.5 w-3.5" aria-hidden="true" />
-            Catálogo EPTech
+            <img
+              src="./media/logo-eptech-mark.png"
+              alt=""
+              aria-hidden="true"
+              className="h-5 w-auto object-contain dark:hidden"
+            />
+            <img
+              src="./media/logo-eptech-mark-dark.png"
+              alt=""
+              aria-hidden="true"
+              className="hidden h-5 w-auto object-contain dark:block"
+            />
+            <span>Catálogo EPTech</span>
           </button>
 
           <button

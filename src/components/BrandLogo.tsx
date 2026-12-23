@@ -2,37 +2,100 @@ import React from 'react';
 
 interface BrandLogoProps {
   compact?: boolean;
+  size?: 'sm' | 'md' | 'lg' | 'print';
+  variant?: 'auto' | 'light' | 'dark';
   onClick?: () => void;
 }
 
-export const BrandLogo: React.FC<BrandLogoProps> = ({ compact = false, onClick }) => {
+const SIZE_CLASSES: Record<NonNullable<BrandLogoProps['size']>, string> = {
+  sm: 'h-7 w-auto',
+  md: 'h-9 w-auto sm:h-10',
+  lg: 'h-12 w-auto sm:h-14',
+  print: 'h-9 w-auto',
+};
+
+const MARK_SIZE_CLASSES: Record<NonNullable<BrandLogoProps['size']>, string> = {
+  sm: 'h-7 w-auto',
+  md: 'h-8 w-auto',
+  lg: 'h-11 w-auto',
+  print: 'h-8 w-auto',
+};
+
+export const BrandLogo: React.FC<BrandLogoProps> = ({
+  compact = false,
+  size = 'md',
+  variant = 'auto',
+  onClick,
+}) => {
+  const fullHeight = SIZE_CLASSES[size];
+  const markHeight = MARK_SIZE_CLASSES[size];
+
+  const renderPair = (
+    lightSrc: string,
+    darkSrc: string,
+    heightClass: string,
+    extraClass = ''
+  ) => {
+    if (variant === 'light') {
+      return (
+        <img
+          src={lightSrc}
+          alt="EPTech — Tech Education 3.0"
+          className={`${heightClass} object-contain ${extraClass}`}
+        />
+      );
+    }
+    if (variant === 'dark') {
+      return (
+        <img
+          src={darkSrc}
+          alt="EPTech — Tech Education 3.0"
+          className={`${heightClass} object-contain ${extraClass}`}
+        />
+      );
+    }
+    return (
+      <>
+        <img
+          src={lightSrc}
+          alt="EPTech — Tech Education 3.0"
+          className={`${heightClass} object-contain dark:hidden print:block ${extraClass}`}
+        />
+        <img
+          src={darkSrc}
+          alt="EPTech — Tech Education 3.0"
+          className={`${heightClass} hidden object-contain dark:block print:hidden ${extraClass}`}
+        />
+      </>
+    );
+  };
+
   const inner = (
-    <span className="inline-flex items-center gap-2.5 select-none">
-      <span
-        aria-hidden="true"
-        className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#0F172A] ring-2 ring-[#008241]/70 shadow-sm dark:bg-slate-900"
-      >
-        <svg viewBox="0 0 36 36" className="h-5 w-5" fill="none">
-          <path
-            d="M5 9H17V13H9.5V16H15.5V19.5H9.5V23H17.5V27H5V9Z"
-            fill="#FFFFFF"
-          />
-          <path
-            d="M20.5 9H28C30.8 9 32.5 10.7 32.5 13.5C32.5 16.3 30.8 18 28 18H25V27H20.5V9ZM25 14.2H27.4C28.3 14.2 28.8 13.8 28.8 13.1C28.8 12.4 28.3 12 27.4 12H25V14.2Z"
-            fill="#10B981"
-          />
-        </svg>
-      </span>
-      <span className="flex flex-col text-left leading-none">
-        <span className="font-display text-lg font-bold tracking-tight text-[#0F172A] dark:text-white">
-          EP<span className="text-[#008241] dark:text-emerald-400">Tech</span>
-        </span>
-        {!compact && (
-          <span className="font-mono text-[10px] font-medium uppercase tracking-widest text-[#465564] dark:text-slate-400">
-            Tech Education 3.0
+    <span className="inline-flex items-center select-none">
+      {compact ? (
+        <>
+          <span className="inline-flex sm:hidden">
+            {renderPair(
+              './media/logo-eptech-mark.png',
+              './media/logo-eptech-mark-dark.png',
+              markHeight
+            )}
           </span>
-        )}
-      </span>
+          <span className="hidden sm:inline-flex">
+            {renderPair(
+              './media/logo-eptech.png',
+              './media/logo-eptech-dark.png',
+              fullHeight
+            )}
+          </span>
+        </>
+      ) : (
+        renderPair(
+          './media/logo-eptech.png',
+          './media/logo-eptech-dark.png',
+          fullHeight
+        )
+      )}
     </span>
   );
 
@@ -41,7 +104,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({ compact = false, onClick }
       <button
         type="button"
         onClick={onClick}
-        className="rounded-xl text-left transition-opacity hover:opacity-90"
+        className="inline-flex items-center rounded-xl text-left transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#008241]"
         aria-label="Ir para a página inicial do portal EPTech"
       >
         {inner}

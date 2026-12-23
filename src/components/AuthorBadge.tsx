@@ -1,6 +1,7 @@
 import React from 'react';
 import { Award, GraduationCap, ShieldCheck } from 'lucide-react';
 import { AUTHOR_CREDITS } from '../lib/content';
+import { BrandLogo } from './BrandLogo';
 
 interface AuthorBadgeProps {
   variant?: 'home' | 'compact' | 'footer';
@@ -49,9 +50,12 @@ export const AuthorBadge: React.FC<AuthorBadgeProps> = ({ variant = 'compact' })
               ))}
             </ul>
           </div>
-          <p className="max-w-xs text-xs leading-relaxed text-slate-500 dark:text-slate-400 sm:text-right">
-            {AUTHOR_CREDITS.iniciativa}. Material digital estruturado sob o Design System Tech Education 3.0 e diretrizes de acessibilidade DUA / WCAG 2.2 AA.
-          </p>
+          <div className="flex flex-col items-start gap-2.5 sm:items-end">
+            <BrandLogo size="sm" />
+            <p className="max-w-xs text-xs leading-relaxed text-slate-500 dark:text-slate-400 sm:text-right">
+              {AUTHOR_CREDITS.iniciativa}. Material digital estruturado sob o Design System Tech Education 3.0 e diretrizes de acessibilidade DUA / WCAG 2.2 AA.
+            </p>
+          </div>
         </div>
       </div>
     );

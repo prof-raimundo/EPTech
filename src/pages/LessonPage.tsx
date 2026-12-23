@@ -11,6 +11,7 @@ import { AUTHOR_CREDITS, loadAula } from '../lib/content';
 import { slugify } from '../lib/slugify';
 import type { AulaDetalhada, DisciplinaIndex, TocItem } from '../types/curriculum';
 import { AuthorBadge } from '../components/AuthorBadge';
+import { BrandLogo } from '../components/BrandLogo';
 import { AutoavaliacaoCard } from '../components/AutoavaliacaoCard';
 import { DataTable } from '../components/DataTable';
 import { FichaTecnicaCard } from '../components/FichaTecnicaCard';
@@ -168,20 +169,23 @@ export const LessonPage: React.FC<LessonPageProps> = ({
           <article className="mx-auto max-w-3xl space-y-8">
             {/* Cabeçalho exclusivo para Impressão A4 */}
             <div className="print-only border-b-2 border-[#0F172A] pb-3">
-              <div className="flex items-baseline justify-between gap-4">
-                <div>
-                  <p className="font-display text-base font-bold text-[#0F172A]">
-                    EPTech — Tech Education 3.0 · {disciplina.titulo}
-                  </p>
-                  <p className="text-xs text-[#465564]">
-                    {AUTHOR_CREDITS.iniciativa}
-                  </p>
+              <div className="flex items-center justify-between gap-4">
+                <div className="flex items-center gap-3">
+                  <BrandLogo size="print" variant="light" />
+                  <div className="border-l border-slate-300 pl-3">
+                    <p className="font-display text-sm font-bold text-[#0F172A]">
+                      {disciplina.titulo}
+                    </p>
+                    <p className="text-[11px] text-[#465564]">
+                      {AUTHOR_CREDITS.iniciativa}
+                    </p>
+                  </div>
                 </div>
                 <p className="font-mono text-xs font-semibold text-[#008241]">
                   Aula {String(aula.ordem).padStart(2, '0')} de {disciplina.total_aulas}
                 </p>
               </div>
-              <p className="mt-1.5 text-[11px] text-[#334155]">
+              <p className="mt-2 text-[11px] text-[#334155]">
                 <strong>Autor:</strong> {AUTHOR_CREDITS.nome} — {AUTHOR_CREDITS.titulacoes.join(' · ')}
               </p>
             </div>
