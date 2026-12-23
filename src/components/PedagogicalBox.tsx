@@ -10,11 +10,13 @@ import {
   KeyRound,
   Leaf,
   Lightbulb,
+  Maximize2,
   Network,
   Rocket,
   Scale,
   ShieldAlert,
   Target,
+  X,
 } from 'lucide-react';
 import type { BoxBlock } from '../types/curriculum';
 
@@ -152,6 +154,7 @@ function splitBoxTitleAndBody(conteudo: string, rotulo: string): { subtitulo: st
 
 export const PedagogicalBox: React.FC<PedagogicalBoxProps> = ({ bloco }) => {
   const [duaOpen, setDuaOpen] = useState(false);
+  const [lightboxOpen, setLightboxOpen] = useState(false);
 
   // Acordeão acessível dedicado para Descrições Textuais Detalhadas (DUA)
   if (bloco.variante === 'descricao-dua') {
@@ -207,27 +210,89 @@ export const PedagogicalBox: React.FC<PedagogicalBoxProps> = ({ bloco }) => {
   const { subtitulo, corpo } = splitBoxTitleAndBody(bloco.conteudo, bloco.rotulo);
 
   return (
-    <aside
-      aria-label={bloco.rotulo}
-      className={`print-avoid-break rounded-2xl border p-5 shadow-soft ${style.container} ${style.borderAccent}`}
-    >
-      <div className="flex flex-wrap items-center gap-2">
-        <span
-          className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 font-mono text-[11px] font-semibold uppercase tracking-wide ${style.badge}`}
-        >
-          <Icon className="h-3.5 w-3.5" aria-hidden="true" />
-          <span>{bloco.rotulo}</span>
-        </span>
-        {subtitulo && subtitulo.toUpperCase() !== bloco.rotulo.toUpperCase() && (
-          <span className={`font-display text-sm font-bold ${style.titleColor}`}>
-            {subtitulo}
-          </span>
-        )}
-      </div>
+    <>
+      <aside
+        aria-label={bloco.rotulo}
+        className={`print-avoid-break rounded-2xl border p-5 shadow-soft ${style.container} ${style.borderAccent}`}
+      >
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex flex-wrap items-center gap-2">
+            <span
+              className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 font-mono text-[11px] font-semibold uppercase tracking-wide ${style.badge}`}
+            >
+              <Icon className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>{bloco.rotulo}</span>
+            </span>
+            {subtitulo && subtitulo.toUpperCase() !== bloco.rotulo.toUpperCase() && (
+              <span className={`font-display text-sm font-bold ${style.titleColor}`}>
+                {subtitulo}
+              </span>
+            )}
+          </div>
 
-      <p className="mt-3 text-[15px] leading-relaxed text-[#334155] dark:text-slate-200">
-        {corpo}
-      </p>
-    </aside>
+          {bloco.midia && (
+            <button
+              type="button"
+              onClick={() => setLightboxOpen(true)}
+              className="no-print inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1 font-mono text-[11px] font-medium text-[#465564] transition-colors hover:border-[#008241]/40 hover:text-[#008241] dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:text-emerald-300"
+              aria-label={`Ampliar infográfico de ${bloco.rotulo}`}
+            >
+              <Maximize2 className="h-3.5 w-3.5" aria-hidden="true" />
+              <span className="hidden sm:inline">Ampliar</span>
+            </button>
+          )}
+        </div>
+
+        <p className="mt-3 text-[15px] leading-relaxed text-[#334155] dark:text-slate-200">
+          {corpo}
+        </p>
+
+        {bloco.midia && (
+          <div className="mt-4 overflow-hidden rounded-xl border border-slate-200/80 bg-[#F8F8F5] p-2 dark:border-slate-700 dark:bg-slate-950/60">
+            <img
+              src={bloco.midia}
+              alt={subtitulo || bloco.rotulo}
+              loading="lazy"
+              onClick={() => setLightboxOpen(true)}
+              className="mx-auto block h-auto max-h-[82vh] w-auto max-w-full cursor-zoom-in rounded-lg object-contain"
+            />
+          </div>
+        )}
+      </aside>
+
+      {lightboxOpen && bloco.midia && (
+        <div
+          className="no-print fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 p-4 backdrop-blur-sm"
+          role="dialog"
+          aria-modal="true"
+          aria-label={`Visualização ampliada: ${subtitulo || bloco.rotulo}`}
+          onClick={() => setLightboxOpen(false)}
+        >
+          <div
+            className="relative max-h-[92vh] w-full max-w-5xl overflow-auto rounded-2xl border border-slate-700 bg-white p-4 shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="mb-3 flex items-center justify-between gap-4 border-b border-slate-200 pb-2.5">
+              <p className="font-display text-sm font-bold text-[#0F172A] sm:text-base">
+                {subtitulo || bloco.rotulo}
+              </p>
+              <button
+                type="button"
+                onClick={() => setLightboxOpen(false)}
+                className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-slate-100 text-[#0F172A] hover:bg-slate-200"
+                aria-label="Fechar visualização ampliada"
+              >
+                <X className="h-4 w-4" />
+              </button>
+            </div>
+            <img
+              src={bloco.midia}
+              alt={subtitulo || bloco.rotulo}
+              className="mx-auto block h-auto w-full rounded-lg"
+            />
+          </div>
+        </div>
+      )}
+    </>
   );
 };

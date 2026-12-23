@@ -145,7 +145,7 @@
         "Convergência (Base): Os três ramos convergem por setas rotuladas como 'gera evidência em' para o nó [Log de Ajustes (Registro de Falha → Causa → Correção)], que por sua vez aponta para o produto final [Protótipo v2 Auditado e Pronto para a Aula 33].",
         "Fonte: Elaboração própria (Descrição Textual Detalhada e Contextualizada conforme Anexo K.10 e K.11)."
       ],
-      "midia": "./media/introdia/aula-32-rv-01.svg"
+      "midia": "./media/introdia/aula-32-rv-01.webp"
     },
     {
       "tipo": "heading",
@@ -175,7 +175,7 @@
         "Coluna 3 — Lente de Acessibilidade e Contingência (DUA e Anexo K.11): Pergunta-chave: 'Todos conseguem ler, navegar e usar mesmo sem internet?' Indicadores observáveis: fonte legível e alto contraste entre texto e fundo; categorias diferenciadas por texto ou símbolo (nunca só por cor); existência de versão impressa ou offline funcional.",
         "Fonte: Elaboração própria (Descrição Textual Detalhada e Contextualizada conforme Anexo K.10 e K.11)."
       ],
-      "midia": "./media/introdia/aula-32-rv-02.svg"
+      "midia": "./media/introdia/aula-32-rv-02.webp"
     },
     {
       "tipo": "heading",
@@ -207,7 +207,7 @@
         "Quadro Direito — Teste Externo com Entradas Variadas (Descoberta de Lacunas): Mostra um colega de outra equipe testando o mesmo material. No classificador, ao colocar uma garrafa sobre carteira de madeira com sombra lateral, o modelo erra a classe; no guia impresso, o leitor marca com lápis um termo técnico sem explicação e uma tabela com pouco contraste. O bloco de notas ao lado registra 3 falhas concretas que alimentam imediatamente a correção para a versão v2.",
         "Fonte: Elaboração própria (Descrição Textual Detalhada e Contextualizada conforme Anexo K.10 e K.11)."
       ],
-      "midia": "./media/introdia/aula-32-rv-03.svg"
+      "midia": "./media/introdia/aula-32-rv-03.webp"
     },
     {
       "tipo": "tabela",
@@ -521,7 +521,7 @@
         "Etapa 5 [Retângulo Duplo — Saída]: Protótipo v2 + Log de Ajustes validados pelo professor → base pronta para estruturar o Roteiro de Apresentação na Aula 33.",
         "Fonte: Elaboração própria (Descrição Textual Detalhada e Contextualizada conforme Anexo K.10 e K.11)."
       ],
-      "midia": "./media/introdia/aula-32-rv-04.svg"
+      "midia": "./media/introdia/aula-32-rv-04.webp"
     }
   ],
   "quiz": [

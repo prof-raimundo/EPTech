@@ -143,7 +143,7 @@
         "Bloco 4 — Validação Humana (Decisão Crítica): À direita, um ícone de estudante com lupa verifica o resultado. Se o objeto mostrado era um estojo (classe ausente no treino), o estudante identifica o erro apesar dos 78% de confiança e decide ampliar ou corrigir os dados de treino.",
         "Síntese visual: A seta principal só se completa na etapa humana; sem inspeção crítica, uma probabilidade alta pode mascarar uma classificação incorreta."
       ],
-      "midia": "./media/introdia/aula-25-rv-01.svg"
+      "midia": "./media/introdia/aula-25-rv-01.webp"
     },
     {
       "tipo": "heading",
@@ -202,7 +202,7 @@
         "Quadro C (Direita — Entrada Inédita Fora do Treino): Um estojo escolar é colocado diante da câmera. Como o modelo só conhece duas classes, ele não exibe \"Objeto Desconhecido\". As barras marcam \"Mão Fechada: 81%\" e \"Mão Aberta: 19%\". O formato compacto do estojo lembrou estatisticamente o contorno da mão fechada.",
         "Conclusão da cena: A comparação visual entre os quadros A, B e C comprova que a confiabilidade do modelo depende diretamente da variedade do conjunto de treino e da verificação humana da saída."
       ],
-      "midia": "./media/introdia/aula-25-rv-02.svg"
+      "midia": "./media/introdia/aula-25-rv-02.webp"
     },
     {
       "tipo": "heading",
@@ -301,7 +301,8 @@
       "variante": "desafio",
       "rotulo": "ATIVIDADE PRÁTICA",
       "secao": "6. Atividade Prática Guiada: Inspeção e Diagrama de Fluxo",
-      "conteudo": "[ATIVIDADE PRÁTICA — ROTEIRO DE EXECUÇÃO] Inspeção do Classificador e Construção do Diagrama de Fluxo Objetivo: Representar graficamente o funcionamento do classificador observado, explicitando entrada, comparação de padrão no modelo, saída probabilística (%) e verificação humana. Materiais necessários: Caderno ou folha A4, lápis/caneta, régua e observação da demonstração (ou sequência impressa de telas e cartões de probabilidade). Passo 1 — Observar exemplos: Acompanhe 3 testes do classificador (1 objeto típico, 1 objeto com variação de luz/ângulo e 1 objeto inédito). Passo 2 — Anotar confiança: Registre na tabela do caderno qual foi a classe prevista e as porcentagens exatas exibidas em cada teste. Passo 3 — Desenhar o diagrama de fluxo: Construa no caderno o diagrama ligando: [1. Entrada (imagem/pixels)] → [2. Modelo (comparação com padrões do treino)] → [3. Saída Probabilística (% por classe)] → [4. Checagem Humana (acerto ou erro?)]. Passo 4 — Planejar a Aula 26: Em dupla ou trio, escolha 2 ou 3 classes simples de objetos escolares ou cartões (sem rostos) para coletar exemplos equilibrados e treinar na Aula 26. Critérios de avaliação: O diagrama apresenta todas as etapas na ordem correta, diferencia padrão de pixels de compreensão humana e interpreta corretamente as porcentagens de confiança."
+      "conteudo": "[ATIVIDADE PRÁTICA — ROTEIRO DE EXECUÇÃO] Inspeção do Classificador e Construção do Diagrama de Fluxo Objetivo: Representar graficamente o funcionamento do classificador observado, explicitando entrada, comparação de padrão no modelo, saída probabilística (%) e verificação humana. Materiais necessários: Caderno ou folha A4, lápis/caneta, régua e observação da demonstração (ou sequência impressa de telas e cartões de probabilidade). Passo 1 — Observar exemplos: Acompanhe 3 testes do classificador (1 objeto típico, 1 objeto com variação de luz/ângulo e 1 objeto inédito). Passo 2 — Anotar confiança: Registre na tabela do caderno qual foi a classe prevista e as porcentagens exatas exibidas em cada teste. Passo 3 — Desenhar o diagrama de fluxo: Construa no caderno o diagrama ligando: [1. Entrada (imagem/pixels)] → [2. Modelo (comparação com padrões do treino)] → [3. Saída Probabilística (% por classe)] → [4. Checagem Humana (acerto ou erro?)]. Passo 4 — Planejar a Aula 26: Em dupla ou trio, escolha 2 ou 3 classes simples de objetos escolares ou cartões (sem rostos) para coletar exemplos equilibrados e treinar na Aula 26. Critérios de avaliação: O diagrama apresenta todas as etapas na ordem correta, diferencia padrão de pixels de compreensão humana e interpreta corretamente as porcentagens de confiança.",
+      "midia": "./media/introdia/aula-25-box-06.webp"
     },
     {
       "tipo": "heading",
@@ -319,7 +320,7 @@
         "Caixa 3 — SAÍDA (%): Anote as barras com texto e símbolo numérico (ex.: \"Classe A: 84% | Classe B: 16%\").",
         "Caixa 4 — DECISÃO HUMANA: Registre a verificação crítica com marca textual \"[ACERTO]\" ou \"[ERRO — objeto fora do treino / pouca variação de luz]\"."
       ],
-      "midia": "./media/introdia/aula-25-rv-03.svg"
+      "midia": "./media/introdia/aula-25-rv-03.webp"
     },
     {
       "tipo": "tabela",

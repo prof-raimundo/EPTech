@@ -100,7 +100,7 @@
         "Ramo 4 — Autoria e Continuidade (abaixo): Liga o Protótipo v1 ao 'Registro de Contribuição Individual' (quem fez e revisou o quê) e à 'Lista de Pontos a Testar' que alimentará a oficina de testes da Aula 32.",
         "Síntese de leitura: O mapa demonstra que um Protótipo v1 só é considerado pronto quando une materialidade (existe como objeto testável), revisão humana (não é cópia bruta) e rastreabilidade de autoria."
       ],
-      "midia": "./media/introdia/aula-31-rv-01.svg"
+      "midia": "./media/introdia/aula-31-rv-01.webp"
     },
     {
       "tipo": "heading",
@@ -184,7 +184,7 @@
         "Passo 4 — Empacotamento e Registro (5 min): Representado por uma pasta rotulada 'v1' e uma lista de verificação. O grupo salva o arquivo (ou organiza o fichário físico), assina quem fez o quê e anota 3 pontos para testar na Aula 32.",
         "Mensagem de rodapé do infográfico: Qualidade na v1 não é estética perfeita; é clareza, veracidade e capacidade de ser testada."
       ],
-      "midia": "./media/introdia/aula-31-rv-02.svg"
+      "midia": "./media/introdia/aula-31-rv-02.webp"
     },
     {
       "tipo": "heading",
@@ -206,7 +206,7 @@
         "Painel Direito — Protótipo v1 Verificável (Sinalizado com ícone de verificação): Mostra uma cartilha organizada em blocos curtos com título informativo, instrução passo a passo adaptada à realidade da escola, alto contraste e fonte legível (DUA), fonte citada ao final, ausência de dados pessoais e um quadro de rodapé indicando o nome e a entrega específica de cada estudante.",
         "Conclusão visual: A diferença entre os dois painéis não está no uso de software caro, mas no trabalho humano de edição, contextualização e responsabilidade."
       ],
-      "midia": "./media/introdia/aula-31-rv-03.svg"
+      "midia": "./media/introdia/aula-31-rv-03.webp"
     },
     {
       "tipo": "heading",
@@ -395,7 +395,7 @@
         "Bloco 4 (Saída): Protótipo v1 salvo + Lista de Pontos a Testar -> Próxima parada: Aula 32 (Testes e ajustes para gerar o Protótipo v2).",
         "Fonte: Elaboração própria, alinhada à Seção 21 das Diretrizes Institucionais EPT."
       ],
-      "midia": "./media/introdia/aula-31-rv-04.svg"
+      "midia": "./media/introdia/aula-31-rv-04.webp"
     }
   ],
   "quiz": [

@@ -128,7 +128,7 @@
         "Bloco 3 (Base — Resultado Visual / Saída da IA): Recebe seta do Bloco 2 rotulada \"gera por padrões estatísticos\". Representa a imagem produzida na versão inicial (v1), que pode conter acertos parciais, distorções anatômicas, texto ilegível ou estereótipos.",
         "Bloco 4 (Esquerda — Auditoria de Aderência e Ética): Recebe seta do Bloco 3 rotulada \"passa por revisão humana\" e devolve seta ao Bloco 2 rotulada \"refina para v2\". Verifica três perguntas: (a) A imagem corresponde ao comando? (b) Há estereótipos ou exclusões? (c) Respeita direitos de imagem e acessibilidade?"
       ],
-      "midia": "./media/introdia/aula-23-rv-01.svg"
+      "midia": "./media/introdia/aula-23-rv-01.webp"
     },
     {
       "tipo": "heading",
@@ -250,7 +250,7 @@
         "Coluna Direita (v2 — 4 camadas conectadas): Faixa 1 (Sujeito): \"Médica negra brasileira com jaleco branco e estetoscópio\". Faixa 2 (Contexto): \"atendendo uma paciente idosa em posto de saúde comunitário iluminado, dialogando com atenção\". Faixa 3 (Estilo): \"ilustração educativa em traço limpo, cores equilibradas e plano médio\". Faixa 4 (Restrições): \"sem texto na imagem, sem marcas comerciais e sem equipamentos futuristas\".",
         "Rodapé do infográfico: Destaca a conclusão pedagógica: \"Quanto mais claro o texto, menor a chance de estereótipo e maior a aderência ao tema da aula.\""
       ],
-      "midia": "./media/introdia/aula-23-rv-02.svg"
+      "midia": "./media/introdia/aula-23-rv-02.webp"
     },
     {
       "tipo": "recurso-visual",
@@ -262,7 +262,7 @@
         "Quadro B — Resultado do Comando v2 (descrição detalhada e contextualizada): Mostra uma médica negra brasileira em uma unidade básica de saúde acolhedora, sentada à altura de uma paciente idosa, explicando um folheto visual simples sobre prevenção. A iluminação é natural, os traços são limpos, não há texto distorcido nas paredes e o foco está na relação humana de cuidado e informação acessível.",
         "Leitura crítica para o estudante: A comparação evidencia que o Quadro B não apenas evita o estereótipo do Quadro A, mas cumpre a função educativa de comunicar atendimento humanizado em saúde pública."
       ],
-      "midia": "./media/introdia/aula-23-rv-03.svg"
+      "midia": "./media/introdia/aula-23-rv-03.webp"
     },
     {
       "tipo": "heading",
@@ -416,7 +416,7 @@
         "Se SIM (ramo de conclusão): Aprovar a imagem, adicionar legenda e descrição textual alternativa (acessibilidade DUA) no documento final e registrar a fonte/ferramenta utilizada.",
         "Fonte: Elaboração própria (Seção 21 das Diretrizes Institucionais EPT)."
       ],
-      "midia": "./media/introdia/aula-23-rv-04.svg"
+      "midia": "./media/introdia/aula-23-rv-04.webp"
     },
     {
       "tipo": "box",

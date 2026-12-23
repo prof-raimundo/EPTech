@@ -121,7 +121,7 @@
         "Ramo 3 — Filtro Ético e Humano (Direita): Delegar ou apoiar essa decisão com AM respeita a LGPD (sem dados pessoais sensíveis), evita viés injusto e mantém supervisão humana? Se envolver julgamento subjetivo, valores humanos ou risco de exclusão → exige Ação Humana Direta (sem delegar a decisão ao modelo).",
         "Síntese Convergente (Base): Somente quando um problema exige reconhecimento de padrões + possui dados variados e éticos + mantém supervisão humana, o AM SIMPLES É ADEQUADO [VIÁVEL]. Nos demais casos, adota-se Regra Fixa ou Ação Humana."
       ],
-      "midia": "./media/introdia/aula-28-rv-01.svg"
+      "midia": "./media/introdia/aula-28-rv-01.webp"
     },
     {
       "tipo": "heading",
@@ -261,7 +261,7 @@
         "Bancada 3 — Ação Humana Direta (Rótulo textual: [AÇÃO HUMANA]): Uma mesa de leitura onde uma professora e um estudante conversam sobre uma redação reflexiva manuscrita, com anotações de sentido e contexto. Um sinal de alerta com texto 'Não delegar à IA' destaca que julgamento pedagógico, empatia e interpretação crítica são atribuições humanas.",
         "Significado pedagógico: A cena mostra que a competência técnica não está em forçar o uso da Bancada 2 em tudo, mas em saber encaminhar cada problema para a bancada correta."
       ],
-      "midia": "./media/introdia/aula-28-rv-02.svg"
+      "midia": "./media/introdia/aula-28-rv-02.webp"
     },
     {
       "tipo": "recurso-visual",
@@ -274,7 +274,7 @@
         "Filtro 3 — Disponibilidade e Qualidade dos Dados: Pergunta: 'Temos acesso a exemplos reais, variados e equilibrados, sem expor dados pessoais sensíveis (LGPD)?' Se NÃO → Marcar [INVIÁVEL PARA AM] e buscar dados públicos/fictícios ou solução não automatizada. Se SIM → Avançar ao Filtro 4.",
         "Filtro 4 — Ética e Supervisão Humana: Pergunta: 'O erro do modelo é tolerável com revisão humana e sem causar exclusão injusta?' Se NÃO → Marcar [INADEQUADO DELEGAR / AÇÃO HUMANA]. Se SIM → Marcar [AM SIMPLES ADEQUADO], definindo protocolo de testes como na Aula 27."
       ],
-      "midia": "./media/introdia/aula-28-rv-03.svg"
+      "midia": "./media/introdia/aula-28-rv-03.webp"
     },
     {
       "tipo": "heading",

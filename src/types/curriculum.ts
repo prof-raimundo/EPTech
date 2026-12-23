@@ -76,6 +76,7 @@ export interface BoxBlock {
   rotulo: string;
   secao: string;
   conteudo: string;
+  midia?: string;
 }
 
 export interface TabelaBlock {

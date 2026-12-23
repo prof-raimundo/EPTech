@@ -98,7 +98,7 @@
         "Ramo 3 — Autoavaliação Guiada (Instrumento da Aula 40): Conecta o Ramo 1 e o Ramo 2 para gerar três saídas observáveis: Avanços Comprovados + Postura Ética Consolidada + Lacunas e Metas de Consolidação.",
         "Ramo 4 — Próxima Etapa (IA Aplicada): Parte do Ramo 3 pela relação 'prepara criticamente para'. Mostra que os critérios de transparência, não exposição de dados pessoais e validação humana acompanham o estudante nas rotinas técnicas de TI (planilhas, logs, documentação e segurança operacional)."
       ],
-      "midia": "./media/introdia/aula-40-rv-01.svg"
+      "midia": "./media/introdia/aula-40-rv-01.webp"
     },
     {
       "tipo": "tabela",
@@ -172,7 +172,7 @@
         "Bloco 4 — Módulo 4 (Semanas 11–20 | Aulas 21–40): Experimentação Crítica e Projeto Integrador Social. Ícone de protótipo testado. Compara ferramentas gratuitas, reescreve textos com autoria, refina descrições visuais, treina e testa modelos simples com 6 casos inéditos e constrói, revisa (v1 → v2) e defende em banca um Projeto Integrador Social voltado à escola ou comunidade.",
         "Síntese Visual do Rodapé: A seta final indica que o letramento inicial concluído não se encerra na prova: ele funciona como pré-requisito crítico para a disciplina Inteligência Artificial Aplicada."
       ],
-      "midia": "./media/introdia/aula-40-rv-02.svg"
+      "midia": "./media/introdia/aula-40-rv-02.webp"
     },
     {
       "tipo": "heading",
@@ -289,7 +289,7 @@
         "Painel Direito — Balanço Formativo com Evidências (Esperado): Sobre a mesa estão abertas a ficha diagnóstica da Aula 1, a tabela de testes da Aula 27 e a rubrica da Aula 39. O estudante registra: (1) Avanço: diferencio automação por regra fixa de AM supervisionado; (2) Evidência: na Aula 22 fiz 3 marcas de revisão corrigindo generalizações; (3) Lacuna/Meta: revisar representatividade amostral antes de trabalhar com planilhas em IA Aplicada.",
         "Conclusão Visual: A autoavaliação só orienta a próxima etapa quando aponta o que já está consolidado com provas e o que ainda precisa de reforço dirigido."
       ],
-      "midia": "./media/introdia/aula-40-rv-03.svg"
+      "midia": "./media/introdia/aula-40-rv-03.webp"
     },
     {
       "tipo": "heading",
@@ -393,7 +393,7 @@
         "Etapa 4 — Balanço Formativo (Aula 40): Caixa de decisão central: 'Quais avanços estão comprovados? Quais lacunas exigem consolidação dirigida?'",
         "Etapa 5 — Encaminhamento para IA Aplicada (Etapa 2): Duas setas convergentes: estudantes com fundamentos consolidados e plano de revisão executado avançam levando postura ética, proteção de dados e validação humana como critérios permanentes para rotinas técnicas de TI."
       ],
-      "midia": "./media/introdia/aula-40-rv-04.svg"
+      "midia": "./media/introdia/aula-40-rv-04.webp"
     }
   ],
   "quiz": [

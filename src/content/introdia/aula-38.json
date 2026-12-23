@@ -115,7 +115,7 @@
         "Ramo 5 — Comunicação e Autoria: Une exposição sem leitura mecânica, divisão equilibrada de falas, resposta a objeções com evidências e a arguição individual de 1 minuto (contribuição própria + decisão humana que corrigiu ou limitou a IA).",
         "Saída Avaliativa: Preenchimento da Rubrica Analítica (Quadro 13) pela banca e registro das devolutivas para consolidação ou recuperação dirigida."
       ],
-      "midia": "./media/introdia/aula-38-rv-01.svg"
+      "midia": "./media/introdia/aula-38-rv-01.webp"
     },
     {
       "tipo": "heading",
@@ -180,7 +180,7 @@
         "Critério 4 — Ética e Privacidade: Vai de 'ignora riscos' (Insuficiente) até 'define medida concreta de mitigação sem dados sensíveis' (Supera).",
         "Critério 5 — Comunicação e Autoria: Vai de 'leitura mecânica sem domínio' (Insuficiente) até 'responde objeções com evidências e papel individual claro' (Supera)."
       ],
-      "midia": "./media/introdia/aula-38-rv-02.svg"
+      "midia": "./media/introdia/aula-38-rv-02.webp"
     },
     {
       "tipo": "heading",
@@ -241,7 +241,7 @@
         "Painel Direito — Postura Esperada (Defesa com Evidências): Estação organizada com cartaz legível e cópia impressa na mesa. Cada integrante mantém contato visual com a turma e apresenta sua parte sem ler texto corrido. Um estudante aponta para a tabela do Log de Ajustes (v1 → v2), explicando por que limitou a ferramenta gratuita e como corrigiu uma informação incorreta.",
         "Conclusão Visual: A diferença entre os dois painéis não está no uso de equipamentos caros, mas na preparação autoral, no domínio dos testes realizados e na clareza da responsabilidade humana."
       ],
-      "midia": "./media/introdia/aula-38-rv-03.svg"
+      "midia": "./media/introdia/aula-38-rv-03.webp"
     },
     {
       "tipo": "heading",
@@ -417,7 +417,7 @@
         "Próxima Etapa — Aula 39 (Apresentação Final II): Equipes da Parte 2 realizam suas defesas e arguições individuais, concluindo a avaliação somativa da turma.",
         "Fechamento — Aula 40 (Encerramento): Retrospectiva comparando o diagnóstico da Aula 1 com os projetos finais, autoavaliação guiada e transição para Inteligência Artificial Aplicada."
       ],
-      "midia": "./media/introdia/aula-38-rv-04.svg"
+      "midia": "./media/introdia/aula-38-rv-04.webp"
     }
   ],
   "quiz": [

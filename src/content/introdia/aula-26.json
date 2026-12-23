@@ -132,7 +132,7 @@
         "Ramo direito — Separação treino × teste: Seta identificada com 'nunca misturar' aponta para o bloco 'Reserva de 6 Exemplos Inéditos', que projeta uma seta pontilhada para a direita com o rótulo 'Avaliação real na Aula 27 (Acertos e Erros)'.",
         "Síntese inferior: Uma barra horizontal em verde conecta os três ramos até o resultado final: 'Registro do Modelo Documentado e Auditável'."
       ],
-      "midia": "./media/introdia/aula-26-rv-01.svg"
+      "midia": "./media/introdia/aula-26-rv-01.webp"
     },
     {
       "tipo": "heading",
@@ -188,7 +188,7 @@
         "Coluna 2 — VARIAÇÃO (Ícone: Objeto visto por 3 ângulos): Título: 'Cenários e posições diferentes'. Regra prática: 'Alternar pelo menos 3 fundos, 3 ângulos e 2 condições de luz'. Alerta inferior: 'Sem variação, o modelo aprende a parede ou a mesa em vez do objeto'.",
         "Coluna 3 — SEPARAÇÃO (Ícone: Duas caixas isoladas): Título: 'Treino separado do Teste'. Regra prática: 'Reservar 6 exemplos inéditos fora do treino antes de testar'. Alerta inferior: 'Testar com as mesmas imagens do treino mascara falhas de generalização'."
       ],
-      "midia": "./media/introdia/aula-26-rv-02.svg"
+      "midia": "./media/introdia/aula-26-rv-02.webp"
     },
     {
       "tipo": "recurso-visual",
@@ -199,7 +199,7 @@
         "Painel Direito — Cenário Adequado (Treino Variado): Mostra a classe 'Caderno' fotografada em quatro condições distintas: fechado na mesa clara, aberto na mesa escura, segurado na vertical e inclinado próximo à janela. Mostra a classe 'Caneta' fotografada também em quatro condições: sobre a mesa escura, na mão do estudante, sobre livro e em ângulo diagonal. Na cena de teste abaixo, a caneta colocada sobre a mesa azul é classificada corretamente como 'Caneta: 88%'.",
         "Conclusão da ilustração: A única diferença entre os dois modelos não foi o algoritmo utilizado, mas a diversidade intencional dos dados coletados pelos estudantes."
       ],
-      "midia": "./media/introdia/aula-26-rv-03.svg"
+      "midia": "./media/introdia/aula-26-rv-03.webp"
     },
     {
       "tipo": "heading",
@@ -450,7 +450,7 @@
         "Passo 5 (Fim): Treinar modelo e preencher a Tabela 3 (Registro do Modelo) → Pronto para os testes reais na Aula 27.",
         "Fonte: Elaboração própria."
       ],
-      "midia": "./media/introdia/aula-26-rv-04.svg"
+      "midia": "./media/introdia/aula-26-rv-04.webp"
     },
     {
       "tipo": "box",

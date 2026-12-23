@@ -99,7 +99,7 @@
         "Ramo 4 — Organização das Bancas (Aulas 38 e 39): Conecta-se a 'Checklist da Mostra assinado', 'Ordem confirmada (Parte 1 na Aula 38; Parte 2 na Aula 39)' e 'Fala individual de 1 minuto revisada'.",
         "Função pedagógica: Sintetizar visualmente que a qualidade de um projeto de IA também se mede pela clareza com que é comunicado e pela independência de infraestrutura."
       ],
-      "midia": "./media/introdia/aula-37-rv-01.svg"
+      "midia": "./media/introdia/aula-37-rv-01.webp"
     },
     {
       "tipo": "heading",
@@ -181,7 +181,7 @@
         "Bloco 3 — Nunca Depender Só da Cor: Não use apenas verde/vermelho para indicar 'acerto/erro' ou categorias. Combine sempre a cor com rótulos escritos ('Acerto', 'Erro'), símbolos ([OK], [!]) ou padrões de preenchimento, garantindo leitura em escala de cinza e por pessoas com daltonismo.",
         "Bloco 4 — Autonomia Offline e Cópia Impressa: Salve apresentações, imagens e registros de teste localmente (no computador ou pendrive) e leve cópia impressa legível. Se a internet cair ou o projetor falhar, a exposição continua sem interrupção."
       ],
-      "midia": "./media/introdia/aula-37-rv-02.svg"
+      "midia": "./media/introdia/aula-37-rv-02.webp"
     },
     {
       "tipo": "heading",
@@ -202,7 +202,7 @@
         "Cenário B — Estação Validada (à direita): O notebook exibe arquivos salvos localmente (slides em PDF/apresentação offline e capturas de tela dos testes do Teachable Machine). Ao lado, há um cartaz físico com título grande, alto contraste, esquema em passos numerados e tabela de acertos/erros com rótulos textuais ('Acerto' / 'Erro') além da cor. Uma pasta impressa de contingência permite que visitantes folheiem o protótipo mesmo sem energia elétrica.",
         "Conclusão visual: A Estação Validada cumpre integralmente a Aula 37 porque funciona em qualquer cenário de infraestrutura e acolhe diferentes perfis de leitores."
       ],
-      "midia": "./media/introdia/aula-37-rv-03.svg"
+      "midia": "./media/introdia/aula-37-rv-03.webp"
     },
     {
       "tipo": "box",
@@ -428,7 +428,7 @@
         "Seta para Etapa 3 — Aulas 38 e 39 (Apresentação Final I e II): Defesa do Projeto Integrador Social perante a banca (Rubrica Analítica de 5 critérios — Quadro 13) + arguição individual obrigatória de 1 minuto por estudante.",
         "Seta para Etapa 4 — Aula 40 (Encerramento): Autoavaliação guiada final comparando o diagnóstico da Aula 1 com os avanços demonstrados até a Aula 39, preparando a transição para Inteligência Artificial Aplicada."
       ],
-      "midia": "./media/introdia/aula-37-rv-04.svg"
+      "midia": "./media/introdia/aula-37-rv-04.webp"
     }
   ],
   "quiz": [

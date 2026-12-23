@@ -105,7 +105,7 @@
         "Nó de convergência — Três Critérios de Decisão: Ambas as vias convergem para a avaliação em três eixos: (1) Contexto Local (o texto reflete a realidade concreta?); (2) Precisão Factual (há erros, invenções ou frases vagas?); (3) Autoria e Esforço de Revisão (corrigir a IA deu menos ou mais trabalho do que escrever do zero?).",
         "Síntese decisória: Se o tema é altamente local ou autoral e a IA exige longa correção, dispensar a IA e escrever manualmente é a escolha mais eficiente e rigorosa."
       ],
-      "midia": "./media/introdia/aula-24-rv-01.svg"
+      "midia": "./media/introdia/aula-24-rv-01.webp"
     },
     {
       "tipo": "heading",
@@ -195,7 +195,7 @@
         "Cenário B — Tarefa de Estruturação Geral (ex.: organizar tópicos de estudo de um conceito amplo): Barra de Produção com IA mostra geração rápida de esquema inicial + revisão humana moderada para conferir precisão conceitual e adaptar exemplos.",
         "Conclusão visual destacada: Em temas locais e autorais, escrever manualmente costuma ser mais direto, fiel à realidade e autoral do que tentar consertar um texto genérico de IA."
       ],
-      "midia": "./media/introdia/aula-24-rv-02.svg"
+      "midia": "./media/introdia/aula-24-rv-02.webp"
     },
     {
       "tipo": "heading",
@@ -234,7 +234,7 @@
         "Folha da direita (Saída Genérica de IA): Traz o título 'A importância da hidratação no ambiente escolar'. O texto elogia a água potável como recurso vital, usa expressões vagas como 'nos dias atuais, as instituições modernas enfrentam desafios hídricos' e sugere 'instalar sensores inteligentes com aplicativos móveis' — sem mencionar o pátio, as torneiras ou o horário do intervalo.",
         "Destaque visual da ilustração: Setas apontam na folha da IA os trechos marcados como 'vago/genérico' e 'fora da realidade local', enquanto na folha manual apontam 'dado real observado' e 'solução viável'."
       ],
-      "midia": "./media/introdia/aula-24-rv-03.svg"
+      "midia": "./media/introdia/aula-24-rv-03.webp"
     },
     {
       "tipo": "paragrafo",

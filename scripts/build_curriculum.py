@@ -1180,10 +1180,20 @@ def attach_visual_media(disc_id: str, aula_order: int, parsed: dict) -> None:
     if not media_dir.exists():
         return
     rv_idx = 0
+    box_idx = 0
     for bloco in parsed.get("blocos", []):
-        if bloco.get("tipo") == "recurso-visual":
+        btipo = bloco.get("tipo")
+        if btipo == "recurso-visual":
             rv_idx += 1
             stem = f"aula-{aula_order:02d}-rv-{rv_idx:02d}"
+            for ext in (".webp", ".png", ".jpg", ".jpeg", ".svg"):
+                candidate = media_dir / f"{stem}{ext}"
+                if candidate.exists():
+                    bloco["midia"] = f"./media/{disc_id}/{stem}{ext}"
+                    break
+        elif btipo == "box":
+            box_idx += 1
+            stem = f"aula-{aula_order:02d}-box-{box_idx:02d}"
             for ext in (".webp", ".png", ".jpg", ".jpeg", ".svg"):
                 candidate = media_dir / f"{stem}{ext}"
                 if candidate.exists():

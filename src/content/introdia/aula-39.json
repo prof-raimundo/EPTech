@@ -147,7 +147,7 @@
         "Ramo 3 — Rubrica Final (Quadro 13): Avalia 5 critérios em 4 níveis (Insuficiente, Parcialmente Atendido, Atendido, Supera o Esperado) — exigindo evidências reais, não apenas presença.",
         "Ramo 4 — Devolutiva e Continuidade (10 min): Evita encerrar sem retorno por critério → entrega feedbacks claros → orienta recuperação dirigida (se houver critério insuficiente) e prepara o balanço pessoal da Aula 40."
       ],
-      "midia": "./media/introdia/aula-39-rv-01.svg"
+      "midia": "./media/introdia/aula-39-rv-01.webp"
     },
     {
       "tipo": "heading",
@@ -185,7 +185,7 @@
         "Coluna 3 — Sustentabilidade e Meio Ambiente: Foco: triagem de resíduos recicláveis na escola ou monitoramento de descarte. Uso da IA: classificador visual simples (como nas Aulas 25–27) com fotos variadas e matriz manual offline. Cuidado ético prioritário: documentar erros de classificação por iluminação/fundo e evitar coletar rostos de pessoas nas fotos.",
         "Síntese do Infográfico: Independentemente do eixo, todo projeto aprovado combina utilidade comunitária, testes documentados e supervisão humana."
       ],
-      "midia": "./media/introdia/aula-39-rv-02.svg"
+      "midia": "./media/introdia/aula-39-rv-02.webp"
     },
     {
       "tipo": "heading",
@@ -265,7 +265,7 @@
         "Painel Direito — Prática Recomendada (Devolutiva por Critério): Nos 10 minutos finais, o quadro exibe os 5 critérios do Quadro 13. Cada equipe recebe sua ficha com marcações explícitas e uma recomendação acionável (ex.: 'Uso pertinente da IA: Atendido; Validação e testes: Parcial — faltou explicar a causa do erro no caso 4'). Os estudantes anotam seus pontos fortes e o que levarão para a Aula 40.",
         "Conclusão Visual: A devolutiva transparente transforma a nota final em aprendizagem real e prepara o terreno para a autoavaliação da Aula 40."
       ],
-      "midia": "./media/introdia/aula-39-rv-03.svg"
+      "midia": "./media/introdia/aula-39-rv-03.webp"
     },
     {
       "tipo": "heading",
@@ -424,7 +424,7 @@
         "Seta de Continuidade → Etapa 2 — Aula 39 (Apresentação Final II): Equipes da Parte 2 concluem as defesas + arguição individual de 1 minuto → comparação entre eixos sociais (acessibilidade, desinformação, sustentabilidade) → devolutiva geral consolidada por critério nos 10 minutos finais.",
         "Seta de Encaminhamento → Etapa 3 — Aula 40 (Encerramento): Retrospectiva comparando a Aula 1 com os projetos das Aulas 38–39 → autoavaliação guiada final → preparação para o próximo componente da trilha (Inteligência Artificial Aplicada)."
       ],
-      "midia": "./media/introdia/aula-39-rv-04.svg"
+      "midia": "./media/introdia/aula-39-rv-04.webp"
     }
   ],
   "quiz": [
