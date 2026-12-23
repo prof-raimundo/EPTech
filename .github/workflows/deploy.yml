@@ -32,6 +32,9 @@ jobs:
         run: npm ci
 
       - name: Compilar aplicação estática
+        env:
+          # Secret opcional: se não estiver cadastrado, o build conclui normalmente sem injetar o beacon
+          VITE_CLOUDFLARE_ANALYTICS_TOKEN: ${{ secrets.CLOUDFLARE_ANALYTICS_TOKEN }}
         run: npm run build
 
       - name: Configurar GitHub Pages
